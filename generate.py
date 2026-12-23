@@ -1,11 +1,12 @@
 #!/usr/bin/env python3
-"""Sunshine Homeschool Directory static site generator (standard library only).
+"""Florida Homeschool Directory static site generator (standard library only).
 
 Reads JSON from ./data and writes HTML pages, sitemap.xml and robots.txt into the
-repo root. To add a county later: drop data/providers-<county>.json (and/or
-data/coops-<county>.json), add the county to data/site.json "counties", run
+repo root. To add a county: drop data/counties/<slug>.json (same schema as
+data/counties/pinellas.json), run
   python3 generate.py
-then commit and push to main.
+then commit and push to main. County pages are published at /counties/<slug>/
+and listed on /counties/ and the homepage automatically.
 """
 import html
 import json
@@ -38,6 +39,8 @@ STEP_UP_LABELS = {
     "approved": "Says it is an approved Step Up provider",
     "accepted": "Says it accepts Step Up funds",
     "not-stated": "No Step Up statement found on its site",
+    "confirm": "Confirm in EMA / directly",
+    "eligible": "Says it is Step Up Scholarship eligible",
 }
 
 
@@ -51,6 +54,7 @@ SUN = '<svg class="logo-sun" viewBox="0 0 40 40" aria-hidden="true"><circle cx="
 
 NAV = [
     ("", "Home"),
+    ("counties/", "Counties"),
     ("hillsborough-step-up-providers/", "Providers"),
     ("florida-homeschool-evaluators/", "Evaluators"),
     ("hillsborough-homeschool-coops/", "Co-ops"),
@@ -61,7 +65,7 @@ NAV = [
 
 def layout(path, title, description, body):
     nav = "\n".join(
-        f'<a href="{url(p)}"{" aria-current=\"page\"" if p == path else ""}>{e(label)}</a>' for p, label in NAV
+        f'<a href="{url(p)}"{" aria-current=\"page\"" if (p == path or (p == "counties/" and path.startswith("counties/"))) else ""}>{e(label)}</a>' for p, label in NAV
     )
     canonical = SITE["base_url"] + path
     return f"""<!doctype html>
@@ -97,7 +101,7 @@ def layout(path, title, description, body):
     <p><a href="{url('for-providers/')}">List your program</a> · <a href="{e(SITE['repo_url'])}" rel="noopener">Source on GitHub</a></p>
   </div>
 </footer>
-<script src="{url('assets/app.js')}" defer><\/script>
+<script src="{url('assets/app.js')}" defer></script>
 </body>
 </html>
 """
@@ -131,9 +135,11 @@ def search_text(*parts):
 
 def provider_card(p):
     su = p.get("step_up", "not-stated")
-    su_class = "badge-su" if su != "not-stated" else "badge-muted"
-    return f"""<article class="card listing" data-search="{search_text(p['name'], p['location'], p['category'], p.get('tags'), p['summary'], p.get('areas'))}" data-category="{e(p['category'])}" data-stepup="{'yes' if su != 'not-stated' else 'no'}">
-  <div class="card-top"><span class="badge">{e(p['category'])}</span><span class="badge {su_class}">{e(STEP_UP_LABELS[su])}</span></div>
+    su_class = "badge-su" if su not in ("not-stated", "confirm") else "badge-muted"
+    label = p.get("step_up_label") or STEP_UP_LABELS.get(su, "Confirm in EMA / directly")
+    mentions = su not in ("not-stated", "confirm")
+    return f"""<article class="card listing" data-search="{search_text(p['name'], p['location'], p.get('category'), p.get('tags'), p['summary'], p.get('areas'), p.get('step_up_note'))}" data-category="{e(p.get('category', ''))}" data-stepup="{'yes' if mentions else 'no'}">
+  <div class="card-top"><span class="badge">{e(p.get('category', ''))}</span><span class="badge {su_class}">{e(label)}</span></div>
   <h3>{e(p['name'])}</h3>
   <p class="meta">📍 {e(p['location'])}</p>
   <p>{e(p['summary'])}</p>
@@ -155,26 +161,37 @@ def evaluator_card(v):
 </article>"""
 
 
-def coop_card(c):
-    return f"""<article class="card listing" data-search="{search_text(c['name'], c['location'], c['type'], c['summary'], c.get('areas'))}" data-category="{e(c['type'])}">
-  <div class="card-top"><span class="badge">{e(c['type'])}</span></div>
+def coop_card(c, show_step_up=False):
+    badge = ""
+    su_attr = ""
+    note = ""
+    if show_step_up or c.get("step_up"):
+        su = c.get("step_up", "not-stated")
+        su_class = "badge-su" if su not in ("not-stated", "confirm") else "badge-muted"
+        label = c.get("step_up_label") or STEP_UP_LABELS.get(su, "Confirm in EMA / directly")
+        badge = f'<span class="badge {su_class}">{e(label)}</span>'
+        su_attr = ' data-stepup="%s"' % ("yes" if su not in ("not-stated", "confirm") else "no")
+        if c.get("step_up_note"):
+            note = f'<p class="su-note">{e(c["step_up_note"])}</p>'
+    return f"""<article class="card listing" data-search="{search_text(c['name'], c['location'], c['type'], c['summary'], c.get('areas'), c.get('step_up_note'))}" data-category="{e(c['type'])}"{su_attr}>
+  <div class="card-top"><span class="badge">{e(c['type'])}</span>{badge}</div>
   <h3>{e(c['name'])}</h3>
   <p class="meta">📍 {e(c['location'])}</p>
   <p>{e(c['summary'])}</p>
-  <div class="card-actions">{ext_link(c['url'])}</div>
+{('  ' + note + chr(10)) if note else ''}  <div class="card-actions">{ext_link(c['url'])}</div>
 </article>"""
 
 
-def filter_bar(categories, placeholder, stepup=False):
+def filter_bar(categories, placeholder, stepup=False, prefix="f"):
     opts = "".join(f'<option value="{e(c)}">{e(c)}</option>' for c in categories)
-    su = """<label class="check"><input type="checkbox" id="f-stepup"> Only those that mention Step Up</label>""" if stepup else ""
+    su = f"""<label class="check"><input type="checkbox" id="{prefix}-stepup" data-filter-stepup> Only those that mention Step Up</label>""" if stepup else ""
     return f"""<div class="filters" data-filter-root>
-  <label class="sr-only" for="f-search">Search listings</label>
-  <input type="search" id="f-search" class="search" placeholder="{e(placeholder)}" autocomplete="off">
-  <label class="sr-only" for="f-category">Filter by category</label>
-  <select id="f-category" class="select"><option value="">All categories</option>{opts}</select>
+  <label class="sr-only" for="{prefix}-search">Search listings</label>
+  <input type="search" id="{prefix}-search" class="search" data-filter-search placeholder="{e(placeholder)}" autocomplete="off">
+  <label class="sr-only" for="{prefix}-category">Filter by category</label>
+  <select id="{prefix}-category" class="select" data-filter-category><option value="">All categories</option>{opts}</select>
   {su}
-  <p class="count" id="f-count" aria-live="polite"></p>
+  <p class="count" id="{prefix}-count" data-filter-count aria-live="polite"></p>
 </div>"""
 
 
@@ -188,7 +205,8 @@ def page_hero(kicker, title, lead):
 
 
 # ---------------------------------------------------------------- pages
-def build_index(providers, evaluators, coops, curricula):
+def build_index(providers, evaluators, coops, curricula, counties=None):
+    counties = counties or []
     all_items = []
     for p in providers["listings"]:
         all_items.append(("Provider", p["name"], p["location"], "hillsborough-step-up-providers/", p["summary"], p["category"]))
@@ -198,23 +216,27 @@ def build_index(providers, evaluators, coops, curricula):
         all_items.append(("Co-op / Group", c["name"], c["location"], "hillsborough-homeschool-coops/", c["summary"], c["type"]))
     for c in curricula["listings"]:
         all_items.append(("Curriculum", c["name"], c["grades"], "step-up-guide/#curricula", c["summary"], ", ".join(c["subjects"])))
+    for county in counties:
+        link = "counties/" + county["slug"] + "/"
+        for item in county.get("providers", []):
+            all_items.append(("Provider", item["name"], item["location"], link, item["summary"], item.get("category", "")))
+        for item in county.get("coops", []):
+            all_items.append(("Co-op / Group", item["name"], item["location"], link, item["summary"], item.get("type", "")))
     idx = "\n".join(
         f"""<li class="result" data-search="{search_text(kind, name, loc, summ, cat)}"><a href="{url(link)}"><span class="badge">{e(kind)}</span> <strong>{e(name)}</strong><span class="meta"> · {e(loc)}</span><span class="result-sum">{e(summ)}</span></a></li>"""
         for kind, name, loc, link, summ, cat in all_items
     )
-    counties = []
-    for c in SITE["counties"]:
-        if c["status"] == "live":
-            links = " · ".join(f'<a href="{url(h)}">{e(t)}</a>' for t, h in c["links"])
-            counties.append(f'<div class="county county-live"><span class="pill pill-live">Live</span><h3>{e(c["name"])} County</h3><p>{links}</p></div>')
-        else:
-            counties.append(f'<div class="county"><span class="pill">Coming next</span><h3>{e(c["name"])} County</h3><p class="muted">Planned expansion</p></div>')
+    county_cards = county_cards_html(providers, coops, counties)
+    live_counties = 1 + len(counties)
+    provider_total = len(providers["listings"]) + sum(len(c.get("providers", [])) for c in counties)
+    coop_total = len(coops["listings"]) + sum(len(c.get("coops", [])) for c in counties)
+    listing_total = provider_total + coop_total
     body = f"""
 <section class="hero"><div class="wrap hero-grid">
   <div>
     <p class="kicker">Florida homeschool families · Step Up PEP &amp; FES-UA</p>
     <h1>Find homeschool help near you, without the guesswork.</h1>
-    <p class="lead">Hand-checked providers, certified annual evaluators, co-ops, and a plain-English Step Up guide for Hillsborough County and Tampa Bay, with more Florida counties on the way.</p>
+    <p class="lead">Hand-checked providers, certified annual evaluators, co-ops, and a plain-English Step Up guide across {live_counties} Florida counties, with more counties on the way.</p>
     <div class="hero-search">
       <label class="sr-only" for="home-search">Search the directory</label>
       <input type="search" id="home-search" class="search search-lg" placeholder="Search providers, evaluators, co-ops, curriculum…" autocomplete="off">
@@ -222,7 +244,7 @@ def build_index(providers, evaluators, coops, curricula):
       <p id="home-count" class="count" aria-live="polite"></p>
     </div>
     <div class="hero-actions">
-      <a class="btn btn-primary" href="{url('hillsborough-step-up-providers/')}">Browse Hillsborough providers</a>
+      <a class="btn btn-primary" href="{url('counties/')}">Browse by County</a>
       <a class="btn btn-outline" href="{url('step-up-guide/')}">Read the Step Up guide</a>
     </div>
   </div>
@@ -240,16 +262,17 @@ def build_index(providers, evaluators, coops, curricula):
 <section class="section"><div class="wrap">
   <h2>Browse by topic</h2>
   <div class="grid grid-4">
-    <a class="tile" href="{url('hillsborough-step-up-providers/')}"><span class="tile-icon">🏫</span><h3>Step Up &amp; Homeschool Providers</h3><p>{len(providers['listings'])} verified Hillsborough &amp; Tampa Bay programs.</p></a>
+    <a class="tile" href="{url('hillsborough-step-up-providers/')}"><span class="tile-icon">🏫</span><h3>Step Up &amp; Homeschool Providers</h3><p>{provider_total} verified programs across {live_counties} counties. Start with Hillsborough.</p></a>
     <a class="tile" href="{url('florida-homeschool-evaluators/')}"><span class="tile-icon">📋</span><h3>Florida Evaluators</h3><p>{len(evaluators['listings'])} verified annual evaluation services with listed fees.</p></a>
-    <a class="tile" href="{url('hillsborough-homeschool-coops/')}"><span class="tile-icon">🤝</span><h3>Co-ops &amp; Groups</h3><p>{len(coops['listings'])} local co-ops and homeschool communities.</p></a>
+    <a class="tile" href="{url('hillsborough-homeschool-coops/')}"><span class="tile-icon">🤝</span><h3>Co-ops &amp; Groups</h3><p>{coop_total} co-ops and homeschool communities across {live_counties} counties.</p></a>
     <a class="tile" href="{url('step-up-guide/')}"><span class="tile-icon">☀️</span><h3>Step Up Guide &amp; Curriculum</h3><p>PEP vs. FES-UA, direct pay vs. reimbursement, and {len(curricula['listings'])} curricula compared.</p></a>
   </div>
 </div></section>
 
 <section class="section section-alt"><div class="wrap">
-  <h2>Counties</h2>
-  <div class="grid grid-5">{''.join(counties)}</div>
+  <h2>Browse by County</h2>
+  <p>{live_counties} counties live · {listing_total} provider and co-op listings. <a href="{url('counties/')}">See all counties</a>.</p>
+  <div class="grid grid-5">{county_cards}</div>
 </div></section>
 
 <section class="section"><div class="wrap">
@@ -260,7 +283,7 @@ def build_index(providers, evaluators, coops, curricula):
   </div>
 </div></section>
 """
-    return layout("", "Florida Homeschool & Step Up Directory", "Hand-checked directory of Hillsborough County and Tampa Bay homeschool providers, Florida evaluators, co-ops, and a Step Up for Students PEP / FES-UA guide.", body)
+    return layout("", "Florida Homeschool & Step Up Directory", "Hand-checked directory of Florida homeschool providers, co-ops, evaluators, and a Step Up for Students PEP / FES-UA guide, organized by county.", body)
 
 
 def build_providers(providers):
@@ -533,6 +556,7 @@ table.compare tr:last-child td{border-bottom:0}
  table.compare td{border-bottom:0;padding:4px 14px}
  table.compare td::before{content:attr(data-label);display:block;font-size:.72rem;text-transform:uppercase;letter-spacing:.05em;color:var(--muted);font-weight:700}
 }
+.office-card{max-width:760px}.office-card h2{font-size:1.35rem}.office-links{display:flex;gap:8px;flex-wrap:wrap}.county h3 a{color:inherit;text-decoration:none}.county h3 a:hover{color:var(--teal-d)}
 .site-footer{background:var(--navy);color:#dbe6ee;padding:30px 0;margin-top:20px;font-size:.92rem}
 .site-footer a{color:#ffd97a}.footer-brand{font-weight:700;color:#fff;font-size:1.05rem;margin:0 0 6px}
 .site-footer .muted{color:#b8c7d2}
@@ -555,23 +579,28 @@ JS = r"""(function(){
     });
   }
 
-  // Listing pages filter
-  var search=document.getElementById('f-search');
-  if(search){
-    var cat=document.getElementById('f-category'), su=document.getElementById('f-stepup');
-    var cards=document.querySelectorAll('#listings .listing'), cnt=document.getElementById('f-count'), empty=document.getElementById('f-empty');
+  // Listing pages filter (one or more filter groups per page)
+  document.querySelectorAll('[data-filter-root]').forEach(function(root){
+    var search=root.querySelector('[data-filter-search]') || root.querySelector('input[type=search]');
+    if(!search) return;
+    var cat=root.querySelector('[data-filter-category]') || root.querySelector('select');
+    var su=root.querySelector('[data-filter-stepup]') || root.querySelector('input[type=checkbox]');
+    var scope=root.closest('[data-listing-scope]') || root.parentElement;
+    var cards=scope.querySelectorAll('.listing');
+    var cnt=root.querySelector('[data-filter-count]') || root.querySelector('.count');
+    var empty=scope.querySelector('[data-filter-empty]') || scope.querySelector('.empty');
     function apply(){
       var toks=tokens(search.value), c=cat?cat.value:'', onlySU=su&&su.checked, n=0;
       cards.forEach(function(card){
         var ok=matches(card,toks)&&(!c||card.getAttribute('data-category')===c)&&(!onlySU||card.getAttribute('data-stepup')==='yes');
         card.hidden=!ok; if(ok)n++;
       });
-      cnt.textContent='Showing '+n+' of '+cards.length+' listings';
-      if(empty)empty.hidden=n!==0;
+      if(cnt) cnt.textContent='Showing '+n+' of '+cards.length+' listings';
+      if(empty) empty.hidden=n!==0;
     }
     search.addEventListener('input',apply); if(cat)cat.addEventListener('change',apply); if(su)su.addEventListener('change',apply);
     apply();
-  }
+  });
 
   // Curriculum table filter
   var cs=document.getElementById('c-search');
@@ -597,6 +626,151 @@ FAVICON = '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 40"><rect wid
 ) + "</svg>"
 
 
+
+COUNTY_ORDER = ["pinellas", "pasco", "polk", "orange"]
+FL_REGIONS = [
+    ("Tampa Bay & Nature Coast", "Hernando, Citrus, Manatee, and Sarasota"),
+    ("Central Florida", "Seminole, Osceola, Lake, Brevard, and Volusia"),
+    ("Northeast Florida", "Duval, St. Johns, Clay, and Nassau"),
+    ("Southwest Florida", "Lee, Collier, Charlotte, and Sarasota"),
+    ("South Florida", "Miami-Dade, Broward, Palm Beach, and Monroe"),
+    ("North Florida & Panhandle", "Leon, Alachua, Escambia, Okaloosa, and Bay"),
+]
+
+
+def load_counties():
+    folder = DATA / "counties"
+    if not folder.exists():
+        return []
+    counties = []
+    for path in sorted(folder.glob("*.json")):
+        with open(path, encoding="utf-8") as f:
+            county = json.load(f)
+        county.setdefault("slug", path.stem)
+        county.setdefault("providers", [])
+        county.setdefault("coops", [])
+        counties.append(county)
+    order = {slug: i for i, slug in enumerate(COUNTY_ORDER)}
+    counties.sort(key=lambda c: (order.get(c["slug"], len(order)), c.get("name", c["slug"]).lower()))
+    return counties
+
+
+def county_listing_count(county):
+    return len(county.get("providers", [])) + len(county.get("coops", []))
+
+
+def office_card(office):
+    rows = []
+    if office.get("address"):
+        rows.append(f"<p><strong>Address:</strong> {e(office['address'])}</p>")
+    if office.get("phone"):
+        rows.append(f"<p><strong>Phone:</strong> {e(office['phone'])}</p>")
+    if office.get("email"):
+        rows.append(f'<p><strong>Email:</strong> <a href="mailto:{e(office["email"])}">{e(office["email"])}</a></p>')
+    if office.get("notes"):
+        rows.append(f'<p class="su-note">{e(office["notes"])}</p>')
+    links = []
+    if office.get("url"):
+        links.append(ext_link(office["url"], "Official Home Education page"))
+    for label, href in office.get("links", []):
+        links.append(ext_link(href, label))
+    actions = f'<div class="card-actions office-links">{"".join(links)}</div>' if links else ""
+    return f"""<article class="card office-card">
+  <div class="card-top"><span class="badge">Official office</span></div>
+  <h2>{e(office.get("name", "Home Education Office"))}</h2>
+  {''.join(rows)}
+  {actions}
+</article>"""
+
+
+def county_cards_html(providers, coops, counties):
+    h_prov = len(providers["listings"])
+    h_coop = len(coops["listings"])
+    cards = [f"""<div class="county county-live"><span class="pill pill-live">Live</span><h3>Hillsborough County</h3>
+<p>{h_prov} providers · {h_coop} co-op{"" if h_coop == 1 else "s"} &amp; groups</p>
+<p><a href="{url('hillsborough-step-up-providers/')}">Step Up &amp; homeschool providers</a> · <a href="{url('hillsborough-homeschool-coops/')}">Co-ops &amp; groups</a></p></div>"""]
+    for c in counties:
+        nprov = len(c.get("providers", []))
+        ncoop = len(c.get("coops", []))
+        cards.append(f"""<div class="county county-live"><span class="pill pill-live">Live</span><h3><a href="{url('counties/' + c['slug'] + '/')}">{e(c['name'])} County</a></h3>
+<p>{nprov} providers · {ncoop} co-op{"" if ncoop == 1 else "s"} &amp; groups</p>
+<p><a href="{url('counties/' + c['slug'] + '/')}">View {e(c['name'])} listings</a></p></div>""")
+    return "".join(cards)
+
+
+def build_counties_hub(providers, coops, counties):
+    live = 1 + len(counties)
+    total = len(providers["listings"]) + len(coops["listings"]) + sum(county_listing_count(c) for c in counties)
+    regions = "".join(
+        f'<div class="county"><span class="pill">Planned</span><h3>{e(name)}</h3><p class="muted">{e(detail)}</p></div>'
+        for name, detail in FL_REGIONS
+    )
+    body = page_hero(
+        "Florida counties",
+        "Browse by County",
+        f"{live} Florida counties are live, with {total} provider and co-op listings. Hillsborough keeps its original pages; newer counties have their own county page.",
+    )
+    body += f"""
+<section class="section"><div class="wrap">
+  <h2>Live counties</h2>
+  <div class="grid grid-3">{county_cards_html(providers, coops, counties)}</div>
+</div></section>
+
+<section class="section section-alt"><div class="wrap">
+  <h2>Expanding Statewide</h2>
+  <p>We're adding Florida counties in regional batches, with the goal of covering all 67 counties. These regions are next.</p>
+  <div class="grid grid-3">{regions}</div>
+  <div class="callout">
+    <div><h2>Request a county or submit a listing</h2><p>Tell us which county to add next, or send a provider, co-op, or correction.</p></div>
+    <a class="btn btn-primary" href="mailto:hello@floridahomeschooldirectory.com">Email hello@floridahomeschooldirectory.com</a>
+  </div>
+</div></section>
+"""
+    return layout("counties/", "Browse Florida Counties", "Browse Florida Homeschool Directory counties, including Hillsborough, Pinellas, Pasco, Polk, and Orange, with listing counts and a statewide expansion plan.", body)
+
+
+def build_county_page(county):
+    slug = county["slug"]
+    name = county["name"]
+    providers = county.get("providers", [])
+    coops = county.get("coops", [])
+    path = f"counties/{slug}/"
+    intro = county.get("intro") or f"Homeschool providers and co-ops in {name} County."
+    body = page_hero(f"{name} County · {county.get('region', 'Florida')}", f"{name} County Homeschool Directory", e(intro))
+    prov_cats = sorted({p.get("category", "") for p in providers if p.get("category")})
+    coop_types = sorted({c.get("type", "") for c in coops if c.get("type")})
+    prov_cards = "\n".join(provider_card(p) for p in providers) or '<p class="muted">No provider listings yet.</p>'
+    coop_cards = "\n".join(coop_card(c, show_step_up=True) for c in coops) or '<p class="muted">No co-op listings yet.</p>'
+    body += f"""
+<section class="section"><div class="wrap">
+  <h2>Official Home Education Office</h2>
+  {office_card(county.get("office", {}))}
+  {ema_note()}
+</div></section>
+
+<section class="section section-alt"><div class="wrap" data-listing-scope>
+  <h2>Providers ({len(providers)})</h2>
+  {filter_bar(prov_cats, f"Search {name} providers", stepup=True, prefix="p")}
+  <div class="grid grid-3 listings">
+  {prov_cards}
+  </div>
+  <p class="empty" data-filter-empty hidden>No listings match. Try a different search.</p>
+</div></section>
+
+<section class="section"><div class="wrap" data-listing-scope>
+  <h2>Co-ops &amp; groups ({len(coops)})</h2>
+  {filter_bar(coop_types, f"Search {name} co-ops and groups", stepup=True, prefix="c")}
+  <div class="grid grid-3 listings">
+  {coop_cards}
+  </div>
+  <p class="empty" data-filter-empty hidden>No listings match. Try a different search.</p>
+  <p class="muted small">Step Up labels reflect statements on each organization's own website as of {e(county.get('last_verified', VERIFIED))}; they are not a confirmation from Step Up For Students.</p>
+  <p><a href="{url('counties/')}">All counties</a> · <a href="mailto:hello@floridahomeschooldirectory.com">Suggest a listing or correction</a></p>
+</div></section>
+"""
+    return layout(path, f"{name} County Homeschool Providers & Co-ops", f"Homeschool providers, co-ops, and the official Home Education office for {name} County, Florida.", body)
+
+
 def write(path, content):
     p = ROOT / path
     p.parent.mkdir(parents=True, exist_ok=True)
@@ -610,7 +784,11 @@ def main():
     coops = load("coops-hillsborough.json")
     curricula = load("curricula.json")
 
-    write("index.html", build_index(providers, evaluators, coops, curricula))
+    counties = load_counties()
+    write("index.html", build_index(providers, evaluators, coops, curricula, counties))
+    write("counties/index.html", build_counties_hub(providers, coops, counties))
+    for county in counties:
+        write(f"counties/{county['slug']}/index.html", build_county_page(county))
     write("hillsborough-step-up-providers/index.html", build_providers(providers))
     write("florida-homeschool-evaluators/index.html", build_evaluators(evaluators))
     write("hillsborough-homeschool-coops/index.html", build_coops(coops))
@@ -623,6 +801,8 @@ def main():
     write(".nojekyll", "")
 
     urls = [SITE["base_url"] + p["path"] for p in SITE["pages"]]
+    urls.append(SITE["base_url"] + "counties/")
+    urls.extend(SITE["base_url"] + "counties/" + c["slug"] + "/" for c in counties)
     sitemap = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + "".join(
         f"  <url><loc>{html.escape(u)}</loc></url>\n" for u in urls) + "</urlset>\n"
     write("sitemap.xml", sitemap)

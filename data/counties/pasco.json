@@ -1,0 +1,116 @@
+{
+  "slug": "pasco",
+  "name": "Pasco",
+  "region": "Tampa Bay",
+  "last_verified": "December 2026",
+  "intro": "Homeschool providers, co-ops, and support groups in Pasco County, including Wesley Chapel, Land O' Lakes, Port Richey, New Port Richey, and Trinity.",
+  "office": {
+    "name": "Pasco County Schools Home Education",
+    "url": "https://www.pasco.k12.fl.us/home_education",
+    "address": "7227 Land O Lakes Blvd., Land O Lakes, FL 34638",
+    "phone": "(813) 320-2743 Option #1",
+    "email": "home_ed@k12-lets-talk.com",
+    "notes": "The district also runs the Pasco Flex Education Program, which lets Personalized Education Program (PEP) and home education students in Pasco County take up to three in-person courses at a Pasco County public school. The district says it is not enrollment in FLVS Flex.",
+    "links": [
+      [
+        "Pasco Flex Education Program",
+        "https://www.pasco.k12.fl.us/home_education/page/flex-ed-program"
+      ]
+    ]
+  },
+  "providers": [
+    {
+      "name": "FUNdamental Minds – Wesley Chapel",
+      "url": "https://www.fundamentalminds.com/wesleychapel",
+      "location": "Wesley Chapel",
+      "areas": [
+        "Wesley Chapel",
+        "Pasco"
+      ],
+      "category": "Homeschool Enrichment & Tutoring",
+      "tags": [
+        "enrichment",
+        "drop-in classes",
+        "tutoring",
+        "electives",
+        "K-8"
+      ],
+      "step_up": "approved",
+      "step_up_note": "Site states: “We are an approved Step-Up for Students provider and accept the FES-UA and PEP scholarships.”",
+      "summary": "Homeschool drop-in classes where families pick academic and elective classes by age group and schedule. Small-group classes list a 1:10 teacher-to-student ratio; each class is an hour, each quarter lasts 9 weeks, and each class costs $108/quarter. Also offers school enrichment and afterschool tutoring."
+    },
+    {
+      "name": "Lights Out Boxing & Fitness – Homeschool Classes",
+      "url": "https://lightsoutboxing.com/classes/Home-School-Classes:-StepUp-Program",
+      "location": "Wesley Chapel (1704 Bruce B Downs Boulevard, Wesley Chapel, FL 33544)",
+      "areas": [
+        "Wesley Chapel"
+      ],
+      "category": "Sports, Fitness & PE",
+      "tags": [
+        "boxing",
+        "fitness",
+        "PE",
+        "homeschool"
+      ],
+      "step_up": "approved",
+      "step_up_note": "Site states: “We are an approved Step Up for Students provider and proudly accept Step Up Scholarship funds for the programs listed below.”",
+      "summary": "Homeschool and juniors boxing programs designed for homeschool students ages 8–15, focused on physical education, boxing fundamentals, fitness, discipline, and confidence. Lists weekly class times Monday through Saturday, plus boxing-focused youth personal training and strength and conditioning."
+    }
+  ],
+  "coops": [
+    {
+      "name": "Kingdom Learning Alliance",
+      "url": "https://www.klafl.org/",
+      "location": "Land O' Lakes (Land O' Lakes Church of God, 8337 Land O' Lakes Blvd.)",
+      "areas": [
+        "Land O' Lakes"
+      ],
+      "type": "Christian homeschool co-op",
+      "summary": "Christian homeschool co-op and parent-participatory community. Offers hands-on electives, 45-minute small-group music lessons in keyboard, drums, guitar, and vocals, and private 30-minute music lessons starting January 2027. Posts a Spring 2027 class schedule."
+    },
+    {
+      "name": "HEARTS of Wesley Chapel",
+      "url": "https://fpea.com/groups/hearts-wesley-chapel",
+      "location": "Wesley Chapel / Land O' Lakes area (FPEA lists 5506 Angelonia Terr, Land O' Lakes)",
+      "areas": [
+        "Wesley Chapel",
+        "Land O' Lakes",
+        "Zephyrhills"
+      ],
+      "type": "Support group (no religious affiliation required)",
+      "summary": "Pasco support group whose mission is a community of homeschooling families for support and socialization, with enrichment classes, field trips, and social activities. Says it does not require any religious affiliation and that all are welcome. Co-op classes for babies through age 13 meet Mondays from 10–12:30, taught by fellow parents. Also offers two Friday field trips a month, involvement in a community farm in Land O' Lakes, and outreach at a rehab center in Zephyrhills."
+    },
+    {
+      "name": "Growing Great Minds",
+      "url": "https://www.homeschool-life.com/2533/",
+      "location": "Port Richey (6639 Hammock Rd, Port Richey, FL 34668)",
+      "areas": [
+        "Port Richey",
+        "Pasco"
+      ],
+      "type": "Christian co-op",
+      "summary": "Christian homeschool co-op in Pasco where families encourage one another and share the homeschool journey. Annual membership is listed at $65 and includes a private Facebook group, field trips, special events, graduation, moms' nights out, dances, and Tuesday co-op classes for elementary, middle, and high school students. Past classes have included Spanish, art, biology, drama, history, and physical education."
+    },
+    {
+      "name": "Lighthouse Christian Homeschool Academy",
+      "url": "https://www.lchaco-op.org/",
+      "location": "New Port Richey (Living Word Church, 5151 Rowan Road, New Port Richey, FL 34653)",
+      "areas": [
+        "New Port Richey"
+      ],
+      "type": "Christian co-op",
+      "summary": "Homeschool co-op offering cafeteria-style academic and enrichment classes for Pre-K through high school, including classes eligible for high school credit. Meets Tuesdays from 9:00 a.m. to 3:55 p.m., September to April. Parent-volunteer run: students 12 and under need a parent on campus, and students 13 and older may be dropped off. Its FAQ notes many families receive the PEP Scholarship and that registration was moved to July 1st because PEP reimbursement for 2026–2027 begins then."
+    },
+    {
+      "name": "SALT of Trinity",
+      "url": "https://www.saltoftrinity.org/",
+      "location": "Trinity",
+      "areas": [
+        "Trinity"
+      ],
+      "type": "Christian homeschool community",
+      "summary": "Homeschool community whose mission is to enrich homeschooling families through community and connection rooted in the love of Jesus. Says it supports families beyond academics and provides activities for all ages, including moms and dads. Lists membership, SALT Core, and social events."
+    }
+  ]
+}

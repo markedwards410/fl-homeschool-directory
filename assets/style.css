@@ -82,6 +82,7 @@ table.compare tr:last-child td{border-bottom:0}
  table.compare td{border-bottom:0;padding:4px 14px}
  table.compare td::before{content:attr(data-label);display:block;font-size:.72rem;text-transform:uppercase;letter-spacing:.05em;color:var(--muted);font-weight:700}
 }
+.office-card{max-width:760px}.office-card h2{font-size:1.35rem}.office-links{display:flex;gap:8px;flex-wrap:wrap}.county h3 a{color:inherit;text-decoration:none}.county h3 a:hover{color:var(--teal-d)}
 .site-footer{background:var(--navy);color:#dbe6ee;padding:30px 0;margin-top:20px;font-size:.92rem}
 .site-footer a{color:#ffd97a}.footer-brand{font-weight:700;color:#fff;font-size:1.05rem;margin:0 0 6px}
 .site-footer .muted{color:#b8c7d2}

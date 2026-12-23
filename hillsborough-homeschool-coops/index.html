@@ -18,6 +18,7 @@
   <div class="wrap header-inner">
     <a class="brand" href="/"><svg class="logo-sun" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="9" fill="#f6b93b"/><line x1="20" y1="3" x2="20" y2="8" stroke="#f6b93b" stroke-width="3" stroke-linecap="round" transform="rotate(0 20 20)"/><line x1="20" y1="3" x2="20" y2="8" stroke="#f6b93b" stroke-width="3" stroke-linecap="round" transform="rotate(45 20 20)"/><line x1="20" y1="3" x2="20" y2="8" stroke="#f6b93b" stroke-width="3" stroke-linecap="round" transform="rotate(90 20 20)"/><line x1="20" y1="3" x2="20" y2="8" stroke="#f6b93b" stroke-width="3" stroke-linecap="round" transform="rotate(135 20 20)"/><line x1="20" y1="3" x2="20" y2="8" stroke="#f6b93b" stroke-width="3" stroke-linecap="round" transform="rotate(180 20 20)"/><line x1="20" y1="3" x2="20" y2="8" stroke="#f6b93b" stroke-width="3" stroke-linecap="round" transform="rotate(225 20 20)"/><line x1="20" y1="3" x2="20" y2="8" stroke="#f6b93b" stroke-width="3" stroke-linecap="round" transform="rotate(270 20 20)"/><line x1="20" y1="3" x2="20" y2="8" stroke="#f6b93b" stroke-width="3" stroke-linecap="round" transform="rotate(315 20 20)"/></svg><span>Florida Homeschool Directory</span></a>
     <nav class="nav" aria-label="Main"><a href="/">Home</a>
+<a href="/counties/">Counties</a>
 <a href="/hillsborough-step-up-providers/">Providers</a>
 <a href="/florida-homeschool-evaluators/">Evaluators</a>
 <a href="/hillsborough-homeschool-coops/" aria-current="page">Co-ops</a>
@@ -35,11 +36,11 @@
 <section class="section"><div class="wrap">
 <div class="filters" data-filter-root>
   <label class="sr-only" for="f-search">Search listings</label>
-  <input type="search" id="f-search" class="search" placeholder="Search co-ops (e.g. Plant City, secular, Ruskin)" autocomplete="off">
+  <input type="search" id="f-search" class="search" data-filter-search placeholder="Search co-ops (e.g. Plant City, secular, Ruskin)" autocomplete="off">
   <label class="sr-only" for="f-category">Filter by category</label>
-  <select id="f-category" class="select"><option value="">All categories</option><option value="Christian hybrid &amp; co-op">Christian hybrid &amp; co-op</option><option value="Classes &amp; community events">Classes &amp; community events</option><option value="Classical Catholic program">Classical Catholic program</option><option value="Community co-op (501(c)(3))">Community co-op (501(c)(3))</option><option value="Faith-based co-op">Faith-based co-op</option><option value="Faith-based homeschool community">Faith-based homeschool community</option><option value="Home Education Instructional Program">Home Education Instructional Program</option><option value="Secular co-op">Secular co-op</option></select>
+  <select id="f-category" class="select" data-filter-category><option value="">All categories</option><option value="Christian hybrid &amp; co-op">Christian hybrid &amp; co-op</option><option value="Classes &amp; community events">Classes &amp; community events</option><option value="Classical Catholic program">Classical Catholic program</option><option value="Community co-op (501(c)(3))">Community co-op (501(c)(3))</option><option value="Faith-based co-op">Faith-based co-op</option><option value="Faith-based homeschool community">Faith-based homeschool community</option><option value="Home Education Instructional Program">Home Education Instructional Program</option><option value="Secular co-op">Secular co-op</option></select>
   
-  <p class="count" id="f-count" aria-live="polite"></p>
+  <p class="count" id="f-count" data-filter-count aria-live="polite"></p>
 </div>
 <div class="grid grid-3 listings" id="listings">
 <article class="card listing" data-search="shark secular learning cooperative eastern hillsborough (lists brandon, fl) secular co-op secular community for homeschooling families in eastern hillsborough county, welcoming people of all races, genders, abilities, and family makeups. offers weekly classes for kindergarten through high school and community events; began offering classes in spring 2024. brandon lithia valrico" data-category="Secular co-op">
@@ -111,6 +112,6 @@
     <p><a href="/for-providers/">List your program</a> · <a href="https://github.com/markedwards410/fl-homeschool-directory" rel="noopener">Source on GitHub</a></p>
   </div>
 </footer>
-<script src="/assets/app.js" defer><\/script>
+<script src="/assets/app.js" defer></script>
 </body>
 </html>

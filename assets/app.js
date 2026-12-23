@@ -15,23 +15,28 @@
     });
   }
 
-  // Listing pages filter
-  var search=document.getElementById('f-search');
-  if(search){
-    var cat=document.getElementById('f-category'), su=document.getElementById('f-stepup');
-    var cards=document.querySelectorAll('#listings .listing'), cnt=document.getElementById('f-count'), empty=document.getElementById('f-empty');
+  // Listing pages filter (one or more filter groups per page)
+  document.querySelectorAll('[data-filter-root]').forEach(function(root){
+    var search=root.querySelector('[data-filter-search]') || root.querySelector('input[type=search]');
+    if(!search) return;
+    var cat=root.querySelector('[data-filter-category]') || root.querySelector('select');
+    var su=root.querySelector('[data-filter-stepup]') || root.querySelector('input[type=checkbox]');
+    var scope=root.closest('[data-listing-scope]') || root.parentElement;
+    var cards=scope.querySelectorAll('.listing');
+    var cnt=root.querySelector('[data-filter-count]') || root.querySelector('.count');
+    var empty=scope.querySelector('[data-filter-empty]') || scope.querySelector('.empty');
     function apply(){
       var toks=tokens(search.value), c=cat?cat.value:'', onlySU=su&&su.checked, n=0;
       cards.forEach(function(card){
         var ok=matches(card,toks)&&(!c||card.getAttribute('data-category')===c)&&(!onlySU||card.getAttribute('data-stepup')==='yes');
         card.hidden=!ok; if(ok)n++;
       });
-      cnt.textContent='Showing '+n+' of '+cards.length+' listings';
-      if(empty)empty.hidden=n!==0;
+      if(cnt) cnt.textContent='Showing '+n+' of '+cards.length+' listings';
+      if(empty) empty.hidden=n!==0;
     }
     search.addEventListener('input',apply); if(cat)cat.addEventListener('change',apply); if(su)su.addEventListener('change',apply);
     apply();
-  }
+  });
 
   // Curriculum table filter
   var cs=document.getElementById('c-search');

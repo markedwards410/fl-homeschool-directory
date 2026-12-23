@@ -1,0 +1,182 @@
+{
+  "slug": "orange",
+  "name": "Orange",
+  "region": "Central Florida",
+  "last_verified": "December 2026",
+  "intro": "Homeschool providers, enrichment programs, and co-ops serving Orange County and Greater Orlando, including Orlando, Lake Nona, Ocoee, Winter Garden, and Apopka.",
+  "office": {
+    "name": "Orange County Public Schools Home Education",
+    "url": "https://www.ocps.net/home-education-home",
+    "email": "homeeducation@ocps.net",
+    "notes": "Use the official Home Education page or this email to reach the office.",
+    "links": []
+  },
+  "providers": [
+    {
+      "name": "The Dreamers' School",
+      "url": "https://www.thedreamersschool.com/",
+      "location": "Orlando",
+      "areas": [
+        "Orlando"
+      ],
+      "category": "Hybrid & Enrichment Program",
+      "tags": [
+        "hybrid",
+        "enrichment",
+        "Waldorf-inspired",
+        "arts"
+      ],
+      "step_up": "approved",
+      "step_up_note": "Site states: “The Dreamers’ School is now an approved vendor for Step Up For Students!”",
+      "summary": "Hybrid and enrichment program for homeschoolers in Orlando. Classes are Waldorf-inspired, aimed at educating the whole child, “head, heart, and hands,” with an arts-integrated curriculum. Registration for the 2026/2027 school year was listed as open."
+    },
+    {
+      "name": "Watermark Homeschool Enrichment",
+      "url": "https://bewatermark.com/",
+      "location": "Orlando (East Campus, 9580 Curry Ford Rd) & Casselberry (North Campus, 910 South Winter Park Drive)",
+      "areas": [
+        "Orlando",
+        "Casselberry"
+      ],
+      "category": "Homeschool Enrichment",
+      "tags": [
+        "enrichment",
+        "Christian",
+        "classes",
+        "PreK-12"
+      ],
+      "step_up": "not-stated",
+      "step_up_note": "No Step Up statement found on the homepage we reviewed as of December 2026. Confirm in EMA / directly.",
+      "summary": "Christian, faith-based homeschool enrichment center with locations in Orlando and Casselberry. Offers elementary (PreK–5th), middle (6th–8th), and high school (9th–12th) programs, an à la carte class system, and outings and events."
+    },
+    {
+      "name": "The First Academy – Hybrid Home+School",
+      "url": "https://thefirstacademy.org/academics/hybrid-homeschool/",
+      "location": "Orlando",
+      "areas": [
+        "Orlando"
+      ],
+      "category": "Hybrid Program",
+      "tags": [
+        "hybrid",
+        "Christian",
+        "K-12",
+        "academics"
+      ],
+      "step_up": "accepted",
+      "step_up_note": "Site states, answering whether families can use Step Up scholarships: “Yes. Step Up scholarships are accepted for qualifying families.”",
+      "summary": "K–12 hybrid homeschool partnership at The First Academy in Orlando. Students learn on campus two days a week and complete teacher-directed assignments at home the other three days. A Monday/Wednesday track is listed for grades 6–12, and a Tuesday/Thursday track for grades K–12, subject to enrollment capacity. The program provides curriculum, lesson plans, report cards, and transcripts."
+    },
+    {
+      "name": "Developing Minds – Morning Program",
+      "url": "https://www.developingmindsus.com/morning",
+      "location": "Lake Nona, Orlando",
+      "areas": [
+        "Lake Nona",
+        "Orlando"
+      ],
+      "category": "Learning Center",
+      "tags": [
+        "homeschool",
+        "play-based",
+        "inquiry",
+        "ages 5-11"
+      ],
+      "step_up": "accepted",
+      "step_up_note": "Site FAQ “Do you take Step Up For Students?” answers: “Yes, we are homeschool PEP scholarship and Unique Ability providers only.”",
+      "summary": "Morning program serving homeschooled children ages 5–11 in Lake Nona, Orlando. Describes multi-age groups with no grade levels, inquiry and project-based learning, play-based education, and art, STEM, and movement, plus Spanish lessons and built-in speech, OT, and learning intervention."
+    },
+    {
+      "name": "JCR BJJ – Homeschool Jiu-Jitsu",
+      "url": "https://jacaremartialarts.com/homeschool-jiu-jitsu/",
+      "location": "Ocoee (1681 Amazing Way, Suite 107-109)",
+      "areas": [
+        "Ocoee",
+        "Winter Garden",
+        "Windermere"
+      ],
+      "category": "Sports, Fitness & PE",
+      "tags": [
+        "jiu-jitsu",
+        "PE",
+        "martial arts",
+        "homeschool"
+      ],
+      "step_up": "approved",
+      "step_up_note": "Site states: “JCR is a Step Up For Students provider. Classes and uniforms can be paid through the portal.”",
+      "summary": "Daytime homeschool jiu-jitsu and PE classes for West Orlando families, Monday to Thursday at 11 AM, taught in English, for beginners through advanced students. Says it serves Ocoee, Winter Garden, Windermere, and Clermont. The first homeschool class is listed as free."
+    },
+    {
+      "name": "Plant Street Academy",
+      "url": "https://www.plantstreetacademy.com/",
+      "location": "Winter Garden (855 E. Plant St, Ste. 900); Clermont campus listed",
+      "areas": [
+        "Winter Garden",
+        "Clermont"
+      ],
+      "category": "Homeschool Enrichment",
+      "tags": [
+        "enrichment",
+        "life skills",
+        "middle school",
+        "high school",
+        "entrepreneurship"
+      ],
+      "step_up": "eligible",
+      "step_up_note": "Site labels a program “Step Up Scholarship Eligible.” Confirm in EMA / directly.",
+      "summary": "Homeschool enrichment in Winter Garden and Clermont focused on communication, independence, teamwork, and life skills. Spring 2027 Winter Garden schedule lists high school enrichment ages 14–18, middle school enrichment ages 11–14, elementary grades 3–5, and Friday academic support. Also offers Young Founder entrepreneurship enrichment."
+    },
+    {
+      "name": "Grace Notes Apopka",
+      "url": "https://gracenotesapopka.com/",
+      "location": "Apopka",
+      "areas": [
+        "Apopka"
+      ],
+      "category": "Music Lessons",
+      "tags": [
+        "music",
+        "lessons",
+        "piano",
+        "guitar"
+      ],
+      "step_up": "direct-pay",
+      "step_up_note": "Site states: “We’re proud to be an official Direct Provider for Step Up for Students! Families using the PEP and FES-UA scholarship can now apply their funds toward music lessons at Grace Notes Apopka.”",
+      "summary": "Personalized music lessons in Apopka for all ages, including piano, guitar, bass, ukulele, violin, viola, cello, voice, drums, brass, woodwinds, and group classes. Monthly tuition is described as including weekly one-on-one lessons, a practice app, and recitals twice a year."
+    },
+    {
+      "name": "In-Home Tutors Orlando",
+      "url": "https://orlando.inhometutors.com/stepup/",
+      "location": "Orlando (serving Central Florida, including Orange County)",
+      "areas": [
+        "Orlando",
+        "Orange"
+      ],
+      "category": "Tutoring",
+      "tags": [
+        "tutoring",
+        "in-home",
+        "homeschool",
+        "FES-UA"
+      ],
+      "step_up": "direct-pay",
+      "step_up_note": "Site states it is “an approved provider for the Step Up For Students program” and “a FES-UA approved provider,” and says: “You do not need to pay us in advance; we will bill Step Up directly.”",
+      "summary": "Tutoring service founded in 2002 that says eligible families can use Step Up funds for tutoring and for help with homeschool programs or online courses. Lists in-person and online tutoring and says it provides tutors to Orange, Osceola, Seminole, Volusia, and Brevard counties."
+    }
+  ],
+  "coops": [
+    {
+      "name": "Home Grown Kids",
+      "url": "https://www.homegrownkidsfl.org/",
+      "location": "Greater Orlando area (mailing address listed in Oviedo, FL)",
+      "areas": [
+        "Orlando",
+        "Greater Orlando"
+      ],
+      "type": "Christian homeschool co-op",
+      "step_up": "not-stated",
+      "step_up_note": "No Step Up statement found on its site as of December 2026. Confirm in EMA / directly.",
+      "summary": "Christian nonprofit co-op offering field trips, weekly PE, enrichment classes, and mom fellowship in the Greater Orlando area, with year-round open enrollment. Weekly PE meets Thursdays at a local park for ages 4–18, and Connections classes meet Thursdays before PE."
+    }
+  ]
+}

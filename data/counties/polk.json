@@ -1,0 +1,134 @@
+{
+  "slug": "polk",
+  "name": "Polk",
+  "region": "Central Florida",
+  "last_verified": "December 2026",
+  "intro": "Homeschool providers, co-ops, and support groups in Polk County, including Lakeland, Bartow, Winter Haven, Auburndale, and Haines City.",
+  "office": {
+    "name": "Polk County Public Schools Home Education Program",
+    "url": "https://polkschoolsfl.com/quicklinks/homeeducation/",
+    "address": "West Area Adult School, 604 Central Ave S, Lakeland, FL 33815",
+    "phone": "(863) 225-1141",
+    "notes": "",
+    "links": []
+  },
+  "providers": [
+    {
+      "name": "Education Empowered Learning Studio",
+      "url": "https://www.eduempowered.com/",
+      "location": "Bartow (serving Lakeland and surrounding Polk County communities)",
+      "areas": [
+        "Bartow",
+        "Lakeland",
+        "Polk"
+      ],
+      "category": "Tutoring, Small Groups & Evaluations",
+      "tags": [
+        "tutoring",
+        "small groups",
+        "evaluations",
+        "PEP testing",
+        "learning differences"
+      ],
+      "step_up": "direct-pay",
+      "step_up_note": "Site states it is a “FES-UA & PEP Direct Pay Provider” and that it “accepts the Family Empowerment Scholarship for Students with Unique Abilities (FES-UA) and the PEP Scholarship as a Direct Pay Provider.”",
+      "summary": "Homeschool support in Bartow for families across Polk County: personalized small groups for grades K–12, one-on-one private teaching and tutoring, educational assessments, annual homeschool evaluations, and PEP testing. Lists support for dyslexia, ADHD, ASD, gifted students, and learning differences, and says it has 23+ years of education experience."
+    },
+    {
+      "name": "Winter Haven Jiu-Jitsu & Boxing",
+      "url": "https://winterhavenjiujitsu.com/step-up-for-students",
+      "location": "Winter Haven (6290 Cypress Gardens Blvd, inside TKO Martial Arts Academy)",
+      "areas": [
+        "Winter Haven",
+        "Polk"
+      ],
+      "category": "Sports, Fitness & PE",
+      "tags": [
+        "jiu-jitsu",
+        "judo",
+        "boxing",
+        "PE",
+        "martial arts"
+      ],
+      "step_up": "approved",
+      "step_up_note": "Site states: “Winter Haven Martial Arts Academy — listed as Winter Haven Jiu-Jitsu & Boxing — is a Step Up For Students provider under the Physical Education (PE) category,” and that it is listed in the EMA marketplace under PE.",
+      "summary": "Daytime homeschool martial arts PE in Winter Haven: homeschool Brazilian Jiu-Jitsu and Judo Monday–Thursday at 10:00 AM, and homeschool boxing Tuesday and Thursday at 11:15 AM. Also known as Winter Haven Martial Arts Academy. Says it serves Winter Haven, Lakeland, Auburndale, Haines City, and surrounding Polk County."
+    },
+    {
+      "name": "Kipe Academy",
+      "url": "https://www.kipeacademy.org/",
+      "location": "Winter Haven (mailing address 1800 Cypress Gardens Blvd., Winter Haven, FL 33884)",
+      "areas": [
+        "Winter Haven",
+        "Polk"
+      ],
+      "category": "Microschool & Homeschool Support",
+      "tags": [
+        "microschool",
+        "tutoring",
+        "evaluations",
+        "STAR testing",
+        "K-8"
+      ],
+      "step_up": "confirm",
+      "step_up_note": "Confirm in EMA / directly. Its services page says it offers in-person STAR assessment administration, “Accepted by Step Up for Students for scholarship compliance,” but the pages we reviewed do not say Kipe Academy itself is a Step Up provider.",
+      "summary": "Nonprofit microschool in Winter Haven for students who remain registered homeschoolers, with small multi-age classrooms and instruction in reading, writing, and math for kindergarten through 8th grade. Also lists tutoring, STAR academic assessments, homeschool evaluations, Choice Navigator services, and an umbrella program. Enrollment begins with an interest form and a handbook review."
+    }
+  ],
+  "coops": [
+    {
+      "name": "Adventure Labs",
+      "url": "https://goadventurelabs.com/",
+      "location": "Auburndale (The Well Church, 209 W. Polk Street); Groveland location listed as opening August 2027",
+      "areas": [
+        "Auburndale",
+        "Winter Haven",
+        "Lake Alfred",
+        "Lakeland",
+        "Haines City"
+      ],
+      "type": "Faith-based homeschool co-op",
+      "step_up": "direct-pay",
+      "step_up_note": "Site states: “We are a ‘Step Up for Students’ Provider. Eligible families may use Step Up scholarship funds through direct pay for tuition, workshops, and enrichment.”",
+      "summary": "Faith-based K–8 homeschool co-op with a flexible drop-off program. Meets Mondays and Wednesdays in Auburndale. Offers a full-time two-day co-op, a part-time one-day option, and summer labs, with History, Science, Bible study, electives, and sports. The Auburndale location lists a service area of Auburndale, Winter Haven, Lake Alfred, Lakeland, Haines City, and surrounding communities."
+    },
+    {
+      "name": "Free Spirit Co-op",
+      "url": "https://365seedlabs.wixsite.com/freespirit-co-op",
+      "location": "Winter Haven (1848 5th Street SE, Winter Haven)",
+      "areas": [
+        "Winter Haven"
+      ],
+      "type": "Family-run homeschool co-op",
+      "step_up": "direct-pay",
+      "step_up_note": "Site states: “All of our classes are approved and directly covered through Step Up for Students.”",
+      "summary": "Family-run homeschool co-op in Winter Haven offering drop-off enrichment classes for children ages 6–16. Monday Enrichment Day includes art, hands-on experiments, garden play, and building projects, and school-break camps offer longer projects such as stop-motion and woodworking."
+    },
+    {
+      "name": "WonderHere",
+      "url": "https://wonderhere.com/",
+      "location": "North Lakeland, South Lakeland, and Haines City (also lists Sanford, FL)",
+      "areas": [
+        "Lakeland",
+        "Haines City",
+        "Polk"
+      ],
+      "type": "Homeschool programs & microschools",
+      "step_up": "not-stated",
+      "step_up_note": "No Step Up statement found on its site as of December 2026. Confirm in EMA / directly.",
+      "summary": "Homeschool and microschool programs that say they partner with families so children find joy in meaningful learning. Lists Polk County locations in North Lakeland, South Lakeland, and Haines City, plus schoolhouse homeschool classes, farm programs, summer camps, and curriculum."
+    },
+    {
+      "name": "Main Street Homeschool Auxiliary",
+      "url": "https://homeschoolaux.com/",
+      "location": "Lakeland (942 South Blvd, Lakeland, FL 33803)",
+      "areas": [
+        "Lakeland"
+      ],
+      "type": "Homeschool co-op & magazine",
+      "step_up": "not-stated",
+      "step_up_note": "No Step Up statement found on its site as of December 2026. Confirm in EMA / directly.",
+      "summary": "Offers expert-led workshops and a co-op for local homeschoolers ages 12 and up, plus PORTALS Magazine, where kids ages 2 and up can publish their work. The co-op meets select Mondays, September through May, and students can design learning in student-led clubs."
+    }
+  ]
+}
