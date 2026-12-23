@@ -294,6 +294,7 @@ def build_index(providers, evaluators, coops, curricula, counties=None):
       <a class="btn btn-primary" href="{url('counties/')}">Browse by County</a>
       <a class="btn btn-outline" href="{url('step-up-guide/')}">Read the Step Up guide</a>
       <a class="btn btn-outline" href="#parent-tips">Parent Tips</a>
+      <a class="btn btn-outline" href="#provider-resources">Provider Resources</a>
     </div>
   </div>
   <aside class="hero-card">
@@ -344,6 +345,32 @@ def build_index(providers, evaluators, coops, curricula, counties=None):
       </ul>
     </div>
   </div>
+</div></section>
+
+<section class="section section-alt resource-section" id="provider-resources" aria-labelledby="provider-resources-title"><div class="wrap">
+  <h2 id="provider-resources-title">Provider Resources</h2>
+  <p class="muted">Independent tutors, coaches, and instructors who offer reimbursement to Step Up families are often asked for receipts on <strong>business letterhead</strong> that show the invoice was <strong>paid in full</strong>. These well-known companies sell custom letterhead and &ldquo;Paid&rdquo; or custom business stamps that can help you give families clean, professional paperwork. For what Step Up&rsquo;s handbooks say a reimbursement receipt should include, see our <a href="{url('step-up-guide/')}#reimbursement-ready">receipt &amp; credentials checklist</a>.</p>
+  <div class="grid grid-2 tips-grid">
+    <div class="card tip-card resource-card">
+      <h3><span aria-hidden="true">📄</span> Custom Business Letterhead</h3>
+      <ul class="resource-list">
+        <li><a href="https://www.vistaprint.com/stationery/letterhead" target="_blank" rel="noopener noreferrer">VistaPrint custom letterhead <span aria-hidden="true">↗</span></a><span>Printed custom and business letterhead with design templates.</span></li>
+        <li><a href="https://www.moo.com/us/letterhead" target="_blank" rel="noopener noreferrer">MOO custom letterhead <span aria-hidden="true">↗</span></a><span>Design and print custom business letterheads.</span></li>
+        <li><a href="https://www.staples.com/services/printing/letterhead/" target="_blank" rel="noopener noreferrer">Staples custom letterhead printing <span aria-hidden="true">↗</span></a><span>Standard and custom letterhead printing, with in-store pickup options.</span></li>
+        <li><a href="https://www.gotprint.com/products/letterheads/order" target="_blank" rel="noopener noreferrer">GotPrint custom letterhead <span aria-hidden="true">↗</span></a><span>Custom letterhead printing and design.</span></li>
+      </ul>
+    </div>
+    <div class="card tip-card resource-card">
+      <h3><span aria-hidden="true">🔖</span> &ldquo;Paid in Full&rdquo; &amp; Custom Business Stamps</h3>
+      <ul class="resource-list">
+        <li><a href="https://www.rubberstamps.com/collections/office-stamps" target="_blank" rel="noopener noreferrer">RubberStamps.com office &amp; &ldquo;Paid&rdquo; stamps <span aria-hidden="true">↗</span></a><span>Office stamps including &ldquo;Paid&rdquo; stamps, plus custom self-inking stamps.</span></li>
+        <li><a href="https://www.simplystamps.com/business-office-stamps/accounting-tax-stamps" target="_blank" rel="noopener noreferrer">Simply Stamps accounting &amp; &ldquo;Paid&rdquo; stamps <span aria-hidden="true">↗</span></a><span>Accounting and &ldquo;Paid&rdquo; stock stamps, plus custom business stamps.</span></li>
+        <li><a href="https://www.vistaprint.com/stationery/stamps" target="_blank" rel="noopener noreferrer">VistaPrint custom stamps <span aria-hidden="true">↗</span></a><span>Custom self-inking and other stamps with your business details.</span></li>
+        <li><a href="https://www.staples.com/services/printing/custom-stamps/" target="_blank" rel="noopener noreferrer">Staples custom stamps <span aria-hidden="true">↗</span></a><span>Custom self-inking, pre-inked, and rubber stamps.</span></li>
+      </ul>
+    </div>
+  </div>
+  <p class="muted small resource-note">These are independent companies listed for convenience. Florida Homeschool Directory is not affiliated with them and does not endorse any vendor. Step Up rules can change each school year, so always confirm current receipt requirements with Step Up For Students.</p>
 </div></section>
 
 <section class="section"><div class="wrap">
@@ -584,6 +611,7 @@ def build_providers_page():
   <li>Whether you accept payment by card, check, or bank transfer (Step Up's handbooks say reimbursement requests for cash purchases from private sellers not affiliated with a company or institution will be denied)</li>
 </ul>
 <p class="muted small">Badges describe what each provider tells us or states publicly; they are not a Step Up approval. Families should check the current <a href="{PEP_HANDBOOK}" target="_blank" rel="noopener noreferrer">Step Up handbook ↗</a>. See the <a href="{url('step-up-guide/')}#reimbursement-ready">receipt &amp; credentials checklist</a>.</p>
+<p>Need letterhead or a &ldquo;Paid in Full&rdquo; stamp for your receipts? See our <a href="{url()}#provider-resources">Provider Resources</a> for a few reputable companies that make custom business letterhead and stamps.</p>
 <h2>How to submit or update a listing</h2>
 <p>Send us your program name, website, city/area, and a sentence about what you offer. Please tell us if you accept Step Up for Students scholarships and which ones.</p>
 <div class="note"><strong>Submission channel:</strong> Send submissions and corrections by email to <a href="{e(sub)}" target="_blank" rel="noopener noreferrer">hello@floridahomeschooldirectory.com</a>. Please don't post private personal information.</div>
@@ -708,6 +736,14 @@ table.compare tr:last-child td{border-bottom:0}
 .tip-list{margin:.4em 0 0;padding-left:1.2em}
 .tip-list li{margin:.55em 0}
 #parent-tips{scroll-margin-top:80px}
+.resource-card{border-top-color:var(--navy-2)}
+.resource-list{list-style:none;margin:.6em 0 0;padding:0}
+.resource-list li{margin:0;padding:.6em 0;border-top:1px solid var(--line)}
+.resource-list li:first-child{border-top:0;padding-top:.2em}
+.resource-list a{font-weight:700}
+.resource-list span{display:block;color:var(--muted);font-size:.92rem;margin-top:.1em}
+.resource-note{margin-top:16px}
+#provider-resources{scroll-margin-top:80px}
 """
 
 JS = r"""(function(){

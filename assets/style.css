@@ -104,3 +104,11 @@ table.compare tr:last-child td{border-bottom:0}
 .tip-list{margin:.4em 0 0;padding-left:1.2em}
 .tip-list li{margin:.55em 0}
 #parent-tips{scroll-margin-top:80px}
+.resource-card{border-top-color:var(--navy-2)}
+.resource-list{list-style:none;margin:.6em 0 0;padding:0}
+.resource-list li{margin:0;padding:.6em 0;border-top:1px solid var(--line)}
+.resource-list li:first-child{border-top:0;padding-top:.2em}
+.resource-list a{font-weight:700}
+.resource-list span{display:block;color:var(--muted);font-size:.92rem;margin-top:.1em}
+.resource-note{margin-top:16px}
+#provider-resources{scroll-margin-top:80px}
