@@ -1,0 +1,634 @@
+#!/usr/bin/env python3
+"""Sunshine Homeschool Directory static site generator (standard library only).
+
+Reads JSON from ./data and writes HTML pages, sitemap.xml and robots.txt into the
+repo root. To add a county later: drop data/providers-<county>.json (and/or
+data/coops-<county>.json), add the county to data/site.json "counties", run
+  python3 generate.py
+then commit and push to main.
+"""
+import html
+import json
+import os
+import re
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent
+DATA = ROOT / "data"
+
+
+def load(name):
+    with open(DATA / name, encoding="utf-8") as f:
+        return json.load(f)
+
+
+SITE = load("site.json")
+BASE = SITE["base_path"]
+VERIFIED = SITE["last_verified"]
+e = html.escape
+
+
+def url(path=""):
+    """Site-root-relative URL that works under the GitHub Pages project path."""
+    return BASE + path
+
+
+STEP_UP_LABELS = {
+    "direct-pay": "Says it is a Step Up direct-pay provider",
+    "approved": "Says it is an approved Step Up provider",
+    "accepted": "Says it accepts Step Up funds",
+    "not-stated": "No Step Up statement found on its site",
+}
+
+
+def slugify(s):
+    return re.sub(r"[^a-z0-9]+", "-", s.lower()).strip("-")
+
+
+SUN = '<svg class="logo-sun" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="9" fill="#f6b93b"/>' + "".join(
+    f'<line x1="20" y1="3" x2="20" y2="8" stroke="#f6b93b" stroke-width="3" stroke-linecap="round" transform="rotate({a} 20 20)"/>' for a in range(0, 360, 45)
+) + "</svg>"
+
+NAV = [
+    ("", "Home"),
+    ("hillsborough-step-up-providers/", "Providers"),
+    ("florida-homeschool-evaluators/", "Evaluators"),
+    ("hillsborough-homeschool-coops/", "Co-ops"),
+    ("step-up-guide/", "Step Up Guide"),
+    ("for-providers/", "For Providers"),
+]
+
+
+def layout(path, title, description, body):
+    nav = "\n".join(
+        f'<a href="{url(p)}"{" aria-current=\"page\"" if p == path else ""}>{e(label)}</a>' for p, label in NAV
+    )
+    canonical = SITE["base_url"] + path
+    return f"""<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{e(title)} | {e(SITE["name"])}</title>
+<meta name="description" content="{e(description)}">
+<link rel="canonical" href="{e(canonical)}">
+<link rel="icon" href="{url('assets/favicon.svg')}" type="image/svg+xml">
+<link rel="stylesheet" href="{url('assets/style.css')}">
+<meta property="og:title" content="{e(title)}">
+<meta property="og:description" content="{e(description)}">
+<meta property="og:type" content="website">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="{url()}">{SUN}<span>{e(SITE["name"])}</span></a>
+    <nav class="nav" aria-label="Main">{nav}</nav>
+  </div>
+</header>
+<main id="main">
+{body}
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <p class="footer-brand">{e(SITE["name"])}</p>
+    <p>{e(SITE["disclaimer"])}</p>
+    <p class="muted">Last verified: {e(VERIFIED)}. Always confirm details with the provider and your Step Up EMA portal.</p>
+    <p><a href="{url('for-providers/')}">List your program</a> · <a href="{e(SITE['repo_url'])}" rel="noopener">Source on GitHub</a></p>
+  </div>
+</footer>
+<script src="{url('assets/app.js')}" defer><\/script>
+</body>
+</html>
+"""
+
+
+def ema_note():
+    return f'<aside class="note note-warn" role="note"><strong>Before you buy:</strong> {e(SITE["ema_reminder"])}</aside>'
+
+
+def verified_line():
+    return f'<p class="verified">Last verified: {e(VERIFIED)}</p>'
+
+
+def ext_link(href, label="Visit website"):
+    return f'<a class="btn btn-outline" href="{e(href)}" target="_blank" rel="noopener noreferrer">{e(label)} <span aria-hidden="true">↗</span></a>'
+
+
+def chips(items):
+    return "".join(f'<span class="chip">{e(t)}</span>' for t in items)
+
+
+def search_text(*parts):
+    flat = []
+    for p in parts:
+        if isinstance(p, (list, tuple)):
+            flat.extend(str(x) for x in p)
+        elif p:
+            flat.append(str(p))
+    return e(" ".join(flat).lower())
+
+
+def provider_card(p):
+    su = p.get("step_up", "not-stated")
+    su_class = "badge-su" if su != "not-stated" else "badge-muted"
+    return f"""<article class="card listing" data-search="{search_text(p['name'], p['location'], p['category'], p.get('tags'), p['summary'], p.get('areas'))}" data-category="{e(p['category'])}" data-stepup="{'yes' if su != 'not-stated' else 'no'}">
+  <div class="card-top"><span class="badge">{e(p['category'])}</span><span class="badge {su_class}">{e(STEP_UP_LABELS[su])}</span></div>
+  <h3>{e(p['name'])}</h3>
+  <p class="meta">📍 {e(p['location'])}</p>
+  <p>{e(p['summary'])}</p>
+  <p class="su-note">{e(p.get('step_up_note', ''))}</p>
+  <div class="card-tags">{chips(p.get('tags', []))}</div>
+  <div class="card-actions">{ext_link(p['url'])}</div>
+</article>"""
+
+
+def evaluator_card(v):
+    return f"""<article class="card listing" data-search="{search_text(v['name'], v['location'], v['format'], v['services'])}" data-category="{e(v['format'])}">
+  <div class="card-top"><span class="badge">{e(v['format'])}</span></div>
+  <h3>{e(v['name'])}</h3>
+  <p class="meta">📍 {e(v['location'])}</p>
+  <p>{e(v['services'])}</p>
+  <p class="fee"><strong>Fees listed on its site:</strong> {e(v['fees'])}</p>
+  {f'<p class="su-note">{e(v["notes"])}</p>' if v.get('notes') else ''}
+  <div class="card-actions">{ext_link(v['url'])}</div>
+</article>"""
+
+
+def coop_card(c):
+    return f"""<article class="card listing" data-search="{search_text(c['name'], c['location'], c['type'], c['summary'], c.get('areas'))}" data-category="{e(c['type'])}">
+  <div class="card-top"><span class="badge">{e(c['type'])}</span></div>
+  <h3>{e(c['name'])}</h3>
+  <p class="meta">📍 {e(c['location'])}</p>
+  <p>{e(c['summary'])}</p>
+  <div class="card-actions">{ext_link(c['url'])}</div>
+</article>"""
+
+
+def filter_bar(categories, placeholder, stepup=False):
+    opts = "".join(f'<option value="{e(c)}">{e(c)}</option>' for c in categories)
+    su = """<label class="check"><input type="checkbox" id="f-stepup"> Only those that mention Step Up</label>""" if stepup else ""
+    return f"""<div class="filters" data-filter-root>
+  <label class="sr-only" for="f-search">Search listings</label>
+  <input type="search" id="f-search" class="search" placeholder="{e(placeholder)}" autocomplete="off">
+  <label class="sr-only" for="f-category">Filter by category</label>
+  <select id="f-category" class="select"><option value="">All categories</option>{opts}</select>
+  {su}
+  <p class="count" id="f-count" aria-live="polite"></p>
+</div>"""
+
+
+def page_hero(kicker, title, lead):
+    return f"""<section class="page-hero"><div class="wrap">
+<p class="kicker">{e(kicker)}</p>
+<h1>{e(title)}</h1>
+<p class="lead">{lead}</p>
+{verified_line()}
+</div></section>"""
+
+
+# ---------------------------------------------------------------- pages
+def build_index(providers, evaluators, coops, curricula):
+    all_items = []
+    for p in providers["listings"]:
+        all_items.append(("Provider", p["name"], p["location"], "hillsborough-step-up-providers/", p["summary"], p["category"]))
+    for v in evaluators["listings"]:
+        all_items.append(("Evaluator", v["name"], v["location"], "florida-homeschool-evaluators/", v["services"], v["format"]))
+    for c in coops["listings"]:
+        all_items.append(("Co-op / Group", c["name"], c["location"], "hillsborough-homeschool-coops/", c["summary"], c["type"]))
+    for c in curricula["listings"]:
+        all_items.append(("Curriculum", c["name"], c["grades"], "step-up-guide/#curricula", c["summary"], ", ".join(c["subjects"])))
+    idx = "\n".join(
+        f"""<li class="result" data-search="{search_text(kind, name, loc, summ, cat)}"><a href="{url(link)}"><span class="badge">{e(kind)}</span> <strong>{e(name)}</strong><span class="meta"> · {e(loc)}</span><span class="result-sum">{e(summ)}</span></a></li>"""
+        for kind, name, loc, link, summ, cat in all_items
+    )
+    counties = []
+    for c in SITE["counties"]:
+        if c["status"] == "live":
+            links = " · ".join(f'<a href="{url(h)}">{e(t)}</a>' for t, h in c["links"])
+            counties.append(f'<div class="county county-live"><span class="pill pill-live">Live</span><h3>{e(c["name"])} County</h3><p>{links}</p></div>')
+        else:
+            counties.append(f'<div class="county"><span class="pill">Coming next</span><h3>{e(c["name"])} County</h3><p class="muted">Planned expansion</p></div>')
+    body = f"""
+<section class="hero"><div class="wrap hero-grid">
+  <div>
+    <p class="kicker">Florida homeschool families · Step Up PEP &amp; FES-UA</p>
+    <h1>Find homeschool help near you, without the guesswork.</h1>
+    <p class="lead">Hand-checked providers, certified annual evaluators, co-ops, and a plain-English Step Up guide for Hillsborough County and Tampa Bay, with more Florida counties on the way.</p>
+    <div class="hero-search">
+      <label class="sr-only" for="home-search">Search the directory</label>
+      <input type="search" id="home-search" class="search search-lg" placeholder="Search providers, evaluators, co-ops, curriculum…" autocomplete="off">
+      <ul id="home-results" class="results" hidden>{idx}</ul>
+      <p id="home-count" class="count" aria-live="polite"></p>
+    </div>
+    <div class="hero-actions">
+      <a class="btn btn-primary" href="{url('hillsborough-step-up-providers/')}">Browse Hillsborough providers</a>
+      <a class="btn btn-outline" href="{url('step-up-guide/')}">Read the Step Up guide</a>
+    </div>
+  </div>
+  <aside class="hero-card">
+    <h2>Starting out?</h2>
+    <ol class="steps">
+      <li><a href="{url('step-up-guide/')}">Learn how PEP &amp; FES-UA funds work</a></li>
+      <li><a href="{url('hillsborough-step-up-providers/')}">Find classes, tutoring &amp; enrichment</a></li>
+      <li><a href="{url('hillsborough-homeschool-coops/')}">Meet a local co-op or group</a></li>
+      <li><a href="{url('florida-homeschool-evaluators/')}">Book your annual evaluation</a></li>
+    </ol>
+  </aside>
+</div></section>
+
+<section class="section"><div class="wrap">
+  <h2>Browse by topic</h2>
+  <div class="grid grid-4">
+    <a class="tile" href="{url('hillsborough-step-up-providers/')}"><span class="tile-icon">🏫</span><h3>Step Up &amp; Homeschool Providers</h3><p>{len(providers['listings'])} verified Hillsborough &amp; Tampa Bay programs.</p></a>
+    <a class="tile" href="{url('florida-homeschool-evaluators/')}"><span class="tile-icon">📋</span><h3>Florida Evaluators</h3><p>{len(evaluators['listings'])} verified annual evaluation services with listed fees.</p></a>
+    <a class="tile" href="{url('hillsborough-homeschool-coops/')}"><span class="tile-icon">🤝</span><h3>Co-ops &amp; Groups</h3><p>{len(coops['listings'])} local co-ops and homeschool communities.</p></a>
+    <a class="tile" href="{url('step-up-guide/')}"><span class="tile-icon">☀️</span><h3>Step Up Guide &amp; Curriculum</h3><p>PEP vs. FES-UA, direct pay vs. reimbursement, and {len(curricula['listings'])} curricula compared.</p></a>
+  </div>
+</div></section>
+
+<section class="section section-alt"><div class="wrap">
+  <h2>Counties</h2>
+  <div class="grid grid-5">{''.join(counties)}</div>
+</div></section>
+
+<section class="section"><div class="wrap">
+  {ema_note()}
+  <div class="callout">
+    <div><h2>Run a homeschool program?</h2><p>Basic listings are free. Tell us about your program, or suggest a correction to an existing listing.</p></div>
+    <a class="btn btn-primary" href="{url('for-providers/')}">For providers</a>
+  </div>
+</div></section>
+"""
+    return layout("", "Florida Homeschool & Step Up Directory", "Hand-checked directory of Hillsborough County and Tampa Bay homeschool providers, Florida evaluators, co-ops, and a Step Up for Students PEP / FES-UA guide.", body)
+
+
+def build_providers(providers):
+    cats = sorted({p["category"] for p in providers["listings"]})
+    cards = "\n".join(provider_card(p) for p in providers["listings"])
+    su_count = sum(1 for p in providers["listings"] if p.get("step_up") != "not-stated")
+    body = page_hero("Hillsborough County · Tampa Bay", "Hillsborough & Tampa Bay Step Up & Homeschool Providers",
+                     f"{len(providers['listings'])} programs that publicly serve homeschoolers, including {su_count} that state on their own websites that they work with Step Up for Students. Each summary reflects what the provider's site says.")
+    body += f"""
+<section class="section"><div class="wrap">
+{ema_note()}
+{filter_bar(cats, "Search by name, area, or keyword (e.g. Brandon, STEM, art)", stepup=True)}
+<div class="grid grid-3 listings" id="listings">
+{cards}
+</div>
+<p class="empty" id="f-empty" hidden>No listings match. Try a different search.</p>
+<p class="muted small">Step Up labels reflect statements on each provider's own website as of {e(VERIFIED)}; they are not a confirmation from Step Up For Students. Providers that don't mention Step Up may still accept it; ask them directly.</p>
+</div></section>"""
+    return layout("hillsborough-step-up-providers/", "Hillsborough County Step Up & Homeschool Providers", "Verified Hillsborough County and Tampa Bay homeschool providers, tutoring, enrichment, hybrid programs and sports, with Step Up for Students notes.", body)
+
+
+def build_evaluators(evaluators):
+    cards = "\n".join(evaluator_card(v) for v in evaluators["listings"])
+    formats = sorted({v["format"] for v in evaluators["listings"]})
+    body = page_hero("Florida statewide · Tampa Bay", "Florida Homeschool Evaluators",
+                     f"{len(evaluators['listings'])} evaluation services for the annual home education evaluation required by Florida law, with fees as listed on each site.")
+    body += f"""
+<section class="section"><div class="wrap prose">
+<h2>Florida Statute 1002.41: annual evaluation checklist</h2>
+<p>Under <a href="https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&amp;URL=1000-1099/1002/Sections/1002.41.html" target="_blank" rel="noopener noreferrer">Florida Statute 1002.41</a>, parents who run a registered <strong>home education program</strong> must keep a portfolio and provide for an annual educational evaluation. Here is the practical checklist:</p>
+<ul class="checklist">
+  <li><strong>File a notice of intent</strong> with your district school superintendent within 30 days of starting your home education program.</li>
+  <li><strong>Keep a portfolio</strong> with (1) a log of educational activities made as you go, listing reading materials by title, and (2) samples of writings, worksheets, workbooks, or creative materials.</li>
+  <li><strong>Keep the portfolio for 2 years.</strong> Make it available for inspection only if the superintendent asks in writing, with 15 days' notice.</li>
+  <li><strong>Get an annual evaluation</strong> documenting progress at a level commensurate with your child's ability. You choose one of five methods:
+    <ol>
+      <li>A teacher you select, holding a valid regular Florida certificate to teach academic subjects at the elementary or secondary level, reviews the portfolio and talks with your child.</li>
+      <li>A nationally normed achievement test administered by a certified teacher.</li>
+      <li>A state student assessment used by the district, given by a certified teacher at a location and under conditions the district approves.</li>
+      <li>An evaluation by a person holding a valid, active license under s. 490.003(7) or (8) (a psychologist).</li>
+      <li>Any other valid measurement tool you and your district superintendent agree on.</li>
+    </ol>
+  </li>
+  <li><strong>File a copy of the evaluation</strong> each year with the superintendent's office in the county where your child lives.</li>
+  <li><strong>When you finish home education,</strong> file a written notice of termination with the annual evaluation within 30 days.</li>
+</ul>
+<div class="note"><strong>PEP is different:</strong> Step Up's PEP Family Handbook says FTC-PEP students must take a norm-referenced test annually and submit results to Step Up, while home education students are evaluated annually using one of the five methods above and submit results to their school district. Several evaluators below note that a portfolio review does not meet the PEP testing requirement. Check your program's current handbook.</div>
+<p class="muted small">This is a plain-language summary, not legal advice. Confirm details with your district's home education office.</p>
+</div></section>
+<section class="section section-alt"><div class="wrap">
+<h2>Verified evaluators</h2>
+{filter_bar(formats, "Search evaluators (e.g. Tampa, online, video)")}
+<div class="grid grid-3 listings" id="listings">
+{cards}
+</div>
+<p class="empty" id="f-empty" hidden>No listings match. Try a different search.</p>
+<p class="muted small">Tip: you can verify a teacher's Florida certificate through the Florida Department of Education before booking.</p>
+</div></section>"""
+    return layout("florida-homeschool-evaluators/", "Florida Homeschool Evaluators", "Verified Florida homeschool annual evaluators with listed fees, plus a Florida Statute 1002.41 evaluation checklist.", body)
+
+
+def build_coops(coops):
+    cards = "\n".join(coop_card(c) for c in coops["listings"])
+    types = sorted({c["type"] for c in coops["listings"]})
+    body = page_hero("Hillsborough County · Tampa Bay", "Hillsborough & Tampa Bay Homeschool Co-ops & Groups",
+                     f"{len(coops['listings'])} local co-ops, collectives, and homeschool communities, from secular to faith-based.")
+    body += f"""
+<section class="section"><div class="wrap">
+{filter_bar(types, "Search co-ops (e.g. Plant City, secular, Ruskin)")}
+<div class="grid grid-3 listings" id="listings">
+{cards}
+</div>
+<p class="empty" id="f-empty" hidden>No listings match. Try a different search.</p>
+<p class="muted small">Co-op schedules and membership rules change each term. Check each group's site for current details.</p>
+</div></section>"""
+    return layout("hillsborough-homeschool-coops/", "Hillsborough Homeschool Co-ops & Groups", "Verified Hillsborough County and Tampa Bay homeschool co-ops, collectives, and community groups.", body)
+
+
+def build_guide(curricula):
+    rows = []
+    for c in curricula["listings"]:
+        link = c.get("affiliate_url") or c["official_url"]
+        rel = "noopener noreferrer sponsored" if c.get("affiliate_url") else "noopener noreferrer"
+        rows.append(f"""<tr data-search="{search_text(c['name'], c['subjects'], c['grades'], c['format'], c['approach'], c['summary'])}" data-subject="{e('|'.join(c['subjects']))}">
+<td data-label="Curriculum"><a href="{e(link)}" target="_blank" rel="{rel}"><strong>{e(c['name'])}</strong></a></td>
+<td data-label="Subjects">{e(', '.join(c['subjects']))}</td>
+<td data-label="Grades">{e(c['grades'])}</td>
+<td data-label="Format">{e(c['format'])}</td>
+<td data-label="Approach">{e(c['approach'])}</td>
+<td data-label="What it offers">{e(c['summary'])}</td>
+</tr>""")
+    subjects = sorted({s for c in curricula["listings"] for s in c["subjects"]})
+    subj_opts = "".join(f'<option value="{e(s)}">{e(s)}</option>' for s in subjects)
+    body = page_hero("Parent guide", "Step Up for Students: PEP &amp; FES-UA Guide".replace("&amp;", "&"),
+                     "A plain-English overview of Florida's Personalized Education Program (PEP) and Unique Abilities (FES-UA) scholarships, how to pay providers, and a comparison of popular curricula.")
+    body = body.replace("<h1>Step Up for Students: PEP &amp;amp; FES-UA Guide</h1>", "<h1>Step Up for Students: PEP &amp; FES-UA Guide</h1>")
+    body += f"""
+<section class="section"><div class="wrap prose">
+<div class="grid grid-2 cards-plain">
+  <div class="card">
+    <h2>PEP: Personalized Education Program</h2>
+    <p>An education savings account for students in grades K–12 who are <strong>not enrolled full time</strong> in a public or private school. Step Up says it is open to all families regardless of household income. Students must be Florida residents (with some military exceptions).</p>
+    <p>Eligible expense categories listed by Step Up include instructional materials, home education instructional programs, tutoring, approved online providers, dual enrollment, and standardized testing fees.</p>
+    <p>PEP families submit a Student Learning Plan, and the PEP handbook says FTC-PEP students must take a norm-referenced test annually and submit results to Step Up.</p>
+    <p><a href="https://www.stepupforstudents.org/scholarships/personalized-education-program/" target="_blank" rel="noopener noreferrer">Official PEP page ↗</a></p>
+  </div>
+  <div class="card">
+    <h2>FES-UA: Unique Abilities Scholarship</h2>
+    <p>An education savings account for Florida students with a qualifying diagnosis, generally ages 3 to 22. Step Up says families can use it for private school tuition, home education expenses, therapists, specialists, curriculum, and other approved expenses.</p>
+    <p>Step Up describes FES-UA as worth an average of $10,000 per student; actual amounts vary by county, grade band, and need level.</p>
+    <p><a href="https://www.stepupforstudents.org/scholarships/unique-abilities/" target="_blank" rel="noopener noreferrer">Official Unique Abilities page ↗</a></p>
+  </div>
+</div>
+
+<h2>Three ways to spend scholarship funds</h2>
+<div class="grid grid-3 cards-plain">
+  <div class="card"><h3>1. Direct pay: EMA Marketplace</h3><p>In your EMA dashboard, go to <strong>Marketplace → Find Providers</strong> to find approved providers who can bill your scholarship account directly, so you don't pay out of pocket.</p></div>
+  <div class="card"><h3>2. MyScholarShop®</h3><p>Shop pre-approved instructional materials, curriculum, and recorded online courses with no out-of-pocket cost. Step Up notes it may take about a week after funding to appear for new families.</p></div>
+  <div class="card"><h3>3. Reimbursement</h3><p>If you pay out of pocket for an eligible expense, submit a reimbursement request in EMA. Check the current Purchasing Guide and handbook first, since eligibility can change year to year.</p></div>
+</div>
+{ema_note()}
+
+<h2>Key 2026–27 dates from Step Up</h2>
+<ul>
+  <li>New PEP applications for 2026–27 were due April 30; new FES-UA applications were due November 15.</li>
+  <li>For 2026–27 PEP reimbursements, eligible purchases run July 1, 2026 – June 30, 2027, and requests can be submitted through July 31, 2027.</li>
+  <li>Applications for the 2027–28 school year open February 1, 2027.</li>
+</ul>
+<p class="muted small">Sources: <a href="https://www.stepupforstudents.org/faq/faqs-for-2026-27-scholarship-deadlines-and-payment-schedules/" target="_blank" rel="noopener noreferrer">Step Up 2026–27 deadlines FAQ</a>, <a href="https://www.stepupforstudents.org/scholarships/personalized-education-program/spend/" target="_blank" rel="noopener noreferrer">PEP spending options</a>, <a href="https://www.stepupforstudents.org/scholarships/personalized-education-program/reimbursement/" target="_blank" rel="noopener noreferrer">PEP reimbursement</a>, <a href="https://www.stepupforstudents.org/scholarships/unique-abilities/spend/" target="_blank" rel="noopener noreferrer">UA spending options</a>, and the <a href="https://www.stepupforstudents.org/handbook-web/pep-family-handbook/" target="_blank" rel="noopener noreferrer">PEP Family Handbook</a>. Rules change; rely on Step Up's current materials.</p>
+
+<h2>Home education vs. PEP: the annual check-in</h2>
+<p>Families registered as a home education program follow <a href="{url('florida-homeschool-evaluators/')}">Florida Statute 1002.41</a> (portfolio plus one of five annual evaluation methods, filed with the district). PEP students follow Step Up's requirements, including an annual norm-referenced or statewide assessment for renewal. See our <a href="{url('florida-homeschool-evaluators/')}">evaluator directory</a>.</p>
+</div></section>
+
+<section class="section section-alt" id="curricula"><div class="wrap">
+<h2>Compare popular homeschool curricula</h2>
+<p class="muted">{e(curricula['note'].split(' affiliate_url')[0])}</p>
+<div class="filters">
+  <label class="sr-only" for="c-search">Search curricula</label>
+  <input type="search" id="c-search" class="search" placeholder="Search curricula (e.g. math, reading, classical)" autocomplete="off">
+  <label class="sr-only" for="c-subject">Filter by subject</label>
+  <select id="c-subject" class="select"><option value="">All subjects</option>{subj_opts}</select>
+  <p class="count" id="c-count" aria-live="polite"></p>
+</div>
+<div class="table-wrap">
+<table class="compare" id="curricula-table">
+<thead><tr><th>Curriculum</th><th>Subjects</th><th>Grades</th><th>Format</th><th>Approach</th><th>What it offers</th></tr></thead>
+<tbody>
+{''.join(rows)}
+</tbody>
+</table>
+</div>
+<p class="empty" id="c-empty" hidden>No curricula match. Try a different search.</p>
+<p class="muted small">Links go to each publisher's official website. If we later earn affiliate commissions, we'll say so here. Scholarship eligibility for specific curriculum purchases depends on Step Up's current purchasing rules.</p>
+</div></section>"""
+    return layout("step-up-guide/", "Step Up PEP & FES-UA Parent Guide", "Plain-English guide to Florida's Step Up PEP and FES-UA scholarships, direct pay vs. reimbursement, and a comparison of popular homeschool curricula.", body)
+
+
+def build_providers_page():
+    sub = SITE["provider_submission_url"]
+    body = page_hero("For programs, co-ops & evaluators", "List Your Program",
+                     "Help Tampa Bay homeschool families find you. Basic listings are free.")
+    body += f"""
+<section class="section"><div class="wrap prose">
+<div class="grid grid-2 cards-plain">
+  <div class="card"><span class="pill pill-live">Free</span><h2>Basic listing</h2>
+    <ul><li>Your program name, area, category, and a short summary based on your public website</li><li>A link to your website</li><li>A note if your site says you accept Step Up for Students</li></ul></div>
+  <div class="card"><span class="pill">Planned</span><h2>Featured listing</h2>
+    <ul><li>Highlighted placement at the top of your category</li><li>More room for photos, schedules, and offers</li><li>Details and pricing will be announced here</li></ul></div>
+</div>
+<h2>How to submit or update a listing</h2>
+<p>Send us your program name, website, city/area, and a sentence about what you offer. Please tell us if you accept Step Up for Students scholarships and which ones.</p>
+<div class="note"><strong>Submission channel:</strong> For now, submissions and corrections can be posted as a <a href="{e(sub)}" target="_blank" rel="noopener noreferrer">GitHub issue on this directory's repository</a> (a free GitHub account is required). A direct contact email will be added here soon. Please don't post private personal information.</div>
+<h2>Our listing standards</h2>
+<ul>
+  <li>We only list organizations with a working public website.</li>
+  <li>We describe only what your website publicly states, and we date every check.</li>
+  <li>We don't guarantee placement, rankings, or scholarship approval.</li>
+</ul>
+</div></section>"""
+    return layout("for-providers/", "For Providers: List Your Program", "Free basic listings and planned featured spots for homeschool providers, co-ops, and evaluators in the Sunshine Homeschool Directory.", body)
+
+
+def build_404():
+    body = f"""<section class="section"><div class="wrap prose"><h1>Page not found</h1><p>That page doesn't exist. Try the <a href="{url()}">homepage</a> or browse <a href="{url('hillsborough-step-up-providers/')}">Hillsborough providers</a>.</p></div></section>"""
+    return layout("404", "Page not found", "Page not found.", body)
+
+
+CSS = r""":root{--navy:#12324a;--navy-2:#1d4a6b;--teal:#0f766e;--teal-d:#0b5a54;--sun:#f6b93b;--sun-soft:#fff4d6;--cream:#fffaf2;--ink:#1f2a33;--muted:#5b6b76;--line:#e6e0d4;--card:#ffffff;--warn-bg:#fff7e6;--warn-line:#f0c36a;--radius:14px;--shadow:0 1px 2px rgba(18,50,74,.06),0 6px 20px rgba(18,50,74,.06)}
+*{box-sizing:border-box}html{-webkit-text-size-adjust:100%}
+body{margin:0;font-family:ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;color:var(--ink);background:var(--cream);line-height:1.6;font-size:16px}
+h1,h2,h3{font-family:ui-serif,Georgia,"Times New Roman",serif;color:var(--navy);line-height:1.2;margin:0 0 .5em}
+h1{font-size:clamp(1.9rem,4.5vw,3rem)}h2{font-size:clamp(1.4rem,3vw,1.9rem)}h3{font-size:1.2rem}
+a{color:var(--teal-d)}a:hover{color:var(--navy)}
+.wrap{max-width:1120px;margin:0 auto;padding:0 18px}
+.skip{position:absolute;left:-999px;top:0;background:#fff;padding:8px 12px;z-index:10}.skip:focus{left:8px}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.site-header{background:#fff;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:5}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;padding-top:10px;padding-bottom:10px}
+.brand{display:flex;align-items:center;gap:8px;font-weight:700;color:var(--navy);text-decoration:none;font-size:1.1rem}
+.logo-sun{width:32px;height:32px;flex:none}
+.nav{display:flex;gap:4px 14px;flex-wrap:wrap}
+.nav a{color:var(--navy-2);text-decoration:none;font-weight:600;font-size:.95rem;padding:4px 2px;border-bottom:2px solid transparent}
+.nav a:hover,.nav a[aria-current=page]{border-bottom-color:var(--sun);color:var(--navy)}
+.hero{background:linear-gradient(160deg,#fff7e0 0%,#fffaf2 55%,#e6f4f2 100%);padding:44px 0 40px;border-bottom:1px solid var(--line)}
+.hero-grid{display:grid;gap:28px;grid-template-columns:1fr}
+@media(min-width:880px){.hero-grid{grid-template-columns:1.6fr 1fr;align-items:start}}
+.kicker{text-transform:uppercase;letter-spacing:.08em;font-size:.78rem;font-weight:700;color:var(--teal-d);margin:0 0 8px}
+.lead{font-size:1.12rem;color:#33424d;max-width:60ch}
+.hero-card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:20px 22px;box-shadow:var(--shadow)}
+.steps{margin:0;padding-left:1.2em}.steps li{margin:.35em 0}
+.hero-search{position:relative;margin:18px 0 14px}
+.search,.select{font:inherit;padding:11px 14px;border:1.5px solid #cfc7b8;border-radius:10px;background:#fff;color:var(--ink);width:100%}
+.search:focus,.select:focus{outline:3px solid rgba(15,118,110,.25);border-color:var(--teal)}
+.search-lg{font-size:1.05rem;padding:14px 16px;box-shadow:var(--shadow)}
+.results{list-style:none;margin:8px 0 0;padding:0;background:#fff;border:1px solid var(--line);border-radius:12px;max-height:420px;overflow:auto;box-shadow:var(--shadow)}
+.result a{display:block;padding:10px 14px;text-decoration:none;color:var(--ink);border-bottom:1px solid #f0ebe1}
+.result:last-child a{border-bottom:0}.result a:hover{background:var(--sun-soft)}
+.result-sum{display:block;font-size:.9rem;color:var(--muted);margin-top:2px}
+.hero-actions{display:flex;gap:10px;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;gap:6px;padding:10px 16px;border-radius:10px;font-weight:700;text-decoration:none;border:2px solid transparent;font-size:.95rem}
+.btn-primary{background:var(--teal);color:#fff}.btn-primary:hover{background:var(--teal-d);color:#fff}
+.btn-outline{border-color:var(--teal);color:var(--teal-d);background:#fff}.btn-outline:hover{background:#e6f4f2}
+.section{padding:40px 0}.section-alt{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.page-hero{background:linear-gradient(160deg,#fff7e0,#fffaf2);padding:36px 0 28px;border-bottom:1px solid var(--line)}
+.verified{display:inline-block;margin:6px 0 0;font-size:.85rem;color:var(--navy);background:var(--sun-soft);border:1px solid #f1d48a;border-radius:999px;padding:2px 10px}
+.grid{display:grid;gap:18px;grid-template-columns:1fr}
+@media(min-width:640px){.grid-2,.grid-3,.grid-4,.grid-5{grid-template-columns:repeat(2,1fr)}}
+@media(min-width:960px){.grid-3{grid-template-columns:repeat(3,1fr)}.grid-4{grid-template-columns:repeat(4,1fr)}.grid-5{grid-template-columns:repeat(5,1fr)}}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:18px 18px 16px;box-shadow:var(--shadow);display:flex;flex-direction:column}
+.card h3{margin-bottom:.3em}.card p{margin:.35em 0}
+.card-top{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:10px}
+.badge{display:inline-block;font-size:.75rem;font-weight:700;padding:2px 9px;border-radius:999px;background:#e6f4f2;color:var(--teal-d)}
+.badge-su{background:#e8f0fb;color:#1d4a8b}.badge-muted{background:#f0ece4;color:#6b6256}
+.meta{color:var(--muted);font-size:.92rem}
+.su-note{font-size:.9rem;color:#3d4b55;border-left:3px solid var(--sun);padding-left:10px}
+.fee{font-size:.93rem}
+.card-tags{display:flex;gap:6px;flex-wrap:wrap;margin-top:6px}
+.chip{font-size:.75rem;background:#f6f2ea;border:1px solid var(--line);border-radius:6px;padding:1px 7px;color:#4d5a63}
+.card-actions{margin-top:auto;padding-top:12px}
+.tile{display:block;background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:18px;text-decoration:none;color:var(--ink);box-shadow:var(--shadow);transition:transform .15s}
+.tile:hover{transform:translateY(-2px);border-color:var(--sun)}
+.tile-icon{font-size:1.6rem}.tile h3{margin:.3em 0}.tile p{margin:0;color:var(--muted);font-size:.93rem}
+.county{background:#fff;border:1px dashed #cfc7b8;border-radius:var(--radius);padding:16px}.county-live{border:1px solid var(--teal);background:#f3fbfa}
+.county h3{margin:.4em 0 .2em}.county p{margin:0;font-size:.92rem}
+.pill{display:inline-block;font-size:.72rem;font-weight:700;text-transform:uppercase;letter-spacing:.05em;padding:2px 8px;border-radius:999px;background:#f0ece4;color:#6b6256}
+.pill-live{background:var(--teal);color:#fff}
+.note{background:#eef6fb;border:1px solid #c5dcec;border-radius:12px;padding:12px 16px;margin:0 0 18px}
+.note-warn{background:var(--warn-bg);border-color:var(--warn-line)}
+.callout{display:flex;gap:18px;align-items:center;justify-content:space-between;flex-wrap:wrap;background:var(--navy);color:#fff;border-radius:var(--radius);padding:24px 26px;margin-top:22px}
+.callout h2{color:#fff;margin-bottom:.2em}.callout p{margin:0;color:#dbe6ee}
+.filters{display:grid;gap:10px;grid-template-columns:1fr;margin:0 0 20px;align-items:center}
+@media(min-width:720px){.filters{grid-template-columns:2fr 1fr auto}.filters .count{grid-column:1/-1}}
+.check{display:flex;align-items:center;gap:8px;font-size:.95rem;white-space:nowrap}
+.count{margin:0;color:var(--muted);font-size:.9rem}
+.empty{padding:20px;text-align:center;color:var(--muted)}
+.prose{max-width:900px}.prose ul,.prose ol{padding-left:1.3em}.prose li{margin:.3em 0}
+.checklist li{margin:.5em 0}
+.cards-plain .card{display:block}
+.small{font-size:.88rem}.muted{color:var(--muted)}
+.table-wrap{overflow-x:auto;background:#fff;border:1px solid var(--line);border-radius:var(--radius)}
+table.compare{width:100%;border-collapse:collapse;font-size:.94rem}
+table.compare th,table.compare td{padding:10px 12px;text-align:left;vertical-align:top;border-bottom:1px solid var(--line)}
+table.compare th{background:var(--navy);color:#fff;font-weight:700;white-space:nowrap}
+table.compare tr:last-child td{border-bottom:0}
+@media(max-width:760px){
+ table.compare thead{display:none}
+ table.compare,table.compare tbody,table.compare tr,table.compare td{display:block;width:100%}
+ table.compare tr{border-bottom:6px solid var(--cream);padding:6px 0}
+ table.compare td{border-bottom:0;padding:4px 14px}
+ table.compare td::before{content:attr(data-label);display:block;font-size:.72rem;text-transform:uppercase;letter-spacing:.05em;color:var(--muted);font-weight:700}
+}
+.site-footer{background:var(--navy);color:#dbe6ee;padding:30px 0;margin-top:20px;font-size:.92rem}
+.site-footer a{color:#ffd97a}.footer-brand{font-weight:700;color:#fff;font-size:1.05rem;margin:0 0 6px}
+.site-footer .muted{color:#b8c7d2}
+"""
+
+JS = r"""(function(){
+  function norm(s){return (s||'').toLowerCase().trim();}
+  function tokens(q){return norm(q).split(/\s+/).filter(Boolean);}
+  function matches(el,toks){var hay=el.getAttribute('data-search')||'';return toks.every(function(t){return hay.indexOf(t)!==-1;});}
+
+  // Homepage instant search
+  var hs=document.getElementById('home-search');
+  if(hs){
+    var list=document.getElementById('home-results'), items=list.querySelectorAll('.result'), count=document.getElementById('home-count');
+    hs.addEventListener('input',function(){
+      var toks=tokens(hs.value), n=0;
+      if(!toks.length){list.hidden=true;count.textContent='';return;}
+      items.forEach(function(li){var ok=matches(li,toks);li.hidden=!ok;if(ok)n++;});
+      list.hidden=false;count.textContent=n? n+' match'+(n===1?'':'es') : 'No matches. Try another word.';
+    });
+  }
+
+  // Listing pages filter
+  var search=document.getElementById('f-search');
+  if(search){
+    var cat=document.getElementById('f-category'), su=document.getElementById('f-stepup');
+    var cards=document.querySelectorAll('#listings .listing'), cnt=document.getElementById('f-count'), empty=document.getElementById('f-empty');
+    function apply(){
+      var toks=tokens(search.value), c=cat?cat.value:'', onlySU=su&&su.checked, n=0;
+      cards.forEach(function(card){
+        var ok=matches(card,toks)&&(!c||card.getAttribute('data-category')===c)&&(!onlySU||card.getAttribute('data-stepup')==='yes');
+        card.hidden=!ok; if(ok)n++;
+      });
+      cnt.textContent='Showing '+n+' of '+cards.length+' listings';
+      if(empty)empty.hidden=n!==0;
+    }
+    search.addEventListener('input',apply); if(cat)cat.addEventListener('change',apply); if(su)su.addEventListener('change',apply);
+    apply();
+  }
+
+  // Curriculum table filter
+  var cs=document.getElementById('c-search');
+  if(cs){
+    var subj=document.getElementById('c-subject'), rows=document.querySelectorAll('#curricula-table tbody tr'), cc=document.getElementById('c-count'), ce=document.getElementById('c-empty');
+    function applyC(){
+      var toks=tokens(cs.value), s=subj.value, n=0;
+      rows.forEach(function(r){
+        var subs=(r.getAttribute('data-subject')||'').split('|');
+        var ok=matches(r,toks)&&(!s||subs.indexOf(s)!==-1);
+        r.hidden=!ok; if(ok)n++;
+      });
+      cc.textContent='Showing '+n+' of '+rows.length+' curricula';
+      ce.hidden=n!==0;
+    }
+    cs.addEventListener('input',applyC); subj.addEventListener('change',applyC); applyC();
+  }
+})();
+"""
+
+FAVICON = '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 40"><rect width="40" height="40" rx="9" fill="#12324a"/><circle cx="20" cy="20" r="8" fill="#f6b93b"/>' + "".join(
+    f'<line x1="20" y1="4" x2="20" y2="8" stroke="#f6b93b" stroke-width="3" stroke-linecap="round" transform="rotate({a} 20 20)"/>' for a in range(0, 360, 45)
+) + "</svg>"
+
+
+def write(path, content):
+    p = ROOT / path
+    p.parent.mkdir(parents=True, exist_ok=True)
+    p.write_text(content, encoding="utf-8")
+    print("wrote", path)
+
+
+def main():
+    providers = load("providers-hillsborough.json")
+    evaluators = load("evaluators-florida.json")
+    coops = load("coops-hillsborough.json")
+    curricula = load("curricula.json")
+
+    write("index.html", build_index(providers, evaluators, coops, curricula))
+    write("hillsborough-step-up-providers/index.html", build_providers(providers))
+    write("florida-homeschool-evaluators/index.html", build_evaluators(evaluators))
+    write("hillsborough-homeschool-coops/index.html", build_coops(coops))
+    write("step-up-guide/index.html", build_guide(curricula))
+    write("for-providers/index.html", build_providers_page())
+    write("404.html", build_404())
+    write("assets/style.css", CSS)
+    write("assets/app.js", JS)
+    write("assets/favicon.svg", FAVICON)
+    write(".nojekyll", "")
+
+    urls = [SITE["base_url"] + p["path"] for p in SITE["pages"]]
+    sitemap = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + "".join(
+        f"  <url><loc>{html.escape(u)}</loc></url>\n" for u in urls) + "</urlset>\n"
+    write("sitemap.xml", sitemap)
+    write("robots.txt", f"User-agent: *\nAllow: /\nSitemap: {SITE['base_url']}sitemap.xml\n")
+    print(f"done: {len(providers['listings'])} providers, {len(evaluators['listings'])} evaluators, {len(coops['listings'])} co-ops, {len(curricula['listings'])} curricula")
+
+
+if __name__ == "__main__":
+    main()

@@ -1,0 +1,115 @@
+{
+  "section": "curricula",
+  "title": "Popular Homeschool Curricula",
+  "last_verified": "December 2026",
+  "note": "Descriptions summarize what each publisher's official website states. Prices change often, so check the publisher. affiliate_url is empty until an affiliate program is approved; the site links to official_url until then.",
+  "listings": [
+    {
+      "name": "Apologia",
+      "official_url": "https://www.apologia.com/",
+      "affiliate_url": "",
+      "subjects": [
+        "Science",
+        "Bible",
+        "Language Arts",
+        "Math"
+      ],
+      "grades": "K–12",
+      "format": "Textbooks, notebooks, self-paced online courses, live classes",
+      "approach": "Christian",
+      "summary": "Christian homeschool curriculum for K–12, best known for science, with Bible, language arts, and math offerings and online learning options."
+    },
+    {
+      "name": "All About Learning Press",
+      "official_url": "https://www.allaboutlearningpress.com/",
+      "affiliate_url": "",
+      "subjects": [
+        "Reading",
+        "Spelling",
+        "Math"
+      ],
+      "grades": "Early elementary and up (by level)",
+      "format": "Open-and-go scripted lessons with hands-on materials",
+      "approach": "Secular / neutral",
+      "summary": "All About Reading, All About Spelling, and All About Math programs with scripted, open-and-go, multisensory lessons designed for about 20 minutes a day and mastery of one concept at a time."
+    },
+    {
+      "name": "Teaching Textbooks",
+      "official_url": "https://www.teachingtextbooks.com/",
+      "affiliate_url": "",
+      "subjects": [
+        "Math"
+      ],
+      "grades": "Math 3 through Pre-Calculus",
+      "format": "Math app with optional printed textbooks",
+      "approach": "Secular / neutral",
+      "summary": "Homeschool math program delivered as an app (with optional printed textbooks), covering Math 3 through Pre-Calculus. Offers a placement test and free trial."
+    },
+    {
+      "name": "Math-U-See",
+      "official_url": "https://mathusee.com/",
+      "affiliate_url": "",
+      "subjects": [
+        "Math"
+      ],
+      "grades": "Primer through Calculus",
+      "format": "Video instruction plus workbooks and integrated manipulatives",
+      "approach": "Secular / neutral",
+      "summary": "Mastery-based math curriculum that uses integrated manipulatives so students can see abstract concepts concretely, from Primer through Calculus."
+    },
+    {
+      "name": "Saxon Math (HMH)",
+      "official_url": "https://www.hmhco.com/programs/saxon-math",
+      "affiliate_url": "",
+      "subjects": [
+        "Math"
+      ],
+      "grades": "K–12",
+      "format": "Incremental, spiraling math curriculum and assessments",
+      "approach": "Secular / neutral",
+      "summary": "Saxon Math program from HMH for grades K–12, which HMH describes as delivering proven results for over 30 years."
+    },
+    {
+      "name": "Well-Trained Mind Press",
+      "official_url": "https://welltrainedmind.com/",
+      "affiliate_url": "",
+      "subjects": [
+        "History",
+        "Writing",
+        "Grammar",
+        "Reading",
+        "Math"
+      ],
+      "grades": "Preschool–High school",
+      "format": "Books and curricula",
+      "approach": "Classical",
+      "summary": "Publisher behind classical homeschool titles such as The Story of the World, Writing With Ease, Writing With Skill, First Language Lessons, and Math with Confidence."
+    },
+    {
+      "name": "Outschool",
+      "official_url": "https://outschool.com/",
+      "affiliate_url": "",
+      "subjects": [
+        "Live online classes",
+        "Enrichment",
+        "Academics"
+      ],
+      "grades": "Ages 3–18",
+      "format": "Live online classes with independent teachers",
+      "approach": "Varies by class",
+      "summary": "Marketplace of live online classes for kids ages 3–18, useful for electives, enrichment, and supplemental academics."
+    },
+    {
+      "name": "K12",
+      "official_url": "https://www.k12.com/",
+      "affiliate_url": "",
+      "subjects": [
+        "Full online curriculum"
+      ],
+      "grades": "K–12",
+      "format": "Online public and private school programs",
+      "approach": "Varies by school",
+      "summary": "Online education provider offering online public and private school programs for elementary, middle, and high school. Check whether a specific K12 program fits your home education or PEP setup."
+    }
+  ]
+}

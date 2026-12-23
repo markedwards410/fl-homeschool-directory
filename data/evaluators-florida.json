@@ -1,0 +1,68 @@
+{
+  "section": "evaluators",
+  "title": "Florida Certified Homeschool Evaluators",
+  "last_verified": "December 2026",
+  "listings": [
+    {
+      "name": "The Homeschool Hive",
+      "url": "https://thehomeschoolhive.com/pages/portfolio-evaluations",
+      "location": "Tampa (5330 Ehrlich Road, Suite 121); Zoom and phone options",
+      "format": "Zoom, phone, or in person",
+      "fees": "Zoom evaluation $50; phone evaluation $40; in-person at various libraries (price not shown)",
+      "services": "Portfolio evaluations by Florida-certified teachers (described as homeschool moms). Each evaluation includes a free mini consultation on curriculum and areas to work on.",
+      "notes": "Book each child individually. A card holds the spot and is charged only if scholarship funds aren't reserved, per its site."
+    },
+    {
+      "name": "ClearPath Homeschool Testing",
+      "url": "https://clearpathhomeschooltesting.com/florida-homeschool-annual-evaluation/",
+      "location": "Florida statewide, fully online",
+      "format": "Online portfolio upload or live Zoom testing",
+      "fees": "Annual portfolio evaluation $65; Renaissance Star live teacher-proctored test $150",
+      "services": "Two fully online options by a Florida-certified teacher: a portfolio evaluation (work samples, reading list, activity log, and the student's short reflection) or a live-proctored Star Reading and Star Math test over Zoom.",
+      "notes": "Step Up families can reserve the service in the EMA Marketplace."
+    },
+    {
+      "name": "FL Curriculum (Brandon Smith)",
+      "url": "https://www.flcurriculum.com/florida-homeschool-evaluation",
+      "location": "Florida statewide by video; in person near Cape Coral / Fort Myers on request",
+      "format": "Live video call",
+      "fees": "$50 per student, plus $50 for each additional child on the same call",
+      "services": "Annual home education evaluation by a Florida-certified teacher over a live video call of 30 minutes or less: portfolio review plus a short discussion with the student. Signed form sent within two business days.",
+      "notes": "States it does not offer this evaluation to PEP families, because PEP requires a test instead."
+    },
+    {
+      "name": "Palm Beach Education Solutions, LLC",
+      "url": "https://www.palmbeacheducationsolutions.com/evaluations",
+      "location": "Florida statewide, online or in person",
+      "format": "Online/email portfolio review with optional phone call",
+      "fees": "$75 per annual evaluation; $20 for each additional sibling",
+      "services": "Annual homeschool evaluations (K–12) by Ashley Rivello, a Florida-certified teacher and reading specialist. Parents email portfolio documents; an optional ~10-minute phone call with the child follows.",
+      "notes": "States FES-UA scholarship funds can be used to pay for annual evaluations."
+    },
+    {
+      "name": "FL Homeschool Evaluations",
+      "url": "https://www.flhomeschoolevaluations.com/general-information.html",
+      "location": "Florida statewide",
+      "format": "Online form/email with brief phone call, live video, or in person",
+      "fees": "Online form/email $38 for one student ($20 each additional); live video $50 for one student ($20 each additional); rush options extra",
+      "services": "Low-stress portfolio review evaluations for home education students across Florida, with several formats including rush service and a Step Up EMA payment option page.",
+      "notes": "States its portfolio reviews do not meet the testing requirement for students on PEP during the current school year."
+    },
+    {
+      "name": "The Homeschool Well",
+      "url": "https://www.thehomeschoolwell.com/florida-portfolio-evaluations",
+      "location": "Florida, online (no appointment required)",
+      "format": "Online portfolio upload; optional live session",
+      "fees": "$50 for 1 student; $80 for 2; $105 for 3; $120 for 4+; optional 30-minute live portfolio evaluation +$25",
+      "services": "Online portfolio evaluations. After upload, reviewers check the student's work and email feedback plus a signed evaluation letter ready to submit to the school district."
+    },
+    {
+      "name": "Inspire Studios – Homeschool Evaluations",
+      "url": "https://www.inspirestudiosfl.com/homeschool-evaluations.html",
+      "location": "Lutz / Land O' Lakes (Tampa Bay)",
+      "format": "Portfolio review and/or oral or written evaluation",
+      "fees": "Portfolio review $50; oral or written evaluation $50; portfolio + oral or written evaluation $75; evaluation + support (with planning session) $150",
+      "services": "Florida homeschool evaluation options, from a quick portfolio review to an evaluation plus a 20-minute planning consultation with curriculum suggestions."
+    }
+  ]
+}

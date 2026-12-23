@@ -1,0 +1,278 @@
+{
+  "section": "providers",
+  "title": "Hillsborough County & Tampa Bay Step Up & Homeschool Providers",
+  "last_verified": "December 2026",
+  "listings": [
+    {
+      "name": "WAVE of Tampa Bay",
+      "url": "https://waveoftampabay.com/",
+      "location": "Brandon & Valrico (meets at Grace Church, 114 Kingsway Rd, Brandon)",
+      "areas": [
+        "Brandon",
+        "Valrico"
+      ],
+      "category": "Hybrid Academy & Co-op",
+      "tags": [
+        "academics",
+        "performing arts",
+        "martial arts",
+        "hybrid"
+      ],
+      "step_up": "direct-pay",
+      "step_up_note": "Site states: “Step Up For Students Direct Pay Provider. No reimbursement paperwork.”",
+      "summary": "Drop-off hybrid academy and homeschool co-op with academic classes, performing arts (including full-scale theatre productions for ages 5–18), martial arts, and electives. Says there are no donation asks or required volunteer hours. A career-track flight program is announced for Spring 2027."
+    },
+    {
+      "name": "Tampa Tower Home Education",
+      "url": "https://www.tampatower.org/",
+      "location": "Tampa",
+      "areas": [
+        "Tampa"
+      ],
+      "category": "Home Education Instructional Program",
+      "tags": [
+        "academics",
+        "language arts",
+        "faith-based",
+        "K-8"
+      ],
+      "step_up": "approved",
+      "step_up_note": "Site states: “Approved Step Up For Students Provider · PEP Scholarship Eligible” in the Home Education Instructional Program category.",
+      "summary": "Bible-based K–8 Home Education Instructional Program for PEP and homeschool families, combining a Florida B.E.S.T.-aligned ELA curriculum with guided instruction, assessments, and academic support. Groups students by skill rather than age. States it is not a private school."
+    },
+    {
+      "name": "STEM Seeds Academy",
+      "url": "https://stemseedsacademy.com/learning-pods/",
+      "location": "Carrollwood area, Tampa (11730 N Dale Mabry Hwy, Suite A)",
+      "areas": [
+        "Tampa",
+        "Carrollwood"
+      ],
+      "category": "Learning Pods, Tutoring & STEM",
+      "tags": [
+        "STEM",
+        "tutoring",
+        "learning pods",
+        "K-5"
+      ],
+      "step_up": "direct-pay",
+      "step_up_note": "Site states it is an “approved Step Up For Students direct provider” and that families with FTC, Family Empowerment, or other Step Up scholarships can apply funds toward pods, clubs, and courses.",
+      "summary": "Small-group learning pods for K–5 (average 1:3 teacher-to-student ratio per its site), STEM and social clubs, high school courses including ACT/SAT tutoring, and family programs. Families can enroll by the week, semester, or school year. Lists learning pod pricing of $6,000 per school year or $3,000 per semester for its K–1 and 2nd–3rd grade pods."
+    },
+    {
+      "name": "Tampa YMCA Homeschool Program",
+      "url": "https://www.tampaymca.org/programs/children-teens/homeschool-program",
+      "location": "Select YMCA Family Centers across Tampa, Brandon/Seffner, Riverview, Plant City, Carrollwood, New Tampa & Wesley Chapel",
+      "areas": [
+        "Tampa",
+        "Brandon",
+        "Riverview",
+        "Plant City",
+        "Carrollwood",
+        "New Tampa"
+      ],
+      "category": "PE & Enrichment",
+      "tags": [
+        "PE",
+        "swimming",
+        "sports",
+        "ages 6-12"
+      ],
+      "step_up": "accepted",
+      "step_up_note": "Site states: “The Tampa YMCA is now proud to accept Step Up for Students funds for eligible families.”",
+      "summary": "Semester-based program for home education students ages 6–12 with two 1.5-hour sessions per week. Activities may include physical education, health and wellness education, swimming, social-emotional learning, team building, and enrichment. Listed fees: $250 per semester (members), $320 (non-members)."
+    },
+    {
+      "name": "Class Source of Tampa, Inc.",
+      "url": "https://www.class-source.com/",
+      "location": "Lutz (19501 Holly Lane)",
+      "areas": [
+        "Lutz",
+        "Tampa"
+      ],
+      "category": "Home Education Instructional Program",
+      "tags": [
+        "classes",
+        "tutoring",
+        "dual enrollment",
+        "vocational",
+        "faith-based"
+      ],
+      "step_up": "direct-pay",
+      "step_up_note": "Site states: “Class Source is a Direct Provider for Step Up for Students Unique Abilities (FES-UA) scholarship and the Personalized Education Program (FTC-PEP).”",
+      "summary": "Registered 501(c)(3) Home Education Instructional Program serving Tampa-area homeschool families since 2008. Offers lecture and interactive group classes, vocational training, tutoring, coursework pacing, dual enrollment, and community, from a Christian perspective."
+    },
+    {
+      "name": "Teddy Dupay Basketball Academy (TDBA)",
+      "url": "https://www.teddydupay.com/homeschool-pe",
+      "location": "Tampa (302 W. Kennedy Blvd)",
+      "areas": [
+        "Tampa"
+      ],
+      "category": "Sports & PE",
+      "tags": [
+        "basketball",
+        "PE",
+        "camps"
+      ],
+      "step_up": "direct-pay",
+      "step_up_note": "Site states TDBA is “a fully approved Step Up provider” that invoices the state directly, and that Step Up and PEP are accepted. Search its full name, Teddy Dupay Basketball Academy, in the provider directory.",
+      "summary": "Daytime basketball training for homeschool families. The Homeschool Small Private Group is a 2-hour session during the school day (listed at $375/session), plus a dedicated homeschool summer basketball camp."
+    },
+    {
+      "name": "Tampa Premier Sports Institute (TPSI)",
+      "url": "https://www.tampapremiersportsinstitute.com/homeschool-sports-program-tampa",
+      "location": "Tampa (2526 W Sligh Ave)",
+      "areas": [
+        "Tampa"
+      ],
+      "category": "Sports & PE",
+      "tags": [
+        "baseball",
+        "basketball",
+        "sports academy",
+        "middle school"
+      ],
+      "step_up": "approved",
+      "step_up_note": "Site states TPSI is “a Step Up for Students approved provider,” approved under Electives > Elective Courses > Enrichment Classes/Courses, and that FTC and FES funds may apply.",
+      "summary": "Full-time and part-time homeschool sports programming. Its MS Elite Training Academy is a year-round, selection-based program for homeschooled middle school athletes (Mon–Fri, 9am–3pm) covering baseball, basketball, strength and conditioning, and academic support. Also offers half-day facility rentals for homeschool co-ops."
+    },
+    {
+      "name": "Tampa Bay HEAT",
+      "url": "https://www.tampabayheat.org/about/",
+      "location": "Valrico (Homeschool Resource Center at Centerpoint Church, 1720 S. St. Cloud Ave)",
+      "areas": [
+        "Valrico",
+        "Brandon",
+        "Lithia"
+      ],
+      "category": "Homeschool Community, Classes & Sports",
+      "tags": [
+        "classes",
+        "sports",
+        "STEAM",
+        "field trips",
+        "faith-based"
+      ],
+      "step_up": "direct-pay",
+      "step_up_note": "Site states: “Tampa Bay HEAT is a Step Up Direct Pay Provider, and eligible in-person classes may be paid using Direct Pay funds.” Step Up funds must be reserved within 48 hours of registration.",
+      "summary": "Faith-based homeschool community supporting families since 2010, preschool through high school. Offers core classes, electives, STEAM, sports (competitive, recreational, and FHSAA), clubs, field trips, and socials. Family membership required for most programs."
+    },
+    {
+      "name": "RISE Learning Studio",
+      "url": "http://www.riselearningfl.org/",
+      "location": "Eastern Hillsborough County",
+      "areas": [
+        "Eastern Hillsborough"
+      ],
+      "category": "Hybrid Program",
+      "tags": [
+        "hybrid",
+        "nature studies",
+        "assessments",
+        "K-12"
+      ],
+      "step_up": "direct-pay",
+      "step_up_note": "Site states: “As a direct pay provider for the Step Up PEP/UA scholarships and the AAA UA scholarship, we collect payments directly from your scholarship provider.”",
+      "summary": "Flexible hybrid learning for kindergarten through 12th grade homeschool students. Hybrid programs meet 2 days per week in person with at-home assignments; a part-time Nature and Field Studies program meets 3 days per month. Also offers assessments and portfolio review, including the NWEA MAP assessment."
+    },
+    {
+      "name": "Tampa Bay Community Homeschool",
+      "url": "https://www.tampabaycommunityhomeschool.com/",
+      "location": "Tampa (2905 Smitter Rd)",
+      "areas": [
+        "Tampa"
+      ],
+      "category": "Hybrid & Co-op Program",
+      "tags": [
+        "hybrid",
+        "a-la-carte",
+        "faith-based",
+        "grades 4-12"
+      ],
+      "step_up": "direct-pay",
+      "step_up_note": "Site states: “Direct pay provider for Step-Up PEP and UA scholarship programs.”",
+      "summary": "Two-day faith-based hybrid and a-la-carte homeschool co-op program for 4th grade through high school, with hands-on academic support, enrichment, electives, after-school, and summer options. Membership required to sign up for classes."
+    },
+    {
+      "name": "American Education International (AEI)",
+      "url": "https://aeiflorida.com/",
+      "location": "Hillsborough in-person locations listed include Lutz, Brandon, Riverview, Carrollwood, Valrico & Westshore (also Pinellas)",
+      "areas": [
+        "Lutz",
+        "Brandon",
+        "Riverview",
+        "Carrollwood",
+        "Valrico",
+        "Westshore"
+      ],
+      "category": "Hybrid, Online & Tutoring",
+      "tags": [
+        "hybrid",
+        "online classes",
+        "tutoring",
+        "faith-based"
+      ],
+      "step_up": "direct-pay",
+      "step_up_note": "Site states: “AEI is a Step Up for Students direct provider for PEP, and Unique Abilities” and that PEP and UA scholarships cover the cost for all programs.",
+      "summary": "Faith-anchored homeschool programs: a hybrid option with daily online core classes plus in-person community sessions, live online classes, and in-person small-group classes or tutoring. Curriculum included per its site."
+    },
+    {
+      "name": "Painted Leaf Studio",
+      "url": "https://www.paintedleafstudio.com/ourstudio",
+      "location": "Lutz (15929 N Florida Ave)",
+      "areas": [
+        "Lutz",
+        "Tampa"
+      ],
+      "category": "Art & Enrichment",
+      "tags": [
+        "art",
+        "art history",
+        "enrichment"
+      ],
+      "step_up": "direct-pay",
+      "step_up_note": "Site states: “We are a Step Up For Students direct provider.”",
+      "summary": "Art and exploration studio founded by an artist and homeschool mom. Offers weekly classes, workshops, and homeschool art classes covering art techniques, mediums, and art history, with small class sizes and a process- and play-based approach."
+    },
+    {
+      "name": "32:8 Learning",
+      "url": "https://www.328learning.com/",
+      "location": "Brandon (913 S Parsons Ave, Suite D)",
+      "areas": [
+        "Brandon"
+      ],
+      "category": "Learning Pods",
+      "tags": [
+        "learning pods",
+        "small group",
+        "tutoring"
+      ],
+      "step_up": "not-stated",
+      "step_up_note": "We did not find a Step Up statement on the pages we checked. Ask the provider and check EMA.",
+      "summary": "Small-group learning pods offering personalized instruction for homeschooling families, with full-time and part-time options. Registration for 2026–2027 pods lists morning (8:30 AM–12:00 PM) and afternoon (12:00 PM–3:30 PM) sessions."
+    },
+    {
+      "name": "Inspire Studios",
+      "url": "https://www.inspirestudiosfl.com/",
+      "location": "Lutz / Land O' Lakes (serves north Hillsborough, Pasco and nearby areas)",
+      "areas": [
+        "Lutz",
+        "Land O' Lakes",
+        "North Tampa"
+      ],
+      "category": "Hybrid, Music, Art & Theatre",
+      "tags": [
+        "music",
+        "art",
+        "musical theatre",
+        "tutoring",
+        "hybrid",
+        "secular"
+      ],
+      "step_up": "not-stated",
+      "step_up_note": "We did not find a Step Up statement on the pages we checked. Ask the provider and check EMA.",
+      "summary": "Family-owned education center serving Tampa Bay since 2008 with homeschool classes, music lessons, musical theatre, private and small-group tutoring, and homeschool evaluations. Describes a secular, hybrid microschool model inspired by Waldorf and Montessori approaches."
+    }
+  ]
+}

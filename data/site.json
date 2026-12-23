@@ -1,0 +1,69 @@
+{
+  "name": "Sunshine Homeschool Directory",
+  "tagline": "Florida homeschool & Step Up for Students resources, checked by hand",
+  "base_url": "https://markedwards410.github.io/fl-homeschool-directory/",
+  "base_path": "/fl-homeschool-directory/",
+  "last_verified": "December 2026",
+  "repo_url": "https://github.com/markedwards410/fl-homeschool-directory",
+  "provider_submission_url": "https://github.com/markedwards410/fl-homeschool-directory/issues/new",
+  "ema_reminder": "Scholarship approval can change. Before you buy, confirm the provider's current direct-pay status and your eligibility inside your Step Up EMA portal.",
+  "disclaimer": "Sunshine Homeschool Directory is an independent guide and is not affiliated with Step Up For Students or the Florida Department of Education. Listings describe what each organization publicly states on its own website as of the verification date.",
+  "counties": [
+    {
+      "name": "Hillsborough",
+      "status": "live",
+      "links": [
+        [
+          "Step Up & homeschool providers",
+          "hillsborough-step-up-providers/"
+        ],
+        [
+          "Co-ops & groups",
+          "hillsborough-homeschool-coops/"
+        ]
+      ]
+    },
+    {
+      "name": "Pinellas",
+      "status": "coming"
+    },
+    {
+      "name": "Pasco",
+      "status": "coming"
+    },
+    {
+      "name": "Polk",
+      "status": "coming"
+    },
+    {
+      "name": "Orange",
+      "status": "coming"
+    }
+  ],
+  "pages": [
+    {
+      "path": "",
+      "title": "Sunshine Homeschool Directory | Florida Homeschool & Step Up Resources"
+    },
+    {
+      "path": "hillsborough-step-up-providers/",
+      "title": "Hillsborough County Step Up Providers"
+    },
+    {
+      "path": "florida-homeschool-evaluators/",
+      "title": "Florida Homeschool Evaluators"
+    },
+    {
+      "path": "hillsborough-homeschool-coops/",
+      "title": "Hillsborough Homeschool Co-ops"
+    },
+    {
+      "path": "step-up-guide/",
+      "title": "Step Up PEP & FES-UA Guide"
+    },
+    {
+      "path": "for-providers/",
+      "title": "For Providers"
+    }
+  ]
+}

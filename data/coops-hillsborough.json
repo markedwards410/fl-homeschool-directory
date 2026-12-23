@@ -1,0 +1,95 @@
+{
+  "section": "coops",
+  "title": "Hillsborough & Tampa Bay Homeschool Co-ops & Groups",
+  "last_verified": "December 2026",
+  "listings": [
+    {
+      "name": "SHARK Secular Learning Cooperative",
+      "url": "https://sharkhomeschoolcoop.wixsite.com/shark",
+      "location": "Eastern Hillsborough (lists Brandon, FL)",
+      "areas": [
+        "Brandon",
+        "Lithia",
+        "Valrico"
+      ],
+      "type": "Secular co-op",
+      "summary": "Secular community for homeschooling families in eastern Hillsborough County, welcoming people of all races, genders, abilities, and family makeups. Offers weekly classes for kindergarten through high school and community events; began offering classes in Spring 2024."
+    },
+    {
+      "name": "Plant City Homeschool Collective",
+      "url": "https://www.plantcityhomeschool.org/",
+      "location": "Plant City",
+      "areas": [
+        "Plant City"
+      ],
+      "type": "Classes & community events",
+      "summary": "Flexible classes, community events, and connection for Plant City homeschool families. Parent-present, pay-per-class, curriculum-neutral with secular and non-secular options; says no annual membership fees through 2026. Classes include culinary skills, art exploration, storybook adventures, and social skills."
+    },
+    {
+      "name": "Refuge Academy Homeschool Co-Op",
+      "url": "https://refugeacademycoop.com/",
+      "location": "Ruskin (83 7th Ave NE); serves Riverview, Ruskin & Apollo Beach",
+      "areas": [
+        "Riverview",
+        "Ruskin",
+        "Apollo Beach"
+      ],
+      "type": "Faith-based co-op",
+      "summary": "Faith-based co-op offering flexible, part-time classes for K–12: academic support (reading, math, science), enrichment electives (STEM, art, gardening, life skills), social events, summer camps, and a free weekly chapel open to all homeschool families. Many classes run in 12-week sessions, one day per week."
+    },
+    {
+      "name": "Academy At The Creek",
+      "url": "https://www.academyatthecreek.org/",
+      "location": "North Lutz (Creekside Church); serves Lutz, North Tampa, Land O' Lakes",
+      "areas": [
+        "Lutz",
+        "North Tampa"
+      ],
+      "type": "Christian hybrid & co-op",
+      "summary": "Christian homeschool co-op for Pre-K through 12th grade. Twice-weekly hybrid core classes for Pre-K through 3rd grade, CORE 4 for fourth grade, and à la carte classes for grades 3–12, plus events and field trips. Dual enrollment classes for high schoolers are announced for 2027–2028."
+    },
+    {
+      "name": "Catholic Schoolhouse – Tampa Bay Chapter",
+      "url": "https://tampabayfl.catholicschoolhouse.com/",
+      "location": "Tampa Bay",
+      "areas": [
+        "Tampa Bay"
+      ],
+      "type": "Classical Catholic program",
+      "summary": "Classical Catholic program that homeschool families can use to anchor their week or as an enrichment day. Pre-Grammar for ages 3–5, Grammar for kindergarten through 6th grade, and Dialectic (7th–9th) and Rhetoric (10th–12th) levels."
+    },
+    {
+      "name": "Melanated Homeschool Cooperative, Inc.",
+      "url": "https://melanatedhomeschoolcoop.betterworld.org/",
+      "location": "Hillsborough County (per TBHC Group listing)",
+      "areas": [
+        "Hillsborough"
+      ],
+      "type": "Community co-op (501(c)(3))",
+      "summary": "Formed in summer 2021 to create a homeschooling community for families of color and their allies. Activities include field trips, monthly special events, service projects, monthly nature hikes, and club days."
+    },
+    {
+      "name": "Tampa Bay HEAT",
+      "url": "https://www.tampabayheat.org/about/",
+      "location": "Valrico (Homeschool Resource Center at Centerpoint Church)",
+      "areas": [
+        "Valrico",
+        "Brandon",
+        "Lithia"
+      ],
+      "type": "Faith-based homeschool community",
+      "summary": "Faith-based homeschool community since 2010 with classes, sports, clubs, field trips, socials, and dances, preschool through high school. States it is a Step Up Direct Pay Provider for eligible in-person classes."
+    },
+    {
+      "name": "Class Source of Tampa, Inc.",
+      "url": "https://www.class-source.com/",
+      "location": "Lutz",
+      "areas": [
+        "Lutz",
+        "Tampa"
+      ],
+      "type": "Home Education Instructional Program",
+      "summary": "501(c)(3) Home Education Instructional Program serving homeschooling families in Tampa since 2008, with group classes, vocational training, tutoring, dual enrollment, and community. States it is a Direct Provider for FES-UA and FTC-PEP."
+    }
+  ]
+}
