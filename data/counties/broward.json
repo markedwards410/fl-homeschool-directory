@@ -1,0 +1,118 @@
+{
+  "slug": "broward",
+  "name": "Broward",
+  "region": "South Florida",
+  "last_verified": "December 2026",
+  "intro": "Homeschool providers, microschools, co-ops, and support groups in Broward County, including Fort Lauderdale, Sunrise, Southwest Ranches, Cooper City, Hollywood, and Coral Springs.",
+  "office": {
+    "name": "Broward County Public Schools Home School Education",
+    "url": "https://www.browardschools.com/bcps-departments/academics/magnet-programs/home-school-education",
+    "address": "Home School Education, 610 NE 13th Avenue, Pompano Beach, Florida 33060",
+    "phone": "754-321-3860",
+    "email": "home.education@browardschools.com",
+    "notes": "The district's Home School Education page says the Notice of Intent can be sent electronically to the office email, and notes that Personalized Education Plan (PEP) students are not permitted to be enrolled with the district home education office, per the Florida Department of Education.",
+    "links": []
+  },
+  "providers": [
+    {
+      "name": "South Florida Homeschool Resource Center (SFLHRC)",
+      "url": "https://sflhrc.com/",
+      "location": "Sunrise (13794 NW 4th St, Suites #204-209, Sunrise, FL 33325)",
+      "areas": [
+        "Sunrise",
+        "Broward",
+        "Miami-Dade",
+        "Palm Beach"
+      ],
+      "category": "Homeschool Classes, Microschool & Enrichment",
+      "tags": [
+        "microschool",
+        "enrichment classes",
+        "field trips",
+        "tutoring",
+        "ages 4-17"
+      ],
+      "step_up": "direct-pay",
+      "step_up_note": "Its Step Up page states SFLHRC “is an approved vendor for both FES-UA and PEP” and “currently accepts EMA direct pay for classes and in-house activities and workshops”; social events and outings are prepaid and submitted for reimbursement.",
+      "summary": "Homeschool resource center serving Broward, Miami-Dade, and Palm Beach counties, offering a Sunrise microschool with small-group, project-based learning, enrichment classes for ages 4–17, field trips, events, summer camp, and private tutoring. The center includes activity rooms, a STEM lab, and a strategy game lab."
+    },
+    {
+      "name": "Camp Lingua – Home Education Program (Broward)",
+      "url": "https://www.camplingua.com/home-education-broward/",
+      "location": "Southwest Ranches (Broward Campus, 4700 Dykes Rd, Southwest Ranches, FL 33331)",
+      "areas": [
+        "Southwest Ranches",
+        "Broward"
+      ],
+      "category": "Part-Time Bilingual Homeschool Program",
+      "tags": [
+        "bilingual",
+        "Spanish",
+        "ranch-based",
+        "K-10",
+        "part-time"
+      ],
+      "step_up": "confirm",
+      "step_up_note": "The page labels the program “Home Education Step Up Program,” but no explicit Step Up acceptance or provider statement was found. Confirm in EMA / directly.",
+      "summary": "Flexible, bilingual academic program for homeschooled students in Kindergarten through 10th grade on Camp Lingua's working ranch in Southwest Ranches, with structured academics, bilingual instruction, and hands-on outdoor learning. Families can choose from a single class to a full four-day program, plus optional Friday Explorations."
+    }
+  ],
+  "coops": [
+    {
+      "name": "Broward Homeschool Parent Support Group (PSG)",
+      "url": "https://www.browardhomeschool.com/",
+      "location": "Cooper City (9161 SW 55 Street, Cooper City, FL 33328)",
+      "areas": [
+        "Cooper City",
+        "Plantation",
+        "Broward"
+      ],
+      "type": "Christian support group with classes",
+      "summary": "Support group that has served South Florida homeschooling families for over 35 years, with monthly meetings, field trips, children and teen activities, a drama club for ages 5–18, prom, graduation, and park groups. Also offers core and enrichment classes for middle and high school students through BCEP."
+    },
+    {
+      "name": "Calvary Chapel Homeschoolers (CCH)",
+      "url": "https://www.homeschool-life.com/294/custom/90723",
+      "location": "Fort Lauderdale area; serves Broward, Dade, and Palm Beach counties",
+      "areas": [
+        "Fort Lauderdale",
+        "Broward",
+        "Miami-Dade",
+        "Palm Beach"
+      ],
+      "type": "Christian support group with co-ops",
+      "summary": "Christian homeschool support group with members from Broward, Dade, and Palm Beach counties, offering fellowship, classes, events, field trips, and resources. Group meetings are on the 3rd Thursday of the month from August to May (excluding December), 7–8:30 PM, and it offers parent-led co-op classes."
+    },
+    {
+      "name": "Hollywood Hills Homeschoolers",
+      "url": "https://fpea.com/groups/hollywood-hills-homeschoolers",
+      "location": "Hollywood (First Baptist Church of Hollywood, 1701 Monroe Street)",
+      "areas": [
+        "Hollywood"
+      ],
+      "type": "Support group & weekly co-op",
+      "summary": "Supports families involved or interested in homeschool education with encouragement, fellowship, information, and activities such as talent shows, field days, science fairs, spelling bees, and field trips. Also offers weekly co-op classes; co-op attendance requires HHH membership."
+    },
+    {
+      "name": "Parkridge Church Homeschool Group (PCH)",
+      "url": "https://fpea.com/groups/parkridge-church-homeschool-group",
+      "location": "Coral Springs (FL 33065)",
+      "areas": [
+        "Coral Springs"
+      ],
+      "type": "Christian church homeschool support group",
+      "summary": "Ministry of Parkridge Church offering support meetings for homeschool parents on the first Tuesday of every month, September–April. Does not offer classes, but offers field trips, a spelling bee, International Day, a Resurrection Celebration, parties, yearbooks, a used curriculum sale, and promotion and graduation ceremonies."
+    },
+    {
+      "name": "Hearts Homeschoolers Broward",
+      "url": "https://fpea.com/groups/hearts-homeschoolers-broward",
+      "location": "Cooper City (FL 33328)",
+      "areas": [
+        "Cooper City",
+        "Broward"
+      ],
+      "type": "Christian support group & co-op",
+      "summary": "Christian-based homeschooling support group offering educational activities, a co-op, and peer support, listed with FPEA in Cooper City."
+    }
+  ]
+}

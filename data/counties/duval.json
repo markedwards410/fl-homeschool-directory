@@ -1,0 +1,115 @@
+{
+  "slug": "duval",
+  "name": "Duval",
+  "region": "Northeast Florida",
+  "last_verified": "December 2026",
+  "intro": "Homeschool providers, microschools, co-ops, and community groups in Duval County, including Jacksonville and its Southside, Westside, and beaches.",
+  "office": {
+    "name": "Duval County Public Schools Home Education",
+    "url": "https://dcps.duvalschools.org/o/dcps/page/home-education",
+    "address": "Duval County Public Schools, 1701 Prudential Drive, Jacksonville, FL 32207",
+    "phone": "904-390-2000",
+    "email": "HomeEducation@DuvalSchools.org",
+    "notes": "The district's Home Education page says Duval County Public Schools offers Home Education families free online courses and curriculum for Grades K–12 through Duval Flex. The address and phone shown are the district office details listed on that page.",
+    "links": []
+  },
+  "providers": [
+    {
+      "name": "Our Homeroom Jax",
+      "url": "https://www.ourhomeroomjax.org/",
+      "location": "Jacksonville (4421 Linn Street, Jacksonville FL 32206)",
+      "areas": [
+        "Jacksonville"
+      ],
+      "category": "Homeschool Microschool",
+      "tags": [
+        "microschool",
+        "K-5",
+        "Montessori-inspired",
+        "nonprofit",
+        "daily"
+      ],
+      "step_up": "confirm",
+      "step_up_note": "Site says it is “designed for families enrolled in the Duval County Public Schools Home Education Program and Step Up for Students PEP and Unique Abilities scholarship recipients,” but does not state a provider approval status. Confirm in EMA / directly.",
+      "summary": "Nonprofit K–5 microschool offering daily, in-person instruction Monday–Friday, 9 AM–2 PM, in a small-group, hands-on, Montessori-inspired environment. Describes itself as bridging the gap between traditional school and homeschooling."
+    },
+    {
+      "name": "Mrs. Tracy's Tutoring Services, LLC",
+      "url": "https://www.mrstracystutoringservices.com/",
+      "location": "Jacksonville (Florida 32218); in-person areas include Jacksonville's Southside, Arlington, Oceanway, Airport area, and Jax Beaches/Mayport",
+      "areas": [
+        "Jacksonville",
+        "Southside",
+        "Arlington",
+        "Oceanway",
+        "Jax Beaches"
+      ],
+      "category": "Tutoring & Homeschool Assistance",
+      "tags": [
+        "tutoring",
+        "phonics",
+        "spelling",
+        "online",
+        "hybrid",
+        "PreK-12"
+      ],
+      "step_up": "approved",
+      "step_up_note": "Site states: “We are Step-Up approved providers.”",
+      "summary": "Tutoring for preschool through 12th grade, including elementary phonics and spelling, with in-person, Zoom, and hybrid sessions for remediation, homework help, test prep, and homeschool assistance. Serves the entire state of Florida virtually."
+    }
+  ],
+  "coops": [
+    {
+      "name": "The Vine Homeschooling Co-op",
+      "url": "https://www.thevinehsc.com/",
+      "location": "Jacksonville",
+      "areas": [
+        "Jacksonville"
+      ],
+      "type": "Academic Christian homeschool co-op",
+      "summary": "Academic Christian homeschooling co-op in Jacksonville offering a 1st–12th grade program including writing, history, and science, plus nursery, preschool, and kindergarten enrichment. Families use their talents to teach each other's children. Registration for 2026–2027 is closed; the co-op asks families to contact it about 2027–2028 enrollment."
+    },
+    {
+      "name": "CrossPointe Co-op",
+      "url": "https://www.homeschool-life.com/fl/crosspointecoop/",
+      "location": "Jacksonville",
+      "areas": [
+        "Jacksonville"
+      ],
+      "type": "Academic Christian homeschool co-op",
+      "summary": "Academic-based Christian co-op for kindergarten through 12th grade in Jacksonville, with nursery and preschool for participating families. Each mom co-teaches a class and serves on a committee, with events and field trips throughout the year. Membership is by application."
+    },
+    {
+      "name": "Free Range Learning Cooperative (FRLC)",
+      "url": "https://www.homeschool-life.com/1064/custom/75585",
+      "location": "Jacksonville",
+      "areas": [
+        "Jacksonville"
+      ],
+      "type": "Secular, inclusive homeschool co-op",
+      "summary": "Secular, nonprofit homeschool cooperative built on acceptance, diversity, and community, founded to fill the need for a high-quality secular and inclusive co-op in Jacksonville. Offers classes, a library and computer lab; joining involves an online application and a meet-and-greet."
+    },
+    {
+      "name": "Jacksonville Homeschool Community (JHC)",
+      "url": "https://www.jaxahc.com/about-jacksonville-homeschool-community",
+      "location": "Northeast Florida (Duval, Clay, St. Johns, Nassau)",
+      "areas": [
+        "Jacksonville",
+        "Northeast Florida"
+      ],
+      "type": "Homeschool teen social community",
+      "summary": "Social community for homeschooled middle and high school students (grades 6–12) in Northeast Florida, offering monthly game days, field trips, workshops, and seasonal celebrations. Not a co-op and does not offer academic classes; serves more than 80 homeschooling families."
+    },
+    {
+      "name": "Living Waters Homeschool Group",
+      "url": "https://fpea.com/groups/living-waters-homeschool-group",
+      "location": "Jacksonville Westside (meets at Be The Light Dance Studio, 4274 Herschel St)",
+      "areas": [
+        "Jacksonville",
+        "Westside"
+      ],
+      "type": "Christian homeschool co-op",
+      "summary": "Co-op that began with homeschooling families from Jacksonville's Westside meeting at Crystal Springs Park and now meets at Be The Light Dance Studio. Started in 2018, serves elementary, middle, and high school, and is a subsidiary of Homeschooling By Faith."
+    }
+  ]
+}

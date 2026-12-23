@@ -1,0 +1,104 @@
+{
+  "slug": "miami-dade",
+  "name": "Miami-Dade",
+  "region": "South Florida",
+  "last_verified": "December 2026",
+  "intro": "Homeschool providers, co-ops, and support groups in Miami-Dade County, including Miami, Kendall, Hialeah, Palmetto Bay, and Homestead.",
+  "office": {
+    "name": "Miami-Dade County Public Schools Home Education (Federal and State Compliance Office)",
+    "url": "https://attendanceservices.dadeschools.net/",
+    "address": "1450 NE 2nd Ave, Miami, FL 33132",
+    "phone": "305-883-5323 x2026",
+    "email": "HomeEducation@dadeschools.net",
+    "notes": "The district's Attendance Services site (Federal and State Compliance Office) includes a Home Education section. The address shown is the district office address in that site's footer. The district's Home Education procedures say parents submit a Notice of Intent by email to the Home Education office no later than 30 days after establishing the program, and file an annual evaluation by the student's anniversary date. The phone is the Home Education contact number listed by the Florida Department of Education.",
+    "links": [
+      [
+        "Home Education Parent Procedures (PDF)",
+        "http://api.dadeschools.net/WMSFiles/59/Home%20Education/Enrollment/Procedures%20for%20Parents%20of%20Home%20Education%20Students%20April%202022.pdf"
+      ]
+    ]
+  },
+  "providers": [
+    {
+      "name": "Speech and Language Connection Services – Home Education Instructional Program",
+      "url": "https://speechtherapy305.com/services/home-education/",
+      "location": "Hialeah Gardens (10550 NW 77th Ct #224, Hialeah Gardens, FL 33016)",
+      "areas": [
+        "Hialeah Gardens",
+        "Miami-Dade"
+      ],
+      "category": "Home Education Instructional Program with Therapy Support",
+      "tags": [
+        "K-12",
+        "special needs",
+        "speech therapy",
+        "occupational therapy",
+        "small groups"
+      ],
+      "step_up": "approved",
+      "step_up_note": "Site states it is a “FES-UA Provider in EMA Marketplace” and that the service “is available exclusively for FES-UA scholarship families through EMA.”",
+      "summary": "In-person home education instructional program for K–12 at the Hialeah Gardens center, running Monday through Friday, 9:00 AM to 2:00 PM, with small groups, self-paced instruction, and integrated speech, occupational, and music therapy support. Works alongside a child's ABA team (RBT and BCBA) and notes that a scholarship home education instructional program is not the same as Florida's legal home education program under s. 1002.41."
+    }
+  ],
+  "coops": [
+    {
+      "name": "PATH (Parents' Association for Teaching at Home)",
+      "url": "https://www.pathhomeschool.org/",
+      "location": "Kendall (co-op classes at Riverside Baptist Church, 10775 SW 104th St)",
+      "areas": [
+        "Kendall",
+        "Miami",
+        "Miami-Dade"
+      ],
+      "type": "Secular homeschool co-op & support group",
+      "summary": "Secular, nonprofit homeschooling co-op and support group run by parent volunteers, supporting families in Miami-Dade County who educate their children at home. All Miami-Dade homeschoolers are welcome regardless of faith, culture, or beliefs. PATH families meet for co-op classes on Thursdays during the fall and winter terms; 2026–2027 member registration is open."
+    },
+    {
+      "name": "PACE (Parents' Association for Christian Enrichment of Miami)",
+      "url": "https://pacemiami.org/",
+      "location": "Miami (10775 SW 104th St, Miami, FL 33176)",
+      "areas": [
+        "Miami",
+        "South Florida"
+      ],
+      "type": "Christian homeschool co-op & support group",
+      "summary": "South Florida nonprofit, volunteer-based corporation incorporated in 2001 that provides general homeschooling support and a forum for enrichment classes from a Christian worldview for families that home educate. Offers fall and spring enrichment registration plus support group registration."
+    },
+    {
+      "name": "CHRISM (Catholic Homeschoolers Renewing Individuals' Sacred Mission)",
+      "url": "https://fpea.com/groups/chrism-catholic-homeschoolers-renewing-individuals-sacred-mission",
+      "location": "Palmetto Bay (FL 33157)",
+      "areas": [
+        "Palmetto Bay",
+        "South Miami-Dade"
+      ],
+      "type": "Catholic homeschool co-op",
+      "summary": "Catholic homeschool co-op supporting each family on its journey, with the goal of providing quality educational enrichment and upholding parents as the primary educators of their children. Offers annual family enrollment for all grades, nursery through high school, in early spring."
+    },
+    {
+      "name": "Dade Broward Homeschoolers",
+      "url": "https://fpea.com/groups/dade-broward-homeschoolers",
+      "location": "Hialeah (FL 33014); events centered in North Dade and South Broward",
+      "areas": [
+        "Hialeah",
+        "Miami Lakes",
+        "Pembroke Pines",
+        "Miramar",
+        "Davie"
+      ],
+      "type": "Homeschool support group",
+      "summary": "Homeschool support group providing fun, friendship, and enriching educational activities for homeschool families since 2011, with parents or guardians attending events with their children. Events center on North Dade and South Broward (Miami Lakes, Palm Springs North, Hialeah, Pembroke Pines, Miramar, and Davie); new members are enrolled in June or December."
+    },
+    {
+      "name": "South Miami and Homestead Homeschoolers",
+      "url": "https://fpea.com/groups/south-miami-and-homestead-homeschoolers",
+      "location": "Miami (FL 33196)",
+      "areas": [
+        "South Miami",
+        "Homestead"
+      ],
+      "type": "Homeschool support group",
+      "summary": "Homeschooling support group within Miami-Dade County for children ages 5 through high school, where families discuss all homeschooling topics regardless of religion, race, or teaching style."
+    }
+  ]
+}

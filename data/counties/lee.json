@@ -1,0 +1,126 @@
+{
+  "slug": "lee",
+  "name": "Lee",
+  "region": "Southwest Florida",
+  "last_verified": "December 2026",
+  "intro": "Homeschool providers, co-ops, and support groups in Lee County, including Fort Myers, Cape Coral, Estero, and Bonita Springs.",
+  "office": {
+    "name": "School District of Lee County Home School Education",
+    "url": "https://www.leeschools.net/our_schools/schools/home_school_education/learn_about_home_education",
+    "address": "2855 Colonial Blvd, Fort Myers, FL 33966",
+    "phone": "239-334-1102",
+    "email": "homeschool@leeschools.net",
+    "notes": "The address and phone shown are the district's main office details listed on its Home School Education pages. The district's Establish Your Home Education Program page says the signed Notice of Intent must be submitted via email to the Home Education office, after which parents receive a Letter of Acknowledgment.",
+    "links": [
+      [
+        "Establish Your Home Education Program",
+        "https://www.leeschools.net/our_schools/schools/home_school_education/establish_your_home_education_program"
+      ]
+    ]
+  },
+  "providers": [
+    {
+      "name": "Full STEAM Ahead – Fort Myers Homeschool Program",
+      "url": "https://fullsteamaheadfl.com/homeschool-in-ft-myers",
+      "location": "Fort Myers (1901 Brantley Rd #12, Ft. Myers, FL 33907)",
+      "areas": [
+        "Fort Myers",
+        "Lee County"
+      ],
+      "category": "Drop-Off Homeschool Program",
+      "tags": [
+        "drop-off",
+        "STEAM",
+        "K-8"
+      ],
+      "step_up": "direct-pay",
+      "step_up_note": "Site states: “We are a direct-pay provider for the Step Up for Students PEP and FES-UA scholarships.”",
+      "summary": "Drop-off homeschool program for grades K–8 running Tuesday, Wednesday, and Thursday from 10:30 AM to 2:30 PM at the Fort Myers location. Each day includes three one-hour STEAM classes, Free Explore time, and a lunch and recess break; families can enroll for one, two, or all three days per week, and no parent participation is required. Q3 classes start January 19."
+    },
+    {
+      "name": "Sylvan Learning of Fort Myers – Daytime Academic Homeschool Program",
+      "url": "https://www.sylvanlearning.com/locations/us/fl/fort-myers-tutoring/fort-myers/promotions/homeschool-academic-program/",
+      "location": "Fort Myers; the page also lists Sylvan Learning of Estero/Bonita and Cape Coral",
+      "areas": [
+        "Fort Myers",
+        "Estero",
+        "Bonita Springs",
+        "Cape Coral"
+      ],
+      "category": "Homeschool Academic Program & Tutoring",
+      "tags": [
+        "reading",
+        "math",
+        "writing",
+        "tutoring",
+        "daytime"
+      ],
+      "step_up": "direct-pay",
+      "step_up_note": "Site states: “Approved Step Up for Students Direct Pay Provider.”",
+      "summary": "Sylvan's Daytime Academic Homeschool Program provides personalized instruction using Sylvan's curriculum in reading, math, and writing, with every lesson tailored to the child's learning needs. The promotion lists Sylvan Learning of Fort Myers, Estero/Bonita, and Cape Coral."
+    },
+    {
+      "name": "Gulf Coast Scholars – Scholars Club",
+      "url": "https://gulfcoastscholars.com/product/scholars-club/",
+      "location": "Cape Coral (Homeschool Haven, 2930 Del Prado Blvd S, Suite D, Cape Coral, FL 33904)",
+      "areas": [
+        "Cape Coral",
+        "South Fort Myers"
+      ],
+      "category": "Homeschool Enrichment Program",
+      "tags": [
+        "enrichment",
+        "STEAM",
+        "art",
+        "home economics",
+        "semester classes"
+      ],
+      "step_up": "accepted",
+      "step_up_note": "Site states: “If you will be using Step Up for Students to cover the cost of class, please proceed to the checkout and use code ‘stepup’.”",
+      "summary": "Enrichment program for homeschool students where students rotate weekly through hands-on lessons in academics, art, STEAM, and home economics. Offered full-time or part-time (Monday or Wednesday) over an 18-week semester; all supplies are provided. Gulf Coast Scholars also offers personalized tutoring and classes in art, fitness, and STEM."
+    }
+  ],
+  "coops": [
+    {
+      "name": "Christian Home Educators of Southwest Florida (CHESF)",
+      "url": "https://fpea.com/groups/christian-home-educators-southwest-florida-chesf",
+      "location": "Estero (FL 33928)",
+      "areas": [
+        "Estero",
+        "Lee County"
+      ],
+      "type": "Christian support group",
+      "summary": "501(c)(3) nonprofit founded in 1990 to support and empower homeschooling families throughout Lee County. Its FPEA listing describes regular meetings with speakers such as early childhood educators, reading specialists, curriculum publishers, writing instructors, and evaluators."
+    },
+    {
+      "name": "Heart and Home Christian Homeschoolers",
+      "url": "https://fpea.com/groups/heart-and-home-christian-homeschoolers-0",
+      "location": "Cape Coral (FL 33990)",
+      "areas": [
+        "Cape Coral"
+      ],
+      "type": "Christian parent-led support group",
+      "summary": "Parent-led support group providing a network of families focused on Christian values who are seeking information, friendship, advice, fun activities, encouragement, and opportunities to serve others. Families work together on activities and events that enrich home education."
+    },
+    {
+      "name": "Relevance Community Homeschool Ministries Co-op",
+      "url": "https://fpea.com/groups/relevance-community-homeschool-ministries-co-op",
+      "location": "Fort Myers (13421 Griffin Drive, Fort Myers, FL 33913)",
+      "areas": [
+        "Fort Myers"
+      ],
+      "type": "Homeschool co-op",
+      "summary": "Small homeschool co-op that offers classes from Kindergarten to High School, listed with FPEA under Lee County."
+    },
+    {
+      "name": "Vibrant Minds Learning Collective",
+      "url": "https://fpea.com/groups/vibrant-minds-learning-collective",
+      "location": "Fort Myers (2415 Grand Ave, Fort Myers, FL 33916)",
+      "areas": [
+        "Fort Myers"
+      ],
+      "type": "Middle school homeschool collective",
+      "summary": "A homeschool collective for middle schoolers focused on growth, creativity, and community, listed with FPEA as a Lee County co-op."
+    }
+  ]
+}
