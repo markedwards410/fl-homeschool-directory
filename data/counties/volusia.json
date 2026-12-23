@@ -1,0 +1,133 @@
+{
+  "slug": "volusia",
+  "name": "Volusia",
+  "region": "Central Florida",
+  "last_verified": "December 2026",
+  "intro": "Homeschool providers, learning centers, music and language classes, co-ops, and support groups in Volusia County, including Daytona Beach, DeLand, Deltona, and West Volusia.",
+  "office": {
+    "name": "Volusia County Schools Home Education",
+    "url": "https://www.vcsedu.org/directory/departments/student-services/home-education",
+    "address": "3750 Olson Drive, Daytona Beach, FL 32124",
+    "phone": "386-734-7190 x50910",
+    "email": "Homeschool@groups.volusia.k12.fl.us",
+    "notes": "Official Home Education office for families registering as home education students in Volusia County.",
+    "links": []
+  },
+  "providers": [
+    {
+      "name": "The Welcome Place Learning Center",
+      "url": "https://www.thewplc.com/",
+      "location": "DeLand (4A Ruckert Circle, DeLand, FL 32720)",
+      "areas": [
+        "DeLand",
+        "West Volusia",
+        "Volusia"
+      ],
+      "category": "Homeschool Classes, Learning Pods & Enrichment",
+      "tags": [
+        "learning pods",
+        "classes",
+        "middle/high school",
+        "enrichment"
+      ],
+      "step_up": "not-stated",
+      "step_up_note": "No Step Up statement was found on its site. Confirm in EMA / directly.",
+      "summary": "Homeschool learning center in DeLand offering class schedules, learning pods, middle and high school programs, and à la carte classes for homeschool families."
+    },
+    {
+      "name": "PianoDrumsGuitar – Music Mentorship Academy",
+      "url": "https://www.pianodrumsguitar.com/music-lessons-deland-step-up-for-students-provider.html",
+      "location": "DeLand",
+      "areas": [
+        "DeLand",
+        "West Volusia",
+        "Volusia"
+      ],
+      "category": "Music Lessons",
+      "tags": [
+        "piano",
+        "drums",
+        "guitar",
+        "voice",
+        "music lessons"
+      ],
+      "step_up": "direct-pay",
+      "step_up_note": "Its page says “We are proud to be an Approved Direct Provider in the Step Up For Students (SUFS) Marketplace,” so eligible families can use scholarship funds directly.",
+      "summary": "Music school offering piano, drum, guitar, and vocal lessons for homeschool families in West Volusia and Volusia County."
+    },
+    {
+      "name": "OnTop Spanish",
+      "url": "https://www.ontop-performance.com/spanish",
+      "location": "DeLand (238 N. Clara Avenue, DeLand)",
+      "areas": [
+        "DeLand",
+        "Volusia"
+      ],
+      "category": "Spanish Classes for Kids & Teens",
+      "tags": [
+        "Spanish",
+        "language",
+        "small-group",
+        "immersion",
+        "homeschool classes"
+      ],
+      "step_up": "eligible",
+      "step_up_note": "Its site lists the classes as “Eligible for Step Up for Students funding” and says OnTop Spanish is an approved provider with Step Up for Students, listed in the Step Up for Students Marketplace as “On Top Spanish.”",
+      "summary": "Small-group Spanish classes that help children learn the way native speakers do, including homeschool immersion classes in DeLand."
+    }
+  ],
+  "coops": [
+    {
+      "name": "Black Homeschoolers of Central Florida, Inc. (BHCFL)",
+      "url": "https://www.bhcflstrong.org/",
+      "location": "Deltona (1067 West Seagate Drive, Deltona, FL 32725)",
+      "areas": [
+        "Deltona",
+        "Volusia",
+        "Central Florida"
+      ],
+      "type": "Support organization with resource & learning centers",
+      "summary": "Supportive homeschool community, especially for families of color, with a Homeschool Resource Center offering tutoring, workshops, and guidance, and a Learning Center with creative spaces for art, music, sewing, cooking, and more."
+    },
+    {
+      "name": "For His Glory Homeschool Co-op",
+      "url": "https://fpea.com/groups/his-glory-homeschool-co-op",
+      "location": "Volusia County",
+      "areas": [
+        "Volusia"
+      ],
+      "type": "Faith-based co-op",
+      "summary": "Faith-based co-op for birth through high school offering academic classes for all ages, mostly taught by members. Families choose the classes that fit their needs; it is not a drop-off co-op."
+    },
+    {
+      "name": "Blue Oak Homeschool Cooperative Inc",
+      "url": "https://fpea.com/groups/blue-oak-homeschool-cooperative-inc",
+      "location": "Volusia County",
+      "areas": [
+        "Volusia"
+      ],
+      "type": "Co-op",
+      "summary": "Offers classes from Pre-K through high school, aiming to come alongside families as a support and encouragement and offer a place to enjoy learning together."
+    },
+    {
+      "name": "Home Base Homeschool Group",
+      "url": "https://fpea.com/groups/home-base-homeschool-group",
+      "location": "Volusia County",
+      "areas": [
+        "Volusia"
+      ],
+      "type": "Support group & weekly co-op",
+      "summary": "Offers a weekly co-op, park days, field trips, mom's nights, teen events, and fellowship."
+    },
+    {
+      "name": "Family Academics in the Home, Inc.",
+      "url": "https://fpea.com/groups/family-academics-home-inc",
+      "location": "Volusia County",
+      "areas": [
+        "Volusia"
+      ],
+      "type": "Two-day drop-off program",
+      "summary": "Two-day-a-week drop-off program that still gives full support to all homeschool families."
+    }
+  ]
+}

@@ -1,0 +1,173 @@
+{
+  "slug": "alachua",
+  "name": "Alachua",
+  "region": "North Florida & Panhandle",
+  "last_verified": "December 2026",
+  "intro": "Homeschool providers, enrichment programs, co-ops, and support groups in Alachua County, including Gainesville, Newberry, Alachua, and High Springs.",
+  "office": {
+    "name": "Alachua County Public Schools Home Education",
+    "url": "https://www.fldoe.org/schools/school-choice/home-edu/district-home-edu-contacts.stml",
+    "address": "620 East University Avenue, Gainesville",
+    "phone": "352-955-7617",
+    "email": "homeschool@gm.sbac.edu",
+    "notes": "Contact details are listed in the Florida Department of Education's directory of district home education contacts.",
+    "links": []
+  },
+  "providers": [
+    {
+      "name": "LyriCo Conservatory – Homeschool Performing Arts Day",
+      "url": "https://lyricoconservatory.com/homeschool-lead/",
+      "location": "Gainesville (3601 SW 2nd Ave, Gainesville)",
+      "areas": [
+        "Gainesville",
+        "Alachua"
+      ],
+      "category": "Homeschool Performing Arts Day Program",
+      "tags": [
+        "performing arts",
+        "voice",
+        "theatre",
+        "dance",
+        "instruments"
+      ],
+      "step_up": "direct-pay",
+      "step_up_note": "Its Homeschool Performing Arts Day page lists the program as a “Step Up Direct Provider.”",
+      "summary": "Performing arts day for homeschool students every Monday or Wednesday from 10:00 AM to 2:30 PM, studying voice, theatre, dance, and instruments alongside other homeschoolers."
+    },
+    {
+      "name": "1HUNDRED Fitness – Homeschool Fitness",
+      "url": "https://www.1hundred.fit/",
+      "location": "Newberry (251 SW 143rd St, Newberry)",
+      "areas": [
+        "Newberry",
+        "Gainesville",
+        "Alachua"
+      ],
+      "category": "Homeschool Fitness Classes",
+      "tags": [
+        "fitness",
+        "PE",
+        "youth",
+        "gymnastics"
+      ],
+      "step_up": "accepted",
+      "step_up_note": "Listed as a direct provider with Step Up for Homeschool Funding on its Fun 4 Gator Kids directory listing. Confirm in EMA / directly.",
+      "summary": "Gym offering fitness classes designed for homeschool kids, with levels such as Start Strong (ages 4–9), combining gymnastics, running, jumping, climbing, and lifting to build healthy habits."
+    },
+    {
+      "name": "Happy Haven Homeschoolers",
+      "url": "https://happyhaven.education/",
+      "location": "Newberry (19817 W Newberry Rd, Newberry, FL 32669)",
+      "areas": [
+        "Newberry",
+        "Alachua"
+      ],
+      "category": "Homeschool Enrichment Program",
+      "tags": [
+        "enrichment",
+        "classes",
+        "community"
+      ],
+      "step_up": "not-stated",
+      "step_up_note": "No Step Up statement was found on its site. Confirm in EMA / directly.",
+      "summary": "Friendly, community-oriented enrichment program that supports homeschool families with a place where children can learn, create, explore, make friends, and feel they belong."
+    },
+    {
+      "name": "IGB Education",
+      "url": "https://fpea.com/groups/igb-education",
+      "location": "Gainesville area, Alachua County",
+      "areas": [
+        "Gainesville",
+        "Alachua"
+      ],
+      "category": "K–12 Home Education Program / Microschool",
+      "tags": [
+        "microschool",
+        "K-12",
+        "full-day",
+        "half-day",
+        "small group"
+      ],
+      "step_up": "not-stated",
+      "step_up_note": "No Step Up statement was found on its FPEA listing. Confirm in EMA / directly.",
+      "summary": "K–12 home education program offering flexible, structured learning. Students attend weekly full-day or half-day classes in small-group and individualized settings, with core courses including English language arts, math, science, and social studies."
+    }
+  ],
+  "coops": [
+    {
+      "name": "GNV Bridge Phoenix Learning",
+      "url": "https://gnvbridgecoop.org",
+      "location": "Gainesville (1100 SE 17th Dr, Gainesville, FL 32641)",
+      "areas": [
+        "Gainesville",
+        "Alachua"
+      ],
+      "type": "Waldorf-inspired secular enrichment co-op",
+      "summary": "Waldorf-inspired, secular, inclusive enrichment program that meets four days a week from 9 AM to 2 PM, with gardening, nature, and enrichment classes such as math, writing, and Waldorf main lessons."
+    },
+    {
+      "name": "Kingdom Builders Christian Homeschoolers (KBCH)",
+      "url": "https://www.homeschool-life.com/4270/",
+      "location": "Alachua County",
+      "areas": [
+        "Alachua",
+        "Gainesville"
+      ],
+      "type": "Christian member-led co-op & community",
+      "summary": "Member-led community of homeschooling families based in Alachua County, offering classes, clubs, field trips, sports, and community activities for students pre-K through 12th grade."
+    },
+    {
+      "name": "Community Christian Homeschoolers (CCH)",
+      "url": "https://fpea.com/groups/community-christian-homeschoolers",
+      "location": "Alachua County",
+      "areas": [
+        "Alachua"
+      ],
+      "type": "Christian support group",
+      "summary": "Christian support group offering fellowship, support, and academic enrichment to local homeschool families in Alachua County and surrounding communities."
+    },
+    {
+      "name": "Explorers Academy",
+      "url": "https://fpea.com/groups/explorers-academy",
+      "location": "Alachua, Alachua County",
+      "areas": [
+        "Alachua"
+      ],
+      "type": "Faith-based co-op",
+      "summary": "Faith-based homeschool co-op with weekly meetings featuring science and history academic options and parent-run club electives, plus events such as Fall Festival, Book Gala, and Field Day, and family field trips."
+    },
+    {
+      "name": "B Firm Foundation LLC",
+      "url": "https://fpea.com/groups/b-firm-foundation-llc",
+      "location": "High Springs, Alachua County",
+      "areas": [
+        "High Springs",
+        "Alachua"
+      ],
+      "type": "Faith-based co-op",
+      "summary": "Faith-based in-person co-op meeting Monday through Thursday, with a virtual homeschool option offering lesson planning and tutoring."
+    },
+    {
+      "name": "Classical Conversations – Newberry",
+      "url": "https://fpea.com/groups/classical-conversations-newberry",
+      "location": "Newberry, Alachua County",
+      "areas": [
+        "Newberry",
+        "Alachua"
+      ],
+      "type": "Classical Christian co-op",
+      "summary": "Classical Conversations community meeting one day a week, using the Trivium stages as children grow."
+    },
+    {
+      "name": "Classical Conversations – NW Gainesville",
+      "url": "https://fpea.com/groups/classical-conversations-nw-gainesville",
+      "location": "NW Gainesville, Alachua County",
+      "areas": [
+        "Gainesville",
+        "Alachua"
+      ],
+      "type": "Classical Christian co-op",
+      "summary": "Group that meets weekly for accountability, support, and a classroom experience in the classical style."
+    }
+  ]
+}

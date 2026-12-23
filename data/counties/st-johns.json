@@ -1,0 +1,71 @@
+{
+  "slug": "st-johns",
+  "name": "St. Johns",
+  "region": "Northeast Florida",
+  "last_verified": "December 2026",
+  "intro": "Homeschool co-ops, enrichment programs, microschools, and support groups in St. Johns County, including St. Augustine.",
+  "office": {
+    "name": "St. Johns County School District Home Education",
+    "url": "https://www.stjohns.k12.fl.us/homeeducation/",
+    "address": "40 Orange Street, St. Augustine, FL 32084",
+    "phone": "904-547-7545",
+    "email": "homeed@stjohns.k12.fl.us",
+    "notes": "Official Home Education office for families registering as home education students in St. Johns County.",
+    "links": []
+  },
+  "providers": [
+    {
+      "name": "St. Augustine Co-op",
+      "url": "https://staugustinecoop.org/",
+      "location": "St. Augustine (near Treaty Park)",
+      "areas": [
+        "St. Augustine",
+        "St. Johns"
+      ],
+      "category": "Drop-Off Homeschool Enrichment (Grades 2–8)",
+      "tags": [
+        "enrichment",
+        "drop-off",
+        "grades 2-8",
+        "co-op"
+      ],
+      "step_up": "direct-pay",
+      "step_up_note": "Its programs page says “We're a Step Up For Students direct-pay provider for PEP and UA scholarships,” and lists Step Up For Students direct pay as an accepted payment method.",
+      "summary": "Drop-off enrichment co-op for learners ages 8 and up in grades 2–8, near Treaty Park in St. Augustine, built with local homeschool families and experienced educators."
+    },
+    {
+      "name": "Alpha Hybrid Academy",
+      "url": "https://www.alphahybridacademy.com/",
+      "location": "St. Augustine (701 Market Street Suite 111, St. Augustine)",
+      "areas": [
+        "St. Augustine",
+        "St. Johns",
+        "First Coast"
+      ],
+      "category": "Grade 6–12 Hybrid Microschool",
+      "tags": [
+        "microschool",
+        "hybrid",
+        "grades 6-12",
+        "athletes",
+        "accredited"
+      ],
+      "step_up": "not-stated",
+      "step_up_note": "No Step Up statement was found on its site. Confirm in EMA / directly.",
+      "summary": "Accredited grade 6–12 hybrid microschool for athletes and student leaders on the First Coast, with certified teachers and small learning teams of 4–6 students. Phone: 904-452-4480."
+    }
+  ],
+  "coops": [
+    {
+      "name": "Homeschoolers By The Sea (HBTS)",
+      "url": "https://www.homeschool-life.com/1109/",
+      "location": "St. Johns County",
+      "areas": [
+        "St. Johns",
+        "St. Augustine"
+      ],
+      "type": "Christian support group & co-op",
+      "summary": "Founded in 1994 to support Christian homeschool families in the St. Johns area and open to all homeschoolers. Offers co-op membership with weekly classes and general membership for a more relaxed social option."
+    }
+  ]
+}

@@ -1,0 +1,151 @@
+{
+  "slug": "palm-beach",
+  "name": "Palm Beach",
+  "region": "South Florida",
+  "last_verified": "December 2026",
+  "intro": "Homeschool providers, microschools, co-ops, and support groups in Palm Beach County, including West Palm Beach, Palm Beach Gardens, Lake Park, Jupiter, and Boca Raton.",
+  "office": {
+    "name": "School District of Palm Beach County Home Education",
+    "url": "https://www.palmbeachschools.org/studentsparents/home-education",
+    "address": "3300 Forest Hill Blvd, D-9792, West Palm Beach, FL 33406",
+    "phone": "561-434-8052",
+    "email": "homeed@palmbeachschools.org",
+    "notes": "Official Home Education office for families registering as home education students in Palm Beach County.",
+    "links": []
+  },
+  "providers": [
+    {
+      "name": "HEED (Home Education Enrichment Day)",
+      "url": "https://www.takeheed.org/",
+      "location": "Palm Beach County",
+      "areas": [
+        "Palm Beach"
+      ],
+      "category": "Christian Home Education Enrichment Program (K4–12)",
+      "tags": [
+        "Christian",
+        "K4-12",
+        "weekly classes",
+        "dual enrollment",
+        "robotics"
+      ],
+      "step_up": "direct-pay",
+      "step_up_note": "Its homepage states “HEED is a Step Up direct provider,” and it describes itself as a Step Up for Students, PEP and UA pre-approved program that will be a direct provider in 2026–2027.",
+      "summary": "Christian home education program for grades K4 through 12 offering weekly instruction, middle and high school courses, robotics, summer camps, and dual college enrollment opportunities. Families complete a HEED application before enrolling."
+    },
+    {
+      "name": "Curious Innovators",
+      "url": "https://curious-innovators.org/",
+      "location": "Palm Beach Gardens (4239 Northlake Blvd, Palm Beach Gardens, FL 33410)",
+      "areas": [
+        "Palm Beach Gardens",
+        "Palm Beach"
+      ],
+      "category": "K–8 Microschool",
+      "tags": [
+        "microschool",
+        "K-8",
+        "STEAM",
+        "personalized learning",
+        "nonprofit"
+      ],
+      "step_up": "eligible",
+      "step_up_note": "Its site says it is “Step Up Scholarship eligible” and that tuition is almost completely covered by the Step Up For Students scholarship for most Florida families.",
+      "summary": "Nonprofit K–8 microschool in Palm Beach Gardens with flexible schedules, stackable courses, personalized small-group academics, and STEAM enrichment."
+    },
+    {
+      "name": "Oakridge Academy",
+      "url": "https://www.myoakridgeacademy.com/",
+      "location": "Boca Raton (2601 Saint Andrews Blvd, Boca Raton, FL 33434)",
+      "areas": [
+        "Boca Raton",
+        "Palm Beach"
+      ],
+      "category": "Hybrid Microschool & Homeschool Learning Community",
+      "tags": [
+        "hybrid microschool",
+        "homeschool co-op",
+        "small-group",
+        "advanced learners"
+      ],
+      "step_up": "not-stated",
+      "step_up_note": "No Step Up statement was found on its site. Confirm in EMA / directly.",
+      "summary": "Boutique hybrid microschool and homeschool learning community in Boca Raton designed for advanced learners, combining research-based curricula, professional educators, and small-group instruction."
+    },
+    {
+      "name": "Palm Beach Gardens Martial Arts – PE for Homeschool & Co-Op",
+      "url": "https://pbgmartialarts.com/classes/PE-for-Homeschool-and-Co-Op",
+      "location": "Lake Park (802 10th Street, Lake Park, FL 33403)",
+      "areas": [
+        "Lake Park",
+        "Palm Beach Gardens",
+        "North Palm Beach"
+      ],
+      "category": "Homeschool PE & Martial Arts",
+      "tags": [
+        "PE",
+        "martial arts",
+        "homeschool pod",
+        "fitness"
+      ],
+      "step_up": "accepted",
+      "step_up_note": "Its PE for Homeschool and Co-Op page says it is “currently accepting the Step Up for Students scholarship for all the programs listed.”",
+      "summary": "Martial arts studio offering PE for Homeschool and Co-Op programs for homeschooled students, along with martial arts classes and homeschool pods."
+    }
+  ],
+  "coops": [
+    {
+      "name": "Parents Educating Children (PEC)",
+      "url": "https://fpea.com/groups/parents-educating-children-pec",
+      "location": "Palm Beach County",
+      "areas": [
+        "Palm Beach"
+      ],
+      "type": "Christian support group",
+      "summary": "Supporting home education in Palm Beach County since 1982, PEC supports and encourages member parents in person, online, and through local events. Founded on traditional Biblical, Judeo-Christian values, with membership open to all who are engaged in home education."
+    },
+    {
+      "name": "Boca Home Schoolers Inc.",
+      "url": "https://fpea.com/groups/boca-home-schoolers-inc",
+      "location": "Boca Raton area, Palm Beach County",
+      "areas": [
+        "Boca Raton",
+        "Palm Beach"
+      ],
+      "type": "Support group",
+      "summary": "Support group with events for students from elementary through high school graduation, listed with FPEA in Palm Beach County."
+    },
+    {
+      "name": "Southeast Florida Homeschooling",
+      "url": "https://fpea.com/groups/southeast-florida-homeschooling",
+      "location": "Broward & Palm Beach counties",
+      "areas": [
+        "Palm Beach",
+        "Broward"
+      ],
+      "type": "Inclusive support group",
+      "summary": "All-inclusive homeschooling group covering Broward and Palm Beach counties. Does not charge a membership fee."
+    },
+    {
+      "name": "Living and Learning @ Home Lifegroup",
+      "url": "https://fpea.com/groups/living-and-learning-home-lifegroup",
+      "location": "Palm Beach County",
+      "areas": [
+        "Palm Beach"
+      ],
+      "type": "Support group with park days & field trips",
+      "summary": "Group for all ages from Pre-K through high school that meets monthly for park play dates and parties, with 1–2 field trips per month and several service projects through the year."
+    },
+    {
+      "name": "Classical Conversations – Jupiter",
+      "url": "https://fpea.com/groups/classical-conversations-jupiter",
+      "location": "Jupiter, Palm Beach County",
+      "areas": [
+        "Jupiter",
+        "Palm Beach"
+      ],
+      "type": "Classical Christian co-op",
+      "summary": "Classical Conversations community in Jupiter that leads learning through the classical model in a community setting once a week."
+    }
+  ]
+}

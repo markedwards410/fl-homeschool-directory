@@ -1,0 +1,83 @@
+{
+  "slug": "osceola",
+  "name": "Osceola",
+  "region": "Central Florida",
+  "last_verified": "December 2026",
+  "intro": "Homeschool co-ops, enrichment programs, and support groups in Osceola County, including St. Cloud, Kissimmee, and the Narcoossee and Lake Nona areas.",
+  "office": {
+    "name": "School District of Osceola County Home Education",
+    "url": "https://osceolaschools.net/homeeducation",
+    "address": "Educational Choices and Innovation, 1200 Vermont Avenue, St. Cloud, FL 34769",
+    "phone": "407-483-3660",
+    "email": "homeeducation@osceolaschools.net",
+    "notes": "The district's Home Education page lists the enrollment steps: withdraw the student, complete the Letter of Intent (LOI), and submit the LOI to the Home Education email.",
+    "links": []
+  },
+  "providers": [
+    {
+      "name": "Sunbeams Co-op",
+      "url": "https://www.sunbeamscoop.com/",
+      "location": "St. Cloud",
+      "areas": [
+        "St. Cloud",
+        "Osceola"
+      ],
+      "category": "Outdoor Enrichment Co-op",
+      "tags": [
+        "enrichment",
+        "outdoor",
+        "co-op",
+        "community"
+      ],
+      "step_up": "approved",
+      "step_up_note": "Its tuition and FAQ pages say “Sunbeams Co-op is an approved provider for Step Up for Students (PEP/UA).”",
+      "summary": "Enrichment co-op in St. Cloud focused on community, exploration, and the great outdoors, with enrichment class options for the 2026–27 school year. Children remain registered as home education students."
+    }
+  ],
+  "coops": [
+    {
+      "name": "Carolina Kids Co-Op – St. Cloud",
+      "url": "https://carolinakidscoopstcloud.com/",
+      "location": "St. Cloud",
+      "areas": [
+        "St. Cloud",
+        "Osceola"
+      ],
+      "type": "Secular outdoor co-op",
+      "summary": "Secular, community-centered outdoor education program where children from kindergarten through early high school learn through hands-on experiences outdoors, with program tracks from full academic immersion to one enrichment day a week."
+    },
+    {
+      "name": "Attaining Righteous Knowledge (A.R.K.) Co-op",
+      "url": "https://fpea.com/groups/attaining-righteous-knowledge-co-op",
+      "location": "St. Cloud",
+      "areas": [
+        "St. Cloud",
+        "Osceola"
+      ],
+      "type": "Evangelical Christian co-op",
+      "summary": "Evangelical Christian homeschool co-op in the St. Cloud area that meets every other Monday from 8:45 AM to 1:00 PM from late August to late April. Has an application process and a statement of faith; accepts families year round based on available space."
+    },
+    {
+      "name": "Classical Conversations – Narcoossee",
+      "url": "https://fpea.com/groups/classical-conversations-narcoossee",
+      "location": "Narcoossee, Osceola County",
+      "areas": [
+        "Narcoossee",
+        "Osceola"
+      ],
+      "type": "Classical Christian co-op",
+      "summary": "Classical model, faith-based homeschool co-op serving families and students age 4 through high school."
+    },
+    {
+      "name": "Southeast Orlando Lake Nona Area Homeschool Group",
+      "url": "https://fpea.com/groups/southeast-orlando-lake-nona-area-homeschool-group",
+      "location": "Lake Nona / Osceola area",
+      "areas": [
+        "Lake Nona",
+        "Osceola"
+      ],
+      "type": "Online support group",
+      "summary": "Online support group through Facebook that also organizes get-togethers and field trips."
+    }
+  ]
+}
