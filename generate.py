@@ -293,6 +293,7 @@ def build_index(providers, evaluators, coops, curricula, counties=None):
     <div class="hero-actions">
       <a class="btn btn-primary" href="{url('counties/')}">Browse by County</a>
       <a class="btn btn-outline" href="{url('step-up-guide/')}">Read the Step Up guide</a>
+      <a class="btn btn-outline" href="#parent-tips">Parent Tips</a>
     </div>
   </div>
   <aside class="hero-card">
@@ -320,6 +321,29 @@ def build_index(providers, evaluators, coops, curricula, counties=None):
   <h2>Browse by County</h2>
   <p>{live_counties} counties live · {listing_total} provider and co-op listings. <a href="{url('counties/')}">See all counties</a>.</p>
   <div class="grid grid-5">{county_cards}</div>
+</div></section>
+
+<section class="section tips-section" id="parent-tips" aria-labelledby="parent-tips-title"><div class="wrap">
+  <h2 id="parent-tips-title">Parent Tips</h2>
+  <p class="muted">A few important things to know before you choose a provider, plus simple safety habits for your family.</p>
+  <div class="grid grid-2 tips-grid">
+    <div class="card tip-card tip-disclaimer">
+      <h3><span aria-hidden="true">ℹ️</span> Important Disclaimers</h3>
+      <ul class="tip-list">
+        <li><strong>Independent directory:</strong> Florida Homeschool Directory is an independent resource and is not affiliated with or endorsed by Step Up For Students.</li>
+        <li><strong>Self-reported listings:</strong> Provider listings, including &ldquo;Reimbursement-ready&rdquo; badges, are self-reported or compiled from public pages. This directory does not vet, endorse, or background-check listed providers.</li>
+        <li><strong>Confirm Step Up rules before paying:</strong> Step Up scholarship rules, eligible categories, required credentials, and receipt requirements change each school year. Always verify current eligibility directly with Step Up For Students before paying a provider. See our <a href="{url('step-up-guide/')}">Step Up guide</a>.</li>
+      </ul>
+    </div>
+    <div class="card tip-card tip-safety">
+      <h3><span aria-hidden="true">🛡️</span> Child Safety Tips for Parents</h3>
+      <ul class="tip-list">
+        <li><strong>Never leave children alone with a provider,</strong> especially for private or 1-on-1 lessons and tutoring. Stay on site or within sight.</li>
+        <li><strong>Verify before you start:</strong> Independently verify every provider's credentials, references, and any background checks.</li>
+        <li><strong>Choose the setting carefully:</strong> Prefer established public venues, or keep a parent or guardian present for home-based instruction.</li>
+      </ul>
+    </div>
+  </div>
 </div></section>
 
 <section class="section"><div class="wrap">
@@ -676,6 +700,14 @@ table.compare tr:last-child td{border-bottom:0}
 .site-footer{background:var(--navy);color:#dbe6ee;padding:30px 0;margin-top:20px;font-size:.92rem}
 .site-footer a{color:#ffd97a}.footer-brand{font-weight:700;color:#fff;font-size:1.05rem;margin:0 0 6px}
 .site-footer .muted{color:#b8c7d2}
+.tips-grid{align-items:stretch}
+.tip-card{display:block;border-top:4px solid var(--sun);padding:20px 22px 18px}
+.tip-card.tip-disclaimer{border-top-color:var(--warn-line);background:var(--warn-bg)}
+.tip-card.tip-safety{border-top-color:var(--teal)}
+.tip-card h3{display:flex;gap:8px;align-items:center}
+.tip-list{margin:.4em 0 0;padding-left:1.2em}
+.tip-list li{margin:.55em 0}
+#parent-tips{scroll-margin-top:80px}
 """
 
 JS = r"""(function(){
