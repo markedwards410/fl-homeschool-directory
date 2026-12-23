@@ -433,7 +433,7 @@ def build_providers_page():
 </div>
 <h2>How to submit or update a listing</h2>
 <p>Send us your program name, website, city/area, and a sentence about what you offer. Please tell us if you accept Step Up for Students scholarships and which ones.</p>
-<div class="note"><strong>Submission channel:</strong> For now, submissions and corrections can be posted as a <a href="{e(sub)}" target="_blank" rel="noopener noreferrer">GitHub issue on this directory's repository</a> (a free GitHub account is required). A direct contact email will be added here soon. Please don't post private personal information.</div>
+<div class="note"><strong>Submission channel:</strong> Send submissions and corrections by email to <a href="{e(sub)}" target="_blank" rel="noopener noreferrer">hello@floridahomeschooldirectory.com</a>. Please don't post private personal information.</div>
 <h2>Our listing standards</h2>
 <ul>
   <li>We only list organizations with a working public website.</li>

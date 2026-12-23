@@ -1,13 +1,13 @@
 {
-  "name": "Sunshine Homeschool Directory",
+  "name": "Florida Homeschool Directory",
   "tagline": "Florida homeschool & Step Up for Students resources, checked by hand",
-  "base_url": "https://markedwards410.github.io/fl-homeschool-directory/",
-  "base_path": "/fl-homeschool-directory/",
+  "base_url": "https://floridahomeschooldirectory.com/",
+  "base_path": "/",
   "last_verified": "December 2026",
   "repo_url": "https://github.com/markedwards410/fl-homeschool-directory",
-  "provider_submission_url": "https://github.com/markedwards410/fl-homeschool-directory/issues/new",
+  "provider_submission_url": "mailto:hello@floridahomeschooldirectory.com?subject=Directory%20Listing%20Submission",
   "ema_reminder": "Scholarship approval can change. Before you buy, confirm the provider's current direct-pay status and your eligibility inside your Step Up EMA portal.",
-  "disclaimer": "Sunshine Homeschool Directory is an independent guide and is not affiliated with Step Up For Students or the Florida Department of Education. Listings describe what each organization publicly states on its own website as of the verification date.",
+  "disclaimer": "Florida Homeschool Directory is an independent guide and is not affiliated with Step Up For Students or the Florida Department of Education. Listings describe what each organization publicly states on its own website as of the verification date.",
   "counties": [
     {
       "name": "Hillsborough",
@@ -43,7 +43,7 @@
   "pages": [
     {
       "path": "",
-      "title": "Sunshine Homeschool Directory | Florida Homeschool & Step Up Resources"
+      "title": "Florida Homeschool Directory | Florida Homeschool & Step Up Resources"
     },
     {
       "path": "hillsborough-step-up-providers/",
@@ -65,5 +65,6 @@
       "path": "for-providers/",
       "title": "For Providers"
     }
-  ]
+  ],
+  "contact_email": "hello@floridahomeschooldirectory.com"
 }
