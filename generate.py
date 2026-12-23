@@ -41,7 +41,31 @@ STEP_UP_LABELS = {
     "not-stated": "No Step Up statement found on its site",
     "confirm": "Confirm in EMA / directly",
     "eligible": "Says it is Step Up Scholarship eligible",
+    "reimbursement-ready": "Reimbursement-ready (credentials & receipts)",
 }
+
+DIRECT_PAY_VALUES = ("direct-pay", "approved")
+
+
+def su_badge_class(su):
+    if su == "reimbursement-ready":
+        return "badge-reimb"
+    return "badge-su" if su not in ("not-stated", "confirm") else "badge-muted"
+
+
+def su_tier(su):
+    """Filter tier: direct (Direct Pay / approved), reimb (Reimbursement-ready), or other."""
+    if su == "reimbursement-ready":
+        return "reimb"
+    if su in DIRECT_PAY_VALUES:
+        return "direct"
+    return "other"
+
+
+PEP_HANDBOOK = "https://www.stepupforstudents.org/handbook-web/pep-family-handbook/"
+UA_HANDBOOK = "https://www.stepupforstudents.org/handbook-web/fes-ua-family-handbook/"
+PEP_REIMB = "https://www.stepupforstudents.org/scholarships/personalized-education-program/reimbursement/"
+PEP_GUIDE = "https://www.stepupforstudents.org/agreed-upon-purchasing-guidelines/"
 
 
 def slugify(s):
@@ -135,10 +159,10 @@ def search_text(*parts):
 
 def provider_card(p):
     su = p.get("step_up", "not-stated")
-    su_class = "badge-su" if su not in ("not-stated", "confirm") else "badge-muted"
+    su_class = su_badge_class(su)
     label = p.get("step_up_label") or STEP_UP_LABELS.get(su, "Confirm in EMA / directly")
     mentions = su not in ("not-stated", "confirm")
-    return f"""<article class="card listing" data-search="{search_text(p['name'], p['location'], p.get('category'), p.get('tags'), p['summary'], p.get('areas'), p.get('step_up_note'))}" data-category="{e(p.get('category', ''))}" data-stepup="{'yes' if mentions else 'no'}">
+    return f"""<article class="card listing" data-search="{search_text(p['name'], p['location'], p.get('category'), p.get('tags'), p['summary'], p.get('areas'), p.get('step_up_note'))}" data-category="{e(p.get('category', ''))}" data-stepup="{'yes' if mentions else 'no'}" data-su-tier="{su_tier(su)}">
   <div class="card-top"><span class="badge">{e(p.get('category', ''))}</span><span class="badge {su_class}">{e(label)}</span></div>
   <h3>{e(p['name'])}</h3>
   <p class="meta">📍 {e(p['location'])}</p>
@@ -167,10 +191,10 @@ def coop_card(c, show_step_up=False):
     note = ""
     if show_step_up or c.get("step_up"):
         su = c.get("step_up", "not-stated")
-        su_class = "badge-su" if su not in ("not-stated", "confirm") else "badge-muted"
+        su_class = su_badge_class(su)
         label = c.get("step_up_label") or STEP_UP_LABELS.get(su, "Confirm in EMA / directly")
         badge = f'<span class="badge {su_class}">{e(label)}</span>'
-        su_attr = ' data-stepup="%s"' % ("yes" if su not in ("not-stated", "confirm") else "no")
+        su_attr = ' data-stepup="%s" data-su-tier="%s"' % ("yes" if su not in ("not-stated", "confirm") else "no", su_tier(su))
         if c.get("step_up_note"):
             note = f'<p class="su-note">{e(c["step_up_note"])}</p>'
     return f"""<article class="card listing" data-search="{search_text(c['name'], c['location'], c['type'], c['summary'], c.get('areas'), c.get('step_up_note'))}" data-category="{e(c['type'])}"{su_attr}>
@@ -180,6 +204,29 @@ def coop_card(c, show_step_up=False):
   <p>{e(c['summary'])}</p>
 {('  ' + note + chr(10)) if note else ''}  <div class="card-actions">{ext_link(c['url'])}</div>
 </article>"""
+
+
+def tier_filter(listings, prefix="f", get_su=None):
+    """Segmented Step Up payment filter: All / Step Up Direct Pay / Approved / Reimbursement-ready."""
+    def su_of(x):
+        return x.get("step_up", "not-stated") if get_su is None else get_su(x)
+    tiers = [su_tier(su_of(x)) for x in listings]
+    n_direct = tiers.count("direct")
+    n_reimb = tiers.count("reimb")
+    opts = [
+        ("all", f"All ({len(listings)})"),
+        ("direct", f"Step Up Direct Pay / Approved ({n_direct})"),
+        ("reimb", f"Reimbursement-ready ({n_reimb})"),
+    ]
+    btns = "".join(
+        f'<button type="button" class="seg-btn{" is-active" if v == "all" else ""}" data-tier="{v}" aria-pressed="{"true" if v == "all" else "false"}">{e(t)}</button>'
+        for v, t in opts
+    )
+    return f"""<div class="tier-filter" role="group" aria-label="Filter by Step Up payment option" data-filter-tier>
+  <span class="tier-label">Step Up payment:</span>
+  <div class="seg">{btns}</div>
+  <p class="tier-help muted small">Reimbursement-ready listings are independent tutors or instructors who say they can provide the credentials and itemized receipts Step Up asks for. <a href="{url('step-up-guide/')}#reimbursement-ready">See the receipt &amp; credentials checklist</a>.</p>
+</div>"""
 
 
 def filter_bar(categories, placeholder, stepup=False, prefix="f"):
@@ -296,10 +343,11 @@ def build_providers(providers):
 <section class="section"><div class="wrap">
 {ema_note()}
 {filter_bar(cats, "Search by name, area, or keyword (e.g. Brandon, STEM, art)", stepup=True)}
+{tier_filter(providers["listings"])}
 <div class="grid grid-3 listings" id="listings">
 {cards}
 </div>
-<p class="empty" id="f-empty" hidden>No listings match. Try a different search.</p>
+<p class="empty" id="f-empty" data-filter-empty hidden>No listings match. Try a different search.</p>
 <p class="muted small">Step Up labels reflect statements on each provider's own website as of {e(VERIFIED)}; they are not a confirmation from Step Up For Students. Providers that don't mention Step Up may still accept it; ask them directly.</p>
 </div></section>"""
     return layout("hillsborough-step-up-providers/", "Hillsborough County Step Up & Homeschool Providers", "Verified Hillsborough County and Tampa Bay homeschool providers, tutoring, enrichment, hybrid programs and sports, with Step Up for Students notes.", body)
@@ -406,6 +454,48 @@ def build_guide(curricula):
 </div>
 {ema_note()}
 
+<h2 id="reimbursement-ready">Using Independent Tutors &amp; Instructors (Reimbursement-Ready)</h2>
+<p><strong>Direct pay vs. reimbursement.</strong> With <strong>EMA Direct Pay</strong>, a provider approved on Step Up's EMA Marketplace bills your scholarship account directly, so you don't pay out of pocket. With <strong>reimbursement</strong>, you pay the provider yourself and then submit a reimbursement request in EMA to be repaid from your child's account. Step Up describes reimbursement as "another way to maximize purchasing flexibility" for eligible expenses.</p>
+<p>A tutor, coach, music teacher, or other instructor doesn't have to be listed on the EMA Marketplace to be paid with scholarship funds through reimbursement, but Step Up's handbooks require the right <strong>credentials</strong> for the type of service and a complete <strong>itemized receipt or invoice</strong>. In our directory, a <span class="badge badge-reimb">Reimbursement-ready (credentials &amp; receipts)</span> badge means the provider says it can give families those credentials and receipts. It is not a Step Up approval, so always check the current handbook before you pay.</p>
+
+<h3>Checklist: proof of payment</h3>
+<p>The 2026–27 PEP and FES-UA Family Handbooks say these documents can serve as proof that the parent or guardian paid:</p>
+<ul class="checklist">
+  <li>A <strong>receipt</strong> including the complete transaction date (MM/DD/YY) and the amount paid.</li>
+  <li>An <strong>invoice</strong> including the complete transaction date (MM/DD/YY) and showing that it has been paid in full (a "paid in full" stamp, the invoice amount and payment amount, or a zero balance).</li>
+  <li>Receipts and invoices must include a <strong>clear breakdown of all costs</strong>, such as the base cost, taxes, fees, and the total amount paid.</li>
+  <li>The provider's name on the invoice or receipt must <strong>match their submitted credentials</strong>, and the receipt should reflect the total amount charged to your payment method.</li>
+  <li><strong>Handwritten notes or unofficial documents</strong> cannot be accepted.</li>
+  <li>Requests for reimbursement of <strong>cash purchases from private sellers not affiliated with a company or institution</strong> (the handbooks list garage sales, Facebook Marketplace, Craigslist, private tutors, and private therapists as examples) <strong>will be denied</strong>. Pay by a traceable method and keep the proof of payment.</li>
+</ul>
+
+<h3>Checklist: part-time tutoring or Choice Navigator services</h3>
+<p>The handbooks say the invoice or receipt, <strong>on business letterhead</strong>, must include:</p>
+<ul class="checklist">
+  <li>Scholarship student's first and last name</li>
+  <li>Tutor's or Choice Navigator's first and last name</li>
+  <li>Tutor's company name, if applicable</li>
+  <li>Type of service rendered</li>
+  <li>Time period of service rendered (e.g., date range of services, or Semester 1, or Winter Session, or Fall Semester)</li>
+  <li>Tutor's hourly rate (not required for Choice Navigator services)</li>
+  <li>Total amount due for the service</li>
+  <li>Method of payment</li>
+</ul>
+<p>The handbooks add that each reimbursement request should include documentation, in English, of the service provider's license number or credentials, and that if the provider has not already been approved in EMA, the request should include documentation of their credentials. The PEP Purchasing Guide lists the credentials a part-time tutor must hold, such as a valid Florida educator's certificate, an adjunct teaching certificate, a professional standard teaching certificate from another state, a bachelor's or graduate degree in the subject area of instruction, certification through an approved research-based training program (for example Orton-Gillingham or Wilson Reading), NBPTS or ABCTE certification, or a passing FTCE subject area exam score no more than 10 years old.</p>
+
+<h3>Checklist: electives, enrichment &amp; lessons</h3>
+<p>For elective classes, enrichment, or lessons, the handbooks say the request must include documentation showing the provider meets the part-time tutoring or Choice Navigator requirements, <em>or</em> has one of the following:</p>
+<ul class="checklist">
+  <li>A valid or expired Florida educator's certificate</li>
+  <li>At least three years of experience in the relevant subject area, shown by a full LinkedIn profile or resume</li>
+  <li>Current enrollment in a postsecondary institution as a student of the relevant subject area</li>
+  <li>A degree from a postsecondary institution in the relevant subject area</li>
+  <li>Certification or national accreditation in the relevant subject area</li>
+</ul>
+<p>The invoice or receipt must include the scholarship student's first and last name, the instructor's first and last name, the provider's company name (if applicable), the type of service rendered, the time period of service rendered, and the service rate (plus method of payment in the PEP handbook). Other categories, such as full-time private tutoring or summer programs, have their own lists in the handbooks.</p>
+
+<aside class="note note-warn" role="note"><strong>Always confirm before you pay out of pocket.</strong> Step Up says eligibility requirements can change from year to year, so review the current handbook and Purchasing Guide before paying. Official sources: <a href="{PEP_HANDBOOK}" target="_blank" rel="noopener noreferrer">PEP Family Handbook ↗</a>, <a href="{UA_HANDBOOK}" target="_blank" rel="noopener noreferrer">FES-UA Family Handbook ↗</a>, <a href="{PEP_REIMB}" target="_blank" rel="noopener noreferrer">PEP Reimbursement ↗</a>, and the <a href="{PEP_GUIDE}" target="_blank" rel="noopener noreferrer">Step Up Purchasing Guides ↗</a>. Checked {e(VERIFIED)}.</aside>
+
 <h2>Key 2026–27 dates from Step Up</h2>
 <ul>
   <li>New PEP applications for 2026–27 were due April 30; new FES-UA applications were due November 15.</li>
@@ -454,6 +544,22 @@ def build_providers_page():
   <div class="card"><span class="pill">Planned</span><h2>Featured listing</h2>
     <ul><li>Highlighted placement at the top of your category</li><li>More room for photos, schedules, and offers</li><li>Details and pricing will be announced here</li></ul></div>
 </div>
+<h2 id="ways-to-be-listed">Two ways to be listed with a Step Up badge</h2>
+<div class="grid grid-2 cards-plain">
+  <div class="card"><span class="badge badge-su">Says it is a Step Up direct-pay provider</span><h3>1. EMA Direct Pay providers</h3>
+    <p>You're set up on Step Up's EMA Marketplace and bill scholarship accounts directly. Tell us which scholarships you accept (PEP, FES-UA, and so on) and link the page on your website that says so.</p></div>
+  <div class="card"><span class="badge badge-reimb">Reimbursement-ready (credentials &amp; receipts)</span><h3>2. Independent tutors, coaches &amp; instructors</h3>
+    <p>You aren't on the EMA Marketplace, but families can pay you directly and request reimbursement from Step Up. To get this badge, confirm that you hold the credentials Step Up requires for your type of service (for example part-time tutoring, or electives and enrichment) and that you give families itemized receipts that meet Step Up's reimbursement rules.</p></div>
+</div>
+<p>When you email <a href="mailto:hello@floridahomeschooldirectory.com?subject=Reimbursement-ready%20Listing">hello@floridahomeschooldirectory.com</a> to request a Reimbursement-ready listing, please include:</p>
+<ul>
+  <li>Your name or business name, website or public profile, city/county, and what you teach</li>
+  <li>That you'd like the <strong>Reimbursement-ready</strong> listing</li>
+  <li>Which credentials you hold for your service (for example a Florida teaching certificate, a degree in the subject, or years of experience in the subject). Please don't email copies of ID or private documents.</li>
+  <li>Confirmation that you provide itemized receipts on business letterhead with the student's name, your name, the service, dates of service, rate, total, and payment method</li>
+  <li>Whether you accept payment by card, check, or bank transfer (Step Up's handbooks say reimbursement requests for cash purchases from private sellers not affiliated with a company or institution will be denied)</li>
+</ul>
+<p class="muted small">Badges describe what each provider tells us or states publicly; they are not a Step Up approval. Families should check the current <a href="{PEP_HANDBOOK}" target="_blank" rel="noopener noreferrer">Step Up handbook ↗</a>. See the <a href="{url('step-up-guide/')}#reimbursement-ready">receipt &amp; credentials checklist</a>.</p>
 <h2>How to submit or update a listing</h2>
 <p>Send us your program name, website, city/area, and a sentence about what you offer. Please tell us if you accept Step Up for Students scholarships and which ones.</p>
 <div class="note"><strong>Submission channel:</strong> Send submissions and corrections by email to <a href="{e(sub)}" target="_blank" rel="noopener noreferrer">hello@floridahomeschooldirectory.com</a>. Please don't post private personal information.</div>
@@ -464,7 +570,7 @@ def build_providers_page():
   <li>We don't guarantee placement, rankings, or scholarship approval.</li>
 </ul>
 </div></section>"""
-    return layout("for-providers/", "For Providers: List Your Program", "Free basic listings and planned featured spots for homeschool providers, co-ops, and evaluators in the Sunshine Homeschool Directory.", body)
+    return layout("for-providers/", "For Providers: List Your Program", "Free basic listings, Reimbursement-ready listings for independent tutors and instructors, and planned featured spots for Florida homeschool providers, co-ops, and evaluators.", body)
 
 
 def build_404():
@@ -518,6 +624,16 @@ a{color:var(--teal-d)}a:hover{color:var(--navy)}
 .card-top{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:10px}
 .badge{display:inline-block;font-size:.75rem;font-weight:700;padding:2px 9px;border-radius:999px;background:#e6f4f2;color:var(--teal-d)}
 .badge-su{background:#e8f0fb;color:#1d4a8b}.badge-muted{background:#f0ece4;color:#6b6256}
+.badge-reimb{background:#e3f6f7;color:#0b6b74;border:1px solid #9fd8dc;padding:1px 8px}
+.tier-filter{margin:-6px 0 20px}
+.tier-label{display:block;font-size:.85rem;font-weight:700;color:var(--navy);margin-bottom:6px}
+.seg{display:flex;flex-wrap:wrap;gap:8px}
+.seg-btn{font:inherit;font-size:.9rem;font-weight:600;padding:7px 13px;border-radius:999px;border:1.5px solid #cfc7b8;background:#fff;color:var(--ink);cursor:pointer}
+.seg-btn:hover{border-color:var(--teal)}
+.seg-btn.is-active{background:var(--navy);border-color:var(--navy);color:#fff}
+.seg-btn[data-tier="reimb"].is-active{background:#0b6b74;border-color:#0b6b74}
+.seg-btn:focus-visible{outline:3px solid rgba(15,118,110,.35)}
+.tier-help{margin:8px 0 0}
 .meta{color:var(--muted);font-size:.92rem}
 .su-note{font-size:.9rem;color:#3d4b55;border-left:3px solid var(--sun);padding-left:10px}
 .fee{font-size:.93rem}
@@ -585,6 +701,9 @@ JS = r"""(function(){
     if(!search) return;
     var cat=root.querySelector('[data-filter-category]') || root.querySelector('select');
     var su=root.querySelector('[data-filter-stepup]') || root.querySelector('input[type=checkbox]');
+    var tierWrap=root.nextElementSibling && root.nextElementSibling.hasAttribute('data-filter-tier') ? root.nextElementSibling : null;
+    var tierBtns=tierWrap ? tierWrap.querySelectorAll('[data-tier]') : [];
+    var tier='all';
     var scope=root.closest('[data-listing-scope]') || root.parentElement;
     var cards=scope.querySelectorAll('.listing');
     var cnt=root.querySelector('[data-filter-count]') || root.querySelector('.count');
@@ -592,12 +711,22 @@ JS = r"""(function(){
     function apply(){
       var toks=tokens(search.value), c=cat?cat.value:'', onlySU=su&&su.checked, n=0;
       cards.forEach(function(card){
-        var ok=matches(card,toks)&&(!c||card.getAttribute('data-category')===c)&&(!onlySU||card.getAttribute('data-stepup')==='yes');
+        var ok=matches(card,toks)&&(!c||card.getAttribute('data-category')===c)&&(!onlySU||card.getAttribute('data-stepup')==='yes')&&(tier==='all'||card.getAttribute('data-su-tier')===tier);
         card.hidden=!ok; if(ok)n++;
       });
       if(cnt) cnt.textContent='Showing '+n+' of '+cards.length+' listings';
-      if(empty) empty.hidden=n!==0;
+      if(empty){
+        empty.hidden=n!==0;
+        if(tier==='reimb' && n===0) empty.textContent='No Reimbursement-ready listings here yet. Independent tutors and instructors can ask to be listed: see the For Providers page.';
+        else empty.textContent=empty.getAttribute('data-default-empty')||empty.textContent;
+      }
     }
+    if(empty) empty.setAttribute('data-default-empty', empty.textContent);
+    tierBtns.forEach(function(b){b.addEventListener('click',function(){
+      tier=b.getAttribute('data-tier');
+      tierBtns.forEach(function(x){var on=x===b;x.classList.toggle('is-active',on);x.setAttribute('aria-pressed',on?'true':'false');});
+      apply();
+    });});
     search.addEventListener('input',apply); if(cat)cat.addEventListener('change',apply); if(su)su.addEventListener('change',apply);
     apply();
   });
@@ -751,6 +880,7 @@ def build_county_page(county):
 <section class="section section-alt"><div class="wrap" data-listing-scope>
   <h2>Providers ({len(providers)})</h2>
   {filter_bar(prov_cats, f"Search {name} providers", stepup=True, prefix="p")}
+  {tier_filter(providers, prefix="p")}
   <div class="grid grid-3 listings">
   {prov_cards}
   </div>
@@ -760,6 +890,7 @@ def build_county_page(county):
 <section class="section"><div class="wrap" data-listing-scope>
   <h2>Co-ops &amp; groups ({len(coops)})</h2>
   {filter_bar(coop_types, f"Search {name} co-ops and groups", stepup=True, prefix="c")}
+  {tier_filter(coops, prefix="c")}
   <div class="grid grid-3 listings">
   {coop_cards}
   </div>

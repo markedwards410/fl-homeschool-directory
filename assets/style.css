@@ -44,6 +44,16 @@ a{color:var(--teal-d)}a:hover{color:var(--navy)}
 .card-top{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:10px}
 .badge{display:inline-block;font-size:.75rem;font-weight:700;padding:2px 9px;border-radius:999px;background:#e6f4f2;color:var(--teal-d)}
 .badge-su{background:#e8f0fb;color:#1d4a8b}.badge-muted{background:#f0ece4;color:#6b6256}
+.badge-reimb{background:#e3f6f7;color:#0b6b74;border:1px solid #9fd8dc;padding:1px 8px}
+.tier-filter{margin:-6px 0 20px}
+.tier-label{display:block;font-size:.85rem;font-weight:700;color:var(--navy);margin-bottom:6px}
+.seg{display:flex;flex-wrap:wrap;gap:8px}
+.seg-btn{font:inherit;font-size:.9rem;font-weight:600;padding:7px 13px;border-radius:999px;border:1.5px solid #cfc7b8;background:#fff;color:var(--ink);cursor:pointer}
+.seg-btn:hover{border-color:var(--teal)}
+.seg-btn.is-active{background:var(--navy);border-color:var(--navy);color:#fff}
+.seg-btn[data-tier="reimb"].is-active{background:#0b6b74;border-color:#0b6b74}
+.seg-btn:focus-visible{outline:3px solid rgba(15,118,110,.35)}
+.tier-help{margin:8px 0 0}
 .meta{color:var(--muted);font-size:.92rem}
 .su-note{font-size:.9rem;color:#3d4b55;border-left:3px solid var(--sun);padding-left:10px}
 .fee{font-size:.93rem}

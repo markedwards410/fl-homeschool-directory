@@ -21,6 +21,9 @@
     if(!search) return;
     var cat=root.querySelector('[data-filter-category]') || root.querySelector('select');
     var su=root.querySelector('[data-filter-stepup]') || root.querySelector('input[type=checkbox]');
+    var tierWrap=root.nextElementSibling && root.nextElementSibling.hasAttribute('data-filter-tier') ? root.nextElementSibling : null;
+    var tierBtns=tierWrap ? tierWrap.querySelectorAll('[data-tier]') : [];
+    var tier='all';
     var scope=root.closest('[data-listing-scope]') || root.parentElement;
     var cards=scope.querySelectorAll('.listing');
     var cnt=root.querySelector('[data-filter-count]') || root.querySelector('.count');
@@ -28,12 +31,22 @@
     function apply(){
       var toks=tokens(search.value), c=cat?cat.value:'', onlySU=su&&su.checked, n=0;
       cards.forEach(function(card){
-        var ok=matches(card,toks)&&(!c||card.getAttribute('data-category')===c)&&(!onlySU||card.getAttribute('data-stepup')==='yes');
+        var ok=matches(card,toks)&&(!c||card.getAttribute('data-category')===c)&&(!onlySU||card.getAttribute('data-stepup')==='yes')&&(tier==='all'||card.getAttribute('data-su-tier')===tier);
         card.hidden=!ok; if(ok)n++;
       });
       if(cnt) cnt.textContent='Showing '+n+' of '+cards.length+' listings';
-      if(empty) empty.hidden=n!==0;
+      if(empty){
+        empty.hidden=n!==0;
+        if(tier==='reimb' && n===0) empty.textContent='No Reimbursement-ready listings here yet. Independent tutors and instructors can ask to be listed: see the For Providers page.';
+        else empty.textContent=empty.getAttribute('data-default-empty')||empty.textContent;
+      }
     }
+    if(empty) empty.setAttribute('data-default-empty', empty.textContent);
+    tierBtns.forEach(function(b){b.addEventListener('click',function(){
+      tier=b.getAttribute('data-tier');
+      tierBtns.forEach(function(x){var on=x===b;x.classList.toggle('is-active',on);x.setAttribute('aria-pressed',on?'true':'false');});
+      apply();
+    });});
     search.addEventListener('input',apply); if(cat)cat.addEventListener('change',apply); if(su)su.addEventListener('change',apply);
     apply();
   });
