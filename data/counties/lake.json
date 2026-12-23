@@ -1,0 +1,95 @@
+{
+  "slug": "lake",
+  "name": "Lake",
+  "region": "Central Florida",
+  "last_verified": "December 2026",
+  "intro": "Homeschool providers, co-ops, and support groups in Lake County, including Clermont, Groveland, Mount Dora, Leesburg, and Tavares.",
+  "office": {
+    "name": "Lake County Schools Home Education",
+    "url": "https://lake.k12.fl.us/page/home-education/",
+    "address": "201 West Burleigh Blvd, Tavares, FL 32778",
+    "phone": "(352) 253-6500",
+    "email": "HomeEducation@lake.k12.fl.us",
+    "notes": "The district address and phone shown are for Lake County Schools. The Home Education page asks families to email, fax, or mail home education questions directly to the office.",
+    "links": []
+  },
+  "providers": [
+    {
+      "name": "Seed Time Harvest Farm School",
+      "url": "https://www.seedtimeharvestfarmschool.org/",
+      "location": "Clermont (21067 County Road 455, Clermont, FL 34715)",
+      "areas": [
+        "Clermont",
+        "Lake"
+      ],
+      "category": "Farm & Nature Enrichment",
+      "tags": [
+        "farm school",
+        "homesteading",
+        "gardening",
+        "animals",
+        "hands-on"
+      ],
+      "step_up": "not-stated",
+      "step_up_note": "No Step Up statement found on its site as of December 2026. Confirm in EMA / directly.",
+      "summary": "Homeschool enrichment farm school on a 5-acre homestead in Clermont, focused on gardening, caring for animals, life skills, and kitchen projects, with an emphasis on hands-on learning and play."
+    },
+    {
+      "name": "War & Peace MMA – Home School PE Class",
+      "url": "https://www.warpeacemma.com/",
+      "location": "Leesburg (411 N. 14th Street, Leesburg, FL 34748)",
+      "areas": [
+        "Leesburg",
+        "Lake"
+      ],
+      "category": "Sports, Fitness & PE",
+      "tags": [
+        "PE",
+        "martial arts",
+        "fitness",
+        "jiu-jitsu"
+      ],
+      "step_up": "confirm",
+      "step_up_note": "The Fun 4 Lake Kids directory listing for its Home School Physical Education class says “We are a direct provider for the Step Up Scholarship,” but its own website did not state this. Confirm in EMA / directly.",
+      "summary": "Martial arts gym in Leesburg offering Brazilian Jiu-Jitsu, Muay Thai kickboxing, and MMA, and registering kids for a Home School PE class."
+    }
+  ],
+  "coops": [
+    {
+      "name": "Axis Homeschool Group & Co-op",
+      "url": "https://www.homeschool-life.com/2887/",
+      "location": "Groveland (19455 Villa City Rd., Groveland, FL 34736)",
+      "areas": [
+        "Groveland",
+        "South Lake",
+        "Lake"
+      ],
+      "type": "Christian co-op & support group",
+      "summary": "Christ-centered, family-focused group in Lake County and a mission of South Lake Christian Church. Offers social events, park days, field trips, and Monday co-op classes for homeschooled students in grades K–12 and their younger siblings."
+    },
+    {
+      "name": "South Lake Home Educators (SLHE)",
+      "url": "https://www.slhe.org/",
+      "location": "Based in Clermont; weekly meetings in Winter Garden",
+      "areas": [
+        "Clermont",
+        "Winter Garden",
+        "South Lake",
+        "West Orange"
+      ],
+      "type": "Homeschool co-op & support group",
+      "summary": "Homeschool support, encouragement, and community group based in Clermont, with weekly meetings in Winter Garden, serving Lake, West Orange, and surrounding Central Florida counties."
+    },
+    {
+      "name": "Covenant Light Private School & Co-op",
+      "url": "https://www.covenantlightschool.com/private-school",
+      "location": "Mount Dora (weekly co-op classes at First Baptist Church of Mount Dora)",
+      "areas": [
+        "Mount Dora",
+        "Lake"
+      ],
+      "type": "Christian umbrella school & co-op",
+      "summary": "Non-traditional private school/umbrella school for homeschool families in Lake County and surrounding areas, serving families since 1992 with umbrella covering, co-op classes, and a support group. Weekly co-op classes for preschool through 12th grade meet Thursdays at First Baptist Church of Mount Dora from August to May."
+    }
+  ]
+}

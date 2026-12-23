@@ -627,12 +627,12 @@ FAVICON = '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 40"><rect wid
 
 
 
-COUNTY_ORDER = ["pinellas", "pasco", "polk", "orange"]
+COUNTY_ORDER = ["pinellas", "pasco", "polk", "orange", "sarasota", "manatee", "seminole", "brevard", "lake"]
 FL_REGIONS = [
-    ("Tampa Bay & Nature Coast", "Hernando, Citrus, Manatee, and Sarasota"),
-    ("Central Florida", "Seminole, Osceola, Lake, Brevard, and Volusia"),
+    ("Tampa Bay & Nature Coast", "Hernando and Citrus"),
+    ("Central Florida", "Osceola and Volusia"),
     ("Northeast Florida", "Duval, St. Johns, Clay, and Nassau"),
-    ("Southwest Florida", "Lee, Collier, Charlotte, and Sarasota"),
+    ("Southwest Florida", "Lee, Collier, and Charlotte"),
     ("South Florida", "Miami-Dade, Broward, Palm Beach, and Monroe"),
     ("North Florida & Panhandle", "Leon, Alachua, Escambia, Okaloosa, and Bay"),
 ]
@@ -726,7 +726,7 @@ def build_counties_hub(providers, coops, counties):
   </div>
 </div></section>
 """
-    return layout("counties/", "Browse Florida Counties", "Browse Florida Homeschool Directory counties, including Hillsborough, Pinellas, Pasco, Polk, and Orange, with listing counts and a statewide expansion plan.", body)
+    return layout("counties/", "Browse Florida Counties", "Browse Florida Homeschool Directory counties, including Hillsborough, Pinellas, Pasco, Polk, Orange, Sarasota, Manatee, Seminole, Brevard, and Lake, with listing counts and a statewide expansion plan.", body)
 
 
 def build_county_page(county):

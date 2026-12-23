@@ -1,0 +1,94 @@
+{
+  "slug": "seminole",
+  "name": "Seminole",
+  "region": "Central Florida",
+  "last_verified": "December 2026",
+  "intro": "Homeschool providers, microschools, and co-ops in Seminole County, including Oviedo, Winter Springs, Altamonte Springs, Lake Mary, and Sanford.",
+  "office": {
+    "name": "Seminole County Public Schools Home Education",
+    "url": "https://www.scps.k12.fl.us/district/departments/home-education",
+    "address": "400 East Lake Mary Blvd, Sanford, FL 32773",
+    "phone": "(407) 746-6760",
+    "email": "homeschool@scps.us",
+    "notes": "The district says the completed notice of intent can be submitted to the Home Education office by U.S. mail, fax, scan and email, or in person. Seminole County Virtual School also lists the Home Education office email as homeschool@scps.k12.fl.us.",
+    "links": []
+  },
+  "providers": [
+    {
+      "name": "Astrolabe Institute",
+      "url": "https://www.astrolabeinstitute.com/",
+      "location": "Oviedo (44 Lawton Avenue, Oviedo, FL 32765)",
+      "areas": [
+        "Oviedo",
+        "Winter Park",
+        "Casselberry",
+        "Lake Mary",
+        "Sanford",
+        "Seminole"
+      ],
+      "category": "Homeschool Classes & Enrichment",
+      "tags": [
+        "academics",
+        "coding",
+        "robotics",
+        "speech & debate",
+        "small classes"
+      ],
+      "step_up": "approved",
+      "step_up_note": "Site states: “Now an official Step Up For Students provider, PEP and FES scholarships accepted. Tuition payments can be made directly on the Step Up Portal.”",
+      "summary": "Homeschool classes with small class sizes, vetted instructors, and hands-on interactive labs, including English language arts, social studies, coding and robotics, art, speech and debate, and science. Serves families in Oviedo, Winter Park, Casselberry, Lake Mary, Sanford, and across Seminole County and East Orlando."
+    },
+    {
+      "name": "Idea Bar – Homeschool Program",
+      "url": "https://www.ideabar.org/homeschool",
+      "location": "Altamonte Springs (155 Ronnie Dr, Altamonte Springs, FL 32714)",
+      "areas": [
+        "Altamonte Springs",
+        "Seminole"
+      ],
+      "category": "Homeschool Classes & Enrichment",
+      "tags": [
+        "STEAM",
+        "English",
+        "history",
+        "1 and 2 day programs"
+      ],
+      "step_up": "approved",
+      "step_up_note": "Site states: “Idea Bar is an approved Home Education Instructional Provider. You may pay directly through your EMA portal.”",
+      "summary": "Homeschool programs including a 1-day “Full S.T.E.A.M. Ahead” program on Wednesdays, 10:00 AM–1:00 PM, for grades 1–4, and 2-day English and history programs on Tuesdays and Thursdays for grades 5–8 and 9–12. Student-centered curriculum with rolling admission."
+    },
+    {
+      "name": "Freedom Thinkers Microschool",
+      "url": "https://www.freedomthinkers.school/",
+      "location": "Oviedo / East Orlando",
+      "areas": [
+        "Oviedo",
+        "East Orlando"
+      ],
+      "category": "Microschool & Homeschool Hybrid",
+      "tags": [
+        "microschool",
+        "hybrid",
+        "K-12",
+        "mixed ages"
+      ],
+      "step_up": "not-stated",
+      "step_up_note": "No Step Up statement found on its site as of December 2026. Confirm in EMA / directly.",
+      "summary": "Homeschool, mixed-ages microschool in Oviedo/East Orlando where K–12 learners work at their own pace, four, three, or two days per week. Describes itself as a small learning community that works as a homeschool hybrid, where the parent remains the official homeschool parent."
+    }
+  ],
+  "coops": [
+    {
+      "name": "Willow Creek Home Educators (WCHE)",
+      "url": "https://www.homeschool-life.com/628/",
+      "location": "Winter Springs (4725 East Lake Drive, Winter Springs, FL)",
+      "areas": [
+        "Winter Springs",
+        "Seminole",
+        "Central Florida"
+      ],
+      "type": "Christian co-op & support group",
+      "summary": "Ministry of Willow Creek Church that supports and encourages families educating their children at home, serving Kindergarten through high school, with sibling care for younger siblings. Offers enrichment co-op classes, a Geography Fair, Biography Fair, spelling bee, field trips, dances, and parents' nights. Says it is a true co-operative, not an umbrella or cover school, and includes families from all over the Central Florida area."
+    }
+  ]
+}

@@ -1,0 +1,111 @@
+{
+  "slug": "sarasota",
+  "name": "Sarasota",
+  "region": "Tampa Bay & Gulf Coast",
+  "last_verified": "December 2026",
+  "intro": "Homeschool providers, co-ops, and support groups in Sarasota County, including Sarasota, Venice, and the Lemon Bay area.",
+  "office": {
+    "name": "Sarasota County Schools Home Education Program (Office of School Choice)",
+    "url": "https://www.sarasotacountyschools.net/page/470-home-education-program",
+    "address": "1960 Landings Blvd, Sarasota, FL 34231",
+    "phone": "(941) 927-9000 x32255",
+    "notes": "The district's Home Education Program policy page says parents must notify the Superintendent or designee in writing within thirty (30) days of establishing a home education program, keep a portfolio for two years, and file an annual educational evaluation with the district.",
+    "links": []
+  },
+  "providers": [
+    {
+      "name": "Thrive Communities – Sarasota Campus",
+      "url": "https://learnatthrive.com/homeschool-programs-florida/thrive-communities-sarasota-campus",
+      "location": "Sarasota (near Whitfield Ave and US-301, Sarasota, FL 34243)",
+      "areas": [
+        "Sarasota",
+        "Lakewood Ranch",
+        "Fruitville"
+      ],
+      "category": "Drop-Off Homeschool Program",
+      "tags": [
+        "drop-off",
+        "cohorts",
+        "K-8",
+        "hands-on"
+      ],
+      "step_up": "direct-pay",
+      "step_up_note": "Site states: “We are a direct-pay provider on Step Up, with tuition and fees fully covered by the Step Up PEP and UA scholarships.”",
+      "summary": "Homeschool drop-off program offering one or two days per week of hands-on, in-person classes, meeting Mondays and Wednesdays, 9:00 AM–2:00 PM. Sarasota cohorts are K-1, 2-3, 4-5, and 6-8, capped at about 20 students. Serves families across Sarasota, Lakewood Ranch, Fruitville, and the surrounding Sarasota-Manatee region."
+    },
+    {
+      "name": "Homeschool STEAM",
+      "url": "https://www.homeschoolsteamfest.com/",
+      "location": "Sarasota (3757 S Tuttle Ave, Sarasota, FL 34239) and Parrish (Hidden Harbor Park, 1740 Fort Hamer Rd); serves Sarasota & Manatee County",
+      "areas": [
+        "Sarasota",
+        "Parrish",
+        "Manatee"
+      ],
+      "category": "STEAM & Robotics",
+      "tags": [
+        "STEAM",
+        "robotics",
+        "science",
+        "workshops",
+        "ages 6-12"
+      ],
+      "step_up": "direct-pay",
+      "step_up_note": "Site states tickets “can be paid by reserving funds via the Step Up For Students EMA portal. Use code STEPUP at checkout when paying via Step Up.”",
+      "summary": "Hands-on STEAM learning for curious kids ages 6 to 12 in Sarasota and Manatee County, including Sphero robotics monthly workshops, a home education program, and free virtual family nights one Tuesday a month. Also offers mobile classes for small groups, microschools, private schools, libraries, and homeschooling groups. A STEAMventure open house is listed for January 15, 2027, ahead of Spring 2027 enrollment."
+    }
+  ],
+  "coops": [
+    {
+      "name": "The Village Community School of Sarasota",
+      "url": "https://www.villagecommunityschoolsarasota.com/",
+      "location": "Bee Ridge, Sarasota (FL 34233)",
+      "areas": [
+        "Sarasota",
+        "Bee Ridge"
+      ],
+      "type": "Faith-based homeschool co-op enrichment",
+      "step_up": "direct-pay",
+      "step_up_note": "Site FAQ states: “The Village Community School of Sarasota is a Direct Pay StepUp Provider. VCSS gladly accepts eligible payments from PEP and UA Scholarships through the StepUp Marketplace.”",
+      "summary": "Faith-based, hands-on homeschool co-op enrichment program for Kindergarten through 9th grade in 2026–2027, with plans to expand to K–12 in 2027–2028. Classes are held Monday through Wednesday, with a 3 full-day program (9:45 AM–2:45 PM) and half-day programs (12:45–2:45 PM). Afternoons focus on practical skills, projects, stewardship, leadership, and service."
+    },
+    {
+      "name": "Lemon Bay Homeschool Explorers",
+      "url": "https://lbhexplorers.wixsite.com/co-op",
+      "location": "Venice / South Sarasota County",
+      "areas": [
+        "Venice",
+        "South Sarasota County",
+        "Lemon Bay"
+      ],
+      "type": "Secular, volunteer-based co-op",
+      "step_up": "not-stated",
+      "step_up_note": "Site states: “We do not participate in any scholarship programs.”",
+      "summary": "Project-based, hands-on, volunteer-based, family-centered co-operative learning group in South Sarasota County, located in Venice. All-inclusive, secular, and with no religious affiliation, with fall and spring sessions focused on science, STEM, earth science, history, local history, art, and self-awareness. Not a drop-off; family membership is $50 per year."
+    },
+    {
+      "name": "The Bridge Sarasota/Suncoast",
+      "url": "https://thebridgesarasota.com/",
+      "location": "Sarasota/Suncoast (site mentions Bradenton, Sarasota, Brandon, and Venice)",
+      "areas": [
+        "Sarasota",
+        "Bradenton",
+        "Venice"
+      ],
+      "type": "Christian homeschool support programs",
+      "summary": "Nonprofit 501(c)(3) created to serve homeschool families, offering three separate optional programs that exclusively support home educating families: a private school, academy classes, and a support group. Says its teachers work with parents to help them provide a personalized education."
+    },
+    {
+      "name": "SHARE Homeschool Support Group",
+      "url": "https://fpea.com/groups/share-homeschool-support-group",
+      "location": "Bradenton (FPEA lists 2616 27th Avenue Drive West, Bradenton, FL 34205)",
+      "areas": [
+        "Bradenton",
+        "Manatee",
+        "Sarasota"
+      ],
+      "type": "Christian support group",
+      "summary": "S.H.A.R.E. describes itself as an organization for support, educational field trips, and socialization of home-school students and their families, upholding Christian morals and values and open to all home-school families regardless of covering, reasons for home-schooling, and religious or political affiliations. Its FPEA listing says over 900 families have been involved in Manatee, Sarasota, and adjacent counties since 1991, with free membership and fees only for field trips and activities."
+    }
+  ]
+}

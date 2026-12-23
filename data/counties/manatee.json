@@ -1,0 +1,109 @@
+{
+  "slug": "manatee",
+  "name": "Manatee",
+  "region": "Tampa Bay & Gulf Coast",
+  "last_verified": "December 2026",
+  "intro": "Homeschool providers, co-ops, and support groups in Manatee County, including Bradenton, Lakewood Ranch, Palmetto, and Parrish.",
+  "office": {
+    "name": "School District of Manatee County Home Education",
+    "url": "https://www.manateeschools.net/page/home-education/",
+    "address": "215 Manatee Ave. W, Bradenton, FL 34205",
+    "phone": "(941) 209-7968 x42110 (Home Education Specialist); x42117 (Home Education Registrar)",
+    "email": "homeschool@manateeschools.net",
+    "notes": "The district address shown is the School District of Manatee County office. The page lists Home Education Specialist Lisa Jones at x42110 and Home Education Registrar Suzanne Joyce at x42117.",
+    "links": []
+  },
+  "providers": [
+    {
+      "name": "Thrive Communities – Bradenton Campus",
+      "url": "https://learnatthrive.com/homeschool-programs-florida/thrive-communities-bradenton-campus",
+      "location": "Bradenton (near Manatee Ave W and 9th St W, Bradenton, FL 34205)",
+      "areas": [
+        "Bradenton",
+        "Palmetto",
+        "Oneco",
+        "Manatee"
+      ],
+      "category": "Drop-Off Homeschool Program",
+      "tags": [
+        "drop-off",
+        "cohorts",
+        "K-12",
+        "high school"
+      ],
+      "step_up": "direct-pay",
+      "step_up_note": "Site states: “We are a direct-pay provider on Step Up, with tuition and fees fully covered by the Step Up PEP and UA scholarships.”",
+      "summary": "Homeschool drop-off program offering one or two days per week of hands-on, in-person classes, meeting Mondays and Wednesdays, 9:00 AM–2:00 PM. Bradenton cohorts run from K-1 through 6-8 plus a separate 9-12 high school cohort, capped at about 20 students. Serves families across Manatee County, including Bradenton, Palmetto, Oneco, and surrounding areas."
+    },
+    {
+      "name": "Mindful Leaders Academy",
+      "url": "https://mindfulleadersacademylwr.com/",
+      "location": "Lakewood Ranch (14305 Covenant Way, Harvest United Methodist Church)",
+      "areas": [
+        "Lakewood Ranch",
+        "Bradenton",
+        "Sarasota",
+        "Parrish"
+      ],
+      "category": "Drop-Off Homeschool Enrichment",
+      "tags": [
+        "drop-off",
+        "project-based",
+        "birth-8th grade",
+        "leadership"
+      ],
+      "step_up": "accepted",
+      "step_up_note": "Site states “Step Up PEP and UA accepted” and also describes itself as a “Step Up Scholarship direct provider.” Confirm in EMA / directly.",
+      "summary": "Drop-off homeschool enrichment program in Lakewood Ranch (Manatee County), serving families from Sarasota and Bradenton. Birth through 8th grade, Mondays 9 AM–3 PM, with drop-off for grades 2 to 8. Professionally led, project-based learning community with cohorts, field trips, art, drama, and music."
+    },
+    {
+      "name": "Homeschool STEAM",
+      "url": "https://www.homeschoolsteamfest.com/",
+      "location": "Sarasota (3757 S Tuttle Ave, Sarasota, FL 34239) and Parrish (Hidden Harbor Park, 1740 Fort Hamer Rd); serves Sarasota & Manatee County",
+      "areas": [
+        "Sarasota",
+        "Parrish",
+        "Manatee"
+      ],
+      "category": "STEAM & Robotics",
+      "tags": [
+        "STEAM",
+        "robotics",
+        "science",
+        "workshops",
+        "ages 6-12"
+      ],
+      "step_up": "direct-pay",
+      "step_up_note": "Site states tickets “can be paid by reserving funds via the Step Up For Students EMA portal. Use code STEPUP at checkout when paying via Step Up.”",
+      "summary": "Hands-on STEAM learning for curious kids ages 6 to 12 in Sarasota and Manatee County, including Sphero robotics monthly workshops, a home education program, and free virtual family nights one Tuesday a month. Also offers mobile classes for small groups, microschools, private schools, libraries, and homeschooling groups. A STEAMventure open house is listed for January 15, 2027, ahead of Spring 2027 enrollment."
+    }
+  ],
+  "coops": [
+    {
+      "name": "Learning and Families (LAF)",
+      "url": "https://learningandfamilies.org/",
+      "location": "Bradenton (Bethel Church, 1805 30th Ave W, Bradenton, FL 34205)",
+      "areas": [
+        "Bradenton",
+        "Manatee",
+        "Sarasota"
+      ],
+      "type": "Christian homeschool co-op & support community",
+      "step_up": "direct-pay",
+      "step_up_note": "Site states: “LAF is a Step Up direct provider” and tells families to choose Learning and Families from the list of direct providers in the EMA Marketplace.",
+      "summary": "Homeschool co-op and support community for Sarasota and Manatee County families, with facilitator-led classes for preschool through high school, field trips, small groups, clubs, prom, and graduation. The co-op meets Thursdays from 8:30 AM to 3:45 PM at Bethel Church in Bradenton. Says the co-op is meant to supplement parent-directed home education."
+    },
+    {
+      "name": "SHARE Homeschool Support Group",
+      "url": "https://fpea.com/groups/share-homeschool-support-group",
+      "location": "Bradenton (FPEA lists 2616 27th Avenue Drive West, Bradenton, FL 34205)",
+      "areas": [
+        "Bradenton",
+        "Manatee",
+        "Sarasota"
+      ],
+      "type": "Christian support group",
+      "summary": "S.H.A.R.E. describes itself as an organization for support, educational field trips, and socialization of home-school students and their families, upholding Christian morals and values and open to all home-school families regardless of covering, reasons for home-schooling, and religious or political affiliations. Its FPEA listing says over 900 families have been involved in Manatee, Sarasota, and adjacent counties since 1991, with free membership and fees only for field trips and activities."
+    }
+  ]
+}

@@ -1,0 +1,79 @@
+{
+  "slug": "brevard",
+  "name": "Brevard",
+  "region": "Space Coast",
+  "last_verified": "December 2026",
+  "intro": "Homeschool providers, nature programs, and co-ops in Brevard County, including Melbourne, Palm Bay, Cocoa, Merritt Island, and Titusville.",
+  "office": {
+    "name": "Brevard Public Schools Home Education",
+    "url": "https://www.brevardschools.org/",
+    "address": "Home Education - ESF– Pod 4, 2700 Judge Fran Jamieson Way, Viera, FL 32940-6699",
+    "phone": "321-633-1000 x11528",
+    "email": "homeeducation@brevardschools.org",
+    "notes": "No standalone Brevard Home Education web page was found, so this links to the Brevard Public Schools homepage. Contact details are from the Florida Department of Education's Home Education District Contacts listing and the district's Home Education Notice of Intent form, which says the form can be emailed, mailed, or hand delivered to the district home education office.",
+    "links": [
+      [
+        "Home Education Notice of Intent (PDF)",
+        "https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/4493/Bps/26368ebb-3af0-415a-be53-8d6c5aec4489/Home_Education_Notice_of_Intent_2024.2025.pdf"
+      ]
+    ]
+  },
+  "providers": [
+    {
+      "name": "Discovery Junction Nature School – Space Coast",
+      "url": "https://www.discoveryjunctionhomeschool.com/programs/space-coast",
+      "location": "Space Coast, Melbourne to Titusville (rotating outdoor locations)",
+      "areas": [
+        "Melbourne",
+        "Titusville",
+        "Space Coast",
+        "Brevard"
+      ],
+      "category": "Nature & Outdoor Education",
+      "tags": [
+        "nature",
+        "Montessori",
+        "parent-present",
+        "ages 2-10",
+        "outdoor"
+      ],
+      "step_up": "approved",
+      "step_up_note": "Site states: “Step Up For Students Provider • Accepting PEP and Unique Abilities scholarship funding for eligible educational expenses.”",
+      "summary": "Montessori-aligned, parent-present outdoor education for homeschool families with children ages 2–10. Meets Thursdays at 11:00 AM for about two to three hours at rotating outdoor locations from Melbourne to Titusville, with seasonal curriculum, hands-on science, and child-led exploration."
+    }
+  ],
+  "coops": [
+    {
+      "name": "Our School House (OSH)",
+      "url": "https://oshonline.weebly.com/",
+      "location": "Palm Bay (Lockmar Baptist Church, Tuesdays & Thursdays; Peace Lutheran Church, Wednesdays)",
+      "areas": [
+        "Palm Bay"
+      ],
+      "type": "Christian homeschool co-op",
+      "summary": "Christian homeschool co-op offering classes from preschool to high school, including academics and electives, over a 30-week 2026–2027 school year split into two semesters. Academic classes require a parent or guardian to be involved; academic and elective classes are held Tuesdays and Thursdays at Lockmar Baptist Church, and elective classes on Wednesdays at Peace Lutheran Church, both in Palm Bay."
+    },
+    {
+      "name": "Freedom Academy Co-op",
+      "url": "https://www.freedomacademycoop.com/",
+      "location": "Cocoa, FL",
+      "areas": [
+        "Cocoa",
+        "Brevard"
+      ],
+      "type": "Faith-based homeschool co-op",
+      "summary": "Faith-based homeschool co-op in Cocoa that says it has partnered with Brevard County families since 2020 to offer a full academic program rooted in faith, with small classrooms and experienced educators. Designs its day to balance structured learning and creative exploration."
+    },
+    {
+      "name": "Brevard Homeschool Fellowship",
+      "url": "https://www.homeschool-life.com/4242/",
+      "location": "Merritt Island (FL 32952)",
+      "areas": [
+        "Merritt Island",
+        "Brevard"
+      ],
+      "type": "Christian homeschool co-op & community",
+      "summary": "Christ-centered homeschool community in Brevard County offering Christ-centered classes for K–12th grade students on Mondays in Merritt Island, focused on classes, connection, and friendships for students and parents."
+    }
+  ]
+}
