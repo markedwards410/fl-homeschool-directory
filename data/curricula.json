@@ -1,6 +1,6 @@
 {
   "section": "curricula",
-  "title": "Popular Homeschool Curricula",
+  "title": "Homeschool Curricula Options",
   "last_verified": "December 2026",
   "note": "Descriptions summarize what each publisher's official website states. Prices change often, so check the publisher. affiliate_url is empty until an affiliate program is approved; the site links to official_url until then.",
   "listings": [
@@ -193,6 +193,23 @@
       "format": "Full-year curriculum packages, guides, and read-aloud sets",
       "approach": "Classical Christian",
       "summary": "Family-run publisher of classical Christian curriculum for home and private schools, with full-year packages and materials in Latin, Greek, literature, logic, math, phonics, and Christian studies from preschool through 12th grade."
+    },
+    {
+      "name": "Classical Learner",
+      "official_url": "https://classicallearner.com/",
+      "affiliate_url": "",
+      "subjects": [
+        "Critical Thinking",
+        "Entrepreneurship",
+        "Civics & History",
+        "STEM",
+        "Practical Skills",
+        "Arts"
+      ],
+      "grades": "K–12",
+      "format": "Homeschools Connected membership: live online classes, video courses, lesson plans, and unit studies, plus a parent community",
+      "approach": "Critical thinking & real-world skills",
+      "summary": "Founded by Brett Pike, Classical Learner offers Homeschools Connected, which it calls its official K–12 curriculum and community group. Members get live classes, video courses (such as critical thinking, logical fallacies, U.S. civics, and the Bill of Rights), lesson plans (such as entrepreneurship, financial literacy, STEM, cooking, and carpentry), and unit studies, centered on critical thinking, skill development, and real-world experience. One subscription covers the whole family."
     }
   ]
 }

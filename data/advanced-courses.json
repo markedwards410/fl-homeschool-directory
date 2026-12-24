@@ -1,0 +1,119 @@
+{
+  "section": "advanced-learners",
+  "title": "Free Online Courses for Advanced Learners",
+  "last_verified": "December 2026",
+  "note": "Each description summarizes what the platform's own website states, checked December 2026. Free access covers course materials; optional paid certificates, where offered, are noted by the platform. Offerings and terms can change, so check each site.",
+  "listings": [
+    {
+      "name": "MIT OpenCourseWare",
+      "official_url": "https://ocw.mit.edu/",
+      "cost": "100% Free",
+      "level": "Undergraduate & graduate MIT courses",
+      "subjects": [
+        "Math",
+        "Science",
+        "Engineering",
+        "Computer Science",
+        "Humanities"
+      ],
+      "summary": "MIT's free publication of virtually all MIT course content: free lecture notes, exams, and videos, with no registration required."
+    },
+    {
+      "name": "Harvard Online Free Courses (incl. CS50)",
+      "official_url": "https://pll.harvard.edu/catalog/free",
+      "cost": "100% Free",
+      "level": "Introductory to advanced",
+      "subjects": [
+        "Computer Science",
+        "Data Science",
+        "Humanities",
+        "Science",
+        "Social Sciences"
+      ],
+      "summary": "Harvard's catalog of free courses from across the university, filterable by subject, difficulty, and duration. Includes CS50: Introduction to Computer Science, which can be audited for free."
+    },
+    {
+      "name": "Stanford Online Free Courses",
+      "official_url": "https://online.stanford.edu/free-courses",
+      "cost": "100% Free",
+      "level": "College-level & professional topics",
+      "subjects": [
+        "Engineering",
+        "Health & Medicine",
+        "Education",
+        "Arts & Humanities"
+      ],
+      "summary": "Free online courses from Stanford instructors and industry experts, offered at no cost, for learning new skills and exploring new and emerging topics."
+    },
+    {
+      "name": "Open Yale Courses",
+      "official_url": "https://oyc.yale.edu/",
+      "cost": "100% Free",
+      "level": "Introductory Yale College courses",
+      "subjects": [
+        "Humanities",
+        "Social Sciences",
+        "Science",
+        "Philosophy"
+      ],
+      "summary": "Free and open access to introductory courses taught by Yale professors, recorded in the Yale College classroom and available in video, audio, and text transcript formats. No registration required; no course credit is offered through the site."
+    },
+    {
+      "name": "Hillsdale College Free Online Courses",
+      "official_url": "https://online.hillsdale.edu/",
+      "cost": "100% Free",
+      "level": "Self-paced video courses",
+      "subjects": [
+        "History",
+        "Literature",
+        "Politics",
+        "Philosophy & Religion",
+        "Economics"
+      ],
+      "summary": "Free courses taught by Hillsdale College faculty, such as Constitution 101, The Iliad, The Odyssey, and Revolutionary America. A free account is used to watch."
+    },
+    {
+      "name": "Modern States",
+      "official_url": "https://modernstates.org/",
+      "cost": "100% Free",
+      "level": "Freshman-level college courses + CLEP",
+      "subjects": [
+        "CLEP prep",
+        "College Algebra",
+        "College Composition",
+        "Sciences",
+        "History",
+        "Languages"
+      ],
+      "summary": "Free, self-paced online courses taught by professors from world-class universities that cover freshman-level college content, with over 30 courses. Modern States says learners who complete its courses can take the matching CLEP exams for free."
+    },
+    {
+      "name": "OpenStax",
+      "official_url": "https://openstax.org/",
+      "cost": "100% Free",
+      "level": "High school, AP & college textbooks",
+      "subjects": [
+        "Math",
+        "Science",
+        "Social Sciences",
+        "Humanities",
+        "Business"
+      ],
+      "summary": "Free, peer-reviewed textbooks from a nonprofit at Rice University, including AP and dual enrollment/credit resources. Books can be read online or downloaded, with no ads."
+    },
+    {
+      "name": "Khan Academy",
+      "official_url": "https://www.khanacademy.org/",
+      "cost": "100% Free",
+      "level": "AP, college & advanced courses",
+      "subjects": [
+        "AP math",
+        "AP science",
+        "AP history",
+        "Computer science"
+      ],
+      "summary": "A nonprofit offering free online courses, lessons, and practice for learners and families, including AP/college courses such as AP Calculus AB, AP Biology, and AP US History, plus advanced computer science topics."
+    }
+  ],
+  "parent_note": "These free resources can be a strong supplement for advanced teens, but a free online course usually does not come with credit on its own. Florida home education students may take part in dual enrollment programs (Fla. Stat. &sect; 1002.41(6)), and Step Up&rsquo;s PEP handbook says FTC-PEP students have the same flexibility, including dual enrollment. Families looking for college credit often use Modern States&rsquo; free courses to prepare for CLEP exams, which Modern States says its completers can take for free; whether a college awards credit for a CLEP score depends on that college. Coursework, notes, and projects from these platforms can also be kept in a high school portfolio for the annual evaluation. Check current dual enrollment requirements with your local college and district, and confirm scholarship rules with Step Up For Students."
+}
