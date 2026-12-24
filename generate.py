@@ -100,7 +100,7 @@ def layout(path, title, description, body):
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>{e(title)} | {e(SITE["name"])}</title>
+<title>{e(title) if path == "" else e(title) + " | " + e(SITE["name"])}</title>
 <meta name="description" content="{e(description)}">
 <link rel="canonical" href="{e(canonical)}">
 <link rel="icon" href="{url('assets/favicon.svg')}" type="image/svg+xml">
@@ -124,6 +124,7 @@ def layout(path, title, description, body):
   <div class="wrap">
     <p class="footer-brand">{e(SITE["name"])}</p>
     <p>{e(SITE["disclaimer"])}</p>
+    <p class="footer-trademark">Independent directory &mdash; not affiliated with, endorsed by, or sponsored by Step Up For Students&reg;, the Florida Department of Education, or any Florida school district. All trademarks belong to their respective owners.</p>
     <p class="muted">Last verified: {e(VERIFIED)}. Always confirm details with the provider and your Step Up EMA portal.</p>
     <p><a href="{url('curricula/')}">Homeschool Curricula Options</a> · <a href="{url('for-providers/')}">List your program</a> · <a href="{e(SITE['repo_url'])}" rel="noopener">Source on GitHub</a></p>
     <p class="footer-legal"><a href="{url('privacy/')}">Privacy Policy</a> · <a href="{url('terms/')}">Terms &amp; Disclaimer</a> · <a href="{url('disclosure/')}">Affiliate Disclosure</a></p>
@@ -402,7 +403,7 @@ def build_index(providers, evaluators, coops, curricula, counties=None, advanced
   <div>
     <p class="kicker">Florida homeschool families · Step Up PEP &amp; FES-UA</p>
     <h1>Find homeschool help near you, without the guesswork.</h1>
-    <p class="lead">Hand-checked providers, certified annual evaluators, co-ops, and a plain-English Step Up guide across all {live_counties} Florida counties.</p>
+    <p class="lead">Local providers &amp; co-ops compiled from public listings (not vetted or background-checked), annual portfolio evaluators (verify active FLDOE educator certification directly), and a plain-English Step Up guide across all {live_counties} Florida counties.</p>
     <div class="hero-search">
       <label class="sr-only" for="home-search">Search the directory</label>
       <input type="search" id="home-search" class="search search-lg" placeholder="Search providers, evaluators, co-ops, curriculum…" autocomplete="off">
@@ -508,7 +509,7 @@ def build_index(providers, evaluators, coops, curricula, counties=None, advanced
   </div>
 </div></section>
 """
-    return layout("", "Florida Homeschool & Step Up Directory", "Hand-checked directory of Florida homeschool providers, co-ops, evaluators, and a Step Up for Students PEP / FES-UA guide, organized by county.", body)
+    return layout("", "Florida Homeschool Directory — All 67 Florida Counties", "Directory of Florida homeschool providers, co-ops, evaluators, and a Step Up for Students PEP / FES-UA guide, organized by county. Listings are compiled from public sources and are not vetted or background-checked.", body)
 
 
 def build_providers(providers):
@@ -560,7 +561,7 @@ def build_evaluators(evaluators):
 <p class="muted small">This is a plain-language summary, not legal advice. Confirm details with your district's home education office.</p>
 </div></section>
 <section class="section section-alt"><div class="wrap">
-<h2>Verified evaluators</h2>
+<h2>Evaluators</h2>
 {filter_bar(formats, "Search evaluators (e.g. Tampa, online, video)")}
 <div class="grid grid-3 listings" id="listings">
 {cards}
@@ -568,7 +569,7 @@ def build_evaluators(evaluators):
 <p class="empty" id="f-empty" hidden>No listings match. Try a different search.</p>
 <p class="muted small">Tip: you can verify a teacher's Florida certificate through the Florida Department of Education before booking.</p>
 </div></section>"""
-    return layout("florida-homeschool-evaluators/", "Florida Homeschool Evaluators", "Verified Florida homeschool annual evaluators with listed fees, plus a Florida Statute 1002.41 evaluation checklist.", body)
+    return layout("florida-homeschool-evaluators/", "Florida Homeschool Evaluators", "Florida homeschool annual portfolio evaluators with listed fees, plus a Florida Statute 1002.41 evaluation checklist. Verify an evaluator's active FLDOE educator certification directly.", body)
 
 
 def build_coops(coops):
@@ -796,14 +797,14 @@ def build_privacy_page():
 <ul>
   <li><strong>Emails you send us.</strong> If you email <a href="mailto:{CONTACT}">{CONTACT}</a>, we receive your email address, anything you write, and any listing details you choose to include (such as a program name, website, location, and description). We use this information only to respond to you and to verify, update, correct, or remove directory listings.</li>
   <li><strong>Basic technical logs.</strong> Like most websites, our hosting provider, GitHub Pages, may automatically record basic technical information when pages are requested, such as IP addresses, browser type, and the pages requested, for security and to keep the service running. This is handled by GitHub under its own privacy practices.</li>
-  <li><strong>No analytics or forms today.</strong> We do not currently use analytics trackers or online submission forms. We do <strong>not sell</strong> personal information. If we add privacy-friendly analytics or forms in the future, we will update this page to describe them.</li>
+  <li><strong>No analytics or forms today.</strong> We do not currently use analytics trackers or online submission forms. We do <strong>not sell</strong> personal data, and we do <strong>not sell sensitive personal data</strong> (Florida Statutes &sect; 501.715). If we add privacy-friendly analytics or forms in the future, we will update this page to describe them.</li>
 </ul>
 
 <h2>External links</h2>
 <p>Our directory links to third-party websites, including providers, co-ops, tutors, curriculum publishers, evaluators, Step Up For Students, county school districts, and Florida Statutes. Those websites have their own privacy policies, and we are not responsible for their practices. Please review the privacy policy of any site you visit.</p>
 
 <h2>Children&rsquo;s privacy</h2>
-<p>This site is intended for parents, guardians, and adult educators. We do not knowingly collect personal information from children under 13. If you believe a child under 13 has sent us personal information, please email {CONTACT_LINK} and we will delete it.</p>
+<p>This site is intended <strong>solely for parents, guardians, and adult educators (18 and older)</strong>. We do not knowingly collect personal information from children under 13. If you believe a child under 13 has sent us personal information, please email {CONTACT_LINK} and we will delete it immediately.</p>
 
 <h2>Corrections and deletion</h2>
 <p>You can ask us to correct or delete any information you have sent us, or to correct or remove a listing, at any time by emailing {CONTACT_LINK}. We will respond promptly.</p>
@@ -826,15 +827,20 @@ def build_terms_page():
 <p>Florida Homeschool Directory is an independent, parent-run informational directory. It is <strong>not</strong> affiliated with, endorsed by, or sponsored by Step Up For Students, the Florida Department of Education, the Florida Parent-Educators Association (FPEA), or any county school district. Names of these organizations appear only to help families find official information.</p>
 
 <h2>Informational only &mdash; not legal, tax, or educational advice</h2>
-<p>Quick Facts, Florida Statute summaries, and Step Up checklists on this site are general information only. Scholarship rules, purchasing guidelines, and state requirements change, often every year. Before paying for or enrolling in any program, always verify the current rules directly with the current Step Up For Students family handbook, the official Florida Statutes, and your county school district Home Education office.</p>
+<p>Quick Facts, Florida Statute summaries, and Step Up checklists on this site are <strong>general informational content only</strong>. They are <strong>not legal, tax, or educational advice</strong>. Scholarship rules, purchasing guidelines, and state requirements change, often every year. Before paying for or enrolling in any program, always verify the current rules directly with the Florida Department of Education, your county school district Home Education office, your Step Up EMA portal or the current Step Up For Students family handbook, the official Florida Statutes, or a Florida attorney.</p>
 
 <h2>No vetting, endorsement, or background checks</h2>
 <p>Listings&mdash;including any &ldquo;Reimbursement-ready,&rdquo; direct-pay, or other Step Up badges&mdash;are compiled from public sources or self-reported by providers. We do <strong>not</strong> conduct background checks, verify licenses or insurance, or endorse any provider, co-op, evaluator, or curriculum. A badge describes what a provider tells us or states publicly; it is not a Step Up approval. Parents and guardians are solely responsible for vetting providers, checking credentials and references, and ensuring their child&rsquo;s safety. Please see our <a href="{url()}#parent-tips">Parent Tips</a> for practical questions to ask.</p>
+<p>For evaluators, parents should verify active Florida Department of Education (FLDOE) educator certification directly with FLDOE before booking.</p>
 
-<h2>Listing accuracy, submissions &amp; takedown / removal requests</h2>
+<h2>Third-party pricing, schedules, and policies (&ldquo;AS IS&rdquo;)</h2>
+<p>Listings may quote specific tuition, prices, fees, schedules, class sizes or ratios, ages, and policies. These details are summarized from public sources or provider submissions as of their review date, may change without notice, and are provided <strong>&ldquo;AS IS&rdquo;</strong> without warranty of any kind. Always confirm current details directly with the provider before enrolling or paying.</p>
+
+<h2>Copyright / DMCA &amp; Listing Takedown</h2>
 <ul>
   <li>Providers or representatives who submit a listing confirm that they are authorized to represent that organization, and they grant us permission to display the submitted business information on this site.</li>
-  <li>Any business, co-op, evaluator, or trademark holder may email {CONTACT_LINK} at any time to claim, correct, or request prompt removal of a listing.</li>
+  <li><strong>Listing corrections or removal:</strong> any business, co-op, evaluator, or trademark holder may email {CONTACT_LINK} at any time to claim, correct, or request prompt removal of a listing.</li>
+  <li><strong>Copyright complaints:</strong> if you believe content on this site (including text, logos, or images) infringes your copyright, email {CONTACT_LINK} with the location (URL) of the material, a description of the copyrighted work, your contact information, a statement that you have a good-faith belief the use is not authorized, a statement that the information in your notice is accurate, and your physical or electronic signature. We will review and respond promptly, including removing material where appropriate.</li>
   <li>We try to keep listings accurate and current, but information can change or become outdated. We reserve the right to edit, decline, or remove any listing at our discretion.</li>
 </ul>
 
@@ -842,10 +848,13 @@ def build_terms_page():
 <p>Links to third-party websites are provided for convenience. We do not control and are not responsible for the content, availability, or practices of those sites.</p>
 
 <h2>No warranties &amp; limitation of liability</h2>
-<p>This website and its content are provided &ldquo;as is&rdquo; and &ldquo;as available,&rdquo; without warranties of any kind, express or implied, including accuracy, completeness, or fitness for a particular purpose. To the fullest extent permitted by Florida law, Florida Homeschool Directory and its operators are not liable for any direct, indirect, incidental, or consequential loss or damage arising from your use of this site, reliance on its content, or dealings with any listed provider or linked website.</p>
+<p>This website and its content are provided <strong>&ldquo;AS IS&rdquo;</strong> and &ldquo;as available,&rdquo; without warranties of any kind, express or implied, including accuracy, completeness, or fitness for a particular purpose. To the fullest extent permitted by Florida law, Florida Homeschool Directory and its operators are not liable for any direct, indirect, incidental, special, or consequential loss or damage arising from your use of this site, reliance on its content, or dealings with any listed provider or linked website.</p>
 
-<h2>Governing law</h2>
-<p>These terms are governed by the laws of the State of Florida.</p>
+<h2>Indemnification</h2>
+<p>You agree to indemnify and hold harmless Florida Homeschool Directory and its operators from any claims, losses, liabilities, and expenses (including reasonable attorneys&rsquo; fees) arising out of your use of this site, your violation of these terms, or any listing information you submit, to the extent permitted by law.</p>
+
+<h2>Governing law &amp; venue</h2>
+<p>These terms are governed by the laws of the State of Florida, without regard to its conflict-of-law rules. Any dispute arising out of or relating to this site or these terms shall be brought exclusively in the state or federal courts located in Hillsborough County, Florida, and you consent to the jurisdiction of those courts.</p>
 
 <h2>Changes to these terms</h2>
 <p>We may update these terms from time to time. Changes take effect when posted on this page with an updated date above.</p>
@@ -867,10 +876,10 @@ def build_disclosure_page():
 <p>Directory access is free for Florida homeschool families, and basic listings are free for providers, co-ops, tutors, and evaluators.</p>
 
 <h2>Possible future affiliate links</h2>
-<p>To help keep the directory free, some outbound links&mdash;such as links to curriculum publishers or to stationery and stamp vendors in our Provider Resources&mdash;may become affiliate links in the future. If that happens, we may earn a small commission at no extra cost to you if you make a purchase through those links. Any purchase is always your choice, and you can go directly to a company&rsquo;s website instead.</p>
+<p>To help keep the directory free, some outbound links&mdash;such as links to curriculum publishers or to stationery and stamp vendors in our Provider Resources&mdash;may become affiliate links in the future. If that happens, we may earn a small commission at no extra cost to you if you make a purchase through those links. When affiliate links go live, a short inline disclosure will appear right beside or above those links, such as: <em>&ldquo;Affiliate link &mdash; we may earn a commission at no extra cost to you.&rdquo;</em> Any purchase is always your choice, and you can go directly to a company&rsquo;s website instead.</p>
 
 <h2>Possible future featured or sponsored placements</h2>
-<p>We may also offer clearly labeled paid &ldquo;Featured&rdquo; or sponsored placements for providers in the future. Paid placements will always be clearly marked as sponsored or featured. Being listed on this site&mdash;paid or free&mdash;does not mean we endorse or have vetted a provider. See our <a href="{url('terms/')}">Terms of Use &amp; Disclaimer</a>.</p>
+<p>We may offer paid placements for providers in the future. When paid placements go live, each paid card will be clearly labeled <strong>&ldquo;Sponsored&rdquo;</strong> or <strong>&ldquo;Paid Placement&rdquo;</strong> (not just &ldquo;Featured&rdquo;). A paid placement only means the provider paid for visibility; it <strong>never</strong> means the provider is vetted, background-checked, or Step Up approved. Being listed on this site&mdash;paid or free&mdash;does not mean we endorse or have vetted a provider. See our <a href="{url('terms/')}">Terms of Use &amp; Disclaimer</a>.</p>
 
 <h2>Our approach</h2>
 <p>We aim to list resources because they are useful to Florida homeschool families, not because of any payment. If this changes, we will update this page.</p>
