@@ -824,13 +824,13 @@ FAVICON = '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 40"><rect wid
 
 
 
-COUNTY_ORDER = ["pinellas", "pasco", "polk", "orange", "sarasota", "manatee", "seminole", "brevard", "lake", "lee", "collier", "duval", "miami-dade", "broward", "palm-beach", "volusia", "osceola", "st-johns", "alachua", "escambia", "leon", "marion", "st-lucie", "clay", "okaloosa", "bay", "santa-rosa", "hernando", "charlotte", "citrus", "indian-river", "martin", "flagler", "nassau"]
+COUNTY_ORDER = ["pinellas", "pasco", "polk", "orange", "sarasota", "manatee", "seminole", "brevard", "lake", "lee", "collier", "duval", "miami-dade", "broward", "palm-beach", "volusia", "osceola", "st-johns", "alachua", "escambia", "leon", "marion", "st-lucie", "clay", "okaloosa", "bay", "santa-rosa", "hernando", "charlotte", "citrus", "indian-river", "martin", "flagler", "nassau", "sumter", "highlands", "monroe", "walton", "putnam"]
 FL_REGIONS = [
     ("Tampa Bay & Nature Coast", "Coming soon"),
     ("Central Florida", "Coming soon"),
     ("Northeast Florida", "Coming soon"),
     ("Southwest Florida", "Coming soon"),
-    ("South Florida", "Monroe"),
+    ("South Florida", "Coming soon"),
     ("North Florida & Panhandle", "Coming soon"),
 ]
 

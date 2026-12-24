@@ -1,0 +1,46 @@
+{
+  "slug": "monroe",
+  "name": "Monroe",
+  "region": "South Florida",
+  "last_verified": "December 2026",
+  "intro": "Homeschool groups and home education resources in Monroe County and the Florida Keys, including Key Largo, Islamorada, Marathon, and Key West.",
+  "office": {
+    "name": "Monroe County School District Home Education",
+    "url": "https://www.keysschools.com/",
+    "address": "Monroe County School District, 241 Trumbo Road, Key West, FL 33040",
+    "phone": "305-293-1400 ext. 54443",
+    "email": "ayesha.osborne@keysschools.com",
+    "notes": "Official Home Education office for families registering as home education students in Monroe County. The contact name, phone extension, and email are listed in the Florida Department of Education's directory of district home education contacts.",
+    "links": [
+      [
+        "FLDOE district home education contacts",
+        "https://www.fldoe.org/schools/school-choice/home-edu/district-home-edu-contacts.stml"
+      ]
+    ]
+  },
+  "providers": [],
+  "coops": [
+    {
+      "name": "Southernmost Learning",
+      "url": "https://www.thehomeschoolmom.com/local/southernmost-learning/",
+      "location": "Key Largo and the Florida Keys",
+      "areas": [
+        "Key Largo",
+        "Florida Keys",
+        "Monroe"
+      ],
+      "type": "Homeschool group (nature & wildlife lessons, playground meetups)",
+      "summary": "Homeschool group serving Key Largo and the Florida Keys, offering weekly lessons on wildlife and nature for all ages and grades, weekly playground meet-ups, and planned life-skill lessons for students 10 and up. Listed by TheHomeSchoolMom and Florida Homeschool Resource."
+    },
+    {
+      "name": "Monroe County groups on FPEA",
+      "url": "https://fpea.com/group-county/monroe",
+      "location": "Monroe County, FL",
+      "areas": [
+        "Monroe"
+      ],
+      "type": "FPEA county group directory",
+      "summary": "The Florida Parent-Educators Association (FPEA) county page listing homeschool support groups, co-ops, and umbrella schools associated with Monroe County (note: several groups on this page, such as Homestead Homeschoolers and The Healthy Utilization of Brains in Margate, are based in Miami-Dade or Broward)."
+    }
+  ]
+}

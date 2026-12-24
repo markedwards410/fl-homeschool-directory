@@ -1,0 +1,45 @@
+{
+  "slug": "putnam",
+  "name": "Putnam",
+  "region": "Northeast Florida",
+  "last_verified": "December 2026",
+  "intro": "Homeschool co-ops, support groups, and home education resources in Putnam County, including Palatka, Interlachen, Crescent City, and East Palatka.",
+  "office": {
+    "name": "Putnam County School District Home Education",
+    "url": "https://www.putnamschools.org/page/home-education-information",
+    "address": "PCSD District Office, 2nd floor, Home Education, 200 Reid Street, Palatka, FL 32177",
+    "phone": "(386) 329-0532 ext. 1253",
+    "email": "homeschool@my.putnamschools.org",
+    "notes": "Official Home Education office for families registering as home education students in Putnam County. The district's Home Education page lists this email, phone extension, and location, and notes that Putnam County accepts unofficial transcripts from Putnam FLEX or FLVS Flex as an annual reporting option.",
+    "links": [
+      [
+        "Putnam Virtual School / Putnam FLEX",
+        "https://www.putnamschools.org/o/pvs/"
+      ]
+    ]
+  },
+  "providers": [],
+  "coops": [
+    {
+      "name": "Heritage Homeschoolers of Florida",
+      "url": "https://www.homeschool-life.com/3183/",
+      "location": "Palatka, FL",
+      "areas": [
+        "Palatka",
+        "Putnam"
+      ],
+      "type": "Christian homeschool co-op (K–12)",
+      "summary": "Christian homeschool co-op that meets in Palatka on the 2nd and 4th Thursday of each month, with two class periods, opening assembly, and lunch. Classes adapt each year to enrolled families and have included science, art, PE, biology, history, debate, nature study, and Bible, for K–12th grade."
+    },
+    {
+      "name": "Putnam County groups on FPEA",
+      "url": "https://fpea.com/group-county/putnam",
+      "location": "Putnam County, FL",
+      "areas": [
+        "Putnam"
+      ],
+      "type": "FPEA county group directory",
+      "summary": "The Florida Parent-Educators Association (FPEA) county page listing homeschool support groups, co-ops, and umbrella schools associated with Putnam County (currently listing the statewide Citizen's High School umbrella program)."
+    }
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "slug": "highlands",
+  "name": "Highlands",
+  "region": "Heartland (South Central Florida)",
+  "last_verified": "December 2026",
+  "intro": "Homeschool learning centers, co-ops, and support groups in Highlands County, including Sebring, Avon Park, and Lake Placid.",
+  "office": {
+    "name": "School Board of Highlands County Home Education",
+    "url": "https://www.fldoe.org/schools/school-choice/home-edu/district-home-edu-contacts.stml",
+    "address": "School Board of Highlands County, 426 School Street, Sebring, FL 33870",
+    "phone": "863-471-5679 ext. 18212",
+    "email": "waltersc@highlands.k12.fl.us",
+    "notes": "Official Home Education office for families registering as home education students in Highlands County. The contact name, phone extension, and email are listed in the Florida Department of Education's directory of district home education contacts; the district office address is from the School Board of Highlands County website.",
+    "links": [
+      [
+        "School Board of Highlands County",
+        "https://www.highlands.k12.fl.us/"
+      ]
+    ]
+  },
+  "providers": [
+    {
+      "name": "Legibee Learning Academy",
+      "url": "https://legibeeacademy.com/",
+      "location": "Sebring (939 State Road 17 N, Sebring, FL 33870)",
+      "areas": [
+        "Sebring",
+        "Avon Park",
+        "Highlands"
+      ],
+      "category": "Math & Reading Intervention, Tutoring & Enrichment",
+      "tags": [
+        "tutoring",
+        "math",
+        "reading",
+        "intervention",
+        "enrichment",
+        "small group"
+      ],
+      "step_up": "approved",
+      "step_up_note": "Its homepage says “Approved Provider Step Up For Students Accepted: Use PEP & FES-UA scholarships for tuition & materials!” and “100% Step Up Approved PEP & FES-UA direct scholarship friendly.” Confirm in EMA before paying.",
+      "summary": "Teacher-led math and reading intervention academy in Sebring, Florida, offering diagnostic assessments, micro-group intervention capped at small groups, tutoring, and enrichment classes. It says it accepts public, private, and homeschool students. Phone: 1 (863) 288-0197; school hours Tuesday–Friday, 12 PM–5 PM. Listed as a Highlands County homeschool learning community by Florida Homeschool Resource and The Homeschool Hive."
+    }
+  ],
+  "coops": [
+    {
+      "name": "Classical Conversations – Central SW FL",
+      "url": "https://fpea.com/groups/classical-conversations-central-sw-fl",
+      "location": "Central & Southwest Florida (includes a Sebring location)",
+      "areas": [
+        "Sebring",
+        "Highlands",
+        "Wauchula"
+      ],
+      "type": "Classical Christian homeschool community",
+      "summary": "Classical, Christian homeschool communities that meet once a week for academic classes and support, with several locations across Central and Southwest Florida, including Sebring. Listed by FPEA under Highlands County."
+    },
+    {
+      "name": "Highlands County groups on FPEA",
+      "url": "https://fpea.com/group-county/highlands",
+      "location": "Highlands County, FL",
+      "areas": [
+        "Highlands"
+      ],
+      "type": "FPEA county group directory",
+      "summary": "The Florida Parent-Educators Association (FPEA) county page listing homeschool support groups, co-ops, and umbrella schools associated with Highlands County, including Classical Conversations – Central SW FL (Sebring location) and the statewide Citizen's High School umbrella program."
+    }
+  ]
+}

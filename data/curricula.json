@@ -110,6 +110,89 @@
       "format": "Online public and private school programs",
       "approach": "Varies by school",
       "summary": "Online education provider offering online public and private school programs for elementary, middle, and high school. Check whether a specific K12 program fits your home education or PEP setup."
+    },
+    {
+      "name": "Sonlight",
+      "official_url": "https://www.sonlight.com/",
+      "affiliate_url": "",
+      "subjects": [
+        "Full curriculum",
+        "History",
+        "Literature",
+        "Language Arts",
+        "Science",
+        "Bible"
+      ],
+      "grades": "Pre-K–12",
+      "format": "Literature-based Instructor's Guides with scheduled books, packages by level",
+      "approach": "Christian",
+      "summary": "Christian homeschool curriculum for all ages built around great books and real literature, with open-and-go Instructor's Guides that schedule daily reading and lessons. Offers complete packages by level, placement tests, and homeschool advisors."
+    },
+    {
+      "name": "My Father's World",
+      "official_url": "https://www.mfwbooks.com/",
+      "affiliate_url": "",
+      "subjects": [
+        "Full curriculum",
+        "History",
+        "Bible",
+        "Science",
+        "Language Arts"
+      ],
+      "grades": "Preschool–12",
+      "format": "Complete grade-level and themed packages using living books",
+      "approach": "Christian",
+      "summary": "Christian homeschool curriculum offering complete packages from preschool through 12th grade, organized around themes and a 'Family Learning Cycle.' Shop by grade or by theme; describes its approach in its Philosophy and Beliefs pages."
+    },
+    {
+      "name": "BJU Press Homeschool",
+      "official_url": "https://www.bjupresshomeschool.com/",
+      "affiliate_url": "",
+      "subjects": [
+        "Full curriculum",
+        "Math",
+        "Science",
+        "Language Arts",
+        "History",
+        "Bible"
+      ],
+      "grades": "K–12",
+      "format": "Textbooks, worktexts, video courses, and online/parent-led formats",
+      "approach": "Christian",
+      "summary": "Christian homeschool curriculum from BJU Press built around biblical worldview shaping, active learning, and critical thinking, with online and parent-led formats."
+    },
+    {
+      "name": "Master Books",
+      "official_url": "https://www.masterbooks.com/",
+      "affiliate_url": "",
+      "subjects": [
+        "Science",
+        "Language Arts",
+        "History",
+        "Math",
+        "Bible",
+        "Electives"
+      ],
+      "grades": "K–12",
+      "format": "Textbooks, workbooks, and curriculum sets",
+      "approach": "Christian (creation-based)",
+      "summary": "Christian homeschool curriculum publisher offering a Bible-based approach across subjects for grades K–12, including science, language arts, history, apologetics, and electives, with scope and sequence and placement tests."
+    },
+    {
+      "name": "Memoria Press",
+      "official_url": "https://www.memoriapress.com/",
+      "affiliate_url": "",
+      "subjects": [
+        "Classical curriculum",
+        "Latin",
+        "Literature",
+        "Math",
+        "Christian Studies"
+      ],
+      "grades": "Preschool–12",
+      "format": "Full-year curriculum packages, guides, and read-aloud sets",
+      "approach": "Classical Christian",
+      "summary": "Family-run publisher of classical Christian curriculum for home and private schools, with full-year packages and materials in Latin, Greek, literature, logic, math, phonics, and Christian studies from preschool through 12th grade."
     }
   ]
 }

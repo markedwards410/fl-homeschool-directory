@@ -1,0 +1,157 @@
+{
+  "slug": "walton",
+  "name": "Walton",
+  "region": "North Florida & Panhandle",
+  "last_verified": "December 2026",
+  "intro": "Homeschool co-ops, enrichment programs, tutoring, and support groups in Walton County, including Santa Rosa Beach, Miramar Beach, 30A, Freeport, and DeFuniak Springs.",
+  "office": {
+    "name": "Walton County School District Home Education Office",
+    "url": "https://www.walton.k12.fl.us/page/home-education",
+    "address": "Walton County School District, 145 Park Street, DeFuniak Springs, FL 32435",
+    "phone": "850-892-1100 ext. 1822",
+    "email": "wcsdhomeed@walton.k12.fl.us",
+    "notes": "Official Home Education office for families registering as home education students in Walton County. The district's Home Education page explains Notice of Intent, portfolio, and annual evaluation requirements and says families register by submitting a completed Notice of Intent to the WCSD Home Education Office. The phone extension and email are the Home Education contact listed by the Florida Department of Education.",
+    "links": []
+  },
+  "providers": [
+    {
+      "name": "Wildlife 30A (30A Nature School)",
+      "url": "https://www.wildlifenatureschool30a.com/",
+      "location": "Santa Rosa Beach, FL",
+      "areas": [
+        "Santa Rosa Beach",
+        "30A",
+        "Walton"
+      ],
+      "category": "Faith-Based Outdoor Homeschool Enrichment (Ages 7–12)",
+      "tags": [
+        "nature",
+        "outdoor",
+        "enrichment",
+        "faith-based",
+        "ages 7-12"
+      ],
+      "step_up": "direct-pay",
+      "step_up_note": "Its site says “We are a STEP UP FOR STUDENTS Scholarship Vendor: you can pay directly through SUFS Portal!” Confirm in EMA before paying.",
+      "summary": "Faith-based homeschool enrichment program in Santa Rosa Beach, Florida, focused on learning through curiosity, adventure, life skills, and outdoor games, including nature study, wilderness skills such as shelter building and tracking, nature arts and crafts, and outdoor games in local state parks. Offers enrollment to kids ages 7–12."
+    },
+    {
+      "name": "30A Adventure Academy",
+      "url": "https://www.30aadventureacademy.com/",
+      "location": "Santa Rosa Beach / 30A area, FL",
+      "areas": [
+        "Santa Rosa Beach",
+        "30A",
+        "Walton"
+      ],
+      "category": "Faith & Outdoor Homeschool Classes and Seasonal Co-op",
+      "tags": [
+        "outdoor",
+        "adventure",
+        "faith-based",
+        "co-op",
+        "surf"
+      ],
+      "step_up": "not-stated",
+      "step_up_note": "Its FAQ answers “Can we use the PEP scholarship?” with “Tuition is eligible for 100% reimbursement through the PEP scholarship, subject to the scholarship's approval and requirements,” explaining that families pay tuition out of pocket first and then submit payment documentation for reimbursement.",
+      "summary": "Hands-on, adventure-based education rooted in Christ's teachings, bringing students into nature through surfing, hiking, foraging, and outdoor exploration, with practical skills such as water purification, fire making, shelter building, navigation, and basic first aid. A local 30A guide describes its seasonal homeschool co-op in Santa Rosa Beach with spring and fall semesters."
+    },
+    {
+      "name": "Abadie Academy",
+      "url": "https://www.abadieacademy.com/",
+      "location": "Santa Rosa Beach, FL",
+      "areas": [
+        "Santa Rosa Beach",
+        "30A",
+        "Walton"
+      ],
+      "category": "Nonprofit Homeschool Tutoring Center & Co-op (K–8)",
+      "tags": [
+        "tutoring",
+        "K-8",
+        "co-op",
+        "nonprofit",
+        "certified teachers"
+      ],
+      "step_up": "not-stated",
+      "step_up_note": "No Step Up statement found on its site.",
+      "summary": "Nonprofit tutoring center in Santa Rosa Beach, Florida, serving homeschool students in all subjects Monday–Thursday, 8:30–1:30pm, with individual and small-group tutoring after 1:30pm and homeschool curriculum support in all subjects for grades K–8 by Florida certified teachers. Phone: 1-850-687-0643."
+    }
+  ],
+  "coops": [
+    {
+      "name": "SoWal Homeschoolers",
+      "url": "https://www.sowalhomeschoolers.com/",
+      "location": "Santa Rosa Beach, FL",
+      "areas": [
+        "Santa Rosa Beach",
+        "South Walton",
+        "Walton"
+      ],
+      "type": "Homeschool enrichment co-op (Pre-K–high school)",
+      "summary": "Homeschool enrichment co-op in Santa Rosa Beach, Florida, for Pre-K through high school students, with parents actively involved. Every other Tuesday it offers about 20 enrichment classes such as cooking, art, theater, science, and geography; every other Wednesday is a Christ-centered midweek meeting. Also offers field trips, Lego and robotics leagues, and graduations."
+    },
+    {
+      "name": "Schoolhouse 30A",
+      "url": "https://schoolhouse30a.com/",
+      "location": "Santa Rosa Beach (The Community Church, 3524 US Hwy 98, Santa Rosa Beach)",
+      "areas": [
+        "Santa Rosa Beach",
+        "30A",
+        "Walton"
+      ],
+      "type": "Faith-based homeschool co-op (Ages 9–12)",
+      "summary": "Small, faith-based homeschool co-op meeting one day a week (Mondays, 9:00 a.m.–2:00 p.m.) where students ages 9–12 explore social studies, science, PE, and art with Christ-centered values, using Layers of Learning curriculum. Its site says tuition is eligible for reimbursement through Step Up For Students (PEP & UA Scholarship) and that fall 2026 is full with a waitlist."
+    },
+    {
+      "name": "Traditions of Roman Catholic Homes (T.O.R.C.H.)",
+      "url": "https://fpea.com/groups/traditions-roman-catholic-homes-torch",
+      "location": "Walton County (Freeport, Santa Rosa Beach, DeFuniak Springs)",
+      "areas": [
+        "Freeport",
+        "Santa Rosa Beach",
+        "DeFuniak Springs",
+        "Walton"
+      ],
+      "type": "Catholic homeschool support group",
+      "summary": "Association of lay faithful established to support Catholic homeschooling families living in Walton County, Florida, with most events in the Freeport, Santa Rosa Beach, and DeFuniak Springs areas. Listed by FPEA as a Support group in Walton County and by NWFL HUB."
+    },
+    {
+      "name": "LifeWorks Academy",
+      "url": "https://fpea.com/groups/lifeworks-academy",
+      "location": "DeFuniak Springs (461 Stewart Dr., Defuniak Springs, FL 32433)",
+      "areas": [
+        "DeFuniak Springs",
+        "Walton"
+      ],
+      "type": "Private school umbrella program & co-op",
+      "summary": "Registered with the FLDOE as a private school; its umbrella program includes transcript services, graduation, field trips, testing, and a variety of co-op classes. Listed by FPEA as a Co-op in Walton County."
+    },
+    {
+      "name": "Emerald Coast Co-op",
+      "url": "https://www.emeraldcoastcoop.com/",
+      "location": "Emerald Coast (includes Santa Rosa Beach and Miramar Beach)",
+      "areas": [
+        "Santa Rosa Beach",
+        "Miramar Beach",
+        "Walton",
+        "Okaloosa"
+      ],
+      "type": "Christian parent-led co-op",
+      "summary": "Christian homeschool community serving families throughout Destin, Fort Walton Beach, Niceville, Navarre, Crestview, Santa Rosa Beach, Miramar Beach, and the surrounding Emerald Coast, meeting weekly on Friday mornings with enrichment classes, field trips, and park days."
+    },
+    {
+      "name": "NWFL HUB",
+      "url": "https://www.nwflhub.com/",
+      "location": "Northwest Florida (Escambia, Santa Rosa, Okaloosa, and Walton counties)",
+      "areas": [
+        "Walton",
+        "Okaloosa",
+        "Santa Rosa",
+        "Escambia"
+      ],
+      "type": "Regional homeschool resource network",
+      "summary": "Volunteer-run, non-profit Northwest Florida resource network connecting home education families with co-ops, support groups, umbrella and hybrid schools, classes, tutors, evaluators, field trips, and Step Up For Students scholarship information across Escambia, Santa Rosa, Okaloosa, and Walton counties."
+    }
+  ]
+}

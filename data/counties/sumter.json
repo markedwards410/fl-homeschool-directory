@@ -1,0 +1,29 @@
+{
+  "slug": "sumter",
+  "name": "Sumter",
+  "region": "Central Florida",
+  "last_verified": "December 2026",
+  "intro": "Homeschool groups, co-ops, and home education resources in Sumter County, including The Villages, Wildwood, Bushnell, Coleman, and Webster.",
+  "office": {
+    "name": "Sumter County Schools Home Education (School Choice)",
+    "url": "https://www.sumter.k12.fl.us/home-education",
+    "address": "Sumter County Schools, 2680 West County Road 476, Bushnell, FL 33513",
+    "phone": "(352) 793-2315, ext. 50312",
+    "email": "school-choice@sumter.k12.fl.us",
+    "notes": "Official Home Education office for families registering as home education students in Sumter County. The district's Home Education page posts the Letter of Intent, annual evaluation form, and athletics policy, lists this phone extension, and gives office hours Monday–Friday, 8:00 AM–4:00 PM. The email is the Home Education contact email listed by the Florida Department of Education.",
+    "links": []
+  },
+  "providers": [],
+  "coops": [
+    {
+      "name": "Sumter County groups on FPEA",
+      "url": "https://fpea.com/group-county/sumter",
+      "location": "Sumter County, FL",
+      "areas": [
+        "Sumter"
+      ],
+      "type": "FPEA county group directory",
+      "summary": "The Florida Parent-Educators Association (FPEA) county page listing homeschool support groups, co-ops, and umbrella schools associated with Sumter County, including Classical Conversations – Belleview and Citrus County Christian Homeschool Group (neighboring-county groups) and the statewide Citizen's High School umbrella program."
+    }
+  ]
+}
