@@ -1,0 +1,59 @@
+{
+  "slug": "baker",
+  "name": "Baker",
+  "region": "Northeast Florida",
+  "last_verified": "December 2026",
+  "intro": "Homeschool programs, support groups, and home education resources in Baker County, including Macclenny, Glen St. Mary, and Sanderson.",
+  "office": {
+    "name": "Baker County School District Home Education (ESE/Student Services Office)",
+    "url": "https://www.fldoe.org/schools/school-choice/home-edu/district-home-edu-contacts.stml",
+    "address": "Baker County ESE/Student Services Office, 420 S. 8th Street, Macclenny, FL 32063",
+    "phone": "(904) 259-7825",
+    "email": "homeeducation@bakerk12.org",
+    "notes": "Official Home Education office for families registering as home education students in Baker County. The district's Home Education Letter of Intent says to return the form to Angie Crews, Baker County ESE/Student Services Office, 420 S. 8th Street, Macclenny, FL 32063, office phone (904) 259-7825, homeeducation@bakerk12.org. The Florida Department of Education's directory of district home education contacts lists Angela Crews as the Home Education contact at 904-259-7825, angela.crews@bakerk12.org.",
+    "links": [
+      [
+        "Baker County Home Education Letter of Intent (PDF)",
+        "https://resources.finalsite.net/images/v1736967605/bakerk12org/quev8hj6a7lnwftcoezm/HomeEducationLetterofIntent01152025.pdf"
+      ]
+    ]
+  },
+  "providers": [
+    {
+      "name": "Baker County Homeschool Education Center (BCHEC)",
+      "url": "https://www.bakercountyhomeschool.com/",
+      "location": "627 South 5th St., Macclenny, FL 32063",
+      "areas": [
+        "Macclenny",
+        "Baker"
+      ],
+      "type": "Christian homeschool education center / hybrid program",
+      "step_up": "not-stated",
+      "step_up_note": "Its site links information on how to apply for the PEP Scholarship (Step Up For Students) but does not state that it accepts Step Up payments directly. Confirm payment options with BCHEC and in EMA before enrolling.",
+      "summary": "Christian-based homeschool educational program in Macclenny combining individualized instruction, certified educators, hands-on learning, and a daily devotional, currently serving kindergarten through 7th grade (expanding to 8th grade for 2027–2028). School hours are Monday–Thursday, 9:00 AM–3:00 PM, and families can join its waiting list. Contact: 904-259-3455, education@bakercountyhomeschool.com."
+    }
+  ],
+  "coops": [
+    {
+      "name": "Home Education Resources and Information (HERI)",
+      "url": "https://fpea.com/groups/home-education-resources-and-information-heri",
+      "location": "Northeast Florida (serves Baker County)",
+      "areas": [
+        "Baker",
+        "Northeast Florida"
+      ],
+      "type": "Regional homeschool support organization",
+      "summary": "Non-profit, volunteer organization that assists home educators in the Northeast Florida and Southeast Georgia regions, serving 400-plus members in Baker, Bradford, Camden, Clay, Duval, Marion, Nassau, St. Johns, and Volusia counties. Listed by FPEA as a support group in Baker County."
+    },
+    {
+      "name": "Baker County groups on FPEA",
+      "url": "https://fpea.com/group-county/baker",
+      "location": "Baker County, FL",
+      "areas": [
+        "Baker"
+      ],
+      "type": "FPEA county group directory",
+      "summary": "The Florida Parent-Educators Association (FPEA) county page listing homeschool support groups, co-ops, and umbrella schools associated with Baker County, currently listing Home Education Resources and Information (HERI) and the statewide Citizen's High School umbrella program."
+    }
+  ]
+}

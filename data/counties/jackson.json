@@ -1,0 +1,60 @@
+{
+  "slug": "jackson",
+  "name": "Jackson",
+  "region": "North Florida & Panhandle",
+  "last_verified": "December 2026",
+  "intro": "Homeschool enrichment programs, support groups, and home education resources in Jackson County, including Marianna, Sneads, Graceville, and Malone.",
+  "office": {
+    "name": "Jackson County School District Home Education",
+    "url": "https://www.jcsb.org/enrollment",
+    "address": "Jackson County School District, 2903 Jefferson Street, Marianna, FL 32446",
+    "phone": "850-482-1200 x 30247",
+    "email": "susan.burgan@jcsb.org",
+    "notes": "Official Home Education contact for families registering as home education students in Jackson County. The district's Enrollment page explains that families operating under the Home Education Program (Florida Statute 1002.41) must register with the district by submitting a Notice of Intent to Establish a Home Education Program within 30 days of beginning homeschooling, and lists the district office at 2903 Jefferson Street, Marianna. The Home Education contact (Susan Burgan, Student Engagement Specialist, 850-482-1200 x 30247, susan.burgan@jcsb.org) is listed in the Florida Department of Education's directory of district home education contacts.",
+    "links": [
+      [
+        "Florida DOE district home education contacts",
+        "https://www.fldoe.org/schools/school-choice/home-edu/district-home-edu-contacts.stml"
+      ]
+    ]
+  },
+  "providers": [
+    {
+      "name": "Kids By Design",
+      "url": "https://www.homeschoolmarianna.com/",
+      "location": "4404A Lafayette Street, Marianna, FL 32446",
+      "areas": [
+        "Marianna",
+        "Jackson"
+      ],
+      "type": "Montessori-inspired homeschool enrichment academies and tutoring",
+      "step_up": "direct-pay",
+      "step_up_note": "Its homepage says: “To Use Step Up Direct Pay: Use Discount Code ‘STEP’ to complete your registration and then select our academy from your Step Up service menu in the ScholarShop.” Confirm availability in EMA before paying.",
+      "summary": "Montessori-inspired homeschool and summer enrichment program in Marianna offering hands-on academies in cultural exploration, agriculture, trades, and culinary arts for ages 5–14, organized into Sprouts (ages 5–7), Junior (ages 8–10), and Academy (ages 11–14) groups. It also describes itself as a resource hub for tutoring, educational events, and youth classes. Contact: 352-222-0375, team@homeschoolmarianna.com."
+    }
+  ],
+  "coops": [
+    {
+      "name": "Chipola Home Educators (CHE)",
+      "url": "https://www.homeschool-life.com/fl/chipolahomeeducators/",
+      "location": "Jackson County, FL",
+      "areas": [
+        "Marianna",
+        "Jackson",
+        "Chipola"
+      ],
+      "type": "Christian homeschool support group",
+      "summary": "Christian homeschool support group located in Jackson County, serving families throughout the surrounding area. It offers monthly educational and recreational field trips, playdates, park days, teen events, and monthly enrichment classes such as art, cooking, and science, with flexible participation. Its site notes enrollment is currently closed and reopens in August. Also listed by FPEA as a support group in Jackson County."
+    },
+    {
+      "name": "Jackson County groups on FPEA",
+      "url": "https://fpea.com/group-county/jackson",
+      "location": "Jackson County, FL",
+      "areas": [
+        "Jackson"
+      ],
+      "type": "FPEA county group directory",
+      "summary": "The Florida Parent-Educators Association (FPEA) county page listing homeschool support groups, co-ops, and umbrella schools associated with Jackson County, currently listing Chipola Home Educators and the statewide Citizen's High School umbrella program."
+    }
+  ]
+}

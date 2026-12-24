@@ -1,0 +1,34 @@
+{
+  "slug": "desoto",
+  "name": "DeSoto",
+  "region": "Heartland (South Central Florida)",
+  "last_verified": "December 2026",
+  "intro": "Homeschool groups and home education resources in DeSoto County, including Arcadia and Nocatee.",
+  "office": {
+    "name": "School District of DeSoto County Home Education (Department of Student Services)",
+    "url": "https://www.fldoe.org/schools/school-choice/home-edu/district-home-edu-contacts.stml",
+    "address": "Department of Student Services, 310 W Whidden Street, Arcadia, FL 34266",
+    "phone": "863-494-4222",
+    "email": "amy.bennett@desotoschools.com",
+    "notes": "Official Home Education office for families registering as home education students in DeSoto County. The district's Letter of Intent to Home Educate, issued by the Department of Student Services, says to return the form to the Department of Student Services, 310 W Whidden Street, Arcadia, FL 34266 (phone 863-993-1333). The Home Education contact (Amy Bennett, 863-494-4222, amy.bennett@desotoschools.com) is listed in the Florida Department of Education's directory of district home education contacts. The district website blocks automated checks, so this listing relies on the district's own form and the FLDOE directory.",
+    "links": [
+      [
+        "DeSoto County Letter of Intent to Home Educate (PDF)",
+        "https://resources.finalsite.net/images/v1726138554/desotoschoolscom/wvpci1is7vpcu4ut47qz/LetterofIntenttoHomeEducate.pdf"
+      ]
+    ]
+  },
+  "providers": [],
+  "coops": [
+    {
+      "name": "DeSoto County groups on FPEA",
+      "url": "https://fpea.com/group-county/desoto",
+      "location": "DeSoto County, FL",
+      "areas": [
+        "DeSoto"
+      ],
+      "type": "FPEA county group directory",
+      "summary": "The Florida Parent-Educators Association (FPEA) county page listing homeschool support groups, co-ops, and umbrella schools associated with DeSoto County, currently listing Classical Conversations – Central SW FL and Learning and Families (regional groups based in nearby counties) and the statewide Citizen's High School umbrella program."
+    }
+  ]
+}

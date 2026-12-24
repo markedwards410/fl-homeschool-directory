@@ -1,0 +1,46 @@
+{
+  "slug": "wakulla",
+  "name": "Wakulla",
+  "region": "North Florida & Panhandle",
+  "last_verified": "December 2026",
+  "intro": "Homeschool co-ops, support groups, and home education resources in Wakulla County, including Crawfordville, Sopchoppy, Panacea, and St. Marks.",
+  "office": {
+    "name": "Wakulla County School District Home Education",
+    "url": "https://www.wakullaschooldistrict.org/page/home-education",
+    "address": "Wakulla County School District, 69 Arran Road, Crawfordville, FL 32327",
+    "phone": "(850) 926-0065 ext. 9909",
+    "email": "Catherine.Cutchen@wcsb.us",
+    "notes": "Official Home Education office for families registering as home education students in Wakulla County. The district's Home Education page links the Home Education Information Packet, Intent to Home-School Letter, Home Education Participation Fees, Annual Evaluation, and Notice of Transfer forms, and lists Catherine Cutchen (Executive Director of Exceptional Student Education, (850) 926-0065 ext. 9909, Catherine.Cutchen@wcsb.us) and administrative secretary Renee Barrett (ext. 9900). The same contact is listed in the Florida Department of Education's directory of district home education contacts.",
+    "links": [
+      [
+        "Florida DOE district home education contacts",
+        "https://www.fldoe.org/schools/school-choice/home-edu/district-home-edu-contacts.stml"
+      ]
+    ]
+  },
+  "providers": [],
+  "coops": [
+    {
+      "name": "Forgotten Coast Homeschool Co-op (FCHC)",
+      "url": "https://www.forgottencoasthomeschool.com/",
+      "location": "Wakulla County, FL (teen program in Sopchoppy)",
+      "areas": [
+        "Crawfordville",
+        "Sopchoppy",
+        "Wakulla"
+      ],
+      "type": "Parent-led homeschool co-op",
+      "summary": "Homeschool co-op in Wakulla County that meets once a week from August until April, with five parent-led classrooms: Pre-K/K, Lower Elementary (1st–3rd), Upper Elementary (4th–5th), Middle School, and High School. It is also opening spots for middle and high school students in a Tuesday teen program in Sopchoppy (2 hours per week, with an approval process). Contact: forgottencoasthomeschool@gmail.com."
+    },
+    {
+      "name": "Wakulla County groups on FPEA",
+      "url": "https://fpea.com/group-county/wakulla",
+      "location": "Wakulla County, FL",
+      "areas": [
+        "Wakulla"
+      ],
+      "type": "FPEA county group directory",
+      "summary": "The Florida Parent-Educators Association (FPEA) county page listing homeschool support groups, co-ops, and umbrella schools associated with Wakulla County, currently listing the Tallahassee Christian Homeschool Forum (a private Google Group based in neighboring Leon County) and the statewide Citizen's High School umbrella program."
+    }
+  ]
+}

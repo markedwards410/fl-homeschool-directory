@@ -1,0 +1,34 @@
+{
+  "slug": "gadsden",
+  "name": "Gadsden",
+  "region": "North Florida & Panhandle",
+  "last_verified": "December 2026",
+  "intro": "Homeschool support groups and home education resources in Gadsden County, including Quincy, Havana, Chattahoochee, Midway, and Gretna.",
+  "office": {
+    "name": "Gadsden County School District Home Education",
+    "url": "https://www.gadsdenschools.org/familycommunityengagement",
+    "address": "Gadsden County School District, 35 Martin Luther King Jr. Blvd, Quincy, FL 32351",
+    "phone": "850-627-9651 x 1292",
+    "email": "moodyc@gcpsmail.com",
+    "notes": "Official Home Education office for families registering as home education students in Gadsden County. The district's Family and Community Engagement page has a Home Education section with Home Education forms (Notice of Intent, Annual Evaluation Form, Notice of Termination) and an information packet. That page names Carolyn Francis as Home School Coordinator at 850-627-9651 Ext. 1292, while the Florida Department of Education's directory of district home education contacts lists Cheryl Moody (same extension, 850-627-9651 x 1292, moodyc@gcpsmail.com), so call the extension to reach the current Home Education contact.",
+    "links": [
+      [
+        "Florida DOE district home education contacts",
+        "https://www.fldoe.org/schools/school-choice/home-edu/district-home-edu-contacts.stml"
+      ]
+    ]
+  },
+  "providers": [],
+  "coops": [
+    {
+      "name": "Gadsden County groups on FPEA",
+      "url": "https://fpea.com/group-county/gadsden",
+      "location": "Gadsden County, FL",
+      "areas": [
+        "Gadsden"
+      ],
+      "type": "FPEA county group directory",
+      "summary": "The Florida Parent-Educators Association (FPEA) county page listing homeschool support groups, co-ops, and umbrella schools associated with Gadsden County, currently listing the Tallahassee Christian Homeschool Forum (a private Google Group based in neighboring Leon County) and the statewide Citizen's High School umbrella program."
+    }
+  ]
+}
