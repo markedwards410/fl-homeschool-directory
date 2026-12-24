@@ -79,17 +79,20 @@ SUN = '<svg class="logo-sun" viewBox="0 0 40 40" aria-hidden="true"><circle cx="
 NAV = [
     ("", "Home"),
     ("counties/", "Counties"),
-    ("hillsborough-step-up-providers/", "Providers"),
-    ("florida-homeschool-evaluators/", "Evaluators"),
-    ("hillsborough-homeschool-coops/", "Co-ops"),
+    ("#quick-facts", "Quick Facts"),
     ("step-up-guide/", "Step Up Guide"),
     ("for-providers/", "For Providers"),
 ]
 
+STATUTE_1002_41 = "https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=1000-1099/1002/Sections/1002.41.html"
+STATUTE_1002_395 = "https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=1000-1099/1002/Sections/1002.395.html"
+STATUTE_1002_394 = "https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=1000-1099/1002/Sections/1002.394.html"
+STATUTE_1006_15 = "https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=1000-1099/1006/Sections/1006.15.html"
+
 
 def layout(path, title, description, body):
     nav = "\n".join(
-        f'<a href="{url(p)}"{" aria-current=\"page\"" if (p == path or (p == "counties/" and path.startswith("counties/"))) else ""}>{e(label)}</a>' for p, label in NAV
+        f'<a href="{url("") + p if p.startswith("#") else url(p)}"{" aria-current=\"page\"" if (p == path or (p == "counties/" and path.startswith("counties/"))) else ""}>{e(label)}</a>' for p, label in NAV
     )
     canonical = SITE["base_url"] + path
     return f"""<!doctype html>
@@ -252,15 +255,101 @@ def page_hero(kicker, title, lead):
 
 
 # ---------------------------------------------------------------- pages
+
+def statute_link(href, label):
+    return f'<a href="{e(href)}" target="_blank" rel="noopener noreferrer">{label} <span aria-hidden="true">↗</span></a>'
+
+
+def quick_facts_section():
+    s41 = statute_link(STATUTE_1002_41, "Fla. Stat. § 1002.41")
+    s395 = statute_link(STATUTE_1002_395, "Fla. Stat. § 1002.395")
+    s394 = statute_link(STATUTE_1002_394, "Fla. Stat. § 1002.394")
+    s615 = statute_link(STATUTE_1006_15, "Fla. Stat. § 1006.15")
+    pep_hb = statute_link(PEP_HANDBOOK, "Step Up PEP Family Handbook")
+    ua_hb = statute_link(UA_HANDBOOK, "Step Up FES-UA Family Handbook")
+    rows = [
+        ("What it is",
+         "Traditional home education: “the sequentially progressive instruction of a student directed by his or her parent.” A home education program is not a school district program.",
+         "The Personalized Education Program, part of the Florida Tax Credit Scholarship program. An education savings account that parents use for approved education expenses.",
+         "The Family Empowerment Scholarship for Students with Unique Abilities, an education savings account for students with a qualifying disability."),
+        ("Who the student is registered with",
+         "Your county school district. The program is registered with the district school superintendent.",
+         "A Scholarship Funding Organization such as Step Up For Students, not the school district.",
+         "A Scholarship Funding Organization such as Step Up For Students. Step Up says a home-based FES-UA student must also be enrolled in a home education program with a letter of intent filed with the local district."),
+        ("Getting started",
+         "File a signed written notice of intent with the district school superintendent within 30 days of establishing the home education program.",
+         "Apply through Step Up, sign an agreement, and submit a Student Learning Plan (SLP) each year.",
+         "Apply through Step Up. The student must have a qualifying disability shown by an IEP or a diagnosis from a licensed physician or psychologist."),
+        ("Records to keep",
+         "Keep a portfolio: a log of educational activities (listing reading materials by title) plus samples of the student's work. Keep it for 2 years.",
+         "Submit and update the Student Learning Plan in EMA, and keep records of purchases as Step Up requires.",
+         "Keep purchase records as Step Up requires. Home-based students also follow their district's home education portfolio rules."),
+        ("Annual check on progress",
+         "An annual educational evaluation, chosen by the parent: a portfolio review by a Florida-certified teacher, a nationally normed test given by a certified teacher, a district state assessment, a licensed psychologist, or another valid tool agreed with the superintendent. File a copy with the district each year.",
+         "An annual nationally norm-referenced test (or statewide assessment), with results submitted to Step Up before renewal.",
+         "Step Up's handbook lists the assessment rules for FES-UA students; some students with disabilities may be exempt. Check the current handbook."),
+        ("Ending the program",
+         "File a written notice of termination, with the annual evaluation, within 30 days of ending home education.",
+         "Follow Step Up's renewal and withdrawal rules in EMA.",
+         "Follow Step Up's renewal and withdrawal rules in EMA."),
+        ("Can it be combined with district Home Education?",
+         "This <em>is</em> district-registered Home Education.",
+         "<strong>No.</strong> A student is not eligible for the scholarship while participating in a home education program. If your child was in home education, you must end that status with the district once PEP is confirmed.",
+         "<strong>Yes, for home-based students.</strong> Step Up says a FES-UA student using home-based learning enrolls in a home education program by filing a letter of intent with the district."),
+    ]
+    labels = ["Traditional Home Education", "PEP (Personalized Education Program)", "FES-UA (Unique Abilities)"]
+    trs = "\n".join(
+        "<tr><th scope=\"row\">" + e(r[0]) + "</th>" + "".join(
+            f'<td data-label="{e(labels[i])}">{r[i + 1]}</td>' for i in range(3)) + "</tr>"
+        for r in rows
+    )
+    return f"""<section class="section quick-facts-section" id="quick-facts" aria-labelledby="quick-facts-title"><div class="wrap">
+  <p class="kicker">Know your options</p>
+  <h2 id="quick-facts-title">Quick Facts for Parents: Florida Homeschool vs. PEP</h2>
+  <p class="muted">Florida has more than one way to educate at home, and the rules are different. Here is a side-by-side look at traditional Home Education, Step Up&rsquo;s Personalized Education Program (PEP), and the Family Empowerment Scholarship for Unique Abilities (FES-UA).</p>
+  <div class="grid grid-3 qf-cards">
+    <div class="card qf-card"><h3>Traditional Home Education</h3><p class="qf-cite">{s41}</p><p>Registered with your county school district. You file a notice of intent, keep a portfolio, and arrange an annual evaluation.</p></div>
+    <div class="card qf-card"><h3>PEP</h3><p class="qf-cite">{s395}</p><p>A Step Up scholarship with its own Student Learning Plan and annual testing. PEP students are <strong>not</strong> in district Home Education at the same time.</p></div>
+    <div class="card qf-card"><h3>FES-UA</h3><p class="qf-cite">{s394}</p><p>A Step Up scholarship for students with unique abilities, usable for home education expenses, therapies, curriculum, and more.</p></div>
+  </div>
+  <div class="table-wrap qf-table"><table class="compare qf-compare">
+    <thead><tr><th scope="col">Topic</th><th scope="col">{s41.replace("Fla. Stat. § 1002.41", "Home Education · § 1002.41")}</th><th scope="col">{s395.replace("Fla. Stat. § 1002.395", "PEP · § 1002.395")}</th><th scope="col">{s394.replace("Fla. Stat. § 1002.394", "FES-UA · § 1002.394")}</th></tr></thead>
+    <tbody>
+    {trs}
+    </tbody>
+  </table></div>
+  <div class="grid grid-2 qf-extra">
+    <div class="card tip-card"><h3><span aria-hidden="true">🎓</span> More quick facts</h3>
+      <ul class="tip-list">
+        <li><strong>Sports and activities:</strong> Home education students may take part in interscholastic extracurricular activities under {s615} ({s41.replace("Fla. Stat. § 1002.41", "§ 1002.41(4)")}).</li>
+        <li><strong>Dual enrollment:</strong> Home education students may participate in dual enrollment programs ({s41.replace("Fla. Stat. § 1002.41", "§ 1002.41(6)")}).</li>
+        <li><strong>PEP students get similar access:</strong> Step Up&rsquo;s PEP handbook says FTC-PEP students have the same flexibility and opportunities as home education students under § 1002.41(3)&ndash;(12), including extracurricular activities and dual enrollment ({pep_hb}).</li>
+        <li><strong>One scholarship at a time:</strong> A student generally can&rsquo;t receive more than one state educational scholarship under chapter 1002 at once ({s395.replace("Fla. Stat. § 1002.395", "§ 1002.395(4)")}, {s394.replace("Fla. Stat. § 1002.394", "§ 1002.394(6)")}).</li>
+      </ul>
+    </div>
+    <div class="card tip-card qf-sources"><h3><span aria-hidden="true">🔗</span> Official sources</h3>
+      <ul class="tip-list">
+        <li>{s41} &ndash; Home education programs</li>
+        <li>{s395} &ndash; Florida Tax Credit Scholarship Program (includes PEP)</li>
+        <li>{s394} &ndash; Family Empowerment Scholarship Program (includes FES-UA)</li>
+        <li>{pep_hb}</li>
+        <li>{ua_hb}</li>
+      </ul>
+    </div>
+  </div>
+  <p class="muted small qf-note">This is a plain-language summary, not legal advice. Florida statutes and Step Up rules are updated, so always confirm current requirements with your district Home Education office and Step Up For Students before making decisions. Sources checked December 2026 against the 2026 Florida Statutes.</p>
+</div></section>"""
+
+
 def build_index(providers, evaluators, coops, curricula, counties=None):
     counties = counties or []
     all_items = []
     for p in providers["listings"]:
-        all_items.append(("Provider", p["name"], p["location"], "hillsborough-step-up-providers/", p["summary"], p["category"]))
+        all_items.append(("Provider", p["name"], p["location"], "counties/hillsborough/#providers", p["summary"], p["category"]))
     for v in evaluators["listings"]:
         all_items.append(("Evaluator", v["name"], v["location"], "florida-homeschool-evaluators/", v["services"], v["format"]))
     for c in coops["listings"]:
-        all_items.append(("Co-op / Group", c["name"], c["location"], "hillsborough-homeschool-coops/", c["summary"], c["type"]))
+        all_items.append(("Co-op / Group", c["name"], c["location"], "counties/hillsborough/#coops", c["summary"], c["type"]))
     for c in curricula["listings"]:
         all_items.append(("Curriculum", c["name"], c["grades"], "step-up-guide/#curricula", c["summary"], ", ".join(c["subjects"])))
     for county in counties:
@@ -291,7 +380,8 @@ def build_index(providers, evaluators, coops, curricula, counties=None):
       <p id="home-count" class="count" aria-live="polite"></p>
     </div>
     <div class="hero-actions">
-      <a class="btn btn-primary" href="{url('counties/')}">Browse by County</a>
+      <a class="btn btn-primary" href="{url('counties/')}">Browse All {live_counties} Counties</a>
+      <a class="btn btn-outline" href="#quick-facts">Quick Facts for Parents</a>
       <a class="btn btn-outline" href="{url('step-up-guide/')}">Read the Step Up guide</a>
       <a class="btn btn-outline" href="#parent-tips">Parent Tips</a>
       <a class="btn btn-outline" href="#provider-resources">Provider Resources</a>
@@ -300,23 +390,25 @@ def build_index(providers, evaluators, coops, curricula, counties=None):
   <aside class="hero-card">
     <h2>Starting out?</h2>
     <ol class="steps">
+      <li><a href="#quick-facts">See how Home Education, PEP &amp; FES-UA differ</a></li>
       <li><a href="{url('step-up-guide/')}">Learn how PEP &amp; FES-UA funds work</a></li>
-      <li><a href="{url('hillsborough-step-up-providers/')}">Find classes, tutoring &amp; enrichment</a></li>
-      <li><a href="{url('hillsborough-homeschool-coops/')}">Meet a local co-op or group</a></li>
-      <li><a href="{url('florida-homeschool-evaluators/')}">Book your annual evaluation</a></li>
+      <li><a href="{url('counties/')}">Pick your county for providers &amp; co-ops</a></li>
+      <li><a href="{url('florida-homeschool-evaluators/')}">Find an annual evaluator</a></li>
     </ol>
   </aside>
 </div></section>
 
 <section class="section"><div class="wrap">
-  <h2>Browse by topic</h2>
+  <h2>Explore the directory</h2>
   <div class="grid grid-4">
-    <a class="tile" href="{url('hillsborough-step-up-providers/')}"><span class="tile-icon">🏫</span><h3>Step Up &amp; Homeschool Providers</h3><p>{provider_total} verified programs across {live_counties} counties. Start with Hillsborough.</p></a>
-    <a class="tile" href="{url('florida-homeschool-evaluators/')}"><span class="tile-icon">📋</span><h3>Florida Evaluators</h3><p>{len(evaluators['listings'])} verified annual evaluation services with listed fees.</p></a>
-    <a class="tile" href="{url('hillsborough-homeschool-coops/')}"><span class="tile-icon">🤝</span><h3>Co-ops &amp; Groups</h3><p>{coop_total} co-ops and homeschool communities across {live_counties} counties.</p></a>
-    <a class="tile" href="{url('step-up-guide/')}"><span class="tile-icon">☀️</span><h3>Step Up Guide &amp; Curriculum</h3><p>PEP vs. FES-UA, direct pay vs. reimbursement, and {len(curricula['listings'])} curricula compared.</p></a>
+    <a class="tile" href="{url('counties/')}"><span class="tile-icon">🗺️</span><h3>Browse All {live_counties} Counties</h3><p>{provider_total} providers and {coop_total} co-ops &amp; groups, plus evaluators and the official Home Education office on every county page.</p></a>
+    <a class="tile" href="#quick-facts"><span class="tile-icon">📋</span><h3>Quick Facts for Parents</h3><p>Home Education vs. PEP vs. FES-UA, with the Florida statutes behind each option.</p></a>
+    <a class="tile" href="{url('step-up-guide/')}"><span class="tile-icon">☀️</span><h3>Step Up Guide</h3><p>PEP vs. FES-UA, direct pay vs. reimbursement, and the receipt &amp; credentials checklist.</p></a>
+    <a class="tile" href="{url('step-up-guide/')}#curricula"><span class="tile-icon">📚</span><h3>Popular Curricula</h3><p>{len(curricula['listings'])} homeschool curricula compared by subject and grade.</p></a>
   </div>
 </div></section>
+
+{quick_facts_section()}
 
 <section class="section section-alt"><div class="wrap">
   <h2>Browse by County</h2>
@@ -626,7 +718,7 @@ def build_providers_page():
 
 
 def build_404():
-    body = f"""<section class="section"><div class="wrap prose"><h1>Page not found</h1><p>That page doesn't exist. Try the <a href="{url()}">homepage</a> or browse <a href="{url('hillsborough-step-up-providers/')}">Hillsborough providers</a>.</p></div></section>"""
+    body = f"""<section class="section"><div class="wrap prose"><h1>Page not found</h1><p>That page doesn't exist. Try the <a href="{url()}">homepage</a> or browse <a href="{url('counties/')}">all counties</a>.</p></div></section>"""
     return layout("404", "Page not found", "Page not found.", body)
 
 
@@ -743,6 +835,25 @@ table.compare tr:last-child td{border-bottom:0}
 .resource-list a{font-weight:700}
 .resource-list span{display:block;color:var(--muted);font-size:.92rem;margin-top:.1em}
 .resource-note{margin-top:16px}
+.county-tools{background:#fff;border-bottom:1px solid var(--line);padding:18px 0 16px}
+.county-search-label{display:block;font-weight:700;color:var(--navy);margin-bottom:6px}
+.county-tools .count{margin-top:6px}
+.county-tabs{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}
+.county-tab{display:inline-flex;align-items:center;gap:7px;min-height:44px;padding:8px 15px;border-radius:999px;border:1.5px solid var(--teal);background:#f3fbfa;color:var(--teal-d);font-weight:700;font-size:.95rem;text-decoration:none}
+.county-tab:hover,.county-tab:focus-visible{background:var(--teal);color:#fff}
+.tab-count{display:inline-block;min-width:1.6em;text-align:center;font-size:.8rem;padding:0 6px;border-radius:999px;background:#fff;color:var(--navy);border:1px solid var(--line)}
+.county-sec{scroll-margin-top:80px}
+.legacy-links{margin-top:14px}
+#quick-facts{scroll-margin-top:80px}
+.qf-cards{margin:18px 0 22px}
+.qf-card{border-top:4px solid var(--teal)}
+.qf-cite{font-weight:700;font-size:.92rem}
+.qf-table{margin-bottom:22px}
+table.qf-compare th[scope=row]{background:#f6f2ea;color:var(--navy);font-weight:700;white-space:normal;min-width:150px}
+table.qf-compare thead a{color:#ffd97a}
+.qf-extra{align-items:stretch}
+.qf-note{margin-top:16px}
+@media(max-width:520px){.county-tab{flex:1 1 calc(50% - 8px);justify-content:center}}
 #provider-resources{scroll-margin-top:80px}
 """
 
@@ -750,6 +861,13 @@ JS = r"""(function(){
   function norm(s){return (s||'').toLowerCase().trim();}
   function tokens(q){return norm(q).split(/\s+/).filter(Boolean);}
   function matches(el,toks){var hay=el.getAttribute('data-search')||'';return toks.every(function(t){return hay.indexOf(t)!==-1;});}
+
+  // County-wide search: filters providers, co-ops, and evaluators on a county page
+  var countySearch=document.getElementById('county-search');
+  var countyToks=[];
+  function countyOk(card){return !countyToks.length||matches(card,countyToks);}
+  var refreshers=[];
+
 
   // Homepage instant search
   var hs=document.getElementById('home-search');
@@ -779,7 +897,7 @@ JS = r"""(function(){
     function apply(){
       var toks=tokens(search.value), c=cat?cat.value:'', onlySU=su&&su.checked, n=0;
       cards.forEach(function(card){
-        var ok=matches(card,toks)&&(!c||card.getAttribute('data-category')===c)&&(!onlySU||card.getAttribute('data-stepup')==='yes')&&(tier==='all'||card.getAttribute('data-su-tier')===tier);
+        var ok=matches(card,toks)&&countyOk(card)&&(!c||card.getAttribute('data-category')===c)&&(!onlySU||card.getAttribute('data-stepup')==='yes')&&(tier==='all'||card.getAttribute('data-su-tier')===tier);
         card.hidden=!ok; if(ok)n++;
       });
       if(cnt) cnt.textContent='Showing '+n+' of '+cards.length+' listings';
@@ -796,8 +914,33 @@ JS = r"""(function(){
       apply();
     });});
     search.addEventListener('input',apply); if(cat)cat.addEventListener('change',apply); if(su)su.addEventListener('change',apply);
+    refreshers.push(apply);
     apply();
   });
+
+  // Evaluators on county pages (no own filter bar): respond to the county-wide search
+  document.querySelectorAll('.county-sec#evaluators [data-listing-scope]').forEach(function(scope){
+    var cards=scope.querySelectorAll('.listing'), empty=scope.querySelector('[data-county-empty]');
+    refreshers.push(function(){
+      var n=0;
+      cards.forEach(function(card){var ok=countyOk(card);card.hidden=!ok;if(ok)n++;});
+      if(empty) empty.hidden=n!==0;
+    });
+  });
+
+  if(countySearch){
+    var ccount=document.querySelector('[data-county-count]');
+    var allCards=document.querySelectorAll('.county-sec .listing');
+    countySearch.addEventListener('input',function(){
+      countyToks=tokens(countySearch.value);
+      refreshers.forEach(function(f){f();});
+      if(ccount){
+        if(!countyToks.length){ccount.textContent='';return;}
+        var n=0; allCards.forEach(function(c){if(!c.hidden)n++;});
+        ccount.textContent=n? n+' matching listing'+(n===1?'':'s')+' on this page' : 'No listings match. Try another word.';
+      }
+    });
+  }
 
   // Curriculum table filter
   var cs=document.getElementById('c-search');
@@ -883,10 +1026,9 @@ def office_card(office):
 def county_cards_html(providers, coops, counties):
     h_prov = len(providers["listings"])
     h_coop = len(coops["listings"])
-    cards = [f"""<div class="county county-live"><span class="pill pill-live">Live</span><h3>Hillsborough County</h3>
-<p>{h_prov} providers · {h_coop} co-op{"" if h_coop == 1 else "s"} &amp; groups</p>
-<p><a href="{url('hillsborough-step-up-providers/')}">Step Up &amp; homeschool providers</a> · <a href="{url('hillsborough-homeschool-coops/')}">Co-ops &amp; groups</a></p></div>"""]
-    for c in counties:
+    cards = []
+    ordered = sorted([hillsborough_county(providers, coops)] + list(counties), key=lambda c: c["name"].lower())
+    for c in ordered:
         nprov = len(c.get("providers", []))
         ncoop = len(c.get("coops", []))
         cards.append(f"""<div class="county county-live"><span class="pill pill-live">Live</span><h3><a href="{url('counties/' + c['slug'] + '/')}">{e(c['name'])} County</a></h3>
@@ -905,7 +1047,7 @@ def build_counties_hub(providers, coops, counties):
     body = page_hero(
         "Florida counties",
         "Browse by County",
-        f"{live} Florida counties are live, with {total} provider and co-op listings. Hillsborough keeps its original pages; newer counties have their own county page.",
+        f"{live} Florida counties are live, with {total} provider and co-op listings. Every county has its own page with providers, co-ops, evaluators, and its Home Education office.",
     )
     body += f"""
 <section class="section"><div class="wrap">
@@ -926,7 +1068,52 @@ def build_counties_hub(providers, coops, counties):
     return layout("counties/", "Browse Florida Counties", "Browse Florida Homeschool Directory counties, including Hillsborough, Pinellas, Pasco, Polk, Orange, Sarasota, Manatee, Seminole, Brevard, Lake, Lee, Collier, Duval, Miami-Dade, Broward, Palm Beach, Volusia, Osceola, St. Johns, Alachua, Escambia, Leon, Marion, St. Lucie, and Clay, with listing counts and a statewide expansion plan.", body)
 
 
-def build_county_page(county):
+HILLSBOROUGH_OFFICE = {
+    "name": "Hillsborough County Public Schools Home Education",
+    "url": "https://www.hillsboroughschools.org/o/homeeducation/",
+    "address": "2704 N. Highland Ave., Tampa, FL 33602",
+    "phone": "(813) 983-7278 or (813) 609-6825",
+    "email": "home.education@hcps.net",
+    "notes": "Contact details as listed on the HCPS Home Education pages.",
+    "links": [["Considering Home Education (HCPS)", "https://www.hillsboroughschools.org/o/homeeducation/page/considering-home-education/"]],
+}
+
+
+def hillsborough_county(providers, coops):
+    """Hillsborough listings live in the original data files; present them as a normal county."""
+    return {
+        "slug": "hillsborough",
+        "name": "Hillsborough",
+        "region": "Tampa Bay",
+        "last_verified": VERIFIED,
+        "intro": "Homeschool providers, tutoring, enrichment programs, and co-ops serving Hillsborough County and the Tampa Bay area, including Tampa, Brandon, Riverview, Valrico, and Plant City.",
+        "office": HILLSBOROUGH_OFFICE,
+        "providers": providers["listings"],
+        "coops": coops["listings"],
+        "legacy": [
+            ("Original Hillsborough providers page", "hillsborough-step-up-providers/"),
+            ("Original Hillsborough co-ops page", "hillsborough-homeschool-coops/"),
+        ],
+    }
+
+
+def county_tabs(nprov, ncoop, neval):
+    tabs = [
+        ("#providers", "Providers", nprov),
+        ("#coops", "Co-ops &amp; Groups", ncoop),
+        ("#evaluators", "Evaluators", neval),
+        ("#office", "Home Ed Office", None),
+    ]
+    items = "".join(
+        f'<a class="county-tab" href="{href}">{label}{f" <span class=\"tab-count\">{n}</span>" if n is not None else ""}</a>'
+        for href, label, n in tabs
+    )
+    return f'<nav class="county-tabs" aria-label="Jump to a section of this county page">{items}</nav>'
+
+
+def build_county_page(county, evaluators=None):
+    evaluators = evaluators or {"listings": []}
+    evals = evaluators["listings"]
     slug = county["slug"]
     name = county["name"]
     providers = county.get("providers", [])
@@ -938,16 +1125,23 @@ def build_county_page(county):
     coop_types = sorted({c.get("type", "") for c in coops if c.get("type")})
     prov_cards = "\n".join(provider_card(p) for p in providers) or '<p class="muted">No provider listings yet.</p>'
     coop_cards = "\n".join(coop_card(c, show_step_up=True) for c in coops) or '<p class="muted">No co-op listings yet.</p>'
+    eval_cards = "\n".join(evaluator_card(v) for v in evals)
+    legacy = ""
+    if county.get("legacy"):
+        legacy = '<p class="muted small legacy-links">Earlier pages: ' + " · ".join(
+            f'<a href="{url(href)}">{e(label)}</a>' for label, href in county["legacy"]) + "</p>"
     body += f"""
-<section class="section"><div class="wrap">
-  <h2>Official Home Education Office</h2>
-  {office_card(county.get("office", {}))}
-  {ema_note()}
+<section class="county-tools" data-county-tools><div class="wrap">
+  <label class="county-search-label" for="county-search">Search {e(name)} County listings</label>
+  <input type="search" id="county-search" class="search search-lg" data-county-search placeholder="Search {e(name)} providers, co-ops &amp; evaluators (e.g. math, art, online)" autocomplete="off">
+  <p class="count" data-county-count aria-live="polite"></p>
+  {county_tabs(len(providers), len(coops), len(evals))}
 </div></section>
 
-<section class="section section-alt"><div class="wrap" data-listing-scope>
+<section class="section section-alt county-sec" id="providers"><div class="wrap" data-listing-scope>
   <h2>Providers ({len(providers)})</h2>
-  {filter_bar(prov_cats, f"Search {name} providers", stepup=True, prefix="p")}
+  {ema_note()}
+  {filter_bar(prov_cats, f"Filter {name} providers", stepup=True, prefix="p")}
   {tier_filter(providers, prefix="p")}
   <div class="grid grid-3 listings">
   {prov_cards}
@@ -955,19 +1149,35 @@ def build_county_page(county):
   <p class="empty" data-filter-empty hidden>No listings match. Try a different search.</p>
 </div></section>
 
-<section class="section"><div class="wrap" data-listing-scope>
-  <h2>Co-ops &amp; groups ({len(coops)})</h2>
-  {filter_bar(coop_types, f"Search {name} co-ops and groups", stepup=True, prefix="c")}
+<section class="section county-sec" id="coops"><div class="wrap" data-listing-scope>
+  <h2>Co-ops &amp; Groups ({len(coops)})</h2>
+  {filter_bar(coop_types, f"Filter {name} co-ops and groups", stepup=True, prefix="c")}
   {tier_filter(coops, prefix="c")}
   <div class="grid grid-3 listings">
   {coop_cards}
   </div>
   <p class="empty" data-filter-empty hidden>No listings match. Try a different search.</p>
   <p class="muted small">Step Up labels reflect statements on each organization's own website as of {e(county.get('last_verified', VERIFIED))}; they are not a confirmation from Step Up For Students.</p>
+</div></section>
+
+<section class="section section-alt county-sec" id="evaluators"><div class="wrap" data-listing-scope>
+  <h2>Evaluators ({len(evals)})</h2>
+  <div class="note"><strong>Statewide &amp; virtual options:</strong> Under <a href="{e(STATUTE_1002_41)}" target="_blank" rel="noopener noreferrer">Florida Statute § 1002.41</a>, one annual evaluation option for registered home education students is a portfolio review by a teacher who holds a valid regular Florida teaching certificate. These Florida evaluators serve families across the state, and many offer Zoom, phone, or online portfolio reviews, so {e(name)} families can use them from home. PEP students follow Step Up&rsquo;s annual norm-referenced testing rules instead. See our <a href="{url()}#quick-facts">Quick Facts for Parents</a>.</div>
+  <div class="grid grid-3 listings">
+  {eval_cards}
+  </div>
+  <p class="empty" data-county-empty hidden>No evaluators match. Try a different search.</p>
+  <p><a class="btn btn-outline" href="{url('florida-homeschool-evaluators/')}">See the full Florida evaluators directory &amp; evaluation checklist</a></p>
+</div></section>
+
+<section class="section county-sec" id="office"><div class="wrap">
+  <h2>Official Home Education Office</h2>
+  {office_card(county.get("office", {}))}
   <p><a href="{url('counties/')}">All counties</a> · <a href="mailto:hello@floridahomeschooldirectory.com">Suggest a listing or correction</a></p>
+  {legacy}
 </div></section>
 """
-    return layout(path, f"{name} County Homeschool Providers & Co-ops", f"Homeschool providers, co-ops, and the official Home Education office for {name} County, Florida.", body)
+    return layout(path, f"{name} County Homeschool Providers, Co-ops & Evaluators", f"Homeschool providers, co-ops, Florida evaluators, and the official Home Education office for {name} County, Florida.", body)
 
 
 def write(path, content):
@@ -986,8 +1196,9 @@ def main():
     counties = load_counties()
     write("index.html", build_index(providers, evaluators, coops, curricula, counties))
     write("counties/index.html", build_counties_hub(providers, coops, counties))
+    write("counties/hillsborough/index.html", build_county_page(hillsborough_county(providers, coops), evaluators))
     for county in counties:
-        write(f"counties/{county['slug']}/index.html", build_county_page(county))
+        write(f"counties/{county['slug']}/index.html", build_county_page(county, evaluators))
     write("hillsborough-step-up-providers/index.html", build_providers(providers))
     write("florida-homeschool-evaluators/index.html", build_evaluators(evaluators))
     write("hillsborough-homeschool-coops/index.html", build_coops(coops))
@@ -1001,6 +1212,7 @@ def main():
 
     urls = [SITE["base_url"] + p["path"] for p in SITE["pages"]]
     urls.append(SITE["base_url"] + "counties/")
+    urls.append(SITE["base_url"] + "counties/hillsborough/")
     urls.extend(SITE["base_url"] + "counties/" + c["slug"] + "/" for c in counties)
     sitemap = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + "".join(
         f"  <url><loc>{html.escape(u)}</loc></url>\n" for u in urls) + "</urlset>\n"

@@ -111,4 +111,23 @@ table.compare tr:last-child td{border-bottom:0}
 .resource-list a{font-weight:700}
 .resource-list span{display:block;color:var(--muted);font-size:.92rem;margin-top:.1em}
 .resource-note{margin-top:16px}
+.county-tools{background:#fff;border-bottom:1px solid var(--line);padding:18px 0 16px}
+.county-search-label{display:block;font-weight:700;color:var(--navy);margin-bottom:6px}
+.county-tools .count{margin-top:6px}
+.county-tabs{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}
+.county-tab{display:inline-flex;align-items:center;gap:7px;min-height:44px;padding:8px 15px;border-radius:999px;border:1.5px solid var(--teal);background:#f3fbfa;color:var(--teal-d);font-weight:700;font-size:.95rem;text-decoration:none}
+.county-tab:hover,.county-tab:focus-visible{background:var(--teal);color:#fff}
+.tab-count{display:inline-block;min-width:1.6em;text-align:center;font-size:.8rem;padding:0 6px;border-radius:999px;background:#fff;color:var(--navy);border:1px solid var(--line)}
+.county-sec{scroll-margin-top:80px}
+.legacy-links{margin-top:14px}
+#quick-facts{scroll-margin-top:80px}
+.qf-cards{margin:18px 0 22px}
+.qf-card{border-top:4px solid var(--teal)}
+.qf-cite{font-weight:700;font-size:.92rem}
+.qf-table{margin-bottom:22px}
+table.qf-compare th[scope=row]{background:#f6f2ea;color:var(--navy);font-weight:700;white-space:normal;min-width:150px}
+table.qf-compare thead a{color:#ffd97a}
+.qf-extra{align-items:stretch}
+.qf-note{margin-top:16px}
+@media(max-width:520px){.county-tab{flex:1 1 calc(50% - 8px);justify-content:center}}
 #provider-resources{scroll-margin-top:80px}

@@ -3,6 +3,13 @@
   function tokens(q){return norm(q).split(/\s+/).filter(Boolean);}
   function matches(el,toks){var hay=el.getAttribute('data-search')||'';return toks.every(function(t){return hay.indexOf(t)!==-1;});}
 
+  // County-wide search: filters providers, co-ops, and evaluators on a county page
+  var countySearch=document.getElementById('county-search');
+  var countyToks=[];
+  function countyOk(card){return !countyToks.length||matches(card,countyToks);}
+  var refreshers=[];
+
+
   // Homepage instant search
   var hs=document.getElementById('home-search');
   if(hs){
@@ -31,7 +38,7 @@
     function apply(){
       var toks=tokens(search.value), c=cat?cat.value:'', onlySU=su&&su.checked, n=0;
       cards.forEach(function(card){
-        var ok=matches(card,toks)&&(!c||card.getAttribute('data-category')===c)&&(!onlySU||card.getAttribute('data-stepup')==='yes')&&(tier==='all'||card.getAttribute('data-su-tier')===tier);
+        var ok=matches(card,toks)&&countyOk(card)&&(!c||card.getAttribute('data-category')===c)&&(!onlySU||card.getAttribute('data-stepup')==='yes')&&(tier==='all'||card.getAttribute('data-su-tier')===tier);
         card.hidden=!ok; if(ok)n++;
       });
       if(cnt) cnt.textContent='Showing '+n+' of '+cards.length+' listings';
@@ -48,8 +55,33 @@
       apply();
     });});
     search.addEventListener('input',apply); if(cat)cat.addEventListener('change',apply); if(su)su.addEventListener('change',apply);
+    refreshers.push(apply);
     apply();
   });
+
+  // Evaluators on county pages (no own filter bar): respond to the county-wide search
+  document.querySelectorAll('.county-sec#evaluators [data-listing-scope]').forEach(function(scope){
+    var cards=scope.querySelectorAll('.listing'), empty=scope.querySelector('[data-county-empty]');
+    refreshers.push(function(){
+      var n=0;
+      cards.forEach(function(card){var ok=countyOk(card);card.hidden=!ok;if(ok)n++;});
+      if(empty) empty.hidden=n!==0;
+    });
+  });
+
+  if(countySearch){
+    var ccount=document.querySelector('[data-county-count]');
+    var allCards=document.querySelectorAll('.county-sec .listing');
+    countySearch.addEventListener('input',function(){
+      countyToks=tokens(countySearch.value);
+      refreshers.forEach(function(f){f();});
+      if(ccount){
+        if(!countyToks.length){ccount.textContent='';return;}
+        var n=0; allCards.forEach(function(c){if(!c.hidden)n++;});
+        ccount.textContent=n? n+' matching listing'+(n===1?'':'s')+' on this page' : 'No listings match. Try another word.';
+      }
+    });
+  }
 
   // Curriculum table filter
   var cs=document.getElementById('c-search');
