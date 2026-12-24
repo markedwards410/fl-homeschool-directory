@@ -1,0 +1,67 @@
+{
+  "slug": "gulf",
+  "name": "Gulf",
+  "region": "North Florida & Panhandle",
+  "last_verified": "December 2026",
+  "intro": "Homeschool providers, support groups, and home education resources in Gulf County, including Port St. Joe, Wewahitchka, and White City.",
+  "office": {
+    "name": "Gulf District Schools Home Education Program",
+    "url": "https://gulfcoschools.com/home-education/",
+    "address": "Gulf District Schools, 150 Middle School Road, Port St. Joe, FL 32456",
+    "phone": "(850) 229-6940",
+    "email": "sgodwin@gulf.k12.fl.us",
+    "notes": "Official Home Education office for families registering as home education students in Gulf County. The district's Home Education Program page lists Sissy Godwin as the Primary Home Education Contact at (850) 229-6940, sgodwin@gulf.k12.fl.us, and gives the district office address as 150 Middle School Road, Port St. Joe, Florida 32456. The Florida Department of Education's directory of district home education contacts lists the same contact and email, with phone 850-229-6940 x 23115.",
+    "links": [
+      [
+        "Florida DOE district home education contacts",
+        "https://www.fldoe.org/schools/school-choice/home-edu/district-home-edu-contacts.stml"
+      ]
+    ]
+  },
+  "providers": [
+    {
+      "name": "Glory Shine Learning Academy",
+      "url": "https://www.gloryshineacademy.com/",
+      "location": "420 Buddy Floore Rd, Gulf County, FL",
+      "areas": [
+        "Gulf",
+        "Port St. Joe",
+        "Wewahitchka"
+      ],
+      "category": "Christ-Centered, Farm-Based Homeschool Microschool",
+      "tags": [
+        "microschool",
+        "farm-based",
+        "faith-based",
+        "classical",
+        "small-group"
+      ],
+      "step_up": "not-stated",
+      "step_up_note": "Its website shows a banner reading “SUFS Applications are OPEN now!” and its enrollment page lists a “SUFS” line among tuition and fees, but we found no explicit statement of its Step Up payment status. Confirm directly with the academy and in EMA before paying.",
+      "summary": "Christ-centered, farm-based Home Education Program in Gulf County that describes itself as a Florida microschool partnering with families. It uses a hands-on “learn by doing” model rooted in a Biblical worldview, agrarian life, and a classical foundation, blending academics with garden beds, caring for animals, and outdoor stewardship in a small-group setting. Its enrollment page lists a $100 registration fee, monthly tuition of $880, and a $350 curriculum fee, and says it is accepting enrollment applications. Contact: 850-695-0602, gloryshineacademy@gmail.com."
+    }
+  ],
+  "coops": [
+    {
+      "name": "Gulf County 4-H Homeschool Club",
+      "url": "https://sfyl.ifas.ufl.edu/gulf/gulf-4h/gulf-4h-clubs/",
+      "location": "Port St. Joe Extension Office, 502 E. 4th Street, Port St. Joe, FL",
+      "areas": [
+        "Port St. Joe",
+        "Gulf"
+      ],
+      "type": "UF/IFAS Extension homeschool 4-H club",
+      "summary": "Homeschool club run by Gulf County 4-H through UF/IFAS Extension. The Gulf County 4-H clubs page says the club gives homeschool youth opportunities to learn, create, and connect through hands-on STEM activities and crafts, meeting on the second Friday of the month at 10:00 a.m. EST at the Port St. Joe Extension Office, 502 E. 4th Street, Port St. Joe."
+    },
+    {
+      "name": "Gulf County groups on FPEA",
+      "url": "https://fpea.com/group-county/gulf",
+      "location": "Gulf County, FL",
+      "areas": [
+        "Gulf"
+      ],
+      "type": "FPEA county group directory",
+      "summary": "The Florida Parent-Educators Association (FPEA) county page listing homeschool support groups, co-ops, and umbrella schools associated with Gulf County, currently listing the statewide Citizen's High School umbrella program."
+    }
+  ]
+}

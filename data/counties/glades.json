@@ -1,0 +1,51 @@
+{
+  "slug": "glades",
+  "name": "Glades",
+  "region": "Heartland (South Central Florida)",
+  "last_verified": "December 2026",
+  "intro": "Homeschool support groups and home education resources in Glades County, including Moore Haven, Buckhead Ridge, and Lakeport.",
+  "office": {
+    "name": "Glades County School District Home Education",
+    "url": "https://sites.google.com/glades-schools.org/gcvs/home-school-options/submit-your-letter-of-intent",
+    "address": "Glades County School District, 400 Terrier Drive, P.O. Box 459, Moore Haven, FL 33471",
+    "phone": "863-885-2644",
+    "email": "katie.branch@glades-schools.org",
+    "notes": "Official Home Education office for families registering as home education students in Glades County. The district's Glades County Virtual School site explains the letter-of-intent requirement under Section 1002.41, Florida Statutes, says Glades County residents submit it to the Glades County School District, and posts the Notice of Intent, annual evaluation, and termination forms. The Florida Department of Education's directory of district home education contacts lists Katie Branch as the Glades County Home Education contact at 863-885-2644, katie.branch@glades-schools.org. The district website lists the Glades County School District at 400 Terrier Drive, Post Office Box 459, Moore Haven, FL 33471, main phone (863) 946-2083.",
+    "links": [
+      [
+        "Glades County School District",
+        "https://www.gladesedu.org/"
+      ],
+      [
+        "Florida DOE district home education contacts",
+        "https://www.fldoe.org/schools/school-choice/home-edu/district-home-edu-contacts.stml"
+      ]
+    ]
+  },
+  "providers": [],
+  "coops": [
+    {
+      "name": "Home Educators Reaching for Excellence (H.E.R.E.)",
+      "url": "https://fpea.com/groups/home-educators-reaching-excellence-here",
+      "location": "Hendry, Glades, and eastern Lee County, FL",
+      "areas": [
+        "Moore Haven",
+        "Glades",
+        "Hendry",
+        "LaBelle"
+      ],
+      "type": "Christian homeschool support group",
+      "summary": "Homeschool support group whose FPEA listing says it is “a group comprised of homeschool families from Hendry, Glades, & eastern Lee County Florida.” Confirm current meeting places and activity with the group before attending."
+    },
+    {
+      "name": "Glades County groups on FPEA",
+      "url": "https://fpea.com/group-county/glades",
+      "location": "Glades County, FL",
+      "areas": [
+        "Glades"
+      ],
+      "type": "FPEA county group directory",
+      "summary": "The Florida Parent-Educators Association (FPEA) county page listing homeschool support groups, co-ops, and umbrella schools associated with Glades County, currently listing Classical Conversations – Central SW FL (a regional classical Christian community whose listing names locations in Bradenton, Sarasota, Wauchula, Sebring, Port Charlotte, Fort Myers, Naples, and nearby towns) and the statewide Citizen's High School umbrella program."
+    }
+  ]
+}

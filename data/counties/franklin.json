@@ -1,0 +1,38 @@
+{
+  "slug": "franklin",
+  "name": "Franklin",
+  "region": "North Florida & Panhandle",
+  "last_verified": "December 2026",
+  "intro": "Homeschool support groups and home education resources in Franklin County, including Apalachicola, Carrabelle, Eastpoint, and St. George Island.",
+  "office": {
+    "name": "Franklin County School District Home Education",
+    "url": "https://www.franklincountyschools.org/",
+    "address": "Franklin County School District, 85 School Road, Suite 1, Eastpoint, FL 32328",
+    "phone": "850-670-2810 x 4109",
+    "email": "ahendley@fcsdfl.org",
+    "notes": "Official Home Education contact for families registering as home education students in Franklin County. The Florida Department of Education's directory of district home education contacts lists Angela Hendley as the Franklin County Home Education contact at 850-670-2810 x 4109, ahendley@fcsdfl.org. The district website lists the Franklin County School District at 85 School Road, Suite 1, Eastpoint, FL 32328, phone 850-670-2810, and the district publishes a Home Education Program Policies & Procedures handbook.",
+    "links": [
+      [
+        "Franklin County Home Education Program Policies & Procedures (PDF)",
+        "https://resources.finalsite.net/images/v1716807845/franklincountyschoolsorg/ln7hqtcrggvtimirjnmp/APPROVEDDHomeEducationStudentHandbook.pdf"
+      ],
+      [
+        "Florida DOE district home education contacts",
+        "https://www.fldoe.org/schools/school-choice/home-edu/district-home-edu-contacts.stml"
+      ]
+    ]
+  },
+  "providers": [],
+  "coops": [
+    {
+      "name": "Franklin County groups on FPEA",
+      "url": "https://fpea.com/group-county/franklin",
+      "location": "Franklin County, FL",
+      "areas": [
+        "Franklin"
+      ],
+      "type": "FPEA county group directory",
+      "summary": "The Florida Parent-Educators Association (FPEA) county page listing homeschool support groups, co-ops, and umbrella schools associated with Franklin County, currently listing the statewide Citizen's High School umbrella program."
+    }
+  ]
+}

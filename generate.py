@@ -372,7 +372,7 @@ def build_index(providers, evaluators, coops, curricula, counties=None):
   <div>
     <p class="kicker">Florida homeschool families · Step Up PEP &amp; FES-UA</p>
     <h1>Find homeschool help near you, without the guesswork.</h1>
-    <p class="lead">Hand-checked providers, certified annual evaluators, co-ops, and a plain-English Step Up guide across {live_counties} Florida counties, with more counties on the way.</p>
+    <p class="lead">Hand-checked providers, certified annual evaluators, co-ops, and a plain-English Step Up guide across all {live_counties} Florida counties.</p>
     <div class="hero-search">
       <label class="sr-only" for="home-search">Search the directory</label>
       <input type="search" id="home-search" class="search search-lg" placeholder="Search providers, evaluators, co-ops, curriculum…" autocomplete="off">
@@ -967,15 +967,7 @@ FAVICON = '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 40"><rect wid
 
 
 
-COUNTY_ORDER = ["pinellas", "pasco", "polk", "orange", "sarasota", "manatee", "seminole", "brevard", "lake", "lee", "collier", "duval", "miami-dade", "broward", "palm-beach", "volusia", "osceola", "st-johns", "alachua", "escambia", "leon", "marion", "st-lucie", "clay", "okaloosa", "bay", "santa-rosa", "hernando", "charlotte", "citrus", "indian-river", "martin", "flagler", "nassau", "sumter", "highlands", "monroe", "walton", "putnam", "columbia", "suwannee", "levy", "okeechobee", "hendry", "jackson", "gadsden", "wakulla", "baker", "desoto", "bradford", "hardee", "washington", "taylor", "holmes", "madison", "gilchrist", "dixie", "union", "hamilton", "jefferson", "calhoun"]
-FL_REGIONS = [
-    ("Tampa Bay & Nature Coast", "Coming soon"),
-    ("Central Florida", "Coming soon"),
-    ("Northeast Florida", "Coming soon"),
-    ("Southwest Florida", "Coming soon"),
-    ("South Florida", "Coming soon"),
-    ("North Florida & Panhandle", "Coming soon"),
-]
+COUNTY_ORDER = ["pinellas", "pasco", "polk", "orange", "sarasota", "manatee", "seminole", "brevard", "lake", "lee", "collier", "duval", "miami-dade", "broward", "palm-beach", "volusia", "osceola", "st-johns", "alachua", "escambia", "leon", "marion", "st-lucie", "clay", "okaloosa", "bay", "santa-rosa", "hernando", "charlotte", "citrus", "indian-river", "martin", "flagler", "nassau", "sumter", "highlands", "monroe", "walton", "putnam", "columbia", "suwannee", "levy", "okeechobee", "hendry", "jackson", "gadsden", "wakulla", "baker", "desoto", "bradford", "hardee", "washington", "taylor", "holmes", "madison", "gilchrist", "dixie", "union", "hamilton", "jefferson", "calhoun", "gulf", "glades", "franklin", "lafayette", "liberty"]
 
 
 def load_counties():
@@ -1040,14 +1032,10 @@ def county_cards_html(providers, coops, counties):
 def build_counties_hub(providers, coops, counties):
     live = 1 + len(counties)
     total = len(providers["listings"]) + len(coops["listings"]) + sum(county_listing_count(c) for c in counties)
-    regions = "".join(
-        f'<div class="county"><span class="pill">Planned</span><h3>{e(name)}</h3><p class="muted">{e(detail)}</p></div>'
-        for name, detail in FL_REGIONS
-    )
     body = page_hero(
         "Florida counties",
         "Browse by County",
-        f"{live} Florida counties are live, with {total} provider and co-op listings. Every county has its own page with providers, co-ops, evaluators, and its Home Education office.",
+        f"All {live} Florida counties are live, with {total} provider and co-op listings. Every county has its own page with providers, co-ops, evaluators, and its Home Education office.",
     )
     body += f"""
 <section class="section"><div class="wrap">
@@ -1056,16 +1044,15 @@ def build_counties_hub(providers, coops, counties):
 </div></section>
 
 <section class="section section-alt"><div class="wrap">
-  <h2>Expanding Statewide</h2>
-  <p>We're adding Florida counties in regional batches, with the goal of covering all 67 counties. These regions are next.</p>
-  <div class="grid grid-3">{regions}</div>
+  <h2>All 67 Florida Counties Are Live!</h2>
+  <p>Every Florida county now has its own page with providers, co-ops and groups, statewide evaluators, and its official Home Education office. Many rural counties are still looking for local listings, so help us grow your county's directory.</p>
   <div class="callout">
-    <div><h2>Request a county or submit a listing</h2><p>Tell us which county to add next, or send a provider, co-op, or correction.</p></div>
-    <a class="btn btn-primary" href="mailto:hello@floridahomeschooldirectory.com">Email hello@floridahomeschooldirectory.com</a>
+    <div><h2>Help us grow your county's listings</h2><p>Are you a provider, tutor, co-op, or support group? Basic listings are free. Send your listing, suggest a local group, or report a correction.</p></div>
+    <a class="btn btn-primary" href="{url('for-providers/')}">List your program</a>
   </div>
 </div></section>
 """
-    return layout("counties/", "Browse Florida Counties", "Browse Florida Homeschool Directory counties, including Hillsborough, Pinellas, Pasco, Polk, Orange, Sarasota, Manatee, Seminole, Brevard, Lake, Lee, Collier, Duval, Miami-Dade, Broward, Palm Beach, Volusia, Osceola, St. Johns, Alachua, Escambia, Leon, Marion, St. Lucie, and Clay, with listing counts and a statewide expansion plan.", body)
+    return layout("counties/", "Browse Florida Counties", "Browse Florida Homeschool Directory counties, including Hillsborough, Pinellas, Pasco, Polk, Orange, Sarasota, Manatee, Seminole, Brevard, Lake, Lee, Collier, Duval, Miami-Dade, Broward, Palm Beach, Volusia, Osceola, St. Johns, Alachua, Escambia, Leon, Marion, St. Lucie, and Clay, now covering all 67 Florida counties, with listing counts.", body)
 
 
 HILLSBOROUGH_OFFICE = {

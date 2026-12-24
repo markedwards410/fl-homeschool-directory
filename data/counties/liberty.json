@@ -1,0 +1,49 @@
+{
+  "slug": "liberty",
+  "name": "Liberty",
+  "region": "North Florida & Panhandle",
+  "last_verified": "December 2026",
+  "intro": "Homeschool support groups and home education resources in Liberty County, including Bristol, Hosford, and Sumatra.",
+  "office": {
+    "name": "Liberty County School District Home Education",
+    "url": "https://www.lcsb.org/",
+    "address": "Liberty County School District, 11051 NW SR 20, Bristol, FL 32321",
+    "phone": "850-643-2275 x 11233",
+    "email": "mandie.fowler@lcsb.org",
+    "notes": "Official Home Education contact for families registering as home education students in Liberty County. The Florida Department of Education's directory of district home education contacts lists Mandie Fowler as the Liberty County Home Education contact at 850-643-2275 x 11233, mandie.fowler@lcsb.org. The district website lists the Liberty County School District at 11051 NW SR 20, Bristol, FL 32321, phone 850-643-2275, and the district publishes Home Education Policies & Procedures and a home school registration form.",
+    "links": [
+      [
+        "Liberty County Home Education Policies & Procedures (PDF)",
+        "https://files.smartsites.parentsquare.com/8783/home_education_policies__procedures.pdf"
+      ],
+      [
+        "Florida DOE district home education contacts",
+        "https://www.fldoe.org/schools/school-choice/home-edu/district-home-edu-contacts.stml"
+      ]
+    ]
+  },
+  "providers": [],
+  "coops": [
+    {
+      "name": "Explore 4-H Homeschool Club (Liberty County 4-H)",
+      "url": "https://sfyl.ifas.ufl.edu/liberty/4-h/4-h-clubs/",
+      "location": "Liberty County, FL",
+      "areas": [
+        "Bristol",
+        "Liberty"
+      ],
+      "type": "UF/IFAS Extension homeschool 4-H club",
+      "summary": "Monthly homeschool club run by Liberty County 4-H through UF/IFAS Extension. The county 4-H clubs page says Explore 4-H is its club for homeschoolers, for ages 8–18 as of September 1, 2026, where homeschool kids meet up, socialize, and learn through community service projects, civic engagement, and life skills, led by 4-H staff and volunteers, with monthly dates listed from September through March. Contact: 850-643-2229."
+    },
+    {
+      "name": "Liberty County groups on FPEA",
+      "url": "https://fpea.com/group-county/liberty",
+      "location": "Liberty County, FL",
+      "areas": [
+        "Liberty"
+      ],
+      "type": "FPEA county group directory",
+      "summary": "The Florida Parent-Educators Association (FPEA) county page listing homeschool support groups, co-ops, and umbrella schools associated with Liberty County, currently listing the statewide Citizen's High School umbrella program."
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "slug": "lafayette",
+  "name": "Lafayette",
+  "region": "North Florida & Panhandle",
+  "last_verified": "December 2026",
+  "intro": "Homeschool support groups and home education resources in Lafayette County, including Mayo and Day.",
+  "office": {
+    "name": "Lafayette District Schools Home Education",
+    "url": "https://www.lafayette.k12.fl.us/HomeEducationInformation",
+    "address": "Lafayette District Schools, 363 NE Crawford St., Mayo, FL 32066",
+    "phone": "386-294-1417",
+    "email": "bsharpe@lcsbmail.net",
+    "notes": "Official Home Education office for families registering as home education students in Lafayette County. The district's Home Education Information page asks families who would like additional information about home education to contact the Home Education Coordinator, Becky Sharpe, at 386-294-1417 or bsharpe@lcsbmail.net, and posts the letter of intent, registration, termination, and annual evaluation forms. The district lists its office at 363 NE Crawford St., Mayo, FL 32066, main phone 386-294-4107. The Florida Department of Education's directory of district home education contacts lists a different Home Education Services contact, Janene Fitzpatrick, at 386-294-4137, jfitzpatrick@lcsbmail.net, so confirm the current contact with the district.",
+    "links": [
+      [
+        "Florida DOE district home education contacts",
+        "https://www.fldoe.org/schools/school-choice/home-edu/district-home-edu-contacts.stml"
+      ]
+    ]
+  },
+  "providers": [],
+  "coops": [
+    {
+      "name": "Lafayette County groups on FPEA",
+      "url": "https://fpea.com/group-county/lafayette",
+      "location": "Lafayette County, FL",
+      "areas": [
+        "Lafayette"
+      ],
+      "type": "FPEA county group directory",
+      "summary": "The Florida Parent-Educators Association (FPEA) county page listing homeschool support groups, co-ops, and umbrella schools associated with Lafayette County, currently listing Classical Conversations – Newberry (a once-a-week classical Christian co-op based in neighboring Alachua County) and the statewide Citizen's High School umbrella program."
+    }
+  ]
+}
