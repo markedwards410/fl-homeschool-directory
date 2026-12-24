@@ -1,0 +1,134 @@
+{
+  "slug": "escambia",
+  "name": "Escambia",
+  "region": "North Florida & Panhandle",
+  "last_verified": "December 2026",
+  "intro": "Homeschool providers, hybrid programs, co-ops, and support groups in Escambia County, including Pensacola, Cantonment, Molino, and Perdido.",
+  "office": {
+    "name": "Escambia County Public Schools Home School (Students and Enrollment Services)",
+    "url": "https://www.escambiaschools.org/departments/enrollment-services/home-school-information-forms",
+    "address": "75 North Pace Blvd, Pensacola, FL 32505",
+    "phone": "850-469-5365",
+    "email": "mbrownbethune@ecsdfl.us",
+    "notes": "Official Home School office for families registering as home education students in Escambia County. The district page lists Data Specialist Miranda Brown-Bethune at this phone and email.",
+    "links": []
+  },
+  "providers": [
+    {
+      "name": "Anchored Academy",
+      "url": "https://www.pensacolahomeschool.com/",
+      "location": "Pensacola area, Escambia County",
+      "areas": [
+        "Pensacola",
+        "Escambia"
+      ],
+      "category": "Christian Hybrid Home Education Program (Grades 1–12)",
+      "tags": [
+        "Christian",
+        "hybrid",
+        "drop-off",
+        "grades 1-12",
+        "academics",
+        "electives"
+      ],
+      "step_up": "not-stated",
+      "step_up_note": "No Step Up statement was found on its site. Confirm in EMA / directly.",
+      "summary": "Faith-based, academy-style drop-off program focused on academics with electives as well. Classes are available for 1st through 12th grade, with core courses in math, writing, history, and science for most ages. It requires a statement of belief, and most classes are taught from a Biblical view."
+    },
+    {
+      "name": "Hive and Honey Learning Co.",
+      "url": "https://www.hiveandhoneylearningco.com/",
+      "location": "Pensacola (25 E. Nine Mile Rd, Pensacola, FL 32534)",
+      "areas": [
+        "Pensacola",
+        "Escambia"
+      ],
+      "category": "Homeschool Classes & Learning Center",
+      "tags": [
+        "homeschool classes",
+        "learning center",
+        "enrichment"
+      ],
+      "step_up": "not-stated",
+      "step_up_note": "No Step Up statement was found on its site. Confirm in EMA / directly.",
+      "summary": "Learning center on Nine Mile Road in Pensacola offering homeschool classes and support for families who are just starting to homeschool or have been homeschooling for years. Open Monday through Thursday 9 AM–4 PM and Friday 9 AM–3 PM."
+    },
+    {
+      "name": "Pro Rege Classical Academy",
+      "url": "https://www.prcapensacola.org/",
+      "location": "Pensacola, Escambia County",
+      "areas": [
+        "Pensacola",
+        "Escambia"
+      ],
+      "category": "Classical Christian Academy (K–8)",
+      "tags": [
+        "classical",
+        "Christian",
+        "K-8",
+        "reimbursement"
+      ],
+      "step_up": "accepted",
+      "step_up_note": "Its site says families at PRCA “are currently being reimbursed who are specifically participating in the PEP and UA programs,” adding “We are not a direct-pay organization.”",
+      "summary": "Classical Christian academy in Pensacola providing education rooted in Christ for K–8th grade, now accepting applications for the 2026–27 academic year. Families in the PEP and UA programs report being reimbursed for its services."
+    }
+  ],
+  "coops": [
+    {
+      "name": "Carpe Schole",
+      "url": "https://carpeschole.webador.com/",
+      "location": "Pensacola area, Escambia County",
+      "areas": [
+        "Pensacola",
+        "Escambia"
+      ],
+      "type": "Christian homeschool co-op (monthly on-site days)",
+      "summary": "Faith-based co-op operating with a scholé philosophy since 2017, supporting home education parents and students with academic and extracurricular activities in a community of Christian values. Monthly on-site days include science labs, discussion, and electives. It says it meets the Step Up For Students handbook requirements for a Home Education Instructional Program and is a direct pay provider, and is ideal for families with school-aged children including at least one teen."
+    },
+    {
+      "name": "Fairfield Homeschool Co-op",
+      "url": "https://www.homeschool-life.com/FL/fairfieldcoop",
+      "location": "Pensacola, Escambia County",
+      "areas": [
+        "Pensacola",
+        "Escambia"
+      ],
+      "type": "Faith-based academic co-op (Nursery–12)",
+      "summary": "Pensacola homeschool co-op offering parent-taught classes by age group, from a nursery/pre-K room through older grades, with class registration, a calendar, resources, and a business directory for member families."
+    },
+    {
+      "name": "Faith Friends Homeschool Group",
+      "url": "https://faithfriendsgroup.wixsite.com/faithfriendshscoop",
+      "location": "Pensacola area, Escambia County",
+      "areas": [
+        "Pensacola",
+        "Escambia"
+      ],
+      "type": "Christian support group with bi-weekly classes",
+      "summary": "Group of Christian homeschoolers who meet together for classes bi-weekly, with Bible study, classes, field trips, and fellowship. Its mission is to provide homeschool families with a Christ-centered community and enrich their home-based learning."
+    },
+    {
+      "name": "West Florida Home Education Support League (WFHESL)",
+      "url": "https://www.wfhesl.org/",
+      "location": "Escambia & Santa Rosa Counties",
+      "areas": [
+        "Pensacola",
+        "Escambia",
+        "Santa Rosa"
+      ],
+      "type": "Christian volunteer support league",
+      "summary": "Christ-centered, family-oriented, volunteer organization established by homeschooling fathers and mothers to help, support, and encourage homeschoolers in Northwest Florida according to Biblical principles. Serves Escambia and Santa Rosa counties with public events and a senior graduation ceremony."
+    },
+    {
+      "name": "Umbrella Learning Academy – Homeschool Cooperative",
+      "url": "https://www.umbrellalearningacademy.com/homeschool-cooperative",
+      "location": "Pensacola area, Escambia County",
+      "areas": [
+        "Pensacola",
+        "Escambia"
+      ],
+      "type": "Cooperative program (drop-off option)",
+      "summary": "Cooperative learning experience for local homeschool students, described as a flexible enrollment option. The program features a drop-off experience with a mixture of parents and professional educators, and families are encouraged to volunteer to teach a class or host a club."
+    }
+  ]
+}

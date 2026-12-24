@@ -1,0 +1,121 @@
+{
+  "slug": "leon",
+  "name": "Leon",
+  "region": "North Florida & Panhandle",
+  "last_verified": "December 2026",
+  "intro": "Homeschool providers, enrichment programs, co-ops, and support groups in Leon County, including Tallahassee.",
+  "office": {
+    "name": "Leon County Schools Home Education",
+    "url": "https://www.leonschools.net/what-is-home-education",
+    "address": "Bloxham Building, 725 South Calhoun St., Tallahassee, FL 32301",
+    "phone": "850-561-8375",
+    "email": "homeed@leonschools.net",
+    "notes": "Official Home Education office for families registering as home education students in Leon County.",
+    "links": []
+  },
+  "providers": [
+    {
+      "name": "Flourishing Family Academy",
+      "url": "https://fun4tallykids.com/Education-Childcare/Homeschool/Flourishing-Family-Academy/View-details",
+      "location": "Tallahassee (1506 Bannerman Road, Tallahassee, FL 32312)",
+      "areas": [
+        "Tallahassee",
+        "Leon"
+      ],
+      "category": "Christ-Centered Homeschool Enrichment & Family Support",
+      "tags": [
+        "enrichment",
+        "small-group",
+        "Christian",
+        "parent coaching"
+      ],
+      "step_up": "not-stated",
+      "step_up_note": "Its Fun 4 Tally Kids directory listing says its programs are eligible for Step Up For Students scholarship funding, including PEP and FES-UA, but that was not confirmed on its own site. Confirm in EMA / directly.",
+      "summary": "Tallahassee program that supports homeschool families through small-group enrichment classes, taking a Christ-centered approach to family support and offering both in-person programs in Tallahassee and online parent coaching."
+    },
+    {
+      "name": "Anchor Collective",
+      "url": "https://fun4tallykids.com/Education-Childcare/Homeschool/Anchor-Collective/View-details",
+      "location": "Tallahassee, Leon County",
+      "areas": [
+        "Tallahassee",
+        "Leon"
+      ],
+      "category": "Christ-Centered Homeschool Support & Enrichment",
+      "tags": [
+        "enrichment",
+        "Christian",
+        "community",
+        "field trips"
+      ],
+      "step_up": "not-stated",
+      "step_up_note": "No Step Up statement was found on its directory listing. Confirm in EMA / directly.",
+      "summary": "Program designed to complement each family's homeschool journey rather than replace it, providing additional academic support, enrichment, and community in a Christ-centered environment, with parent involvement, Life Lab enrichment activities, and optional field trips."
+    },
+    {
+      "name": "Homeschool FIT – Sports Based Physical Education Classes",
+      "url": "https://fun4tallykids.com/Education-Childcare/Homeschool/Homeschool-FIT-Sports-Based-Physical-Education-Classes/View-details",
+      "location": "Tallahassee (608-3 Railroad Square, Tallahassee, Florida)",
+      "areas": [
+        "Tallahassee",
+        "Leon"
+      ],
+      "category": "Homeschool PE & Sports",
+      "tags": [
+        "PE",
+        "sports",
+        "fitness",
+        "ages 5-18"
+      ],
+      "step_up": "not-stated",
+      "step_up_note": "No Step Up statement was found on its directory listing. Confirm in EMA / directly.",
+      "summary": "Sports-based physical education program for homeschool students in Tallahassee, hosted by Grappling House Wrestling Club. Classes generally serve ages 5–18 and meet Mondays 2–3 PM and Wednesdays 11 AM–12 PM, with monthly enrollment, drop-in attendance, and a free trial."
+    }
+  ],
+  "coops": [
+    {
+      "name": "Libertas Academic Collaborative",
+      "url": "https://www.libertas-tlh.org/",
+      "location": "Tallahassee, Leon County",
+      "areas": [
+        "Tallahassee",
+        "Leon"
+      ],
+      "type": "Classical Christian academic collaborative (middle & high school)",
+      "summary": "Academic collaborative of families seeking to glorify God through classical Christian education accessible to homeschooling families. Parents, teachers, and students collaborate, offering classes for middle school through high school in all academic subjects; families can shadow classes by appointment."
+    },
+    {
+      "name": "NE Tallahassee Homeschool Group",
+      "url": "https://fpea.com/groups/ne-tallahassee-homeschool-group",
+      "location": "Tallahassee (32312), Leon County",
+      "areas": [
+        "Tallahassee",
+        "Leon"
+      ],
+      "type": "Support group",
+      "summary": "Group that meets up for mutual support, shares resources and advice, attends group field trips, and is starting the process of creating group education opportunities."
+    },
+    {
+      "name": "Tallahassee Christian Homeschool Forum",
+      "url": "https://fpea.com/groups/tallahassee-christian-homeschool-forum",
+      "location": "Tallahassee, Leon County",
+      "areas": [
+        "Tallahassee",
+        "Leon"
+      ],
+      "type": "Online Christian support forum",
+      "summary": "Private Google Group that accepts new subscribers through a referral system. A place for Christian homeschool families of all age levels to post and find information, ask questions, and sell homeschool materials."
+    },
+    {
+      "name": "Canopy Roads Homeschool Co-op",
+      "url": "https://fun4tallykids.com/Education-Childcare/Homeschool/Canopy-Roads-Homeschool-Co-op/View-details",
+      "location": "Tallahassee (1583 Pedrick Rd, Tallahassee, FL 32317)",
+      "areas": [
+        "Tallahassee",
+        "Leon"
+      ],
+      "type": "Elementary play-based co-op",
+      "summary": "Elementary-age focused co-op where natural socialization, play, and imagination are central. It is not curriculum based; children do projects, crafts, and games to get chatting and make friendships."
+    }
+  ]
+}

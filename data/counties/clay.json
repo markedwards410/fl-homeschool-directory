@@ -1,0 +1,136 @@
+{
+  "slug": "clay",
+  "name": "Clay",
+  "region": "Northeast Florida",
+  "last_verified": "December 2026",
+  "intro": "Homeschool providers, microschools, enrichment classes, co-ops, and support groups in Clay County, including Orange Park, Fleming Island, Green Cove Springs, and Middleburg.",
+  "office": {
+    "name": "Clay County School District Home Education",
+    "url": "https://sites.google.com/myoneclay.net/showcase/home-education",
+    "address": "2306 Kingsley Ave., Bldg. #20, Orange Park, FL 32073 (on the campus of Orange Park High School)",
+    "phone": "904-336-9893",
+    "email": "hscinfo@myoneclay.net",
+    "notes": "Official Home Education office for families registering as home education students in Clay County. The phone number is from the Florida Department of Education's directory of district home education contacts.",
+    "links": []
+  },
+  "providers": [
+    {
+      "name": "Uncharted Academy Florida",
+      "url": "https://unchartedacademyfl.org/",
+      "location": "Orange Park (1530 Kingsley Ave, Orange Park, FL 32073)",
+      "areas": [
+        "Orange Park",
+        "Clay"
+      ],
+      "category": "Microschool, Tutoring & Home Education Programs (K–12)",
+      "tags": [
+        "microschool",
+        "K-12",
+        "drop-off",
+        "enrichment",
+        "tutoring",
+        "unique learners"
+      ],
+      "step_up": "direct-pay",
+      "step_up_note": "Its homepage lists “Step Up for students Authorized Direct Payment Provider” and says that as a direct billing partner there is no delay for reimbursements.",
+      "summary": "Nonprofit microschool, tutoring center, and home education resource hub serving K–12 students, founded by veterans and educators, with a focus on students with unique learning needs such as dyslexia, ADHD, and ASD. Offers home education drop-off programs, enrichment courses, summer camps, tutoring, and portfolio evaluations."
+    },
+    {
+      "name": "Saltlight Homeschool",
+      "url": "https://www.saltlighthomeschool.com/",
+      "location": "Clay County",
+      "areas": [
+        "Clay",
+        "Orange Park",
+        "Fleming Island"
+      ],
+      "category": "Christian Homeschool Community / Co-op (K4–12)",
+      "tags": [
+        "Christian",
+        "K4-12",
+        "Monday classes",
+        "electives"
+      ],
+      "step_up": "approved",
+      "step_up_note": "Its FAQ says “Saltlight Homeschool is an approved provider with the Step Up for Students organization. Parents are able to submit payments directly through their student's scholarship account.”",
+      "summary": "Christian homeschool community in Clay County that meets on Mondays for academic classes, with a second optional elective day. Bright Beginnings and Bright Minds (K4–6th) are parent-present programs, while Bright Leaders (7th–12th) is a drop-off program."
+    },
+    {
+      "name": "Island Leap & Learn",
+      "url": "https://fun4claykids.com/Programs-Classes/Homeschool-Enrichment/Island-Leap-Learn/View-details.html",
+      "location": "Fleming Island (2340 Market Drive, Fleming Island, FL 32003)",
+      "areas": [
+        "Fleming Island",
+        "Clay"
+      ],
+      "category": "K–12 Homeschool Enrichment Program",
+      "tags": [
+        "enrichment",
+        "K-12",
+        "tumbling",
+        "cheer",
+        "child-led"
+      ],
+      "step_up": "not-stated",
+      "step_up_note": "Its Fun 4 Clay Kids listing marks “Scholarships Available: Yes” but does not name Step Up. Confirm in EMA / directly.",
+      "summary": "K–12 homeschool enrichment program located at Island All-Stars Cheer & Tumbling. A day includes a child-led lunch and learn discussion, a child-led hands-on workshop, a tumbling/cheer class with a professional coach, and open gym free play."
+    },
+    {
+      "name": "O2B Kids – Homeschool Classes",
+      "url": "https://fun4claykids.com/Programs-Classes/Homeschool-Enrichment/O2B-Homeschool-Classes/View-details.html",
+      "location": "Fleming Island (1821 Town Center Blvd, Fleming Island, FL 32003)",
+      "areas": [
+        "Fleming Island",
+        "Clay"
+      ],
+      "category": "Elementary Homeschool Enrichment Classes",
+      "tags": [
+        "enrichment",
+        "elementary",
+        "art",
+        "STEM",
+        "games"
+      ],
+      "step_up": "not-stated",
+      "step_up_note": "No Step Up statement was found on its directory listing. Confirm in EMA / directly.",
+      "summary": "Homeschool enrichment program at O2B Kids in Fleming Island with activities such as art, recess-style games, and a hands-on Tinkering Lab. Homeschool classes are included with O2B Kids membership, and families can try their first Homeschool Day free."
+    }
+  ],
+  "coops": [
+    {
+      "name": "Walking in Truth Homeschool Co-op",
+      "url": "https://fpea.com/groups/walking-truth-homeschool-co-op",
+      "location": "Fleming Island (871 County Rd 220, Fleming Island, FL 32003)",
+      "areas": [
+        "Fleming Island",
+        "Clay"
+      ],
+      "type": "Parent-led Christian co-op",
+      "summary": "Parent-led Christian co-op that has been meeting in Clay County for more than a decade, providing a fun, academically exciting, hands-on learning experience for its families."
+    },
+    {
+      "name": "Adventures Beyond the Bus",
+      "url": "https://fpea.com/groups/adventures-beyond-bus",
+      "location": "Orange Park (Orange Park, FL 32003)",
+      "areas": [
+        "Orange Park",
+        "Clay"
+      ],
+      "type": "Co-op",
+      "summary": "Brings homeschool families together so kids can build friendships, explore creativity, and enjoy hands-on activities in a fun, social setting."
+    },
+    {
+      "name": "Home Education Resources and Information (HERI)",
+      "url": "https://herijax.com/",
+      "location": "Northeast Florida (serves Clay County)",
+      "areas": [
+        "Clay",
+        "Duval",
+        "St. Johns",
+        "Northeast Florida"
+      ],
+      "type": "Regional support organization",
+      "summary": "Volunteer organization of homeschooling parents serving 400+ member families across Northeast Florida and Southeast Georgia, including Clay County. Offers a curriculum library, standardized testing, seminars and classes, and a graduation ceremony."
+    }
+  ]
+}

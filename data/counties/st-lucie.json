@@ -1,0 +1,129 @@
+{
+  "slug": "st-lucie",
+  "name": "St. Lucie",
+  "region": "Treasure Coast",
+  "last_verified": "December 2026",
+  "intro": "Homeschool providers, microschools, enrichment classes, co-ops, and support groups in St. Lucie County, including Port St. Lucie and Fort Pierce.",
+  "office": {
+    "name": "St. Lucie Public Schools Home Education",
+    "url": "https://www.stlucie.k12.fl.us/departments/student-services/home-education/",
+    "address": "St. Lucie Public Schools District Office, 9461 Brandywine Lane, Port St. Lucie, FL 34986",
+    "phone": "772-429-4598",
+    "email": "HomeEducation@stlucieschools.org",
+    "notes": "Official Home Education office for families registering as home education students in St. Lucie County. Forms can be returned by fax, email, US mail, or dropped off at the district office.",
+    "links": []
+  },
+  "providers": [
+    {
+      "name": "Acton Academy Port St. Lucie",
+      "url": "https://www.actonpsl.org/",
+      "location": "Port St. Lucie (1151 SW Del Rio Blvd, Port St. Lucie, FL 34953)",
+      "areas": [
+        "Port St. Lucie",
+        "St. Lucie"
+      ],
+      "category": "Learner-Driven Microschool",
+      "tags": [
+        "microschool",
+        "learner-driven",
+        "project-based",
+        "mixed-age"
+      ],
+      "step_up": "not-stated",
+      "step_up_note": "No Step Up statement was found on its site. Confirm in EMA / directly.",
+      "summary": "Learner-driven microschool on the Treasure Coast where learners use Socratic discussions, goal setting, and real-world projects, with year-round admissions and tours available by request."
+    },
+    {
+      "name": "Code N' Create",
+      "url": "https://codencreate.org/",
+      "location": "Port St. Lucie, St. Lucie County",
+      "areas": [
+        "Port St. Lucie",
+        "St. Lucie"
+      ],
+      "category": "Robotics & Coding Classes (K–8)",
+      "tags": [
+        "robotics",
+        "coding",
+        "STEM",
+        "K-8",
+        "LEGO"
+      ],
+      "step_up": "direct-pay",
+      "step_up_note": "Its homepage says “Step Up For Students accepted, billed directly,” that it is “an active Step Up For Students provider,” and that it invoices Step Up directly with no out-of-pocket payment.",
+      "summary": "Hands-on LEGO SPIKE Prime robotics, game design, and engineering programs for grades K–8 in Port St. Lucie, offered through in-school, after-school, and seasonal programs."
+    },
+    {
+      "name": "Key To Music – Step Up Program",
+      "url": "https://www.keytomusic.org/step-up-program",
+      "location": "Port St. Lucie, St. Lucie County",
+      "areas": [
+        "Port St. Lucie",
+        "Fort Pierce",
+        "St. Lucie",
+        "Treasure Coast"
+      ],
+      "category": "Music Lessons",
+      "tags": [
+        "music",
+        "piano",
+        "voice",
+        "group lessons"
+      ],
+      "step_up": "accepted",
+      "step_up_note": "Its Step Up Program page says Key To Music “is a trusted provider for the Step Up For Students Scholarship Program in Port St. Lucie, Florida,” and its homepage lists “Step Up Program Accepted (Direct Deposit Available).”",
+      "summary": "Treasure Coast music school offering private, group, and early childhood music lessons and summer music camps, with a dedicated Step Up program page for homeschool families."
+    }
+  ],
+  "coops": [
+    {
+      "name": "Parents Educating on the Treasure Coast (Parents ETC)",
+      "url": "https://www.homeschool-life.com/116/",
+      "location": "Treasure Coast (Port St. Lucie, Fort Pierce, Stuart)",
+      "areas": [
+        "Port St. Lucie",
+        "Fort Pierce",
+        "St. Lucie",
+        "Martin"
+      ],
+      "type": "Volunteer-led support group with co-op classes",
+      "summary": "Non-partisan, non-sectarian, volunteer-led support group providing resources for educational activities, encouragement, fellowship, and information to homeschool families. It serves families from Port St. Lucie, Fort Pierce, Stuart, Palm City, and Jensen Beach, with co-op classes, clubs, and events."
+    },
+    {
+      "name": "St. Lucie & Martin Teen Homeschoolers",
+      "url": "https://fpea.com/groups/st-lucie-martin-teen-homeschoolers",
+      "location": "Treasure Coast, St. Lucie County",
+      "areas": [
+        "St. Lucie",
+        "Martin",
+        "Treasure Coast"
+      ],
+      "type": "Teen support group",
+      "summary": "Community-led group focused on helping teens have their best homeschooling year, make new friends, and support each other. Members plan at least one event and attend at least one per year, and the group verifies proof of current homeschooling for safety."
+    },
+    {
+      "name": "Discovery Junction Homeschool Co-op",
+      "url": "https://fpea.com/groups/discovery-junction-homeschool-co-op",
+      "location": "Port St. Lucie (1270 Southwest Medina Avenue, Port Saint Lucie, FL 34953)",
+      "areas": [
+        "Port St. Lucie",
+        "St. Lucie",
+        "Treasure Coast"
+      ],
+      "type": "Nature-based co-op",
+      "summary": "Nature-based, Montessori-inspired homeschool community fostering curiosity, creativity, and connection, with outdoor and hands-on environmental learning across the Treasure Coast."
+    },
+    {
+      "name": "Homeschool Family Connections – Treasure Coast",
+      "url": "https://sites.google.com/view/homeschoolfamilyconnections/",
+      "location": "Treasure Coast (Martin & St. Lucie Counties)",
+      "areas": [
+        "St. Lucie",
+        "Martin",
+        "Treasure Coast"
+      ],
+      "type": "Support and activity group with co-op classes",
+      "summary": "Treasure Coast homeschool co-operative support and activity group connecting families primarily in Martin and St. Lucie counties through online support, field trips, educational activities, co-operative classes and clubs, and social events."
+    }
+  ]
+}

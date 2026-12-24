@@ -1,0 +1,136 @@
+{
+  "slug": "marion",
+  "name": "Marion",
+  "region": "Central Florida",
+  "last_verified": "December 2026",
+  "intro": "Homeschool providers, microschools, enrichment centers, co-ops, and support groups in Marion County, including Ocala, Belleview, Summerfield, and Orange Springs.",
+  "office": {
+    "name": "Marion County Public Schools Home Education",
+    "url": "https://www.marionschools.net/parents__students__and_community/parents/school_choice/School%20Choice%20Options/home_education",
+    "address": "1614 SE Fort King Street, Portable 59, Ocala, FL 34471",
+    "phone": "352-236-0569",
+    "email": "paul.vowinkel@marion.k12.fl.us",
+    "notes": "Official Home Education office for families registering as home education students in Marion County. The email is listed in the Florida Department of Education's directory of district home education contacts.",
+    "links": []
+  },
+  "providers": [
+    {
+      "name": "Ember Academy",
+      "url": "https://www.emberacademyocala.com/",
+      "location": "Ocala (5851 SE 5th St., Units 4 & 5, Ocala, FL 34472)",
+      "areas": [
+        "Ocala",
+        "Marion"
+      ],
+      "category": "Hybrid Microschool (Grades 1–9)",
+      "tags": [
+        "hybrid microschool",
+        "grades 1-9",
+        "tutoring",
+        "small-group"
+      ],
+      "step_up": "not-stated",
+      "step_up_note": "Its KaiPod microschool directory profile lists Step Up, PEP, and FES-UA scholarship tuition assistance, but no Step Up statement was found on its own site. Confirm in EMA / directly.",
+      "summary": "Describes itself as the first hybrid microschool in Marion County, offering part-time and full-time programs for grades 1–9 with small-group language arts and math lessons, weekly one-on-one tutoring, and thematic discovery learning. Its hybrid homeschool membership is offered at a flexible per-day rate."
+    },
+    {
+      "name": "InSPIRE Academy",
+      "url": "https://www.inspireacademyfl.com/",
+      "location": "Ocala (Ocala, FL 34470)",
+      "areas": [
+        "Ocala",
+        "Marion"
+      ],
+      "category": "K–8 Homeschool Enrichment Center / Micro-school",
+      "tags": [
+        "enrichment",
+        "micro-school",
+        "K-8",
+        "faith-based",
+        "camps"
+      ],
+      "step_up": "accepted",
+      "step_up_note": "Its FAQ answers “Do you accept Step Up scholarships or other financial aid?” with “Yes, we accept the Step Up PEP and UA Scholarships.”",
+      "summary": "Faith-based micro-school and homeschool enrichment center for K–8th grade with open enrollment, offering homeschool enrichment classes, afternoon extracurricular classes, and camps. A microfarm and homestead campus is planned for January 2027."
+    },
+    {
+      "name": "Christian Homeschool Education Center (C.H.E.C.)",
+      "url": "https://fpea.com/groups/christian-homeschool-education-center-christian-life-ministry-chec",
+      "location": "Ocala (5066 SE 64th Ave Rd, Ocala, FL 34472)",
+      "areas": [
+        "Ocala",
+        "Marion"
+      ],
+      "category": "Christian Homeschool Resource Center (Hybrid)",
+      "tags": [
+        "resource center",
+        "Christian",
+        "tutoring",
+        "field trips",
+        "portfolio checks"
+      ],
+      "step_up": "not-stated",
+      "step_up_note": "No Step Up statement was found on its FPEA listing. Confirm in EMA / directly.",
+      "summary": "Full-time facility supporting homeschool families. This community-driven, ministerial nonprofit resource center offers students field trips, special events, tutoring, and hands-on education, and offers parents portfolio checks, assessments, and Bible studies."
+    }
+  ],
+  "coops": [
+    {
+      "name": "H.E.A.R.T. – Home Education After Righteous Teaching (Ocala)",
+      "url": "https://fpea.com/groups/home-education-after-righteous-teaching-heart-ocala",
+      "location": "Belleview (11993 SE 72nd Ct Rd, Belleview, FL 34420)",
+      "areas": [
+        "Belleview",
+        "Ocala",
+        "Marion"
+      ],
+      "type": "Christian support group",
+      "summary": "Strives to bring Christian homeschoolers together and offer support through clubs, get-togethers, and field trips."
+    },
+    {
+      "name": "CSH Ocala",
+      "url": "https://www.cshocala.com/",
+      "location": "Ocala, Marion County",
+      "areas": [
+        "Ocala",
+        "Marion"
+      ],
+      "type": "Catholic homeschool co-op",
+      "summary": "Catholic homeschool co-op focused on providing a natural and structured education to children within the Catholic faith, fostering a community-based setting where families come together to support each other in their homeschooling journey."
+    },
+    {
+      "name": "Classical Conversations – Belleview",
+      "url": "https://fpea.com/groups/classical-conversations-belleview",
+      "location": "Summerfield (17382 SE 58th Ave, Summerfield, FL 34491)",
+      "areas": [
+        "Summerfield",
+        "Belleview",
+        "Marion"
+      ],
+      "type": "Classical Christian co-op",
+      "summary": "Classical, Christian homeschool community that meets once per week, modeling the classical method for parents who teach their children."
+    },
+    {
+      "name": "Orange Springs Lighthouse Academy Homeschool Co-Op",
+      "url": "https://fpea.com/groups/orange-springs-lighthouse-academy-homeschool-co-op",
+      "location": "Orange Springs, Marion County",
+      "areas": [
+        "Orange Springs",
+        "Marion"
+      ],
+      "type": "Christian co-op",
+      "summary": "Provides a place where homeschool parents and their children can get together to encourage each other in the Lord through co-op classes, activities, and field trips."
+    },
+    {
+      "name": "Liturgical Playdates",
+      "url": "https://fpea.com/groups/liturgical-playdates",
+      "location": "Ocala (4015 SE 15th St, Ocala, FL 34471)",
+      "areas": [
+        "Ocala",
+        "Marion"
+      ],
+      "type": "Catholic support group",
+      "summary": "Homeschool group for traditional Catholics that celebrates liturgical feast days with outings, activities, or parties."
+    }
+  ]
+}
