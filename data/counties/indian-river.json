@@ -1,0 +1,97 @@
+{
+  "slug": "indian-river",
+  "name": "Indian River",
+  "region": "Treasure Coast",
+  "last_verified": "December 2026",
+  "intro": "Homeschool hybrid academies, high school co-op classes, support groups, and co-ops in Indian River County, including Vero Beach, Sebastian, and Fellsmere.",
+  "office": {
+    "name": "School District of Indian River County Home Education",
+    "url": "https://www.indianriverschools.org/page/home-education",
+    "address": "3850 16th Street, Vero Beach, FL 32960",
+    "phone": "772-564-6091",
+    "email": "homeschool@indianriverschools.org",
+    "notes": "Official Home Education office for families registering as home education students in Indian River County. The district's Home Education page lists this office address, phone, and email, and says all home education paperwork can be emailed to the office.",
+    "links": []
+  },
+  "providers": [
+    {
+      "name": "Vero Beach Academy (VBA)",
+      "url": "https://verobeachacademy.com/about-vba/what-is-vba",
+      "location": "Vero Beach (1280 27th Avenue, Vero Beach, FL 32960)",
+      "areas": [
+        "Vero Beach",
+        "Sebastian",
+        "Indian River"
+      ],
+      "category": "Hybrid Homeschool Co-op Academy (PreK–8)",
+      "tags": [
+        "hybrid",
+        "co-op",
+        "Christian",
+        "PreK-8",
+        "field trips"
+      ],
+      "step_up": "not-stated",
+      "step_up_note": "No Step Up statement found on its What is VBA? page. FPEA lists Vero Beach Academy as a Hybrid group in Indian River County.",
+      "summary": "Homeschool co-op academy that offers in-person academic classes for ages PreK–8th grade, combining homeschooling with a part-time classroom. Students attend Tuesday and Thursday classes from 9:00am–3:00pm covering core subjects, with enrichment such as music, art, physical education, and Friday field trips. Contact: (772) 562-5902."
+    },
+    {
+      "name": "Educational Resource Initiative (ERI)",
+      "url": "https://www.academicinitiative.org/",
+      "location": "Indian River County, FL",
+      "areas": [
+        "Vero Beach",
+        "Sebastian",
+        "Indian River"
+      ],
+      "category": "À La Carte High School Homeschool Co-op Classes",
+      "tags": [
+        "high school",
+        "a la carte",
+        "co-op classes",
+        "algebra",
+        "literature"
+      ],
+      "step_up": "approved",
+      "step_up_note": "Its classes list several courses, such as Algebra 1, Geometry, and American Literature & Composition, marked “Step Up Provider.” Confirm current status in EMA / directly.",
+      "summary": "À la carte high school homeschool co-op in Indian River County where families pick the classes they need. Classes meet on Tuesdays and Thursdays, yearly or by semester, with experienced teachers and credits noted where applicable. Contact: contact@academicinitiative.org."
+    }
+  ],
+  "coops": [
+    {
+      "name": "Indian River Homeschoolers Association (IRHSA)",
+      "url": "https://irhsa.wildapricot.org/",
+      "location": "Vero Beach, FL 32960",
+      "areas": [
+        "Vero Beach",
+        "Sebastian",
+        "Indian River"
+      ],
+      "type": "Faith-based nonprofit support association",
+      "summary": "Faith-based, not-for-profit organization whose purpose is to provide moral support and encouragement to parents who home educate, offer social and educational opportunities, and share information and ideas. Activities include field trips and events, classes/co-ops, sports, community events, and a mentorship program. Listed by FPEA under Indian River County."
+    },
+    {
+      "name": "Young Disciples' Study Hall",
+      "url": "https://fpea.com/groups/young-disciples-study-hall-non-profit",
+      "location": "Sebastian (611 Schumann Dr., Sebastian, FL 32958)",
+      "areas": [
+        "Sebastian",
+        "Indian River"
+      ],
+      "type": "Christ-centered co-op (nonprofit)",
+      "summary": "Nonprofit co-op whose mission is to provide a Christ-centered environment where students can grow academically, socially, and spiritually, while parents find support and community. Listed by FPEA as a Co-op in Indian River County."
+    },
+    {
+      "name": "Parents Educating on the Treasure Coast (Parents ETC)",
+      "url": "https://www.homeschool-life.com/116/",
+      "location": "Treasure Coast (Martin, St. Lucie, and Indian River counties)",
+      "areas": [
+        "Vero Beach",
+        "Indian River",
+        "Treasure Coast"
+      ],
+      "type": "Regional homeschool support group & co-op",
+      "summary": "Treasure Coast homeschool support group serving Martin, St. Lucie, and Indian River County parents since 2001, with membership benefits, co-op classes and clubs, events, a lending library, and new homeschooler resources."
+    }
+  ]
+}

@@ -1,0 +1,76 @@
+{
+  "slug": "nassau",
+  "name": "Nassau",
+  "region": "Northeast Florida",
+  "last_verified": "December 2026",
+  "intro": "Homeschool classical programs, co-ops, and Christian support groups in Nassau County, including Fernandina Beach, Yulee, Callahan, and Hilliard.",
+  "office": {
+    "name": "Nassau County School District Office of Home Education",
+    "url": "https://www.nassau.k12.fl.us/page/home-education",
+    "address": "NCSD, Home Education, 1201 Atlantic Ave., Fernandina Beach, FL 32034",
+    "phone": "904-277-9029",
+    "email": "homeed@nassau.k12.fl.us",
+    "notes": "Official Home Education office for families registering as home education students in Nassau County. The district's Home Education page says Notices of Intent and Termination must be returned to this office by email or postal mail, and lists this phone and email for questions.",
+    "links": []
+  },
+  "providers": [
+    {
+      "name": "Providence Extension Program (PEP) – Fernandina",
+      "url": "https://www.pep1.org/fernandina",
+      "location": "Fernandina Beach (meets at Amelia Baptist Church)",
+      "areas": [
+        "Fernandina Beach",
+        "Yulee",
+        "Nassau"
+      ],
+      "category": "Classical Christian Homeschool Extension Program (Teens)",
+      "tags": [
+        "classical",
+        "Christian",
+        "teens",
+        "hybrid",
+        "Tuesdays & Thursdays"
+      ],
+      "step_up": "not-stated",
+      "step_up_note": "No Step Up For Students statement found on its Fernandina page (the “PEP” in its name refers to Providence Extension Program, not the Step Up scholarship).",
+      "summary": "Classical, Christ-centered homeschool extension program that partners with parents during the teen years, meeting Tuesdays and Thursdays at Amelia Baptist Church in Fernandina Beach, with a new PEP Prep program for 6th grade."
+    }
+  ],
+  "coops": [
+    {
+      "name": "Nassau County Home Educators (NCHE)",
+      "url": "https://www.homeschool-life.com/1045/",
+      "location": "Nassau County, FL",
+      "areas": [
+        "Fernandina Beach",
+        "Yulee",
+        "Callahan",
+        "Nassau"
+      ],
+      "type": "Christian homeschool support group",
+      "summary": "Christian homeschool support group representing several denominations. Its purpose includes upholding Christian values, providing educational opportunities for children, supporting new and veteran home educators, and sharing information and ideas about homeschooling. Listed by FPEA under Nassau County and linked from the district's Home Education page."
+    },
+    {
+      "name": "Nassau STEAMschoolers",
+      "url": "https://www.nassausteamschoolers.com/",
+      "location": "Nassau County, FL",
+      "areas": [
+        "Nassau",
+        "Yulee",
+        "Fernandina Beach"
+      ],
+      "type": "Christian STEAM homeschool co-op",
+      "summary": "Christian homeschooling co-op in Nassau County, Florida, founded in 2017, operating under the Nassau County Home Educators (NCHE) umbrella and offering weekly STEAM-based classes for ages 3–18. Meets Wednesdays at 9:30am for ten weeks each semester; parents stay on campus during co-op hours."
+    },
+    {
+      "name": "Nassau County groups on FPEA",
+      "url": "https://fpea.com/group-county/nassau",
+      "location": "Nassau County, FL",
+      "areas": [
+        "Nassau"
+      ],
+      "type": "FPEA county group directory",
+      "summary": "The Florida Parent-Educators Association (FPEA) county page listing homeschool support groups and umbrella schools associated with Nassau County, including Nassau County Home Educators (NCHE) and Home Education Resources and Information (HERI)."
+    }
+  ]
+}

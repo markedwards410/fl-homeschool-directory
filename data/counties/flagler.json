@@ -1,0 +1,74 @@
+{
+  "slug": "flagler",
+  "name": "Flagler",
+  "region": "Northeast Florida",
+  "last_verified": "December 2026",
+  "intro": "Homeschool enrichment centers, Christian co-ops, and support groups in Flagler County, including Palm Coast, Bunnell, and Flagler Beach.",
+  "office": {
+    "name": "Flagler Schools Home Education",
+    "url": "https://www.flaglerschools.com/home-education",
+    "address": "Student Services Department, 1769 E. Moody Blvd., #2, Bunnell, FL 32110 (Mailing: Flagler Schools, Attn: Student Services Home Education, PO Box 755, Bunnell, FL 32110)",
+    "phone": "386-437-7526",
+    "email": "homeeducation@flaglerschools.com",
+    "notes": "Official Home Education office for families registering as home education students in Flagler County. The district's Home Education page lists this email, mailing address, and Student Services address; the district's Notice of Intent form lists phone 386-437-7526.",
+    "links": []
+  },
+  "providers": [
+    {
+      "name": "The Homeschool Haven",
+      "url": "https://fpea.com/groups/homeschool-haven",
+      "location": "Palm Coast (94 Whiteview Parkway, Palm Coast, FL 32164)",
+      "areas": [
+        "Palm Coast",
+        "Flagler"
+      ],
+      "category": "Project-Based Homeschool Enrichment Center (PreK–8)",
+      "tags": [
+        "microschool",
+        "enrichment",
+        "drop-off electives",
+        "project-based",
+        "PreK-8"
+      ],
+      "step_up": "not-stated",
+      "step_up_note": "No Step Up statement found on its FPEA listing.",
+      "summary": "Project-based enrichment center and 1- or 2-day-a-week drop-off elective program in Palm Coast, FL, serving homeschool students from PreK through 8th grade with hands-on classes and community for local homeschool families. Listed by FPEA as a Microschool in Flagler County."
+    }
+  ],
+  "coops": [
+    {
+      "name": "Salt & Light Christian Co-op",
+      "url": "https://fpea.com/groups/salt-light-christian-co-op",
+      "location": "Bunnell (341 County Road 330 E, Bunnell, FL 32110)",
+      "areas": [
+        "Bunnell",
+        "Palm Coast",
+        "Flagler"
+      ],
+      "type": "Faith-based homeschool co-op",
+      "summary": "Faith-based community of homeschooling families committed to cultivating academic excellence, spiritual growth, and meaningful fellowship, integrating a biblical worldview into learning. Listed by FPEA as a Co-op in Flagler County."
+    },
+    {
+      "name": "First Baptist of Bunnell Homeschool Ministry (FBBHM)",
+      "url": "https://fun4auggiekids.com/Programs-Classes/Homeschool-Enrichment/First-Baptist-of-Bunnell-Homeschool-Ministry-FBBHM/View-details.html",
+      "location": "Bunnell, Flagler County",
+      "areas": [
+        "Bunnell",
+        "Flagler"
+      ],
+      "type": "Christian church homeschool co-op ministry",
+      "summary": "Bi-weekly cooperative ministry of First Baptist of Bunnell where homeschooling children, parents, and other adults learn together in a fun and safe environment, providing a Christian educational experience with parents fulfilling many roles within the group."
+    },
+    {
+      "name": "Flagler County Homeschoolers",
+      "url": "https://fun4auggiekids.com/Education-Childcare/Homeschool/Flagler-County-Homeschoolers/View-details.html",
+      "location": "Flagler County (Palm Coast area)",
+      "areas": [
+        "Palm Coast",
+        "Flagler"
+      ],
+      "type": "Local homeschool group (directory listing)",
+      "summary": "Homeschool group listed for Flagler County in the Fun 4 Auggie Kids family directory, which covers the St. Augustine and Palm Coast area."
+    }
+  ]
+}

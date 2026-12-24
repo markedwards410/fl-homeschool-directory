@@ -1,0 +1,59 @@
+{
+  "slug": "citrus",
+  "name": "Citrus",
+  "region": "Tampa Bay & Nature Coast",
+  "last_verified": "December 2026",
+  "intro": "Homeschool co-ops, support groups, and community programs in Citrus County, including Inverness, Crystal River, Homosassa, Lecanto, and Hernando.",
+  "office": {
+    "name": "Citrus County Schools Home Education",
+    "url": "https://www.citrusschools.org/home-education",
+    "address": "1007 W Main Street, Inverness, FL 34450",
+    "phone": "352.726.1931 ext. 6450",
+    "email": "homeeducation@citrusschools.org",
+    "notes": "Official Home Education office for families registering as home education students in Citrus County. The district's Home Education page lists these contacts and notes that home education families may request virtual FLVS courses with a local teacher through Citrus eSchool.",
+    "links": [
+      [
+        "Citrus eSchool homeschool information",
+        "https://www.citrusschools.org/home-education-eschool"
+      ]
+    ]
+  },
+  "providers": [],
+  "coops": [
+    {
+      "name": "Gulf Coast Manatees Homeschool Group (GCMHG)",
+      "url": "https://gulfcoastmanateeshomeschool.com/",
+      "location": "Citrus County, FL",
+      "areas": [
+        "Inverness",
+        "Crystal River",
+        "Homosassa",
+        "Lecanto",
+        "Citrus"
+      ],
+      "type": "501(c)(3) nonprofit homeschool cooperative",
+      "summary": "Membership-based 501(c)(3) nonprofit homeschool cooperative, growing since 2020, that serves Citrus County and surrounding communities with hands-on learning and enrichment including STEM and science, arts, physical education, field trips, clubs, community service, family activities, and special events. Its homepage says it welcomes Step Up UA and PEP scholarship recipients and provides receipts for scholarship families to request reimbursement."
+    },
+    {
+      "name": "Citrus County Christian Homeschool Group (CCC)",
+      "url": "https://www.homeschool-life.com/860/",
+      "location": "Inverness, FL 34452",
+      "areas": [
+        "Inverness",
+        "Citrus"
+      ],
+      "type": "Christian homeschool support group & co-op",
+      "summary": "Christian homeschooler support group centered in Citrus County, Florida, with about 100 families. Its mission is to help families achieve their homeschooling goals, and it offers field trips, social events, co-op classes (including its GRACE Co-op), holiday parties, and graduation events. Listed by FPEA under Citrus County."
+    },
+    {
+      "name": "Citrus County groups on FPEA",
+      "url": "https://fpea.com/group-county/citrus",
+      "location": "Citrus County, FL",
+      "areas": [
+        "Citrus"
+      ],
+      "type": "FPEA county group directory",
+      "summary": "The Florida Parent-Educators Association (FPEA) county page listing homeschool support groups, co-ops, and umbrella schools associated with Citrus County, including Citrus County Christian Homeschool Group."
+    }
+  ]
+}

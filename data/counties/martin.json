@@ -1,0 +1,129 @@
+{
+  "slug": "martin",
+  "name": "Martin",
+  "region": "Treasure Coast",
+  "last_verified": "December 2026",
+  "intro": "Homeschool hybrid learning centers, co-ops, and support groups in Martin County, including Stuart, Palm City, Hobe Sound, Jensen Beach, and Indiantown.",
+  "office": {
+    "name": "Martin County School District Home Education Program",
+    "url": "https://www.martinschools.org/page/homeschooling-resources",
+    "address": "Department of Student Services, Home Education Program, 1939 SE Federal Hwy, Stuart, FL 34994",
+    "phone": "772-219-1200 ext. 30163",
+    "email": "homeedmcsd@martinschools.org",
+    "notes": "Official Home Education office for families registering as home education students in Martin County. The district's Notice of Intent form directs families to submit it by mail, email, or in person to this office, and lists this phone extension and email.",
+    "links": []
+  },
+  "providers": [
+    {
+      "name": "Harmony Hybrid Education",
+      "url": "https://www.harmonyofstuart.com/",
+      "location": "Stuart (Ocean Location, 2149 SE Ocean Blvd; Riverfront Location, 321 SE Osceola Street, Stuart, FL)",
+      "areas": [
+        "Stuart",
+        "Palm City",
+        "Martin"
+      ],
+      "category": "Hybrid Homeschool Learning Center (K–8)",
+      "tags": [
+        "hybrid",
+        "K-8",
+        "learning center",
+        "enrichments"
+      ],
+      "step_up": "not-stated",
+      "step_up_note": "Its FAQ answers “Do you accept scholarships?” with “We are not a direct Step-Up provider, but many of our families have successfully used the Personalized Education Plan (PEP) Scholarship to offset tuition costs,” and encourages families to contact Step Up For Students directly to confirm eligibility. Confirm in EMA / directly.",
+      "summary": "Well-established hybrid learning center in Stuart, Florida, now serving families across two locations, offering curated learning plans for a high-quality hybrid education for homeschool families, plus enrichments and events. Open Monday–Thursday, 9am–4pm. Phone: (772) 310-1068."
+    },
+    {
+      "name": "SALT Hybrid Academy, Palm City",
+      "url": "https://fpea.com/groups/salt-hybrid-academy-palm-city",
+      "location": "Palm City (1633 SW 34th Street, Palm City, FL 34990)",
+      "areas": [
+        "Palm City",
+        "Stuart",
+        "Martin"
+      ],
+      "category": "Christian Hybrid Homeschool Program",
+      "tags": [
+        "hybrid",
+        "Christian",
+        "Martin",
+        "St. Lucie"
+      ],
+      "step_up": "not-stated",
+      "step_up_note": "No Step Up statement found on its FPEA listing.",
+      "summary": "Hybrid program that operates under Christian principles and serves families in Saint Lucie and Martin counties, aiming to help homeschooling families find resources to enhance their home education. Listed by FPEA as a Hybrid group in Martin County."
+    },
+    {
+      "name": "All About Achieving Learning Centers",
+      "url": "https://fpea.com/groups/all-about-achieving-learning-centers",
+      "location": "Stuart (43 SW Monterey Road, Stuart, FL 34994)",
+      "areas": [
+        "Stuart",
+        "Martin"
+      ],
+      "category": "Homeschool Tutoring, Robotics, Camps & Classes",
+      "tags": [
+        "tutoring",
+        "robotics",
+        "camps",
+        "classes",
+        "hybrid"
+      ],
+      "step_up": "not-stated",
+      "step_up_note": "No Step Up statement found on its FPEA listing.",
+      "summary": "Learning center offering a variety of homeschool programs that include tutoring, robotics, camps, and classes. Listed by FPEA as a Hybrid group in Martin County."
+    }
+  ],
+  "coops": [
+    {
+      "name": "Homeschool Family Connections – Treasure Coast",
+      "url": "https://sites.google.com/view/homeschoolfamilyconnections/",
+      "location": "Treasure Coast (primarily Martin & St. Lucie Counties)",
+      "areas": [
+        "Stuart",
+        "Palm City",
+        "Hobe Sound",
+        "Martin"
+      ],
+      "type": "Homeschool co-operative support & activity group",
+      "summary": "Free-to-join homeschool co-operative support and activity group connecting families along the Treasure Coast, primarily in Martin and St. Lucie counties, including Hobe Sound, Stuart, Palm City, and Jensen Beach. Provides online support, field trips, educational activities, co-operative classes, and social events."
+    },
+    {
+      "name": "Parents Educating on the Treasure Coast (Parents ETC)",
+      "url": "https://www.homeschool-life.com/116/",
+      "location": "Treasure Coast (Martin, St. Lucie, and Indian River counties)",
+      "areas": [
+        "Stuart",
+        "Martin",
+        "Treasure Coast"
+      ],
+      "type": "Regional homeschool support group & co-op",
+      "summary": "Treasure Coast homeschool support group serving Martin, St. Lucie, and Indian River County parents since 2001, with membership benefits, co-op classes and clubs, events, a lending library, and new homeschooler resources."
+    },
+    {
+      "name": "Sonshine Christian Academy",
+      "url": "https://fpea.com/groups/sonshine-christian-academy",
+      "location": "Stuart, FL 34997",
+      "areas": [
+        "Stuart",
+        "Martin",
+        "St. Lucie"
+      ],
+      "type": "Faith-based homeschool support group & co-op",
+      "summary": "Faith-based homeschool support group serving families in both Martin and St. Lucie counties, offering co-op classes as well as educational and social activities for all ages. Listed by FPEA under Martin County."
+    },
+    {
+      "name": "St. Lucie & Martin Teen Homeschoolers",
+      "url": "https://fpea.com/groups/st-lucie-martin-teen-homeschoolers",
+      "location": "Treasure Coast (St. Lucie & Martin Counties)",
+      "areas": [
+        "Martin",
+        "St. Lucie",
+        "Treasure Coast"
+      ],
+      "type": "Community-led teen support group",
+      "summary": "Community-led group focused on helping homeschool teens have their best year, make new friends, and support each other; member families take part in leading and planning. Listed by FPEA as a Support group."
+    }
+  ]
+}
