@@ -99,6 +99,7 @@ table.compare tr:last-child td{border-bottom:0}
 .site-footer{background:var(--navy);color:#dbe6ee;padding:30px 0;margin-top:20px;font-size:.92rem}
 .site-footer a{color:#ffd97a}.footer-brand{font-weight:700;color:#fff;font-size:1.05rem;margin:0 0 6px}
 .site-footer .muted{color:#b8c7d2}
+.footer-legal{margin-top:4px}
 .tips-grid{align-items:stretch}
 .tip-card{display:block;border-top:4px solid var(--sun);padding:20px 22px 18px}
 .tip-card.tip-disclaimer{border-top-color:var(--warn-line);background:var(--warn-bg)}

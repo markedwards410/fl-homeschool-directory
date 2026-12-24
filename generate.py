@@ -126,6 +126,7 @@ def layout(path, title, description, body):
     <p>{e(SITE["disclaimer"])}</p>
     <p class="muted">Last verified: {e(VERIFIED)}. Always confirm details with the provider and your Step Up EMA portal.</p>
     <p><a href="{url('curricula/')}">Homeschool Curricula Options</a> · <a href="{url('for-providers/')}">List your program</a> · <a href="{e(SITE['repo_url'])}" rel="noopener">Source on GitHub</a></p>
+    <p class="footer-legal"><a href="{url('privacy/')}">Privacy Policy</a> · <a href="{url('terms/')}">Terms &amp; Disclaimer</a> · <a href="{url('disclosure/')}">Affiliate Disclosure</a></p>
   </div>
 </footer>
 <script src="{url('assets/app.js')}" defer></script>
@@ -496,6 +497,7 @@ def build_index(providers, evaluators, coops, curricula, counties=None, advanced
     </div>
   </div>
   <p class="muted small resource-note">These are independent companies listed for convenience. Florida Homeschool Directory is not affiliated with them and does not endorse any vendor. Step Up rules can change each school year, so always confirm current receipt requirements with Step Up For Students.</p>
+  <p class="muted small">Disclosure: These links are not affiliate links today. If any become affiliate links in the future, we may earn a small commission at no extra cost to you. See our <a href="{url('disclosure/')}">Affiliate &amp; Sponsorship Disclosure</a>.</p>
 </div></section>
 
 <section class="section"><div class="wrap">
@@ -589,7 +591,6 @@ def build_coops(coops):
 def build_guide(curricula):
     body = page_hero("Parent guide", "Step Up for Students: PEP &amp; FES-UA Guide".replace("&amp;", "&"),
                      "A plain-English overview of Florida's Personalized Education Program (PEP) and Unique Abilities (FES-UA) scholarships, how to pay providers, and a comparison of homeschool curricula options.")
-    body = body.replace("<h1>Step Up for Students: PEP &amp;amp; FES-UA Guide</h1>", "<h1>Step Up for Students: PEP &amp; FES-UA Guide</h1>")
     body += f"""
 <section class="section"><div class="wrap prose">
 <div class="grid grid-2 cards-plain">
@@ -721,7 +722,7 @@ def build_curricula_page(curricula):
   <div><h2>Know a curriculum we should add?</h2><p>Suggest an up-and-coming or favorite homeschool curriculum and we&rsquo;ll review it for the list.</p></div>
   <a class="btn btn-primary" href="mailto:hello@floridahomeschooldirectory.com?subject=Curriculum%20Suggestion">Suggest a curriculum</a>
 </div>
-<p class="muted small">Links go to each publisher's official website. If we later earn affiliate commissions, we'll say so here. Scholarship eligibility for specific curriculum purchases depends on Step Up's current purchasing rules.</p>
+<p class="muted small">Links go to each publisher's official website. If we later earn affiliate commissions from any of them, we'll say so here (see our <a href="{url('disclosure/')}">Affiliate &amp; Sponsorship Disclosure</a>). Scholarship eligibility for specific curriculum purchases depends on Step Up's current purchasing rules.</p>
 </div></section>"""
     return layout("curricula/", "Homeschool Curricula Options", f"Compare {n} homeschool curricula options by subject, grade, format, and approach for Florida Home Education and Step Up PEP / FES-UA families.", body)
 
@@ -758,6 +759,7 @@ def build_providers_page():
 <h2>How to submit or update a listing</h2>
 <p>Send us your program name, website, city/area, and a sentence about what you offer. Please tell us if you accept Step Up for Students scholarships and which ones.</p>
 <div class="note"><strong>Submission channel:</strong> Send submissions and corrections by email to <a href="{e(sub)}" target="_blank" rel="noopener noreferrer">hello@floridahomeschooldirectory.com</a>. Please don't post private personal information.</div>
+<p class="muted small">By submitting a listing, you confirm that you are authorized to list the organization and agree to our <a href="{url('terms/')}">Terms of Use</a>. Anyone can email <a href="mailto:hello@floridahomeschooldirectory.com">hello@floridahomeschooldirectory.com</a> to update or remove a listing.</p>
 <h2>Our listing standards</h2>
 <ul>
   <li>We only list organizations with a working public website.</li>
@@ -766,6 +768,117 @@ def build_providers_page():
 </ul>
 </div></section>"""
     return layout("for-providers/", "For Providers: List Your Program", "Free basic listings, Reimbursement-ready listings for independent tutors and instructors, and planned featured spots for Florida homeschool providers, co-ops, and evaluators.", body)
+
+
+LEGAL_UPDATED = "December 24, 2026"
+CONTACT = "hello@floridahomeschooldirectory.com"
+CONTACT_LINK = f'<a href="mailto:{CONTACT}">{CONTACT}</a>'
+
+
+def legal_hero(kicker, title, lead):
+    return f"""<section class="page-hero"><div class="wrap">
+<p class="kicker">{e(kicker)}</p>
+<h1>{e(title)}</h1>
+<p class="lead">{lead}</p>
+<p class="verified">Effective / Last updated: {LEGAL_UPDATED}</p>
+</div></section>"""
+
+
+def build_privacy_page():
+    body = legal_hero("Your privacy", "Privacy Policy",
+                      "This page explains what information Florida Homeschool Directory may receive and how we use it.")
+    body += f"""
+<section class="section"><div class="wrap prose">
+<h2>About this website</h2>
+<p>Florida Homeschool Directory (<a href="https://floridahomeschooldirectory.com/">floridahomeschooldirectory.com</a>) is a static informational website. It has <strong>no user accounts, no logins, and no payment processing</strong> on the site. You can browse every page without signing up or giving us any personal information.</p>
+
+<h2>Information we may collect</h2>
+<ul>
+  <li><strong>Emails you send us.</strong> If you email <a href="mailto:{CONTACT}">{CONTACT}</a>, we receive your email address, anything you write, and any listing details you choose to include (such as a program name, website, location, and description). We use this information only to respond to you and to verify, update, correct, or remove directory listings.</li>
+  <li><strong>Basic technical logs.</strong> Like most websites, our hosting provider, GitHub Pages, may automatically record basic technical information when pages are requested, such as IP addresses, browser type, and the pages requested, for security and to keep the service running. This is handled by GitHub under its own privacy practices.</li>
+  <li><strong>No analytics or forms today.</strong> We do not currently use analytics trackers or online submission forms. We do <strong>not sell</strong> personal information. If we add privacy-friendly analytics or forms in the future, we will update this page to describe them.</li>
+</ul>
+
+<h2>External links</h2>
+<p>Our directory links to third-party websites, including providers, co-ops, tutors, curriculum publishers, evaluators, Step Up For Students, county school districts, and Florida Statutes. Those websites have their own privacy policies, and we are not responsible for their practices. Please review the privacy policy of any site you visit.</p>
+
+<h2>Children&rsquo;s privacy</h2>
+<p>This site is intended for parents, guardians, and adult educators. We do not knowingly collect personal information from children under 13. If you believe a child under 13 has sent us personal information, please email {CONTACT_LINK} and we will delete it.</p>
+
+<h2>Corrections and deletion</h2>
+<p>You can ask us to correct or delete any information you have sent us, or to correct or remove a listing, at any time by emailing {CONTACT_LINK}. We will respond promptly.</p>
+
+<h2>Changes to this policy</h2>
+<p>If we change how the site handles information, we will update this page and the &ldquo;Last updated&rdquo; date above.</p>
+
+<h2>Contact</h2>
+<p>Questions about privacy can be sent to {CONTACT_LINK}. See also our <a href="{url('terms/')}">Terms of Use &amp; Disclaimer</a> and <a href="{url('disclosure/')}">Affiliate &amp; Sponsorship Disclosure</a>.</p>
+</div></section>"""
+    return layout("privacy/", "Privacy Policy", "Privacy Policy for Florida Homeschool Directory: a static informational site with no accounts, logins, or payments, and how to request corrections or deletion.", body)
+
+
+def build_terms_page():
+    body = legal_hero("Please read", "Terms of Use & Directory Disclaimer",
+                      "By using Florida Homeschool Directory, you agree to these terms.")
+    body += f"""
+<section class="section"><div class="wrap prose">
+<h2>Independent directory (no affiliation)</h2>
+<p>Florida Homeschool Directory is an independent, parent-run informational directory. It is <strong>not</strong> affiliated with, endorsed by, or sponsored by Step Up For Students, the Florida Department of Education, the Florida Parent-Educators Association (FPEA), or any county school district. Names of these organizations appear only to help families find official information.</p>
+
+<h2>Informational only &mdash; not legal, tax, or educational advice</h2>
+<p>Quick Facts, Florida Statute summaries, and Step Up checklists on this site are general information only. Scholarship rules, purchasing guidelines, and state requirements change, often every year. Before paying for or enrolling in any program, always verify the current rules directly with the current Step Up For Students family handbook, the official Florida Statutes, and your county school district Home Education office.</p>
+
+<h2>No vetting, endorsement, or background checks</h2>
+<p>Listings&mdash;including any &ldquo;Reimbursement-ready,&rdquo; direct-pay, or other Step Up badges&mdash;are compiled from public sources or self-reported by providers. We do <strong>not</strong> conduct background checks, verify licenses or insurance, or endorse any provider, co-op, evaluator, or curriculum. A badge describes what a provider tells us or states publicly; it is not a Step Up approval. Parents and guardians are solely responsible for vetting providers, checking credentials and references, and ensuring their child&rsquo;s safety. Please see our <a href="{url()}#parent-tips">Parent Tips</a> for practical questions to ask.</p>
+
+<h2>Listing accuracy, submissions &amp; takedown / removal requests</h2>
+<ul>
+  <li>Providers or representatives who submit a listing confirm that they are authorized to represent that organization, and they grant us permission to display the submitted business information on this site.</li>
+  <li>Any business, co-op, evaluator, or trademark holder may email {CONTACT_LINK} at any time to claim, correct, or request prompt removal of a listing.</li>
+  <li>We try to keep listings accurate and current, but information can change or become outdated. We reserve the right to edit, decline, or remove any listing at our discretion.</li>
+</ul>
+
+<h2>External links</h2>
+<p>Links to third-party websites are provided for convenience. We do not control and are not responsible for the content, availability, or practices of those sites.</p>
+
+<h2>No warranties &amp; limitation of liability</h2>
+<p>This website and its content are provided &ldquo;as is&rdquo; and &ldquo;as available,&rdquo; without warranties of any kind, express or implied, including accuracy, completeness, or fitness for a particular purpose. To the fullest extent permitted by Florida law, Florida Homeschool Directory and its operators are not liable for any direct, indirect, incidental, or consequential loss or damage arising from your use of this site, reliance on its content, or dealings with any listed provider or linked website.</p>
+
+<h2>Governing law</h2>
+<p>These terms are governed by the laws of the State of Florida.</p>
+
+<h2>Changes to these terms</h2>
+<p>We may update these terms from time to time. Changes take effect when posted on this page with an updated date above.</p>
+
+<h2>Contact</h2>
+<p>Questions about these terms can be sent to {CONTACT_LINK}. See also our <a href="{url('privacy/')}">Privacy Policy</a> and <a href="{url('disclosure/')}">Affiliate &amp; Sponsorship Disclosure</a>.</p>
+</div></section>"""
+    return layout("terms/", "Terms of Use & Disclaimer", "Terms of Use and Directory Disclaimer for Florida Homeschool Directory: independent directory, informational only, no vetting or background checks, listing corrections and removal.", body)
+
+
+def build_disclosure_page():
+    body = legal_hero("Transparency", "Affiliate & Sponsorship Disclosure",
+                      "How Florida Homeschool Directory is supported, explained in plain English.")
+    body += f"""
+<section class="section"><div class="wrap prose">
+<div class="note"><strong>As of {LEGAL_UPDATED}:</strong> outbound links on this site are standard direct links, and no paid or sponsored placements are currently active. We&rsquo;re publishing this disclosure up front for full transparency.</div>
+
+<h2>Free for families and providers</h2>
+<p>Directory access is free for Florida homeschool families, and basic listings are free for providers, co-ops, tutors, and evaluators.</p>
+
+<h2>Possible future affiliate links</h2>
+<p>To help keep the directory free, some outbound links&mdash;such as links to curriculum publishers or to stationery and stamp vendors in our Provider Resources&mdash;may become affiliate links in the future. If that happens, we may earn a small commission at no extra cost to you if you make a purchase through those links. Any purchase is always your choice, and you can go directly to a company&rsquo;s website instead.</p>
+
+<h2>Possible future featured or sponsored placements</h2>
+<p>We may also offer clearly labeled paid &ldquo;Featured&rdquo; or sponsored placements for providers in the future. Paid placements will always be clearly marked as sponsored or featured. Being listed on this site&mdash;paid or free&mdash;does not mean we endorse or have vetted a provider. See our <a href="{url('terms/')}">Terms of Use &amp; Disclaimer</a>.</p>
+
+<h2>Our approach</h2>
+<p>We aim to list resources because they are useful to Florida homeschool families, not because of any payment. If this changes, we will update this page.</p>
+
+<h2>Contact</h2>
+<p>Questions about this disclosure can be sent to {CONTACT_LINK}. See also our <a href="{url('privacy/')}">Privacy Policy</a>.</p>
+</div></section>"""
+    return layout("disclosure/", "Affiliate & Sponsorship Disclosure", "Affiliate and Sponsorship Disclosure for Florida Homeschool Directory: listings are free, and as of December 24, 2026 no affiliate links or paid placements are active.", body)
 
 
 def build_404():
@@ -874,6 +987,7 @@ table.compare tr:last-child td{border-bottom:0}
 .site-footer{background:var(--navy);color:#dbe6ee;padding:30px 0;margin-top:20px;font-size:.92rem}
 .site-footer a{color:#ffd97a}.footer-brand{font-weight:700;color:#fff;font-size:1.05rem;margin:0 0 6px}
 .site-footer .muted{color:#b8c7d2}
+.footer-legal{margin-top:4px}
 .tips-grid{align-items:stretch}
 .tip-card{display:block;border-top:4px solid var(--sun);padding:20px 22px 18px}
 .tip-card.tip-disclaimer{border-top-color:var(--warn-line);background:var(--warn-bg)}
@@ -1247,6 +1361,9 @@ def main():
     write("step-up-guide/index.html", build_guide(curricula))
     write("curricula/index.html", build_curricula_page(curricula))
     write("for-providers/index.html", build_providers_page())
+    write("privacy/index.html", build_privacy_page())
+    write("terms/index.html", build_terms_page())
+    write("disclosure/index.html", build_disclosure_page())
     write("404.html", build_404())
     write("assets/style.css", CSS)
     write("assets/app.js", JS)
@@ -1256,6 +1373,7 @@ def main():
     urls = [SITE["base_url"] + p["path"] for p in SITE["pages"]]
     urls.append(SITE["base_url"] + "counties/")
     urls.append(SITE["base_url"] + "curricula/")
+    urls.extend(SITE["base_url"] + p for p in ("privacy/", "terms/", "disclosure/"))
     urls.append(SITE["base_url"] + "counties/hillsborough/")
     urls.extend(SITE["base_url"] + "counties/" + c["slug"] + "/" for c in counties)
     sitemap = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + "".join(
