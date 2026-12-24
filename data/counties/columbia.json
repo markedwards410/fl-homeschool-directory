@@ -1,0 +1,46 @@
+{
+  "slug": "columbia",
+  "name": "Columbia",
+  "region": "North Florida & Panhandle",
+  "last_verified": "December 2026",
+  "intro": "Homeschool co-ops, support groups, and home education resources in Columbia County, including Lake City, Fort White, and Five Points.",
+  "office": {
+    "name": "Columbia County School District Choice Education – Home Education",
+    "url": "https://www.columbiak12.com/choice-education",
+    "address": "Columbia County School District, 372 W. Duval Street, Lake City, FL 32055",
+    "phone": "386-755-8000 Ext. 1026",
+    "email": "coxa@columbiak12.com",
+    "notes": "Official Home Education office for families registering as home education students in Columbia County. The district's Choice Education page lists the Home Education coordinator, Andrea Cox (386-755-8000 Ext. 1026, coxa@columbiak12.com), along with Home Education forms, the Letter of Intent, Notice of Termination, Annual Evaluation Form, certified evaluators, and Columbia Virtual guidelines. The same coordinator and contact details are listed in the Florida Department of Education's directory of district home education contacts.",
+    "links": [
+      [
+        "Florida DOE district home education contacts",
+        "https://www.fldoe.org/schools/school-choice/home-edu/district-home-edu-contacts.stml"
+      ]
+    ]
+  },
+  "providers": [],
+  "coops": [
+    {
+      "name": "Classical Conversations – Lake City",
+      "url": "https://fpea.com/groups/classical-conversations-lake-city",
+      "location": "Lake City (1989 US Hwy 441, Lake City, FL 32055)",
+      "areas": [
+        "Lake City",
+        "Columbia",
+        "Fort White"
+      ],
+      "type": "Classical Christian homeschool community",
+      "summary": "Classical, Christian homeschool community in Lake City. FPEA lists it as a co-op in Columbia County with the description “Classical, Christian, Community.” Classical Conversations communities typically meet once a week for academic classes and parent support."
+    },
+    {
+      "name": "Columbia County groups on FPEA",
+      "url": "https://fpea.com/group-county/columbia",
+      "location": "Columbia County, FL",
+      "areas": [
+        "Columbia"
+      ],
+      "type": "FPEA county group directory",
+      "summary": "The Florida Parent-Educators Association (FPEA) county page listing homeschool support groups, co-ops, and umbrella schools associated with Columbia County (currently listing Classical Conversations – Lake City)."
+    }
+  ]
+}

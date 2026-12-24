@@ -1,0 +1,45 @@
+{
+  "slug": "suwannee",
+  "name": "Suwannee",
+  "region": "North Florida & Panhandle",
+  "last_verified": "December 2026",
+  "intro": "Homeschool co-ops, support groups, and home education resources in Suwannee County, including Live Oak, Branford, Wellborn, and McAlpin.",
+  "office": {
+    "name": "Suwannee County School District Home Education Compliance Office",
+    "url": "https://www.suwannee.k12.fl.us/page/school-choice-home-education",
+    "address": "Home Education Compliance Office, 305 Pinewood Dr. SW, Live Oak, FL 32064",
+    "phone": "(386) 647-4290",
+    "email": "lisa.garbett@suwannee.k12.fl.us",
+    "notes": "Official Home Education office for families registering as home education students in Suwannee County. The district's School Choice / Home Education page names the Home Education Compliance Office and its coordinator, Lisa M. Garbett (Principal of Suwannee Virtual School and Coordinator of Home Education), at 305 Pinewood Dr. SW, Live Oak, and links Home Education requirements, forms, and athletics information. The phone number is from the district's Summary of Home Education Requirements and matches the Florida Department of Education's directory of district home education contacts.",
+    "links": [
+      [
+        "Florida DOE district home education contacts",
+        "https://www.fldoe.org/schools/school-choice/home-edu/district-home-edu-contacts.stml"
+      ]
+    ]
+  },
+  "providers": [],
+  "coops": [
+    {
+      "name": "Live Oak Homeschool Co-Op",
+      "url": "https://liveoakhomeschool.com/",
+      "location": "Live Oak, FL",
+      "areas": [
+        "Live Oak",
+        "Suwannee"
+      ],
+      "type": "Faith-based homeschool co-op",
+      "summary": "Faith-based homeschool co-op for families in the Live Oak, Florida area. It describes itself as supporting homeschooling families with parent-led enrichment classes, meetups, and field trips, and connects families through its Facebook group."
+    },
+    {
+      "name": "Suwannee County groups on FPEA",
+      "url": "https://fpea.com/group-county/suwannee",
+      "location": "Suwannee County, FL",
+      "areas": [
+        "Suwannee"
+      ],
+      "type": "FPEA county group directory",
+      "summary": "The Florida Parent-Educators Association (FPEA) county page listing homeschool support groups, co-ops, and umbrella schools associated with Suwannee County (currently listing Classical Conversations – Newberry, a neighboring-county community)."
+    }
+  ]
+}

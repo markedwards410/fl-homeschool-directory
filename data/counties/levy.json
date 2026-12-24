@@ -1,0 +1,47 @@
+{
+  "slug": "levy",
+  "name": "Levy",
+  "region": "Tampa Bay & Nature Coast",
+  "last_verified": "December 2026",
+  "intro": "Homeschool co-ops, support groups, and home education resources in Levy County, including Bronson, Williston, Chiefland, Cedar Key, and Yankeetown.",
+  "office": {
+    "name": "School Board of Levy County Home Education",
+    "url": "https://www.levyk12.org/resources",
+    "address": "School Board of Levy County, 480 Marshburn Dr., Bronson, FL 32621",
+    "phone": "352-486-5231 ext. 2036",
+    "email": "michele.studstill@levyk12.org",
+    "notes": "Official Home Education office for families registering as home education students in Levy County. The district's Parent Resources page posts the Home School Packet 26-27 (English and Spanish), the Letter of Intent, the Home Education Program Transfer Request, and the Evaluation Termination Form. The Home Education contact name, phone extension, and email are listed in the Florida Department of Education's directory of district home education contacts; the district address and main phone are from the School Board of Levy County website.",
+    "links": [
+      [
+        "Florida DOE district home education contacts",
+        "https://www.fldoe.org/schools/school-choice/home-edu/district-home-edu-contacts.stml"
+      ]
+    ]
+  },
+  "providers": [],
+  "coops": [
+    {
+      "name": "Kirby Family Farm Homeschoolers",
+      "url": "https://fpea.com/groups/kirby-family-farm-homeschoolers",
+      "location": "Williston (19650 NE 30th St, Williston, FL 32696)",
+      "areas": [
+        "Williston",
+        "Levy",
+        "Bronson",
+        "Chiefland"
+      ],
+      "type": "Homeschool co-op (drop-off / paid instructors)",
+      "summary": "Farm-based homeschool co-op in Williston serving homeschool families with students from kindergarten through dual enrollment. FPEA describes it as providing support for students and families through tutoring, classes, clubs, enrichment squads, and more, and tags it as drop-off with paid instructors."
+    },
+    {
+      "name": "Levy County groups on FPEA",
+      "url": "https://fpea.com/group-county/levy",
+      "location": "Levy County, FL",
+      "areas": [
+        "Levy"
+      ],
+      "type": "FPEA county group directory",
+      "summary": "The Florida Parent-Educators Association (FPEA) county page listing homeschool support groups, co-ops, and umbrella schools associated with Levy County, including Kirby Family Farm Homeschoolers (Williston), Citrus County Christian Homeschool Group and Classical Conversations – Newberry (neighboring-county groups), and the statewide Citizen's High School umbrella program."
+    }
+  ]
+}

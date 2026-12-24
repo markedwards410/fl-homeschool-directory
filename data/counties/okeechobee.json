@@ -1,0 +1,56 @@
+{
+  "slug": "okeechobee",
+  "name": "Okeechobee",
+  "region": "Heartland (South Central Florida)",
+  "last_verified": "December 2026",
+  "intro": "Homeschool co-ops, support groups, and home education resources in Okeechobee County, including the City of Okeechobee, Basinger, and Fort Drum.",
+  "office": {
+    "name": "Okeechobee County School Board Home Education",
+    "url": "https://www.fldoe.org/schools/school-choice/home-edu/district-home-edu-contacts.stml",
+    "address": "Okeechobee County School Board, 700 S.W. Second Avenue, Okeechobee, FL 34974",
+    "phone": "863-462-5000",
+    "email": "okeehomeschool@okeeschools.org",
+    "notes": "Official Home Education office for families registering as home education students in Okeechobee County. The contact name (Brent Stuart), phone, and email are listed in the Florida Department of Education's directory of district home education contacts; the district office address is from the Okeechobee County School Board's Letter of Intent form.",
+    "links": [
+      [
+        "Okeechobee County School Board Home Education",
+        "https://www.okeeschools.org/page/home-education"
+      ]
+    ]
+  },
+  "providers": [],
+  "coops": [
+    {
+      "name": "Levi Lane Farms Homeschool Co-Op",
+      "url": "https://levilanefarms.com/",
+      "location": "Okeechobee, FL 34974",
+      "areas": [
+        "Okeechobee"
+      ],
+      "type": "Farm-based homeschool co-op",
+      "step_up": "accepted",
+      "step_up_note": "Its homepage says “We accept the Step Up Scholarship, FES-UA & FES-PEP.” Confirm payment options in EMA or directly with the co-op before enrolling.",
+      "summary": "Parent-founded, farm-based homeschool co-op in Okeechobee focused on hands-on learning, where food comes from, and caring for animals, crops, and the land. Co-op classes meet Tuesday, Wednesday, and Thursday and include nature journaling, book club, farm chores, science, geography/history, gardening, beekeeping, art, and math games. Its site says it is accepting students from kindergarten to 5th grade and lists 2-day and 3-day monthly class options, with registration open for Fall 2026. Phone: (772) 626-6170; email: levilanefarms@gmail.com."
+    },
+    {
+      "name": "Cornerstone Christian Home Educators (CCHE)",
+      "url": "https://fpea.com/groups/cornerstone-christian-home-educators-cche",
+      "location": "Okeechobee (301 NE 4th Avenue, Okeechobee, FL 34972)",
+      "areas": [
+        "Okeechobee"
+      ],
+      "type": "Christian homeschool support group",
+      "summary": "Faith-based, volunteer-driven support group for homeschooling families in Okeechobee and surrounding areas, creating opportunities for group activities. Listed by FPEA as a support group in Okeechobee County."
+    },
+    {
+      "name": "Okeechobee County groups on FPEA",
+      "url": "https://fpea.com/group-county/okeechobee",
+      "location": "Okeechobee County, FL",
+      "areas": [
+        "Okeechobee"
+      ],
+      "type": "FPEA county group directory",
+      "summary": "The Florida Parent-Educators Association (FPEA) county page listing homeschool support groups, co-ops, and umbrella schools associated with Okeechobee County, including Cornerstone Christian Home Educators (CCHE), Rivers 2 Nations Academia, and the Olivet Private School and Citizen's High School umbrella programs."
+    }
+  ]
+}

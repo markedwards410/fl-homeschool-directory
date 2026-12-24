@@ -1,0 +1,47 @@
+{
+  "slug": "hendry",
+  "name": "Hendry",
+  "region": "Southwest Florida",
+  "last_verified": "December 2026",
+  "intro": "Homeschool co-ops, support groups, and home education resources in Hendry County, including LaBelle, Clewiston, Harlem, and Pioneer.",
+  "office": {
+    "name": "Hendry County School District Home Education Program Office",
+    "url": "https://www.hendry-schools.org/parents/parent-resources/home-school-information",
+    "address": "Hendry County School District Home Education Program Office, 435 E. Circle Drive, Clewiston, FL 33440 (district office: 300 W. Cowboy Way, LaBelle, FL 33935)",
+    "phone": "863-902-4244",
+    "email": "staleya@hendry-schools.net",
+    "notes": "Official Home Education office for families registering as home education students in Hendry County. The district's Home School Information page says home school students register through the District Home Education Office at the Hendry County School District Sub-Office in Clewiston, gives 863-902-4244 for Home Education information, and lists the Clewiston office address. The Home Education contact (Dr. Angie Staley) and email are listed in the Florida Department of Education's directory of district home education contacts.",
+    "links": [
+      [
+        "Florida DOE district home education contacts",
+        "https://www.fldoe.org/schools/school-choice/home-edu/district-home-edu-contacts.stml"
+      ]
+    ]
+  },
+  "providers": [],
+  "coops": [
+    {
+      "name": "Home Educators Reaching for Excellence (H.E.R.E.)",
+      "url": "https://fpea.com/groups/home-educators-reaching-excellence-here",
+      "location": "LaBelle (95 Fort Thompson Avenue, LaBelle, FL 33935)",
+      "areas": [
+        "LaBelle",
+        "Clewiston",
+        "Hendry",
+        "Glades"
+      ],
+      "type": "Christian homeschool support group",
+      "summary": "Homeschool support group made up of homeschool families from Hendry, Glades, and eastern Lee County, Florida. Listed by FPEA as a support group in Hendry County."
+    },
+    {
+      "name": "Hendry County groups on FPEA",
+      "url": "https://fpea.com/group-county/hendry",
+      "location": "Hendry County, FL",
+      "areas": [
+        "Hendry"
+      ],
+      "type": "FPEA county group directory",
+      "summary": "The Florida Parent-Educators Association (FPEA) county page listing homeschool support groups, co-ops, and umbrella schools associated with Hendry County, including Home Educators Reaching for Excellence (H.E.R.E.), Classical Conversations – Central SW FL, and the statewide Citizen's High School umbrella program."
+    }
+  ]
+}
