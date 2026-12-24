@@ -1,0 +1,51 @@
+{
+  "slug": "hardee",
+  "name": "Hardee",
+  "region": "Heartland (South Central Florida)",
+  "last_verified": "December 2026",
+  "intro": "Homeschool co-ops, support groups, and home education resources in Hardee County, including Wauchula, Bowling Green, and Zolfo Springs.",
+  "office": {
+    "name": "Hardee County Schools Home Education",
+    "url": "https://www.hardee.k12.fl.us/",
+    "address": "Hardee County Schools, 200 South Florida Avenue, Wauchula, FL 33873",
+    "phone": "(863) 773-2600",
+    "email": "ttaylor@hardee.k12.fl.us",
+    "notes": "Official Home Education office for families registering as home education students in Hardee County. The district's Home Education Packet (updated June 2026) names Tamara Taylor-Camilo, Director of Exceptional Student Education and Student Services, 200 South Florida Avenue, Wauchula, Florida 33873, email ttaylor@hardee.k12.fl.us, telephone (863) 773-2600, and explains the Notice of Intent, portfolio, annual evaluation, and termination requirements under Section 1002.41, Florida Statutes. The Florida Department of Education's directory of district home education contacts lists the same contact, phone, and email.",
+    "links": [
+      [
+        "Hardee County Home Education Packet (PDF)",
+        "https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/2157/Hcs/cf2521d9-e93a-4642-925e-3ef3d30e4300/Home_Education_Packet_1.pdf?disposition=inline"
+      ],
+      [
+        "Florida DOE district home education contacts",
+        "https://www.fldoe.org/schools/school-choice/home-edu/district-home-edu-contacts.stml"
+      ]
+    ]
+  },
+  "providers": [],
+  "coops": [
+    {
+      "name": "Classical Conversations – Wauchula",
+      "url": "https://fpea.com/groups/classical-conversations-wauchula-0",
+      "location": "912 N. 8th Ave, Wauchula, FL 33873",
+      "areas": [
+        "Wauchula",
+        "Hardee",
+        "DeSoto",
+        "Highlands"
+      ],
+      "type": "Classical Christian homeschool co-op",
+      "summary": "Classical Conversations community listed by FPEA as a co-op in Hardee County, describing itself as Christ-centered classical education in Hardee, DeSoto, and Highlands counties. FPEA lists its location at 912 N. 8th Ave, Wauchula."
+    },
+    {
+      "name": "Hardee County groups on FPEA",
+      "url": "https://fpea.com/group-county/hardee",
+      "location": "Hardee County, FL",
+      "areas": [
+        "Hardee"
+      ],
+      "type": "FPEA county group directory",
+      "summary": "The Florida Parent-Educators Association (FPEA) county page listing homeschool support groups, co-ops, and umbrella schools associated with Hardee County, currently listing the S.H.A.R.E. Homeschool Support Group, Classical Conversations – Central SW FL (which lists a Wauchula location), Classical Conversations – Wauchula, Learning and Families, and the statewide Citizen's High School umbrella program."
+    }
+  ]
+}

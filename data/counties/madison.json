@@ -1,0 +1,57 @@
+{
+  "slug": "madison",
+  "name": "Madison",
+  "region": "North Florida & Panhandle",
+  "last_verified": "December 2026",
+  "intro": "Homeschool support groups and home education resources in Madison County, including Madison, Lee, Greenville, and Pinetta.",
+  "office": {
+    "name": "Madison County School District Home Education",
+    "url": "https://www.madison.k12.fl.us/",
+    "address": "Madison County School District, 210 NE Duval Avenue, Madison, FL 32340",
+    "phone": "850-973-1526",
+    "email": "loietta.holmes@mcsbfl.us",
+    "notes": "Official Home Education contact for families registering as home education students in Madison County. The Florida Department of Education's directory of district home education contacts lists Dr. Loietta Holmes as the Madison County Home Education contact at 850-973-1526, loietta.holmes@mcsbfl.us. The district website lists the Madison County School District at 210 NE Duval Avenue, Madison, FL 32340, main phone 850-973-5022.",
+    "links": [
+      [
+        "Florida DOE district home education contacts",
+        "https://www.fldoe.org/schools/school-choice/home-edu/district-home-edu-contacts.stml"
+      ]
+    ]
+  },
+  "providers": [],
+  "coops": [
+    {
+      "name": "Training Arrows",
+      "url": "https://fpea.com/groups/training-arrows",
+      "location": "Madison County, FL",
+      "areas": [
+        "Madison",
+        "Lee"
+      ],
+      "type": "Christian homeschool support group",
+      "summary": "Christian homeschool group in and around Madison County. Its FPEA listing says its goal is to support one another through unstructured outside time, field trips, book clubs, PE, mom's nights out, and Bible studies. A May 2021 Madison County Carrier article described the newly formed group as meeting weekly for playground time and field trips."
+    },
+    {
+      "name": "Restoring Education Achieved by Christian Homeschooling (R.E.A.C.H.)",
+      "url": "https://fpea.com/groups/restoring-education-achieved-christian-homeschooling-reach",
+      "location": "Pinetta, FL",
+      "areas": [
+        "Madison",
+        "Pinetta",
+        "Hamilton"
+      ],
+      "type": "Christian homeschool support group",
+      "summary": "Homeschool ministry based at Bellville Church in Hamilton County, whose FPEA listing says most participating families live in Madison County. It offers meetings every 2–4 months, which may include Bible class, crafts, and games or an educational field trip, and serves families with children ages 5–14."
+    },
+    {
+      "name": "Madison County groups on FPEA",
+      "url": "https://fpea.com/group-county/madison",
+      "location": "Madison County, FL",
+      "areas": [
+        "Madison"
+      ],
+      "type": "FPEA county group directory",
+      "summary": "The Florida Parent-Educators Association (FPEA) county page listing homeschool support groups, co-ops, and umbrella schools associated with Madison County, currently listing Training Arrows, R.E.A.C.H., the Jefferson County Homeschool Association, Inc. (JCHAI), the Family Tree Private School umbrella program, and the statewide Citizen's High School umbrella program."
+    }
+  ]
+}

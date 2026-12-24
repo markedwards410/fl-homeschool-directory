@@ -1,0 +1,45 @@
+{
+  "slug": "taylor",
+  "name": "Taylor",
+  "region": "North Florida & Panhandle",
+  "last_verified": "December 2026",
+  "intro": "Homeschool support groups, co-ops, and home education resources in Taylor County, including Perry and Steinhatchee.",
+  "office": {
+    "name": "Taylor County School District Home Education",
+    "url": "https://www.taylor.k12.fl.us/homeschoolinformation",
+    "address": "Taylor County School District, 318 North Clark St, Perry, FL 32347",
+    "phone": "850-838-2500 x 5105",
+    "email": "pam.padgett@taylor.k12.fl.us",
+    "notes": "Official Home Education office for families registering as home education students in Taylor County. The district's Home School Information page welcomes families to the Taylor County District Home Education Website, explains home education procedures under Florida law, and links the Notice of Intent, Annual Evaluation, and Termination forms; the page lists the district at 318 North Clark St, Perry, FL 32347, 850-838-2500. The Home Education contact (Pam Padgett, 850-838-2500 x 5105, pam.padgett@taylor.k12.fl.us) is listed in the Florida Department of Education's directory of district home education contacts.",
+    "links": [
+      [
+        "Florida DOE district home education contacts",
+        "https://www.fldoe.org/schools/school-choice/home-edu/district-home-edu-contacts.stml"
+      ]
+    ]
+  },
+  "providers": [],
+  "coops": [
+    {
+      "name": "Home Educators League of Perry (H.E.L.P.)",
+      "url": "https://fpea.com/groups/home-educators-league-perry-help",
+      "location": "Perry, FL",
+      "areas": [
+        "Perry",
+        "Taylor"
+      ],
+      "type": "Homeschool support group and co-op",
+      "summary": "Small homeschool support group and co-op in Taylor County. Its FPEA listing says the group meets at the local library once a week for homeschool support, and that some members get together for play dates and teaching classes together."
+    },
+    {
+      "name": "Taylor County groups on FPEA",
+      "url": "https://fpea.com/group-county/taylor",
+      "location": "Taylor County, FL",
+      "areas": [
+        "Taylor"
+      ],
+      "type": "FPEA county group directory",
+      "summary": "The Florida Parent-Educators Association (FPEA) county page listing homeschool support groups, co-ops, and umbrella schools associated with Taylor County, currently listing the Home Educators League of Perry (H.E.L.P.), the Jefferson County Homeschool Association, Inc. (JCHAI) from neighboring Jefferson County, Classical Conversations – Newberry, and the statewide Citizen's High School umbrella program."
+    }
+  ]
+}

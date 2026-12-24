@@ -1,0 +1,49 @@
+{
+  "slug": "washington",
+  "name": "Washington",
+  "region": "North Florida & Panhandle",
+  "last_verified": "December 2026",
+  "intro": "Homeschool support groups and home education resources in Washington County, including Chipley, Vernon, and Wausau.",
+  "office": {
+    "name": "Washington County School District Home Education",
+    "url": "https://www.wcsdschools.com/",
+    "address": "Washington County School District, 750 Sinclair St, Chipley, FL 32428",
+    "phone": "850-683-6222",
+    "email": "becky.dickson@wcsdschools.com",
+    "notes": "Official Home Education contact for families registering as home education students in Washington County. The Florida Department of Education's directory of district home education contacts lists Becky Dickson as the Washington County Home Education contact at 850-683-6222, becky.dickson@wcsdschools.com. The district website lists its address as 750 Sinclair St, Chipley, FL 32428, with main phone 850-638-6222.",
+    "links": [
+      [
+        "Florida DOE district home education contacts",
+        "https://www.fldoe.org/schools/school-choice/home-edu/district-home-edu-contacts.stml"
+      ]
+    ]
+  },
+  "providers": [],
+  "coops": [
+    {
+      "name": "Holmes County, Jackson County, and Washington County Homeschool Families",
+      "url": "https://www.facebook.com/groups/839128497275325/",
+      "location": "Holmes, Jackson, and Washington Counties, FL",
+      "areas": [
+        "Chipley",
+        "Bonifay",
+        "Holmes",
+        "Jackson",
+        "Washington",
+        "Marianna"
+      ],
+      "type": "Inclusive social homeschool group (Facebook group)",
+      "summary": "Inclusive social homeschool group serving Holmes, Jackson, and Washington County families, described by the FL Homeschool Evaluations directory of Florida homeschool support groups as a new (2022) inclusive social homeschool group. The directory links to the group's Facebook page."
+    },
+    {
+      "name": "Washington County groups on FPEA",
+      "url": "https://fpea.com/group-county/washington",
+      "location": "Washington County, FL",
+      "areas": [
+        "Washington"
+      ],
+      "type": "FPEA county group directory",
+      "summary": "The Florida Parent-Educators Association (FPEA) county page listing homeschool support groups, co-ops, and umbrella schools associated with Washington County, currently listing the statewide Citizen's High School umbrella program."
+    }
+  ]
+}

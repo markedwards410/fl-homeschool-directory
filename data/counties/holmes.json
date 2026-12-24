@@ -1,0 +1,49 @@
+{
+  "slug": "holmes",
+  "name": "Holmes",
+  "region": "North Florida & Panhandle",
+  "last_verified": "December 2026",
+  "intro": "Homeschool support groups and home education resources in Holmes County, including Bonifay, Ponce de Leon, and Westville.",
+  "office": {
+    "name": "Holmes District School Board Home Education",
+    "url": "https://www.hdsb.org/",
+    "address": "Holmes District School Board, 307 W. North Ave., Bonifay, FL 32425",
+    "phone": "850-547-9341 x 1238",
+    "email": "pamela.price@hdsb.org",
+    "notes": "Official Home Education contact for families registering as home education students in Holmes County. The Florida Department of Education's directory of district home education contacts lists Pamela Price as the Holmes County Home Education contact at 850-547-9341 x 1238, pamela.price@hdsb.org. The Holmes District School Board contact page lists the district office at 307 W. North Ave., Bonifay, FL 32425, phone 850-547-9341.",
+    "links": [
+      [
+        "Florida DOE district home education contacts",
+        "https://www.fldoe.org/schools/school-choice/home-edu/district-home-edu-contacts.stml"
+      ]
+    ]
+  },
+  "providers": [],
+  "coops": [
+    {
+      "name": "Holmes County, Jackson County, and Washington County Homeschool Families",
+      "url": "https://www.facebook.com/groups/839128497275325/",
+      "location": "Holmes, Jackson, and Washington Counties, FL",
+      "areas": [
+        "Chipley",
+        "Bonifay",
+        "Holmes",
+        "Jackson",
+        "Washington",
+        "Marianna"
+      ],
+      "type": "Inclusive social homeschool group (Facebook group)",
+      "summary": "Inclusive social homeschool group serving Holmes, Jackson, and Washington County families, described by the FL Homeschool Evaluations directory of Florida homeschool support groups as a new (2022) inclusive social homeschool group. The directory links to the group's Facebook page."
+    },
+    {
+      "name": "Holmes County groups on FPEA",
+      "url": "https://fpea.com/group-county/holmes",
+      "location": "Holmes County, FL",
+      "areas": [
+        "Holmes"
+      ],
+      "type": "FPEA county group directory",
+      "summary": "The Florida Parent-Educators Association (FPEA) county page listing homeschool support groups, co-ops, and umbrella schools associated with Holmes County, currently listing the statewide Citizen's High School umbrella program."
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "slug": "bradford",
+  "name": "Bradford",
+  "region": "Northeast Florida",
+  "last_verified": "December 2026",
+  "intro": "Homeschool support groups and home education resources in Bradford County, including Starke, Lawtey, and Brooker.",
+  "office": {
+    "name": "Bradford County School District Home School Education",
+    "url": "https://www.bradfordschools.org/departments/teaching-learning-and-curriculum/home-school-education",
+    "address": "Bradford County Home School Education office (located at Bradford Elementary School), 3856 SE 144th Ave, Starke, FL 32091",
+    "phone": "(904) 966-6849",
+    "email": "smith.gerald1@mybradford.us",
+    "notes": "Official Home Education office for families registering as home education students in Bradford County. The district's Home School Education page lists the Home Education contact, Gerald Smith Jr., at the office located at Bradford Elementary School, 3856 SE 144th Ave, Starke, FL 32091, phone (904) 966-6849, and asks families to call or email Mr. Smith (smith.gerald1@mybradford.us) to schedule an appointment. The same page shows the Notice of Intent to Establish a Home Education Program addressed to 501 West Washington Street, Starke, FL 32091, 904-966-6860. The Florida Department of Education's directory of district home education contacts lists the same contact, phone, and email.",
+    "links": [
+      [
+        "Florida DOE district home education contacts",
+        "https://www.fldoe.org/schools/school-choice/home-edu/district-home-edu-contacts.stml"
+      ]
+    ]
+  },
+  "providers": [],
+  "coops": [
+    {
+      "name": "Homeschooling by Faith",
+      "url": "https://www.facebook.com/groups/homeschoolingbyfaithabfl/",
+      "location": "Bradford and Alachua Counties, FL",
+      "areas": [
+        "Starke",
+        "Bradford",
+        "Alachua",
+        "Gainesville"
+      ],
+      "type": "Christian homeschool support group (Facebook group)",
+      "summary": "Christian homeschool support group for Bradford and Alachua Counties, listed in the FL Homeschool Evaluations directory of Florida homeschool support groups, which links to the group's Facebook page."
+    },
+    {
+      "name": "Bradford County groups on FPEA",
+      "url": "https://fpea.com/group-county/bradford",
+      "location": "Bradford County, FL",
+      "areas": [
+        "Bradford"
+      ],
+      "type": "FPEA county group directory",
+      "summary": "The Florida Parent-Educators Association (FPEA) county page listing homeschool support groups, co-ops, and umbrella schools associated with Bradford County, currently listing the statewide Citizen's High School umbrella program."
+    }
+  ]
+}
