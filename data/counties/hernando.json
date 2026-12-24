@@ -1,0 +1,75 @@
+{
+  "slug": "hernando",
+  "name": "Hernando",
+  "region": "Tampa Bay & Nature Coast",
+  "last_verified": "December 2026",
+  "intro": "Homeschool providers, nature-based enrichment, co-ops, and support groups in Hernando County, including Brooksville, Spring Hill, Weeki Wachee, and Hernando Beach.",
+  "office": {
+    "name": "Hernando County School District Home Education",
+    "url": "https://www.hernandoschools.org/home-education",
+    "phone": "(352) 797-7026",
+    "email": "homeeducation@hcsb.k12.fl.us",
+    "notes": "Official Home Education office for families registering as home education students in Hernando County. The district page lists this phone and email for Home Education questions; the district's main address is 919 N Broad Street, Brooksville, FL 34601.",
+    "links": []
+  },
+  "providers": [
+    {
+      "name": "Palmetto + Pine Arts and Learning Community",
+      "url": "https://www.palmettoandpine.org/",
+      "location": "Brooksville, FL",
+      "areas": [
+        "Brooksville",
+        "Hernando"
+      ],
+      "category": "Nature-Based Homeschool Enrichment (Walking–10 years)",
+      "tags": [
+        "nature",
+        "arts",
+        "enrichment",
+        "young children",
+        "outdoor"
+      ],
+      "step_up": "approved",
+      "step_up_note": "Its homepage lists its Back-to-Homeschool program “For ages walking to 10 years old” with “Step Up Approved.”",
+      "summary": "Insured homeschool nature-based enrichment program for children from walking age to 10 years, located in Brooksville, Florida, meeting at a nature classroom on 1.5 acres of wooded property with trails and open play areas. Focuses on nature immersion, the arts, and collaborative, interest-led learning."
+    }
+  ],
+  "coops": [
+    {
+      "name": "Home Circle of Hernando",
+      "url": "https://www.home-circle.com/custom/91915",
+      "location": "Brooksville (Vineyard Christian Church); mailing address 5472 S. Brent Pt, Homosassa, FL 34446",
+      "areas": [
+        "Brooksville",
+        "Spring Hill",
+        "Weeki Wachee",
+        "Hernando"
+      ],
+      "type": "Faith-based support group",
+      "summary": "Faith-based homeschooling support group based out of Hernando County that has served families for over 35 years, serving Spring Hill, Brooksville, Weeki Wachee, Ridge Manor, Spring Lake, Masaryktown, and surrounding areas, as well as Pasco and Citrus counties. Holds monthly meetings on the third Monday of each month at Vineyard Christian Church in Brooksville, plus field trips, a father-daughter dance, prom, and senior events."
+    },
+    {
+      "name": "THINK Homeschool Co-Op",
+      "url": "https://spiritoflifeuu.org/learn/think-homeschool-co-op/",
+      "location": "Tampa Bay area (meets Mondays at Spirit of Life UU)",
+      "areas": [
+        "Hernando",
+        "Hillsborough",
+        "Pasco",
+        "Pinellas"
+      ],
+      "type": "Secular, inclusive co-op",
+      "summary": "Homeschooling group serving home learners in Hillsborough, Pasco, Pinellas, and Hernando counties. Independently run and open to all homeschool families, with classes that do not include religious instruction; offers THINK Day classes on Mondays in fall and spring semesters. Membership is required, and THINK is an allergy-sensitive group."
+    },
+    {
+      "name": "Ivory & Sage Homeschool",
+      "url": "https://fpea.com/groups/ivory-sage-homeschool",
+      "location": "Hernando County",
+      "areas": [
+        "Hernando"
+      ],
+      "type": "Hands-on support group and co-op",
+      "summary": "Hands-on, family-centered program designed for those who believe in learning through doing. Rooted in sustainability, homesteading, and traditional skills, it blends academics with practical, time-honored knowledge that fosters self-sufficiency. Listed by FPEA under Hernando County as a support group and co-op."
+    }
+  ]
+}

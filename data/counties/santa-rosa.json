@@ -1,0 +1,107 @@
+{
+  "slug": "santa-rosa",
+  "name": "Santa Rosa",
+  "region": "North Florida & Panhandle",
+  "last_verified": "December 2026",
+  "intro": "Homeschool providers, classical and hybrid academies, co-ops, and support groups in Santa Rosa County, including Milton, Pace, Navarre, Gulf Breeze, and Bagdad.",
+  "office": {
+    "name": "Santa Rosa County District Schools Home Education",
+    "url": "https://www.santarosaschools.org/en-US/home-education-2edb26df",
+    "address": "6556 Firehouse Rd, Milton, FL 32570",
+    "phone": "(850) 981-7860",
+    "email": "machts@santarosa.k12.fl.us",
+    "notes": "Official Home Education office for families registering as home education students in Santa Rosa County.",
+    "links": []
+  },
+  "providers": [
+    {
+      "name": "EPIC Prep Academy – Pace",
+      "url": "https://epicprepacademy.com/pace/",
+      "location": "Pace (3654 Berryhill Road, Pace, FL 32571)",
+      "areas": [
+        "Pace",
+        "Santa Rosa"
+      ],
+      "category": "Classical Christian Microschool / Hybrid Program",
+      "tags": [
+        "Christian",
+        "classical",
+        "microschool",
+        "hybrid",
+        "tutoring",
+        "online"
+      ],
+      "step_up": "not-stated",
+      "step_up_note": "No Step Up statement found on its Pace page.",
+      "summary": "Pace campus of EPIC Prep Academy, a classical Christian academy, offering in-person learning in small classes, remote/online learning, and in-person or online tutoring. Lists small in-person sessions for homeschool and microschooling students Tuesday–Thursday at 3654 Berryhill Road in Pace, plus a Monday agriculture and homesteading course at The Barnyard at Pace."
+    },
+    {
+      "name": "St. Francis Classical Academy",
+      "url": "https://stfrancisclassical.com/",
+      "location": "Santa Rosa County",
+      "areas": [
+        "Santa Rosa"
+      ],
+      "category": "Traditionalist Classical Christian Academy (K–12)",
+      "tags": [
+        "Christian",
+        "classical",
+        "traditionalist",
+        "K-12",
+        "a la carte courses"
+      ],
+      "step_up": "not-stated",
+      "step_up_note": "No Step Up statement found on its website or tuition page.",
+      "summary": "Traditionalist classical Christian academy for grades K–12 that meets Monday to Thursday, pairing some of the flexibility of homeschooling with the structure and rigor of private schooling. Offers a la carte individual courses. Tuition for 2026–2027 is $8,800 per year or $1,500 per course period, and admission asks families to maintain homeschooling documentation."
+    }
+  ],
+  "coops": [
+    {
+      "name": "Explorers Homeschool Co-op",
+      "url": "https://www.explorershomeschool.org/",
+      "location": "Pace, FL",
+      "areas": [
+        "Pace",
+        "Santa Rosa"
+      ],
+      "type": "Christian co-op",
+      "summary": "Group of Christian homeschoolers (Explorers Homeschool Collective Inc.) who meet every other Friday morning in Pace, FL, for fun and learning. The co-op reported being full for Fall 2026, with a waitlist available."
+    },
+    {
+      "name": "ECCHO Co-op (Emerald Coast Christian Homeschool Organization)",
+      "url": "https://navarrecoop.wixsite.com/homeschool",
+      "location": "Navarre (Calvary Chapel Navarre)",
+      "areas": [
+        "Navarre",
+        "Gulf Breeze",
+        "Santa Rosa"
+      ],
+      "type": "Christian homeschool cooperative",
+      "summary": "Christian homeschool cooperative based in Navarre, FL, for families with students in K5–12th grade from Navarre, Gulf Breeze, and surrounding areas, meeting at Calvary Chapel Navarre. Offers a teen program; enrollment for Spring 2027 opened July 6–31, 2026."
+    },
+    {
+      "name": "Cornerstone Cottage Academics",
+      "url": "https://sites.google.com/view/cornerstone-cottage-academics/home",
+      "location": "Navarre, FL",
+      "areas": [
+        "Navarre",
+        "Santa Rosa"
+      ],
+      "type": "Parent-led Christian academic co-op",
+      "summary": "Parent-led academic co-op that meets in Navarre, Florida, welcoming students who desire a Christian worldview and excellence-based education. Offers hands-on elementary classes, middle school courses, and high school courses, with monthly fellowship lunches. Registration is open for the 2026–27 school year."
+    },
+    {
+      "name": "West Florida Home Education Support League (WFHESL)",
+      "url": "https://www.wfhesl.org/",
+      "location": "Escambia & Santa Rosa Counties (PO Box 27, Bagdad, FL 32530)",
+      "areas": [
+        "Santa Rosa",
+        "Escambia",
+        "Milton",
+        "Gulf Breeze"
+      ],
+      "type": "Christian volunteer support league",
+      "summary": "Christ-centered, family-oriented, volunteer organization established by homeschooling fathers and mothers to help, support, and encourage homeschoolers in Northwest Florida according to Biblical principles. Serves Escambia and Santa Rosa counties with public events and a senior graduation ceremony."
+    }
+  ]
+}

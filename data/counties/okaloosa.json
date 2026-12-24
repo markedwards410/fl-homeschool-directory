@@ -1,0 +1,125 @@
+{
+  "slug": "okaloosa",
+  "name": "Okaloosa",
+  "region": "North Florida & Panhandle",
+  "last_verified": "December 2026",
+  "intro": "Homeschool providers, tutoring, hybrid and umbrella programs, co-ops, and support groups in Okaloosa County, including Niceville, Crestview, Fort Walton Beach, Destin, and Shalimar.",
+  "office": {
+    "name": "Okaloosa County School District Homeschool / Home Education",
+    "url": "https://www.okaloosaschools.com/page/homeschool-home-education",
+    "address": "461 School Avenue, Crestview, FL 32536",
+    "phone": "(850) 689-2043",
+    "email": "homeschool@okaloosaschools.com",
+    "notes": "Official Home Education office for families registering as home education students in Okaloosa County. The district's home education contact listed in the Florida Department of Education directory is Christy Corbin.",
+    "links": []
+  },
+  "providers": [
+    {
+      "name": "Niceville Tutoring",
+      "url": "https://www.nicevilletutoring.com/homeschool",
+      "location": "Niceville (118 Partin Dr N, Niceville, FL)",
+      "areas": [
+        "Niceville",
+        "Crestview",
+        "Fort Walton Beach",
+        "Destin",
+        "Okaloosa"
+      ],
+      "category": "Homeschool Tutoring, Test Prep & Orton-Gillingham (K–12)",
+      "tags": [
+        "tutoring",
+        "one-on-one",
+        "test prep",
+        "Orton-Gillingham",
+        "ESE",
+        "online & in-person"
+      ],
+      "step_up": "direct-pay",
+      "step_up_note": "Its homeschool page says “Step Up Direct Pay Provider” and “As an approved Step Up provider, we accept direct payment for every subject and service we offer,” adding that families reserve funds for Niceville Tutoring and it pulls the funds after sessions occur.",
+      "summary": "Tutoring center serving homeschool families across the Emerald Coast with one-on-one tutoring in all core subjects (K–12), ACT/SAT/CLT/PERT test preparation, ESE support, Orton-Gillingham structured literacy instruction, foreign language, and summer learning support, with online and in-person options."
+    },
+    {
+      "name": "Rocky Bayou Christian School Homeschool Programs",
+      "url": "https://rbcs.org/about-rbcs/campuses/homeschool-programs-2/",
+      "location": "Niceville (2101 N Partin Dr, Niceville, FL 32578)",
+      "areas": [
+        "Niceville",
+        "Crestview",
+        "Okaloosa"
+      ],
+      "category": "Christian Homeschool Umbrella & Participation Programs",
+      "tags": [
+        "Christian",
+        "umbrella",
+        "hybrid",
+        "testing",
+        "transcripts",
+        "6-12 classes"
+      ],
+      "step_up": "not-stated",
+      "step_up_note": "No Step Up direct-pay statement found on its homeschool programs page. The page notes its Participation Only Program serves students in the PEP scholarship as well as students registered with their county to homeschool.",
+      "summary": "Christian school offering homeschool programs that partner with parents who educate outside the traditional classroom, including an Umbrella Program in which students are legally considered RBCS private school students (with guidance, annual group testing, academic records, transcripts, a diploma, and the RBCS graduation ceremony) and a Participation Only Program. Homeschool program students in grades 6–12 may purchase on-campus classes, space available, plus Rocky Online Academy options for grades 9–12 and student-life activities."
+    },
+    {
+      "name": "EPIC Prep Academy",
+      "url": "https://epicprepacademy.com/",
+      "location": "Crestview (Crestview Main Street & Crestview North campuses); also Navarre and Pace",
+      "areas": [
+        "Crestview",
+        "Okaloosa",
+        "Navarre",
+        "Pace"
+      ],
+      "category": "Classical Christian Microschool / Hybrid Program",
+      "tags": [
+        "Christian",
+        "classical",
+        "microschool",
+        "hybrid",
+        "tutoring",
+        "online"
+      ],
+      "step_up": "not-stated",
+      "step_up_note": "No Step Up statement found on its website.",
+      "summary": "Classical Christian academy that blends the personal support of a co-op with the structure of a private school, with a 10:1 student-to-teacher ratio, certified educators, a 3.5-hour school day, Monday electives, and Fridays off. Offers in-person learning, an online academy, academic mentoring, and tutoring; lists two locations serving Crestview and Navarre, plus a Pace campus."
+    }
+  ],
+  "coops": [
+    {
+      "name": "Emerald Coast Co-op",
+      "url": "https://www.emeraldcoastcoop.com/",
+      "location": "Emerald Coast (Destin, Fort Walton Beach, Niceville, Crestview)",
+      "areas": [
+        "Destin",
+        "Fort Walton Beach",
+        "Niceville",
+        "Crestview",
+        "Okaloosa"
+      ],
+      "type": "Christian parent-led co-op",
+      "summary": "Christian homeschool community serving families throughout Destin, Fort Walton Beach, Niceville, Navarre, Crestview, Santa Rosa Beach, Miramar Beach, and the surrounding Emerald Coast. Meets weekly on Friday mornings for about 30 weeks a year, with weekly enrichment classes, field trips, park days, holiday parties, prom and graduation celebrations, and Mom's Nights. Registration is ongoing for new and returning members."
+    },
+    {
+      "name": "One Family Homeschool Co-op",
+      "url": "https://www.homeschool-life.com/3898/",
+      "location": "Niceville (ONE Church, 108 Hwy 85 N, Niceville, FL 32578)",
+      "areas": [
+        "Niceville",
+        "Okaloosa"
+      ],
+      "type": "Christ-centered volunteer co-op",
+      "summary": "Volunteer, non-profit, Christ-centered homeschool co-op serving Niceville and surrounding Gulf Coast communities. Meets Fridays from 9:30 to 12:00 at ONE Church in Niceville and offers 2nd–12th grade elective classes in 10–11 week semesters; every mom serves for each hour her students are in class."
+    },
+    {
+      "name": "Panhandle Christian Home Educators",
+      "url": "https://fpea.com/groups/panhandle-christian-home-educators",
+      "location": "Destin, FL 32541",
+      "areas": [
+        "Destin",
+        "Okaloosa"
+      ],
+      "type": "Faith-based support group",
+      "summary": "Faith-based support group whose vision is to provide an inclusive support group for fellowship, encouragement, and empowerment for families to independently home educate. Listed by FPEA under Okaloosa County."
+    }
+  ]
+}

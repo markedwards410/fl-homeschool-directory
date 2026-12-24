@@ -1,0 +1,107 @@
+{
+  "slug": "charlotte",
+  "name": "Charlotte",
+  "region": "Southwest Florida",
+  "last_verified": "December 2026",
+  "intro": "Homeschool providers, enrichment classes, co-ops, and support groups in Charlotte County, including Port Charlotte, Punta Gorda, and Englewood.",
+  "office": {
+    "name": "Charlotte County Public Schools Home Education",
+    "url": "https://www.yourcharlotteschools.net/homeeducation",
+    "address": "The Academy - Building A, 18300 Cochran Blvd, Port Charlotte, FL 33948",
+    "phone": "(941) 559-2054",
+    "notes": "Official Home Education office for families registering as home education students in Charlotte County. The district's Home Education page lists this office address and phone.",
+    "links": []
+  },
+  "providers": [
+    {
+      "name": "Peace River Homeschoolers",
+      "url": "https://www.peaceriverhomeschoolers.com/",
+      "location": "Port Charlotte (classes at Love Your SELFie Studio)",
+      "areas": [
+        "Port Charlotte",
+        "Charlotte"
+      ],
+      "category": "Secular Homeschool Enrichment Classes",
+      "tags": [
+        "secular",
+        "enrichment",
+        "art",
+        "STEM",
+        "creative"
+      ],
+      "step_up": "direct-pay",
+      "step_up_note": "Its homepage says “Step Up for Students Direct Provider” and “Eligible families can use scholarship funds for approved programs and workshops through EMA.”",
+      "summary": "Secular homeschool classes and community in Port Charlotte, Florida, offering hands-on, creative enrichment such as its monthly Creative Lab (art, science, history, and culture projects), in partnership with Love Your SELFie Studio."
+    },
+    {
+      "name": "FC Way Homeschool Academy",
+      "url": "https://fcwaysoccer.com/pages/fc-way-homeschool-academy",
+      "location": "Port Charlotte, FL",
+      "areas": [
+        "Port Charlotte",
+        "Charlotte"
+      ],
+      "category": "Homeschool Soccer & Sports Academy",
+      "tags": [
+        "soccer",
+        "sports",
+        "enrichment"
+      ],
+      "step_up": "direct-pay",
+      "step_up_note": "FC Way publishes a Step Up for Students page for its programs. Confirm current direct-pay status in EMA before paying.",
+      "summary": "Homeschool soccer academy from FC Way Soccer offering homeschool soccer sessions for homeschool families in Port Charlotte, FL."
+    }
+  ],
+  "coops": [
+    {
+      "name": "Englewood Area Christian Co-op (TEACH)",
+      "url": "https://fpea.com/groups/englewood-area-christian-co-op",
+      "location": "Rotonda West / Englewood area",
+      "areas": [
+        "Englewood",
+        "Rotonda West",
+        "Charlotte"
+      ],
+      "type": "Christian co-op",
+      "summary": "The Englewood Area Christian Homeschool Co-op (TEACH), whose mission is to encourage, support, and build up homeschooling families and bring glory to Jesus Christ. Listed by FPEA on its Charlotte County group page."
+    },
+    {
+      "name": "CREW – Christian, Ready, Equipped, and Willing",
+      "url": "https://fpea.com/groups/crew-christian-ready-equipped-and-willing",
+      "location": "Port Charlotte, FL 33954",
+      "areas": [
+        "Port Charlotte",
+        "Charlotte"
+      ],
+      "type": "Christian co-op",
+      "summary": "Christian homeschool co-op that supports member families in the home education of their children. Meets Tuesdays for science, history, geography, language arts, and American Government/Economics, and Thursdays for Art."
+    },
+    {
+      "name": "Classical Conversations – Central SW FL",
+      "url": "https://fpea.com/groups/classical-conversations-central-sw-fl",
+      "location": "Central Southwest Florida (includes Port Charlotte)",
+      "areas": [
+        "Port Charlotte",
+        "Charlotte",
+        "Sarasota",
+        "Southwest Florida"
+      ],
+      "type": "Classical Christian community",
+      "summary": "Classical, Christian homeschool communities that meet once a week for academic classes and support, with locations across Central SW FL including Bradenton, Sarasota, Venice, Port Charlotte, Fort Myers, and Naples."
+    },
+    {
+      "name": "Lemon Bay Homeschool Explorers",
+      "url": "https://lbhexplorers.wixsite.com/co-op",
+      "location": "Venice / South Sarasota County (Lemon Bay area)",
+      "areas": [
+        "Lemon Bay",
+        "Englewood",
+        "South Sarasota County"
+      ],
+      "type": "Secular, volunteer-based co-op",
+      "step_up": "not-stated",
+      "step_up_note": "Site states: “We do not participate in any scholarship programs.”",
+      "summary": "Project-based, hands-on, volunteer-based, family-centered co-operative learning group located in South Sarasota County near the Lemon Bay area, serving families near the Charlotte County line. All-inclusive, secular, and with no religious affiliation; not a drop-off."
+    }
+  ]
+}

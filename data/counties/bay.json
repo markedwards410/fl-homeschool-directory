@@ -1,0 +1,52 @@
+{
+  "slug": "bay",
+  "name": "Bay",
+  "region": "North Florida & Panhandle",
+  "last_verified": "December 2026",
+  "intro": "Homeschool collaboratives, nature-based programs, co-ops, and support groups in Bay County, including Panama City, Panama City Beach, Lynn Haven, Callaway, and Parker.",
+  "office": {
+    "name": "Bay District Schools Home School",
+    "url": "https://www.bay.k12.fl.us/o/bds/page/homeschool",
+    "address": "1311 Balboa Avenue, Panama City, FL 32401",
+    "phone": "(850) 767-4122",
+    "email": "homeschool@bay.k12.fl.us",
+    "notes": "Official Home School office for families registering as home education students in Bay County.",
+    "links": []
+  },
+  "providers": [],
+  "coops": [
+    {
+      "name": "Arete Homeschooling Collaborative",
+      "url": "https://www.aretehomeschooling.com/",
+      "location": "Panama City, FL",
+      "areas": [
+        "Panama City",
+        "Bay"
+      ],
+      "type": "Classical Christian homeschool collective",
+      "summary": "Classical Christian homeschool collective in Panama City, Florida: a community of homeschool families and qualified instructors who collaborate to provide rigorous academic coursework, positive peer interactions, support, and fellowship. Its name, Arete, is a Greek word meaning virtue, excellence, and reaching full potential."
+    },
+    {
+      "name": "Barefoot University",
+      "url": "https://barefootuniversity.org/",
+      "location": "Bay County (Panama City area)",
+      "areas": [
+        "Bay",
+        "Panama City"
+      ],
+      "type": "Nature-based, child-led outdoor program",
+      "summary": "Nature-based, child-led outdoor learning community with outdoor classrooms and free play and exploration. NWFL HUB lists Barefoot University under Bay County as a child-led forest school that meets every Thursday at 10:30."
+    },
+    {
+      "name": "Fellowship of Christian Teaching Homes (FCTH)",
+      "url": "http://www.facebook.com/groups/144890835585408/",
+      "location": "Bay County (Panama City area)",
+      "areas": [
+        "Panama City",
+        "Bay"
+      ],
+      "type": "Faith-based support group (Facebook group)",
+      "summary": "Faith-based homeschool support group listed for Bay County, including Panama City, by FL Homeschool Evaluations, which links to the group's Facebook group. Florida Homeschool Resource describes it as a Bay County homeschool co-op and support group."
+    }
+  ]
+}
