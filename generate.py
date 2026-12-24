@@ -125,7 +125,7 @@ def layout(path, title, description, body):
     <p class="footer-brand">{e(SITE["name"])}</p>
     <p>{e(SITE["disclaimer"])}</p>
     <p class="muted">Last verified: {e(VERIFIED)}. Always confirm details with the provider and your Step Up EMA portal.</p>
-    <p><a href="{url('for-providers/')}">List your program</a> · <a href="{e(SITE['repo_url'])}" rel="noopener">Source on GitHub</a></p>
+    <p><a href="{url('curricula/')}">Homeschool Curricula Options</a> · <a href="{url('for-providers/')}">List your program</a> · <a href="{e(SITE['repo_url'])}" rel="noopener">Source on GitHub</a></p>
   </div>
 </footer>
 <script src="{url('assets/app.js')}" defer></script>
@@ -378,7 +378,7 @@ def build_index(providers, evaluators, coops, curricula, counties=None, advanced
     for c in coops["listings"]:
         all_items.append(("Co-op / Group", c["name"], c["location"], "counties/hillsborough/#coops", c["summary"], c["type"]))
     for c in curricula["listings"]:
-        all_items.append(("Curriculum", c["name"], c["grades"], "step-up-guide/#curricula", c["summary"], ", ".join(c["subjects"])))
+        all_items.append(("Curriculum", c["name"], c["grades"], "curricula/", c["summary"], ", ".join(c["subjects"])))
     for a in (advanced or {}).get("listings", []):
         all_items.append(("Free Course", a["name"], a["level"], "#advanced-learners", a["summary"], ", ".join(a["subjects"])))
     for county in counties:
@@ -413,6 +413,7 @@ def build_index(providers, evaluators, coops, curricula, counties=None, advanced
       <a class="btn btn-outline" href="#quick-facts">Quick Facts for Parents</a>
       <a class="btn btn-outline" href="{url('step-up-guide/')}">Read the Step Up guide</a>
       <a class="btn btn-outline" href="#advanced-learners">Advanced Learners</a>
+      <a class="btn btn-outline" href="{url('curricula/')}">Homeschool Curricula</a>
       <a class="btn btn-outline" href="#parent-tips">Parent Tips</a>
       <a class="btn btn-outline" href="#provider-resources">Provider Resources</a>
     </div>
@@ -434,7 +435,7 @@ def build_index(providers, evaluators, coops, curricula, counties=None, advanced
     <a class="tile" href="{url('counties/')}"><span class="tile-icon">🗺️</span><h3>Browse All {live_counties} Counties</h3><p>{provider_total} providers and {coop_total} co-ops &amp; groups, plus evaluators and the official Home Education office on every county page.</p></a>
     <a class="tile" href="#quick-facts"><span class="tile-icon">📋</span><h3>Quick Facts for Parents</h3><p>Home Education vs. PEP vs. FES-UA, with the Florida statutes behind each option.</p></a>
     <a class="tile" href="{url('step-up-guide/')}"><span class="tile-icon">☀️</span><h3>Step Up Guide</h3><p>PEP vs. FES-UA, direct pay vs. reimbursement, and the receipt &amp; credentials checklist.</p></a>
-    <a class="tile" href="{url('step-up-guide/')}#curricula"><span class="tile-icon">📚</span><h3>Homeschool Curricula Options</h3><p>{len(curricula['listings'])} homeschool curricula compared by subject and grade.</p></a>
+    <a class="tile" href="{url('curricula/')}"><span class="tile-icon">📚</span><h3>Homeschool Curricula Options</h3><p>{len(curricula['listings'])} homeschool curricula compared by subject and grade.</p></a>
   </div>
 </div></section>
 
@@ -586,20 +587,6 @@ def build_coops(coops):
 
 
 def build_guide(curricula):
-    rows = []
-    for c in curricula["listings"]:
-        link = c.get("affiliate_url") or c["official_url"]
-        rel = "noopener noreferrer sponsored" if c.get("affiliate_url") else "noopener noreferrer"
-        rows.append(f"""<tr data-search="{search_text(c['name'], c['subjects'], c['grades'], c['format'], c['approach'], c['summary'])}" data-subject="{e('|'.join(c['subjects']))}">
-<td data-label="Curriculum"><a href="{e(link)}" target="_blank" rel="{rel}"><strong>{e(c['name'])}</strong></a></td>
-<td data-label="Subjects">{e(', '.join(c['subjects']))}</td>
-<td data-label="Grades">{e(c['grades'])}</td>
-<td data-label="Format">{e(c['format'])}</td>
-<td data-label="Approach">{e(c['approach'])}</td>
-<td data-label="What it offers">{e(c['summary'])}</td>
-</tr>""")
-    subjects = sorted({s for c in curricula["listings"] for s in c["subjects"]})
-    subj_opts = "".join(f'<option value="{e(s)}">{e(s)}</option>' for s in subjects)
     body = page_hero("Parent guide", "Step Up for Students: PEP &amp; FES-UA Guide".replace("&amp;", "&"),
                      "A plain-English overview of Florida's Personalized Education Program (PEP) and Unique Abilities (FES-UA) scholarships, how to pay providers, and a comparison of homeschool curricula options.")
     body = body.replace("<h1>Step Up for Students: PEP &amp;amp; FES-UA Guide</h1>", "<h1>Step Up for Students: PEP &amp; FES-UA Guide</h1>")
@@ -684,7 +671,35 @@ def build_guide(curricula):
 </div></section>
 
 <section class="section section-alt" id="curricula"><div class="wrap">
+<div class="card advanced-note">
 <h2>Homeschool Curricula Options</h2>
+<p>Comparing curriculum? All {len(curricula['listings'])} homeschool curricula options now have their own page, where you can search and filter them by subject and grade for Florida Home Education and Step Up (PEP / FES-UA) planning.</p>
+<p><a class="btn btn-primary" href="{url('curricula/')}">Browse all {len(curricula['listings'])} Homeschool Curricula Options &rarr;</a></p>
+</div>
+</div></section>"""
+    return layout("step-up-guide/", "Step Up PEP & FES-UA Parent Guide", "Plain-English guide to Florida's Step Up PEP and FES-UA scholarships, direct pay vs. reimbursement, and a comparison of homeschool curricula options.", body)
+
+
+def build_curricula_page(curricula):
+    rows = []
+    for c in curricula["listings"]:
+        link = c.get("affiliate_url") or c["official_url"]
+        rel = "noopener noreferrer sponsored" if c.get("affiliate_url") else "noopener noreferrer"
+        rows.append(f"""<tr data-search="{search_text(c['name'], c['subjects'], c['grades'], c['format'], c['approach'], c['summary'])}" data-subject="{e('|'.join(c['subjects']))}">
+<td data-label="Curriculum"><a href="{e(link)}" target="_blank" rel="{rel}"><strong>{e(c['name'])}</strong></a></td>
+<td data-label="Subjects">{e(', '.join(c['subjects']))}</td>
+<td data-label="Grades">{e(c['grades'])}</td>
+<td data-label="Format">{e(c['format'])}</td>
+<td data-label="Approach">{e(c['approach'])}</td>
+<td data-label="What it offers">{e(c['summary'])}</td>
+</tr>""")
+    subjects = sorted({s for c in curricula["listings"] for s in c["subjects"]})
+    subj_opts = "".join(f'<option value="{e(s)}">{e(s)}</option>' for s in subjects)
+    n = len(curricula["listings"])
+    body = page_hero("Homeschool resources", "Homeschool Curricula Options",
+                     f"Explore all {n} homeschool curricula options below, compared by subject, grade, format, and approach. Families can consider any of them for Florida Home Education and for Step Up (PEP / FES-UA) curriculum purchases. Verify eligibility in the current <a href=\"{PEP_GUIDE}\" target=\"_blank\" rel=\"noopener noreferrer\">Step Up Purchasing Guide</a> before buying.")
+    body += f"""
+<section class="section section-alt" id="curricula"><div class="wrap">
 <p class="muted">{e(curricula['note'].split(' affiliate_url')[0])}</p>
 <div class="filters">
   <label class="sr-only" for="c-search">Search curricula</label>
@@ -702,9 +717,13 @@ def build_guide(curricula):
 </table>
 </div>
 <p class="empty" id="c-empty" hidden>No curricula match. Try a different search.</p>
+<div class="callout">
+  <div><h2>Know a curriculum we should add?</h2><p>Suggest an up-and-coming or favorite homeschool curriculum and we&rsquo;ll review it for the list.</p></div>
+  <a class="btn btn-primary" href="mailto:hello@floridahomeschooldirectory.com?subject=Curriculum%20Suggestion">Suggest a curriculum</a>
+</div>
 <p class="muted small">Links go to each publisher's official website. If we later earn affiliate commissions, we'll say so here. Scholarship eligibility for specific curriculum purchases depends on Step Up's current purchasing rules.</p>
 </div></section>"""
-    return layout("step-up-guide/", "Step Up PEP & FES-UA Parent Guide", "Plain-English guide to Florida's Step Up PEP and FES-UA scholarships, direct pay vs. reimbursement, and a comparison of homeschool curricula options.", body)
+    return layout("curricula/", "Homeschool Curricula Options", f"Compare {n} homeschool curricula options by subject, grade, format, and approach for Florida Home Education and Step Up PEP / FES-UA families.", body)
 
 
 def build_providers_page():
@@ -1226,6 +1245,7 @@ def main():
     write("florida-homeschool-evaluators/index.html", build_evaluators(evaluators))
     write("hillsborough-homeschool-coops/index.html", build_coops(coops))
     write("step-up-guide/index.html", build_guide(curricula))
+    write("curricula/index.html", build_curricula_page(curricula))
     write("for-providers/index.html", build_providers_page())
     write("404.html", build_404())
     write("assets/style.css", CSS)
@@ -1235,6 +1255,7 @@ def main():
 
     urls = [SITE["base_url"] + p["path"] for p in SITE["pages"]]
     urls.append(SITE["base_url"] + "counties/")
+    urls.append(SITE["base_url"] + "curricula/")
     urls.append(SITE["base_url"] + "counties/hillsborough/")
     urls.extend(SITE["base_url"] + "counties/" + c["slug"] + "/" for c in counties)
     sitemap = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + "".join(
