@@ -1,0 +1,45 @@
+{
+  "slug": "gilchrist",
+  "name": "Gilchrist",
+  "region": "North Florida & Panhandle",
+  "last_verified": "December 2026",
+  "intro": "Homeschool support groups and home education resources in Gilchrist County, including Trenton, Bell, and Fanning Springs.",
+  "office": {
+    "name": "Gilchrist County School District Home Education",
+    "url": "https://www.gilchristschools.org/",
+    "address": "Gilchrist County School District, 310 NW 11th Avenue, Trenton, FL 32693",
+    "phone": "352-463-3200",
+    "email": "homeeducation@mygcsd.org",
+    "notes": "Official Home Education contact for families registering as home education students in Gilchrist County. The Florida Department of Education's directory of district home education contacts lists Kaitlin StClair as the Gilchrist County Home Education contact at 352-463-3200, homeeducation@mygcsd.org. The district website lists the Gilchrist County School District at 310 NW 11th Avenue, Trenton, FL 32693, phone 352-463-3200.",
+    "links": [
+      [
+        "Florida DOE district home education contacts",
+        "https://www.fldoe.org/schools/school-choice/home-edu/district-home-edu-contacts.stml"
+      ]
+    ]
+  },
+  "providers": [],
+  "coops": [
+    {
+      "name": "Classical Conversations – Newberry",
+      "url": "https://fpea.com/groups/classical-conversations-newberry",
+      "location": "Newberry, Alachua County",
+      "areas": [
+        "Newberry",
+        "Alachua"
+      ],
+      "type": "Classical Christian co-op (neighboring county)",
+      "summary": "Classical Conversations community in Newberry, Alachua County, listed on this county's FPEA county page. FPEA describes Classical Conversations communities as meeting one day a week to encourage families and students, using the Trivium stages as children grow."
+    },
+    {
+      "name": "Gilchrist County groups on FPEA",
+      "url": "https://fpea.com/group-county/gilchrist",
+      "location": "Gilchrist County, FL",
+      "areas": [
+        "Gilchrist"
+      ],
+      "type": "FPEA county group directory",
+      "summary": "The Florida Parent-Educators Association (FPEA) county page listing homeschool support groups, co-ops, and umbrella schools associated with Gilchrist County, currently listing Classical Conversations – Newberry (a neighboring-county community) and the statewide Citizen's High School umbrella program."
+    }
+  ]
+}

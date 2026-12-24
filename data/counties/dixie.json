@@ -1,0 +1,49 @@
+{
+  "slug": "dixie",
+  "name": "Dixie",
+  "region": "Tampa Bay & Nature Coast",
+  "last_verified": "December 2026",
+  "intro": "Homeschool support groups and home education resources in Dixie County, including Cross City, Old Town, and Horseshoe Beach.",
+  "office": {
+    "name": "Dixie County School District Home Education",
+    "url": "https://www.dixie.k12.fl.us/",
+    "address": "Dixie County School District, 815 SE Highway 351, Cross City, FL 32628",
+    "phone": "352-541-6250",
+    "email": "sharonmccall@dixie.k12.fl.us",
+    "notes": "Official Home Education contact for families registering as home education students in Dixie County. The Florida Department of Education's directory of district home education contacts lists Sharon McCall as the Dixie County Home Education contact at 352-541-6250, sharonmccall@dixie.k12.fl.us. The district's Contact Us page lists the district at 815 SE Highway 351, Cross City, FL 32628, main number (352) 541-6250.",
+    "links": [
+      [
+        "Dixie District Schools contact page",
+        "https://www.dixie.k12.fl.us/contactus"
+      ],
+      [
+        "Florida DOE district home education contacts",
+        "https://www.fldoe.org/schools/school-choice/home-edu/district-home-edu-contacts.stml"
+      ]
+    ]
+  },
+  "providers": [],
+  "coops": [
+    {
+      "name": "Classical Conversations – Newberry",
+      "url": "https://fpea.com/groups/classical-conversations-newberry",
+      "location": "Newberry, Alachua County",
+      "areas": [
+        "Newberry",
+        "Alachua"
+      ],
+      "type": "Classical Christian co-op (neighboring county)",
+      "summary": "Classical Conversations community in Newberry, Alachua County, listed on this county's FPEA county page. FPEA describes Classical Conversations communities as meeting one day a week to encourage families and students, using the Trivium stages as children grow."
+    },
+    {
+      "name": "Dixie County groups on FPEA",
+      "url": "https://fpea.com/group-county/dixie",
+      "location": "Dixie County, FL",
+      "areas": [
+        "Dixie"
+      ],
+      "type": "FPEA county group directory",
+      "summary": "The Florida Parent-Educators Association (FPEA) county page listing homeschool support groups, co-ops, and umbrella schools associated with Dixie County, currently listing Classical Conversations – Newberry (a neighboring-county community) and the statewide Citizen's High School umbrella program."
+    }
+  ]
+}

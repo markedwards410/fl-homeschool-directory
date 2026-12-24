@@ -1,0 +1,45 @@
+{
+  "slug": "jefferson",
+  "name": "Jefferson",
+  "region": "North Florida & Panhandle",
+  "last_verified": "December 2026",
+  "intro": "Homeschool co-ops, support groups, and home education resources in Jefferson County, including Monticello, Lloyd, Wacissa, and Lamont.",
+  "office": {
+    "name": "Jefferson County Schools Home School",
+    "url": "https://www.jeffersonschools.net/homeschool",
+    "address": "Jefferson County District Office, 1490 W. Washington Street, Monticello, FL 32344",
+    "phone": "850-342-0100 ext. 1096",
+    "email": "aperry@jeffersonschools.net",
+    "notes": "Official Home Education office for families registering as home education students in Jefferson County. The district's Home School page lists the department contact, Angie (Bennett) Perry, at 850-342-0100 extension 1096, aperry@jeffersonschools.net, with a homeschool checklist, FAQs, letter of intent, and termination letter. The Florida Department of Education's directory of district home education contacts lists the same contact, phone extension, and email. The district website lists the Jefferson County District Office at 1490 W. Washington Street, Monticello, FL 32344.",
+    "links": [
+      [
+        "Florida DOE district home education contacts",
+        "https://www.fldoe.org/schools/school-choice/home-edu/district-home-edu-contacts.stml"
+      ]
+    ]
+  },
+  "providers": [],
+  "coops": [
+    {
+      "name": "Jefferson County Homeschool Association, Inc. (JCHAI)",
+      "url": "https://www.jeffersonhomeschool.com/",
+      "location": "Monticello, FL (FPEA lists 380 W Dogwood St, Monticello, FL 32344)",
+      "areas": [
+        "Monticello",
+        "Jefferson"
+      ],
+      "type": "Homeschool association, co-ops, and support group",
+      "summary": "Parent-led homeschool association in Monticello. Its FPEA listing invites families to join for classes, co-ops, music, theater, 4-H, and more, and its website describes activities such as the Saplings Co-op, boys' movement and dance at the historic opera house, sports, and field experiences, plus an annual one-day How to Homeschool seminar each June."
+    },
+    {
+      "name": "Jefferson County groups on FPEA",
+      "url": "https://fpea.com/group-county/jefferson",
+      "location": "Jefferson County, FL",
+      "areas": [
+        "Jefferson"
+      ],
+      "type": "FPEA county group directory",
+      "summary": "The Florida Parent-Educators Association (FPEA) county page listing homeschool support groups, co-ops, and umbrella schools associated with Jefferson County, currently listing the Jefferson County Homeschool Association, Inc. (JCHAI), the Tallahassee Christian Homeschool Forum (a private Google Group based in neighboring Leon County), and the statewide Citizen's High School umbrella program."
+    }
+  ]
+}

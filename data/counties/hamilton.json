@@ -1,0 +1,46 @@
+{
+  "slug": "hamilton",
+  "name": "Hamilton",
+  "region": "North Florida & Panhandle",
+  "last_verified": "December 2026",
+  "intro": "Homeschool support groups and home education resources in Hamilton County, including Jasper, Jennings, White Springs, and Bellville.",
+  "office": {
+    "name": "Hamilton County School District Home Education",
+    "url": "https://www.hamiltonfl.com/families",
+    "address": "Hamilton County School District, 5686 Highway 129 South, Suite 1, Jasper, FL 32052",
+    "phone": "386-792-7810",
+    "notes": "Official Home Education contact for families registering as home education students in Hamilton County. The district's Families page lists the Home Education Program contact as Ami Hernandez at 386-792-7810 and links the district's Intent to Homeschool form. The Florida Department of Education's directory of district home education contacts lists Peggy Hasty as the Hamilton County Home Education contact at 386-792-7807, peggy.hasty@hamiltonfl.com, so families may want to confirm the current contact by phone. The district website lists the Hamilton County School District at 5686 Highway 129 South, Suite 1, Jasper, FL 32052, phone (386) 792-7800.",
+    "links": [
+      [
+        "Florida DOE district home education contacts",
+        "https://www.fldoe.org/schools/school-choice/home-edu/district-home-edu-contacts.stml"
+      ]
+    ]
+  },
+  "providers": [],
+  "coops": [
+    {
+      "name": "Restoring Education Achieved by Christian Homeschooling (R.E.A.C.H.)",
+      "url": "https://fpea.com/groups/restoring-education-achieved-christian-homeschooling-reach",
+      "location": "Bellville Church, Hamilton County, FL (listed in Pinetta)",
+      "areas": [
+        "Hamilton",
+        "Bellville",
+        "Pinetta",
+        "Madison"
+      ],
+      "type": "Christian homeschool support group",
+      "summary": "Homeschool ministry based at Bellville Church in Hamilton County, whose FPEA listing says most participating families live in neighboring Madison County. It offers meetings every 2–4 months, which may include Bible class, crafts, and games or an educational field trip, and serves families with children ages 5–14."
+    },
+    {
+      "name": "Hamilton County groups on FPEA",
+      "url": "https://fpea.com/group-county/hamilton",
+      "location": "Hamilton County, FL",
+      "areas": [
+        "Hamilton"
+      ],
+      "type": "FPEA county group directory",
+      "summary": "The Florida Parent-Educators Association (FPEA) county page listing homeschool support groups, co-ops, and umbrella schools associated with Hamilton County, currently listing the statewide Citizen's High School umbrella program."
+    }
+  ]
+}

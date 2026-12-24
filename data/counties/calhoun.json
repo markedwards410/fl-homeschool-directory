@@ -1,0 +1,45 @@
+{
+  "slug": "calhoun",
+  "name": "Calhoun",
+  "region": "North Florida & Panhandle",
+  "last_verified": "December 2026",
+  "intro": "Homeschool support groups and home education resources in Calhoun County, including Blountstown, Altha, and Clarksville.",
+  "office": {
+    "name": "Calhoun County School District Home School Education",
+    "url": "https://www.calhounflschools.org/home-school-education",
+    "address": "Calhoun County School District, 17586 Main Street North, Blountstown, FL 32424",
+    "phone": "850-674-8733 ext. 121",
+    "email": "debbie.williams@calhounflschools.org",
+    "notes": "Official Home Education office for families registering as home education students in Calhoun County. The district's Home School Education page asks parents to mail the letter of intent to Dr. Debbie Williams, Assistant Superintendent, Calhoun County School District, 17586 Main Street North, Blountstown, FL 32424, and lists 850-674-8733 ext 121 and debbie.williams@calhounflschools.org for questions, along with the home school enrollment form, FAQs, and evaluation checklist. The Florida Department of Education's directory of district home education contacts lists the same contact, phone extension, and email.",
+    "links": [
+      [
+        "Florida DOE district home education contacts",
+        "https://www.fldoe.org/schools/school-choice/home-edu/district-home-edu-contacts.stml"
+      ]
+    ]
+  },
+  "providers": [],
+  "coops": [
+    {
+      "name": "Riverbend Home Educators",
+      "url": "https://fpea.com/groups/riverbend-home-educators",
+      "location": "Blountstown, FL 32424",
+      "areas": [
+        "Blountstown",
+        "Calhoun"
+      ],
+      "type": "Homeschool support group",
+      "summary": "Homeschool support group in Blountstown. Its FPEA listing says the group meets together for park days, field trips, and to support and encourage each other, generally meeting once a month for a park day and scheduling field trips to add fun and learning opportunities."
+    },
+    {
+      "name": "Calhoun County groups on FPEA",
+      "url": "https://fpea.com/group-county/calhoun",
+      "location": "Calhoun County, FL",
+      "areas": [
+        "Calhoun"
+      ],
+      "type": "FPEA county group directory",
+      "summary": "The Florida Parent-Educators Association (FPEA) county page listing homeschool support groups, co-ops, and umbrella schools associated with Calhoun County, currently listing Riverbend Home Educators and the statewide Citizen's High School umbrella program."
+    }
+  ]
+}

@@ -967,7 +967,7 @@ FAVICON = '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 40"><rect wid
 
 
 
-COUNTY_ORDER = ["pinellas", "pasco", "polk", "orange", "sarasota", "manatee", "seminole", "brevard", "lake", "lee", "collier", "duval", "miami-dade", "broward", "palm-beach", "volusia", "osceola", "st-johns", "alachua", "escambia", "leon", "marion", "st-lucie", "clay", "okaloosa", "bay", "santa-rosa", "hernando", "charlotte", "citrus", "indian-river", "martin", "flagler", "nassau", "sumter", "highlands", "monroe", "walton", "putnam", "columbia", "suwannee", "levy", "okeechobee", "hendry", "jackson", "gadsden", "wakulla", "baker", "desoto", "bradford", "hardee", "washington", "taylor", "holmes", "madison"]
+COUNTY_ORDER = ["pinellas", "pasco", "polk", "orange", "sarasota", "manatee", "seminole", "brevard", "lake", "lee", "collier", "duval", "miami-dade", "broward", "palm-beach", "volusia", "osceola", "st-johns", "alachua", "escambia", "leon", "marion", "st-lucie", "clay", "okaloosa", "bay", "santa-rosa", "hernando", "charlotte", "citrus", "indian-river", "martin", "flagler", "nassau", "sumter", "highlands", "monroe", "walton", "putnam", "columbia", "suwannee", "levy", "okeechobee", "hendry", "jackson", "gadsden", "wakulla", "baker", "desoto", "bradford", "hardee", "washington", "taylor", "holmes", "madison", "gilchrist", "dixie", "union", "hamilton", "jefferson", "calhoun"]
 FL_REGIONS = [
     ("Tampa Bay & Nature Coast", "Coming soon"),
     ("Central Florida", "Coming soon"),

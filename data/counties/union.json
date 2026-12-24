@@ -1,0 +1,34 @@
+{
+  "slug": "union",
+  "name": "Union",
+  "region": "Northeast Florida",
+  "last_verified": "December 2026",
+  "intro": "Homeschool support groups and home education resources in Union County, including Lake Butler, Worthington Springs, and Raiford.",
+  "office": {
+    "name": "Union County School District Home Education",
+    "url": "https://www.union.k12.fl.us/",
+    "address": "Union County School District, 55 S.W. 6th Street, Lake Butler, FL 32054",
+    "phone": "352-448-5195",
+    "email": "mecuskere@union.k12.fl.us",
+    "notes": "Official Home Education contact for families registering as home education students in Union County. The Florida Department of Education's directory of district home education contacts lists Emilee Mecusker as the Union County Home Education contact at 352-448-5195, mecuskere@union.k12.fl.us. The district website lists the Union County School District at 55 S.W. 6th Street, Lake Butler, FL 32054, main phone 352-448-5051.",
+    "links": [
+      [
+        "Florida DOE district home education contacts",
+        "https://www.fldoe.org/schools/school-choice/home-edu/district-home-edu-contacts.stml"
+      ]
+    ]
+  },
+  "providers": [],
+  "coops": [
+    {
+      "name": "Union County groups on FPEA",
+      "url": "https://fpea.com/group-county/union",
+      "location": "Union County, FL",
+      "areas": [
+        "Union"
+      ],
+      "type": "FPEA county group directory",
+      "summary": "The Florida Parent-Educators Association (FPEA) county page listing homeschool support groups, co-ops, and umbrella schools associated with Union County, currently listing the statewide Citizen's High School umbrella program."
+    }
+  ]
+}
