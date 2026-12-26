@@ -90,6 +90,235 @@ STATUTE_1002_394 = "https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Disp
 STATUTE_1006_15 = "https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=1000-1099/1006/Sections/1006.15.html"
 
 
+# ---------------------------------------------------------------------------
+# Schema.org JSON-LD structured data + llms.txt (for Google and AI search)
+# ---------------------------------------------------------------------------
+def jsonld_script(data):
+    """Serialize JSON-LD safely for embedding in HTML (</ becomes <\\/)."""
+    payload = json.dumps(data, ensure_ascii=False, indent=1).replace("</", "<\\/")
+    return '<script type="application/ld+json">\n' + payload + "\n</script>"
+
+
+def _breadcrumb(items):
+    return {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+            {"@type": "ListItem", "position": i + 1, "name": name, "item": item}
+            for i, (name, item) in enumerate(items)
+        ],
+    }
+
+
+def _list_item(position, entry, county_name):
+    item = {"@type": "Organization", "name": entry["name"]}
+    if entry.get("url"):
+        item["url"] = entry["url"]
+    item["areaServed"] = f"{county_name} County, Florida"
+    if entry.get("location"):
+        item["description"] = "Listed location: " + entry["location"]
+    return {"@type": "ListItem", "position": position, "item": item}
+
+
+def _home_jsonld():
+    base = SITE["base_url"]
+    org_id = base + "#organization"
+    sections = [
+        ("Browse All 67 Florida Counties", "counties/"),
+        ("Quick Facts for Parents: Florida Homeschool vs. PEP", "#quick-facts"),
+        ("Step Up PEP & FES-UA Parent Guide", "step-up-guide/"),
+        ("Florida Homeschool Evaluators", "florida-homeschool-evaluators/"),
+        ("Homeschool Curricula Options", "curricula/"),
+        ("Free Online Courses for Advanced Learners", "#advanced-learners"),
+        ("Parent Tips", "#parent-tips"),
+        ("For Providers: List Your Program", "for-providers/"),
+    ]
+    return {
+        "@context": "https://schema.org",
+        "@graph": [
+            {
+                "@type": "WebSite",
+                "@id": base + "#website",
+                "url": base,
+                "name": SITE["name"],
+                "description": SITE["tagline"],
+                "inLanguage": "en-US",
+                "publisher": {"@id": org_id},
+            },
+            {
+                "@type": "Organization",
+                "@id": org_id,
+                "name": SITE["name"],
+                "url": base,
+                "email": SITE["contact_email"],
+                "description": "Independent directory of Florida homeschool providers, co-ops, evaluators, and Step Up for Students resources, organized by county. Not affiliated with, endorsed by, or sponsored by Step Up For Students, the Florida Department of Education, or any Florida school district.",
+                "areaServed": {"@type": "State", "name": "Florida"},
+                "contactPoint": {
+                    "@type": "ContactPoint",
+                    "contactType": "customer support",
+                    "email": SITE["contact_email"],
+                },
+            },
+            {
+                "@type": "ItemList",
+                "@id": base + "#sections",
+                "name": "Key sections and tools on " + SITE["name"],
+                "numberOfItems": len(sections),
+                "itemListElement": [
+                    {"@type": "ListItem", "position": i + 1, "name": name, "url": base + p}
+                    for i, (name, p) in enumerate(sections)
+                ],
+            },
+        ],
+    }
+
+
+def _county_jsonld(county, evaluators):
+    base = SITE["base_url"]
+    name = county["name"]
+    page_url = base + "counties/" + county["slug"] + "/"
+    entries = list(county.get("providers", [])) + list(county.get("coops", [])) + list((evaluators or {}).get("listings", []))
+    title = f"{name} County Homeschool Providers, Co-ops & Evaluators"
+    return {
+        "@context": "https://schema.org",
+        "@graph": [
+            {
+                "@type": "CollectionPage",
+                "@id": page_url + "#webpage",
+                "url": page_url,
+                "name": title,
+                "description": f"Homeschool providers, co-ops, Florida evaluators, and the official Home Education office for {name} County, Florida.",
+                "inLanguage": "en-US",
+                "isPartOf": {"@id": base + "#website"},
+                "about": {"@type": "AdministrativeArea", "name": f"{name} County, Florida"},
+                "breadcrumb": {"@id": page_url + "#breadcrumb"},
+                "mainEntity": {"@id": page_url + "#listings"},
+            },
+            dict(_breadcrumb([
+                (SITE["name"], base),
+                ("Counties", base + "counties/"),
+                (f"{name} County", page_url),
+            ]), **{"@id": page_url + "#breadcrumb"}),
+            {
+                "@type": "ItemList",
+                "@id": page_url + "#listings",
+                "name": f"{name} County homeschool providers, co-ops, and Florida evaluators",
+                "numberOfItems": len(entries),
+                "itemListElement": [_list_item(i + 1, x, name) for i, x in enumerate(entries)],
+            },
+        ],
+    }
+
+
+SUBPAGES = {
+    "counties/": ("Browse Florida Counties", [("Counties", "counties/")]),
+    "hillsborough-step-up-providers/": ("Hillsborough County Step Up & Homeschool Providers", [("Hillsborough County Step Up & Homeschool Providers", "hillsborough-step-up-providers/")]),
+    "florida-homeschool-evaluators/": ("Florida Homeschool Evaluators", [("Florida Homeschool Evaluators", "florida-homeschool-evaluators/")]),
+    "hillsborough-homeschool-coops/": ("Hillsborough Homeschool Co-ops & Groups", [("Hillsborough Homeschool Co-ops & Groups", "hillsborough-homeschool-coops/")]),
+    "step-up-guide/": ("Step Up PEP & FES-UA Parent Guide", [("Step Up PEP & FES-UA Parent Guide", "step-up-guide/")]),
+    "curricula/": ("Homeschool Curricula Options", [("Homeschool Curricula Options", "curricula/")]),
+    "for-providers/": ("For Providers: List Your Program", [("For Providers", "for-providers/")]),
+    "privacy/": ("Privacy Policy", [("Privacy Policy", "privacy/")]),
+    "terms/": ("Terms of Use & Disclaimer", [("Terms & Disclaimer", "terms/")]),
+    "disclosure/": ("Affiliate & Sponsorship Disclosure", [("Affiliate Disclosure", "disclosure/")]),
+}
+
+
+def _subpage_jsonld(path, description):
+    base = SITE["base_url"]
+    title, crumbs = SUBPAGES[path]
+    page_url = base + path
+    return {
+        "@context": "https://schema.org",
+        "@graph": [
+            {
+                "@type": "WebPage",
+                "@id": page_url + "#webpage",
+                "url": page_url,
+                "name": title,
+                "description": description,
+                "inLanguage": "en-US",
+                "isPartOf": {"@id": base + "#website"},
+                "breadcrumb": {"@id": page_url + "#breadcrumb"},
+            },
+            dict(_breadcrumb([(SITE["name"], base)] + [(n, base + p) for n, p in crumbs]), **{"@id": page_url + "#breadcrumb"}),
+        ],
+    }
+
+
+def _meta_description(content):
+    m = re.search(r'<meta name="description" content="([^"]*)"', content)
+    return html.unescape(m.group(1)) if m else ""
+
+
+_LD_CONTEXT = {}
+
+
+def add_jsonld(path, content):
+    """Inject the right JSON-LD block into <head> of a generated page."""
+    data = None
+    if path == "index.html":
+        data = _home_jsonld()
+    elif path.startswith("counties/") and path.endswith("/index.html") and path != "counties/index.html":
+        slug = path.split("/")[1]
+        county = _LD_CONTEXT["counties"].get(slug)
+        if county is not None:
+            data = _county_jsonld(county, _LD_CONTEXT.get("evaluators"))
+    elif path.endswith("/index.html") and path[: -len("index.html")] in SUBPAGES:
+        data = _subpage_jsonld(path[: -len("index.html")], _meta_description(content))
+    if data is None or 'application/ld+json' in content:
+        return content
+    return content.replace("</head>", jsonld_script(data) + "\n</head>", 1)
+
+
+def build_llms_txt(providers, evaluators, coops, curricula, counties, advanced):
+    base = SITE["base_url"]
+    rows = [(len(providers["listings"]) + len(coops["listings"]), "Hillsborough", "hillsborough")]
+    for c in counties:
+        rows.append((len(c.get("providers", [])) + len(c.get("coops", [])), c["name"], c["slug"]))
+    rows.sort(key=lambda r: (-r[0], r[1]))
+    total = sum(r[0] for r in rows)
+    live = 1 + len(counties)
+    top = "\n".join(f"- [{n} County]({base}counties/{s}/): {k} provider and co-op listing{'s' if k != 1 else ''}" for k, n, s in rows[:12])
+    all_counties = ", ".join(f"[{n}]({base}counties/{s}/)" for _, n, s in sorted(rows, key=lambda r: r[1]))
+    return f"""# {SITE["name"]}
+
+> {SITE["tagline"]}. An independent directory covering all {live} Florida counties, with {total} provider and co-op listings, {len(evaluators["listings"])} Florida homeschool evaluators, {len(curricula["listings"])} curriculum options, and {len(advanced["listings"])} free online resources for advanced learners.
+
+{SITE["name"]} is an independent guide and is not affiliated with, endorsed by, or sponsored by Step Up For Students, the Florida Department of Education, or any Florida school district. Listings describe what each organization publicly states on its own website as of {VERIFIED}. Listings are compiled from public sources and are not vetted or background-checked. Always confirm details with the provider and your Step Up EMA portal.
+
+## Key pages and tools
+
+- [Homepage and directory search]({base}): search providers, evaluators, co-ops, and curricula across Florida.
+- [Browse all {live} Florida counties]({base}counties/): one page per county with providers, co-ops and groups, statewide evaluators, and the official Home Education office.
+- [Quick Facts for Parents: Florida Homeschool vs. PEP]({base}#quick-facts): how Home Education, PEP, and FES-UA differ.
+- [Step Up PEP & FES-UA Parent Guide]({base}step-up-guide/): plain-English guide to direct pay vs. reimbursement and spending scholarship funds.
+- [Florida Homeschool Evaluators]({base}florida-homeschool-evaluators/): annual portfolio evaluators with listed fees and a Florida Statute 1002.41 evaluation checklist.
+- [Homeschool Curricula Options]({base}curricula/): compare curricula by subject, grade, format, and approach.
+- [Free Online Courses for Advanced Learners]({base}#advanced-learners): free course platforms for advanced students.
+- [Parent Tips]({base}#parent-tips)
+- [For Providers: List Your Program]({base}for-providers/): free basic listings for providers, co-ops, and evaluators.
+
+## Counties with the most listings
+
+{top}
+
+## All county pages
+
+{all_counties}
+
+## Legal
+
+- [Privacy Policy]({base}privacy/)
+- [Terms of Use & Disclaimer]({base}terms/)
+- [Affiliate & Sponsorship Disclosure]({base}disclosure/)
+
+## Contact
+
+- Email: {SITE["contact_email"]}
+- Sitemap: {base}sitemap.xml
+"""
+
+
 def layout(path, title, description, body):
     nav = "\n".join(
         f'<a href="{url("") + p if p.startswith("#") else url(p)}"{" aria-current=\"page\"" if (p == path or (p == "counties/" and path.startswith("counties/"))) else ""}>{e(label)}</a>' for p, label in NAV
@@ -1347,6 +1576,8 @@ def build_county_page(county, evaluators=None):
 def write(path, content):
     p = ROOT / path
     p.parent.mkdir(parents=True, exist_ok=True)
+    if path.endswith(".html"):
+        content = add_jsonld(path, content)
     p.write_text(content, encoding="utf-8")
     print("wrote", path)
 
@@ -1359,6 +1590,9 @@ def main():
     advanced = load("advanced-courses.json")
 
     counties = load_counties()
+    _LD_CONTEXT["counties"] = {c["slug"]: c for c in counties}
+    _LD_CONTEXT["counties"]["hillsborough"] = hillsborough_county(providers, coops)
+    _LD_CONTEXT["evaluators"] = evaluators
     write("index.html", build_index(providers, evaluators, coops, curricula, counties, advanced))
     write("counties/index.html", build_counties_hub(providers, coops, counties))
     write("counties/hillsborough/index.html", build_county_page(hillsborough_county(providers, coops), evaluators))
@@ -1388,6 +1622,7 @@ def main():
     sitemap = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + "".join(
         f"  <url><loc>{html.escape(u)}</loc></url>\n" for u in urls) + "</urlset>\n"
     write("sitemap.xml", sitemap)
+    write("llms.txt", build_llms_txt(providers, evaluators, coops, curricula, counties, advanced))
     write("robots.txt", f"User-agent: *\nAllow: /\nSitemap: {SITE['base_url']}sitemap.xml\n")
     print(f"done: {len(providers['listings'])} providers, {len(evaluators['listings'])} evaluators, {len(coops['listings'])} co-ops, {len(curricula['listings'])} curricula, {len(advanced['listings'])} free advanced-learner resources")
 

@@ -1,0 +1,47 @@
+# Florida Homeschool Directory
+
+> Florida homeschool & Step Up for Students resources, compiled from public listings. An independent directory covering all 67 Florida counties, with 302 provider and co-op listings, 7 Florida homeschool evaluators, 14 curriculum options, and 8 free online resources for advanced learners.
+
+Florida Homeschool Directory is an independent guide and is not affiliated with, endorsed by, or sponsored by Step Up For Students, the Florida Department of Education, or any Florida school district. Listings describe what each organization publicly states on its own website as of December 2026. Listings are compiled from public sources and are not vetted or background-checked. Always confirm details with the provider and your Step Up EMA portal.
+
+## Key pages and tools
+
+- [Homepage and directory search](https://floridahomeschooldirectory.com/): search providers, evaluators, co-ops, and curricula across Florida.
+- [Browse all 67 Florida counties](https://floridahomeschooldirectory.com/counties/): one page per county with providers, co-ops and groups, statewide evaluators, and the official Home Education office.
+- [Quick Facts for Parents: Florida Homeschool vs. PEP](https://floridahomeschooldirectory.com/#quick-facts): how Home Education, PEP, and FES-UA differ.
+- [Step Up PEP & FES-UA Parent Guide](https://floridahomeschooldirectory.com/step-up-guide/): plain-English guide to direct pay vs. reimbursement and spending scholarship funds.
+- [Florida Homeschool Evaluators](https://floridahomeschooldirectory.com/florida-homeschool-evaluators/): annual portfolio evaluators with listed fees and a Florida Statute 1002.41 evaluation checklist.
+- [Homeschool Curricula Options](https://floridahomeschooldirectory.com/curricula/): compare curricula by subject, grade, format, and approach.
+- [Free Online Courses for Advanced Learners](https://floridahomeschooldirectory.com/#advanced-learners): free course platforms for advanced students.
+- [Parent Tips](https://floridahomeschooldirectory.com/#parent-tips)
+- [For Providers: List Your Program](https://floridahomeschooldirectory.com/for-providers/): free basic listings for providers, co-ops, and evaluators.
+
+## Counties with the most listings
+
+- [Hillsborough County](https://floridahomeschooldirectory.com/counties/hillsborough/): 22 provider and co-op listings
+- [Alachua County](https://floridahomeschooldirectory.com/counties/alachua/): 11 provider and co-op listings
+- [Orange County](https://floridahomeschooldirectory.com/counties/orange/): 9 provider and co-op listings
+- [Palm Beach County](https://floridahomeschooldirectory.com/counties/palm-beach/): 9 provider and co-op listings
+- [Pinellas County](https://floridahomeschooldirectory.com/counties/pinellas/): 9 provider and co-op listings
+- [Walton County](https://floridahomeschooldirectory.com/counties/walton/): 9 provider and co-op listings
+- [Escambia County](https://floridahomeschooldirectory.com/counties/escambia/): 8 provider and co-op listings
+- [Marion County](https://floridahomeschooldirectory.com/counties/marion/): 8 provider and co-op listings
+- [Volusia County](https://floridahomeschooldirectory.com/counties/volusia/): 8 provider and co-op listings
+- [Broward County](https://floridahomeschooldirectory.com/counties/broward/): 7 provider and co-op listings
+- [Clay County](https://floridahomeschooldirectory.com/counties/clay/): 7 provider and co-op listings
+- [Duval County](https://floridahomeschooldirectory.com/counties/duval/): 7 provider and co-op listings
+
+## All county pages
+
+[Alachua](https://floridahomeschooldirectory.com/counties/alachua/), [Baker](https://floridahomeschooldirectory.com/counties/baker/), [Bay](https://floridahomeschooldirectory.com/counties/bay/), [Bradford](https://floridahomeschooldirectory.com/counties/bradford/), [Brevard](https://floridahomeschooldirectory.com/counties/brevard/), [Broward](https://floridahomeschooldirectory.com/counties/broward/), [Calhoun](https://floridahomeschooldirectory.com/counties/calhoun/), [Charlotte](https://floridahomeschooldirectory.com/counties/charlotte/), [Citrus](https://floridahomeschooldirectory.com/counties/citrus/), [Clay](https://floridahomeschooldirectory.com/counties/clay/), [Collier](https://floridahomeschooldirectory.com/counties/collier/), [Columbia](https://floridahomeschooldirectory.com/counties/columbia/), [DeSoto](https://floridahomeschooldirectory.com/counties/desoto/), [Dixie](https://floridahomeschooldirectory.com/counties/dixie/), [Duval](https://floridahomeschooldirectory.com/counties/duval/), [Escambia](https://floridahomeschooldirectory.com/counties/escambia/), [Flagler](https://floridahomeschooldirectory.com/counties/flagler/), [Franklin](https://floridahomeschooldirectory.com/counties/franklin/), [Gadsden](https://floridahomeschooldirectory.com/counties/gadsden/), [Gilchrist](https://floridahomeschooldirectory.com/counties/gilchrist/), [Glades](https://floridahomeschooldirectory.com/counties/glades/), [Gulf](https://floridahomeschooldirectory.com/counties/gulf/), [Hamilton](https://floridahomeschooldirectory.com/counties/hamilton/), [Hardee](https://floridahomeschooldirectory.com/counties/hardee/), [Hendry](https://floridahomeschooldirectory.com/counties/hendry/), [Hernando](https://floridahomeschooldirectory.com/counties/hernando/), [Highlands](https://floridahomeschooldirectory.com/counties/highlands/), [Hillsborough](https://floridahomeschooldirectory.com/counties/hillsborough/), [Holmes](https://floridahomeschooldirectory.com/counties/holmes/), [Indian River](https://floridahomeschooldirectory.com/counties/indian-river/), [Jackson](https://floridahomeschooldirectory.com/counties/jackson/), [Jefferson](https://floridahomeschooldirectory.com/counties/jefferson/), [Lafayette](https://floridahomeschooldirectory.com/counties/lafayette/), [Lake](https://floridahomeschooldirectory.com/counties/lake/), [Lee](https://floridahomeschooldirectory.com/counties/lee/), [Leon](https://floridahomeschooldirectory.com/counties/leon/), [Levy](https://floridahomeschooldirectory.com/counties/levy/), [Liberty](https://floridahomeschooldirectory.com/counties/liberty/), [Madison](https://floridahomeschooldirectory.com/counties/madison/), [Manatee](https://floridahomeschooldirectory.com/counties/manatee/), [Marion](https://floridahomeschooldirectory.com/counties/marion/), [Martin](https://floridahomeschooldirectory.com/counties/martin/), [Miami-Dade](https://floridahomeschooldirectory.com/counties/miami-dade/), [Monroe](https://floridahomeschooldirectory.com/counties/monroe/), [Nassau](https://floridahomeschooldirectory.com/counties/nassau/), [Okaloosa](https://floridahomeschooldirectory.com/counties/okaloosa/), [Okeechobee](https://floridahomeschooldirectory.com/counties/okeechobee/), [Orange](https://floridahomeschooldirectory.com/counties/orange/), [Osceola](https://floridahomeschooldirectory.com/counties/osceola/), [Palm Beach](https://floridahomeschooldirectory.com/counties/palm-beach/), [Pasco](https://floridahomeschooldirectory.com/counties/pasco/), [Pinellas](https://floridahomeschooldirectory.com/counties/pinellas/), [Polk](https://floridahomeschooldirectory.com/counties/polk/), [Putnam](https://floridahomeschooldirectory.com/counties/putnam/), [Santa Rosa](https://floridahomeschooldirectory.com/counties/santa-rosa/), [Sarasota](https://floridahomeschooldirectory.com/counties/sarasota/), [Seminole](https://floridahomeschooldirectory.com/counties/seminole/), [St. Johns](https://floridahomeschooldirectory.com/counties/st-johns/), [St. Lucie](https://floridahomeschooldirectory.com/counties/st-lucie/), [Sumter](https://floridahomeschooldirectory.com/counties/sumter/), [Suwannee](https://floridahomeschooldirectory.com/counties/suwannee/), [Taylor](https://floridahomeschooldirectory.com/counties/taylor/), [Union](https://floridahomeschooldirectory.com/counties/union/), [Volusia](https://floridahomeschooldirectory.com/counties/volusia/), [Wakulla](https://floridahomeschooldirectory.com/counties/wakulla/), [Walton](https://floridahomeschooldirectory.com/counties/walton/), [Washington](https://floridahomeschooldirectory.com/counties/washington/)
+
+## Legal
+
+- [Privacy Policy](https://floridahomeschooldirectory.com/privacy/)
+- [Terms of Use & Disclaimer](https://floridahomeschooldirectory.com/terms/)
+- [Affiliate & Sponsorship Disclosure](https://floridahomeschooldirectory.com/disclosure/)
+
+## Contact
+
+- Email: hello@floridahomeschooldirectory.com
+- Sitemap: https://floridahomeschooldirectory.com/sitemap.xml
