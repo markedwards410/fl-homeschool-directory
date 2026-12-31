@@ -1,0 +1,229 @@
+{
+  "groups": [
+    {
+      "id": "geography-history",
+      "title": "Geography & History",
+      "blurb": "Read-aloud history and wall maps that go together: read a chapter, then find the places on the map.",
+      "items": [
+        {
+          "name": "The Story of the World, Volume 1: Ancient Times",
+          "by": "Susan Wise Bauer",
+          "asin": "0971412960",
+          "why": "A narrative history written to be read aloud, following the ancient world from the earliest nomads through Egypt, Greece, and Rome. It gives a family one shared story to follow chapter by chapter.",
+          "age": "Read-aloud for grades 1–4; grades 5–8 can read it on their own (per the publisher's description, as listed by Christianbook)"
+        },
+        {
+          "name": "The Story of the World, Activity Book 1: Ancient Times",
+          "by": "Susan Wise Bauer",
+          "asin": "1933339055",
+          "why": "The companion to Volume 1. Each chapter adds review questions, narration exercises, maps, and hands-on activities, so the history reading can turn into map work and projects.",
+          "age": ""
+        },
+        {
+          "name": "National Geographic United States Physical Wall Map (Laminated)",
+          "by": "National Geographic Maps",
+          "asin": "159775305X",
+          "why": "A laminated wall map of the United States showing physical features. Useful for U.S. history and geography lessons, and the lamination lets you mark it with a dry-erase marker.",
+          "age": ""
+        },
+        {
+          "name": "National Geographic World Physical Wall Map",
+          "by": "National Geographic Maps",
+          "asin": "B07V2JGY41",
+          "why": "A large world map showing physical features such as mountains and ocean depths. A good partner for world history read-alouds and geography.",
+          "age": ""
+        }
+      ]
+    },
+    {
+      "id": "stem-robotics",
+      "title": "STEM & Robotics Kits",
+      "blurb": "Hands-on building, circuits, chemistry, and coding, grouped from younger builders to older students.",
+      "subgroups": [
+        {
+          "title": "Younger builders (about ages 4–7)",
+          "items": [
+            {
+              "name": "LEGO Classic Large Creative Brick Box (10698)",
+              "by": "LEGO",
+              "asin": "B00NHQF6MG",
+              "why": "A large box of assorted LEGO bricks for open-ended building. It doubles as a storage box, which helps keep pieces together between building sessions.",
+              "age": ""
+            },
+            {
+              "name": "Botley the Coding Robot",
+              "by": "Learning Resources",
+              "asin": "B077MRB9Z9",
+              "why": "A screen-free programmable robot. Kids enter a sequence of steps and watch Botley carry them out, which is a gentle first look at coding logic.",
+              "age": "Ages 5+ (per the Amazon listing title)"
+            }
+          ]
+        },
+        {
+          "title": "Middle years (about ages 8 and up)",
+          "items": [
+            {
+              "name": "Snap Circuits Jr. SC-100 Electronics Exploration Kit",
+              "by": "Elenco",
+              "asin": "B00008BFZH",
+              "why": "Snap-together electronic parts and a full-color project manual for building more than 100 circuits, with no soldering required.",
+              "age": "Ages 8+ (per the Amazon listing title)"
+            },
+            {
+              "name": "Kids First Chemistry Set",
+              "by": "Thames & Kosmos",
+              "asin": "B00B9BFU5Y",
+              "why": "An introductory chemistry kit built around a set of guided experiments, for kids who are ready for simple lab-style activities with an adult nearby.",
+              "age": "Ages 8+ (per the manufacturer's listing)"
+            }
+          ]
+        },
+        {
+          "title": "Older students (about ages 8–14)",
+          "items": [
+            {
+              "name": "Makeblock mBot2 Coding Robot",
+              "by": "Makeblock",
+              "asin": "B0919F9CKS",
+              "why": "A build-it-yourself coding robot that supports Scratch and Python, so students can start with block coding and move on to text-based code.",
+              "age": "Ages 8–14 and up (per the Amazon listing title)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "reading",
+      "title": "Reading",
+      "blurb": "Phonics practice for beginning readers. For read-alouds and chapter books, see our book lists.",
+      "items": [
+        {
+          "name": "Bob Books, Set 1: Beginning Readers",
+          "by": "Bobby Lynn Maslen",
+          "asin": "0439845009",
+          "why": "Short, simple books in the first stage of the Bob Books series, built around phonics so new readers can sound out each page.",
+          "age": "Ages 4 and up, kindergarten (per the Amazon listing title)"
+        },
+        {
+          "name": "Explode the Code 1",
+          "by": "Nancy Hall",
+          "asin": "0838814603",
+          "why": "The first book in the Explode the Code phonics workbook series, with practice pages that reinforce letter sounds and early decoding.",
+          "age": ""
+        }
+      ]
+    },
+    {
+      "id": "math",
+      "title": "Math Manipulatives",
+      "blurb": "Hands-on pieces that make place value, fractions, and shapes easier to see.",
+      "items": [
+        {
+          "name": "Base Ten Blocks Smart Pack (121 pieces)",
+          "by": "Learning Resources",
+          "asin": "B00IJC7VLC",
+          "why": "Units, rods, flats, and cubes that show place value physically, so regrouping in addition and subtraction is something kids can see and touch.",
+          "age": "Ages 6+, grades 1+ (per the Amazon listing title)"
+        },
+        {
+          "name": "Plastic Cuisenaire Rods, Small Group Set",
+          "by": "Learning Resources",
+          "asin": "B001AZ6W7E",
+          "why": "Colored rods of different lengths used for counting, comparing, and early fraction work.",
+          "age": "Ages 5+ (per the Amazon listing)"
+        },
+        {
+          "name": "Pattern Blocks Smart Pack (50 pieces)",
+          "by": "Learning Resources",
+          "asin": "B00IA8VGZW",
+          "why": "Colorful shapes for making patterns, exploring symmetry, and early geometry.",
+          "age": "Ages 3+ (per the Amazon listing)"
+        },
+        {
+          "name": "Rainbow Fraction Tiles (Set of 51)",
+          "by": "hand2mind",
+          "asin": "B016DU8QTC",
+          "why": "Fraction bars in different colors and lengths that let students compare fractions and see equivalent fractions side by side.",
+          "age": ""
+        }
+      ]
+    },
+    {
+      "id": "planners",
+      "title": "Planners & Organization",
+      "blurb": "Paper planners and a magnetic calendar for keeping lessons, records, and routines in one place.",
+      "items": [
+        {
+          "name": "Well Planned Day Original Homeschool Family Planner (1–4 Students)",
+          "by": "Well Planned Day",
+          "asin": "B0CTNXQCG8",
+          "why": "A homeschool family planner laid out for one to four students, so lesson plans for several children can live in one book.",
+          "age": ""
+        },
+        {
+          "name": "Erin Condren Undated Homeschool Planner",
+          "by": "Erin Condren",
+          "asin": "B0D1RC44C3",
+          "why": "An undated academic and lesson-plan planner with weekly and monthly layouts, so you can start it at any point in the year.",
+          "age": ""
+        },
+        {
+          "name": "Melissa & Doug Deluxe Magnetic Calendar",
+          "by": "Melissa & Doug",
+          "asin": "B000NV6D7A",
+          "why": "A wooden magnetic calendar for days, dates, and weather. A simple daily routine for younger children.",
+          "age": ""
+        }
+      ]
+    },
+    {
+      "id": "homeschool-tools",
+      "title": "Homeschool Tools",
+      "blurb": "Everyday equipment that keeps a homeschool day organized, from a shared family calendar to printing and labeling.",
+      "items": [
+        {
+          "name": "Skylight Calendar (15-inch touchscreen)",
+          "by": "Skylight",
+          "asin": "B0C9V811L6",
+          "why": "A wall-mounted touchscreen calendar and chore chart that puts family schedules in one place everyone can see.",
+          "age": ""
+        },
+        {
+          "name": "Brother P-touch PT-D210 Label Maker",
+          "by": "Brother",
+          "asin": "B076FDNS2Y",
+          "why": "Prints labels for bins, binders, and supply shelves so materials are easy to find and put back.",
+          "age": ""
+        },
+        {
+          "name": "Scotch Thermal Laminator with 20 Pouches (TL901X-20)",
+          "by": "Scotch",
+          "asin": "B0B6GKJQQN",
+          "why": "Laminates chore charts, flashcards, and worksheets so they can be reused with a dry-erase marker.",
+          "age": ""
+        },
+        {
+          "name": "Epson EcoTank ET-2800 Wireless All-in-One Supertank Printer",
+          "by": "Epson",
+          "asin": "B096N8DN2H",
+          "why": "A cartridge-free printer that also scans and copies, handy for printing worksheets and scanning portfolio pages.",
+          "age": ""
+        },
+        {
+          "name": "TIME TIMER Home MOD, 60-Minute Visual Timer",
+          "by": "Time Timer",
+          "asin": "B0BK2J71M1",
+          "why": "Shows remaining time as a colored disk, which helps kids see how much time is left for a lesson or task.",
+          "age": ""
+        },
+        {
+          "name": "Amazon Basics Magnetic Dry Erase Whiteboard, 35.4 x 23.6 inches",
+          "by": "Amazon Basics",
+          "asin": "B077TD1JRS",
+          "why": "A large wall-mountable whiteboard for lessons, worked examples, and the day's schedule.",
+          "age": ""
+        }
+      ]
+    }
+  ]
+}

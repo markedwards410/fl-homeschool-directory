@@ -1,4 +1,16 @@
 (function(){
+  // Copy buttons for starter prompts
+  document.querySelectorAll('[data-copy]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var el = document.getElementById(btn.getAttribute('data-copy'));
+      if(!el) return;
+      var text = el.textContent;
+      var done = function(){ var t = btn.textContent; btn.textContent = 'Copied'; setTimeout(function(){ btn.textContent = t; }, 1500); };
+      if(navigator.clipboard && navigator.clipboard.writeText){ navigator.clipboard.writeText(text).then(done, function(){}); }
+      else { var ta = document.createElement('textarea'); ta.value = text; document.body.appendChild(ta); ta.select(); try { document.execCommand('copy'); done(); } catch(err) {} document.body.removeChild(ta); }
+    });
+  });
+
   function norm(s){return (s||'').toLowerCase().trim();}
   function tokens(q){return norm(q).split(/\s+/).filter(Boolean);}
   function matches(el,toks){var hay=el.getAttribute('data-search')||'';return toks.every(function(t){return hay.indexOf(t)!==-1;});}

@@ -117,6 +117,22 @@ table.compare tr:last-child td{border-bottom:0}
 .resource-note{margin-top:16px}
 .county-tools{background:#fff;border-bottom:1px solid var(--line);padding:18px 0 16px}
 .county-search-label{display:block;font-weight:700;color:var(--navy);margin-bottom:6px}
+.affiliate-label{font-size:.85rem;color:var(--muted);white-space:nowrap}
+.note-affiliate{background:var(--sun-soft);border-color:#f1d48a}
+.resource-jump{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 8px;padding:0;list-style:none}
+.resource-jump a{display:inline-block;padding:6px 12px;border:1px solid var(--line);border-radius:999px;background:#fff;text-decoration:none;font-weight:600;font-size:.92rem}
+.resource-group{margin-top:28px}
+.resource-sub{margin:18px 0 10px;font-size:1.05rem}
+.product-card .byline{margin:0;color:var(--muted);font-size:.9rem}
+.product-card .age{font-size:.9rem}
+.product-actions{margin-top:auto;padding-top:8px;display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+.btn-sm{padding:7px 12px;font-size:.9rem}
+.book-card .byline{margin:0;color:var(--muted);font-size:.9rem}
+pre.prompt{white-space:pre-wrap;word-wrap:break-word;background:#fff;border:1px solid var(--line);border-radius:10px;padding:12px 14px;font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:.9rem;margin:.4em 0 .5em}
+.prompt-card{margin:0 0 14px}
+.copy-btn{font:inherit;font-size:.85rem;font-weight:700;padding:5px 10px;border-radius:8px;border:1px solid var(--teal);background:#fff;color:var(--teal-d);cursor:pointer}
+.tip-box{background:#f3fbfa;border:1px solid var(--teal);border-radius:var(--radius);padding:16px 18px;margin:18px 0}
+.tip-box h2{font-size:1.15rem}
 .county-tools .count{margin-top:6px}
 .county-tabs{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}
 .county-tab{display:inline-flex;align-items:center;gap:7px;min-height:44px;padding:8px 15px;border-radius:999px;border:1.5px solid var(--teal);background:#f3fbfa;color:var(--teal-d);font-weight:700;font-size:.95rem;text-decoration:none}

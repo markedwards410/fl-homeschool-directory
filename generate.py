@@ -81,6 +81,8 @@ NAV = [
     ("counties/", "Counties"),
     ("#quick-facts", "Quick Facts"),
     ("step-up-guide/", "Step Up Guide"),
+    ("resources/", "Resources"),
+    ("ai/", "Homeschooling with AI"),
     ("for-providers/", "For Providers"),
 ]
 
@@ -220,7 +222,75 @@ SUBPAGES = {
     "privacy/": ("Privacy Policy", [("Privacy Policy", "privacy/")]),
     "terms/": ("Terms of Use & Disclaimer", [("Terms & Disclaimer", "terms/")]),
     "disclosure/": ("Affiliate & Sponsorship Disclosure", [("Affiliate Disclosure", "disclosure/")]),
+    "resources/": ("Parent Resources", [("Parent Resources", "resources/")]),
+    "resources/books/": ("Homeschool Book Lists", [("Parent Resources", "resources/"), ("Book Lists", "resources/books/")]),
+    "ai/": ("Homeschooling with AI", [("Homeschooling with AI", "ai/")]),
 }
+
+AMAZON_TAG = "mefromdm-20"
+AMAZON_DISCLOSURE = "As an Amazon Associate I earn from qualifying purchases."
+
+
+def amazon_url(asin):
+    return f"https://www.amazon.com/dp/{asin}?tag={AMAZON_TAG}"
+
+
+def amazon_link(asin, label):
+    return (f'<a class="btn btn-primary btn-sm" href="{e(amazon_url(asin))}" target="_blank" rel="sponsored noopener">{e(label)}</a> '
+            '<span class="affiliate-label">(affiliate link)</span>')
+
+
+def amazon_note():
+    return (f'<aside class="note note-affiliate" role="note"><strong>{AMAZON_DISCLOSURE}</strong> '
+            f'Links marked &ldquo;(affiliate link)&rdquo; are Amazon affiliate links. See our <a href="{url("disclosure/")}">Affiliate &amp; Sponsorship Disclosure</a>.</aside>')
+
+
+def _item_list(page_url, name, entries):
+    """entries: list of (name, url)."""
+    return {
+        "@type": "ItemList",
+        "@id": page_url + "#list",
+        "name": name,
+        "numberOfItems": len(entries),
+        "itemListElement": [
+            {"@type": "ListItem", "position": i + 1, "name": n, "url": u}
+            for i, (n, u) in enumerate(entries)
+        ],
+    }
+
+
+def _resources_jsonld():
+    base = SITE["base_url"]
+    page_url = base + "resources/"
+    data = load("resources.json")
+    entries = []
+    for g in data["groups"]:
+        for it in _group_items(g):
+            entries.append((it["name"], amazon_url(it["asin"])))
+    ld = _subpage_jsonld("resources/", "Parent resources for homeschool families: geography and history, STEM and robotics kits, reading, math manipulatives, planners, homeschool tools, and book lists.")
+    ld["@graph"][0]["@type"] = "CollectionPage"
+    ld["@graph"][0]["mainEntity"] = {"@id": page_url + "#list"}
+    ld["@graph"].append(_item_list(page_url, "Parent Resources", entries))
+    return ld
+
+
+def _books_jsonld():
+    base = SITE["base_url"]
+    page_url = base + "resources/books/"
+    data = load("books.json")
+    entries = [(f'{b["title"]} by {b["author"]}', amazon_url(b["asin"])) for g in data["groups"] for b in g["items"]]
+    ld = _subpage_jsonld("resources/books/", "Homeschool book lists grouped by age and subject: read-alouds, early readers, middle-grade classics, high school literature, and history and science living books.")
+    ld["@graph"][0]["@type"] = "CollectionPage"
+    ld["@graph"][0]["mainEntity"] = {"@id": page_url + "#list"}
+    ld["@graph"].append(_item_list(page_url, "Homeschool Book Lists", entries))
+    return ld
+
+
+def _group_items(g):
+    if g.get("subgroups"):
+        return [it for sg in g["subgroups"] for it in sg["items"]]
+    return g.get("items", [])
+
 
 
 def _subpage_jsonld(path, description):
@@ -263,6 +333,10 @@ def add_jsonld(path, content):
         county = _LD_CONTEXT["counties"].get(slug)
         if county is not None:
             data = _county_jsonld(county, _LD_CONTEXT.get("evaluators"))
+    elif path == "resources/index.html":
+        data = _resources_jsonld()
+    elif path == "resources/books/index.html":
+        data = _books_jsonld()
     elif path.endswith("/index.html") and path[: -len("index.html")] in SUBPAGES:
         data = _subpage_jsonld(path[: -len("index.html")], _meta_description(content))
     if data is None or 'application/ld+json' in content:
@@ -294,6 +368,9 @@ def build_llms_txt(providers, evaluators, coops, curricula, counties, advanced):
 - [Step Up PEP & FES-UA Parent Guide]({base}step-up-guide/): plain-English guide to direct pay vs. reimbursement and spending scholarship funds.
 - [Florida Homeschool Evaluators]({base}florida-homeschool-evaluators/): annual portfolio evaluators with listed fees and a Florida Statute 1002.41 evaluation checklist.
 - [Homeschool Curricula Options]({base}curricula/): compare curricula by subject, grade, format, and approach.
+- [Parent Resources]({base}resources/): curated homeschool products grouped by subject, with age guidance and Amazon affiliate links.
+- [Homeschool Book Lists]({base}resources/books/): read-alouds, early readers, middle-grade classics, high school literature, and history and science living books.
+- [Homeschooling with AI]({base}ai/): how our family uses AI assistants, safe-AI rules for kids, starter prompts for parents, and tools we use.
 - [Free Online Courses for Advanced Learners]({base}#advanced-learners): free course platforms for advanced students.
 - [Parent Tips]({base}#parent-tips)
 - [For Providers: List Your Program]({base}for-providers/): free basic listings for providers, co-ops, and evaluators.
@@ -948,6 +1025,7 @@ def build_curricula_page(curricula):
 </table>
 </div>
 <p class="empty" id="c-empty" hidden>No curricula match. Try a different search.</p>
+<!-- CLASSICAL-LEARNER-AFFILIATE-LINK: pending -->
 <div class="callout">
   <div><h2>Know a curriculum we should add?</h2><p>Suggest an up-and-coming or favorite homeschool curriculum and we&rsquo;ll review it for the list.</p></div>
   <a class="btn btn-primary" href="mailto:hello@floridahomeschooldirectory.com?subject=Curriculum%20Suggestion">Suggest a curriculum</a>
@@ -1099,13 +1177,13 @@ def build_disclosure_page():
                       "How Florida Homeschool Directory is supported, explained in plain English.")
     body += f"""
 <section class="section"><div class="wrap prose">
-<div class="note"><strong>As of {LEGAL_UPDATED}:</strong> outbound links on this site are standard direct links, and no paid or sponsored placements are currently active. We&rsquo;re publishing this disclosure up front for full transparency.</div>
+<div class="note"><strong>{AMAZON_DISCLOSURE}</strong> The Amazon links on our <a href="{url('resources/')}">Parent Resources</a> and <a href="{url('resources/books/')}">Book Lists</a> pages are affiliate links, and each one is marked &ldquo;(affiliate link).&rdquo; No paid or sponsored placements are currently active.</div>
 
 <h2>Free for families and providers</h2>
 <p>Directory access is free for Florida homeschool families, and basic listings are free for providers, co-ops, tutors, and evaluators.</p>
 
-<h2>Possible future affiliate links</h2>
-<p>To help keep the directory free, some outbound links&mdash;such as links to curriculum publishers or to stationery and stamp vendors in our Provider Resources&mdash;may become affiliate links in the future. If that happens, we may earn a small commission at no extra cost to you if you make a purchase through those links. When affiliate links go live, a short inline disclosure will appear right beside or above those links, such as: <em>&ldquo;Affiliate link &mdash; we may earn a commission at no extra cost to you.&rdquo;</em> Any purchase is always your choice, and you can go directly to a company&rsquo;s website instead.</p>
+<h2>Affiliate links</h2>
+<p>To help keep the directory free, our Parent Resources and Book Lists pages link to products on Amazon using affiliate links. If you make a purchase through those links, we may earn a small commission at no extra cost to you. {AMAZON_DISCLOSURE} Other outbound links, such as links to curriculum publishers and providers, are standard direct links. If any of them become affiliate links in the future, we will say so beside them. Any purchase is always your choice, and you can go directly to a company&rsquo;s website instead.</p>
 
 <h2>Possible future featured or sponsored placements</h2>
 <p>We may offer paid placements for providers in the future. When paid placements go live, each paid card will be clearly labeled <strong>&ldquo;Sponsored&rdquo;</strong> or <strong>&ldquo;Paid Placement&rdquo;</strong> (not just &ldquo;Featured&rdquo;). A paid placement only means the provider paid for visibility; it <strong>never</strong> means the provider is vetted, background-checked, or Step Up approved. Being listed on this site&mdash;paid or free&mdash;does not mean we endorse or have vetted a provider. See our <a href="{url('terms/')}">Terms of Use &amp; Disclaimer</a>.</p>
@@ -1116,7 +1194,7 @@ def build_disclosure_page():
 <h2>Contact</h2>
 <p>Questions about this disclosure can be sent to {CONTACT_LINK}. See also our <a href="{url('privacy/')}">Privacy Policy</a>.</p>
 </div></section>"""
-    return layout("disclosure/", "Affiliate & Sponsorship Disclosure", "Affiliate and Sponsorship Disclosure for Florida Homeschool Directory: listings are free, and as of December 24, 2026 no affiliate links or paid placements are active.", body)
+    return layout("disclosure/", "Affiliate & Sponsorship Disclosure", "Affiliate and Sponsorship Disclosure for Florida Homeschool Directory: listings are free, Amazon affiliate links are marked on the page, and no paid placements are active.", body)
 
 
 def build_404():
@@ -1243,6 +1321,22 @@ table.compare tr:last-child td{border-bottom:0}
 .resource-note{margin-top:16px}
 .county-tools{background:#fff;border-bottom:1px solid var(--line);padding:18px 0 16px}
 .county-search-label{display:block;font-weight:700;color:var(--navy);margin-bottom:6px}
+.affiliate-label{font-size:.85rem;color:var(--muted);white-space:nowrap}
+.note-affiliate{background:var(--sun-soft);border-color:#f1d48a}
+.resource-jump{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 8px;padding:0;list-style:none}
+.resource-jump a{display:inline-block;padding:6px 12px;border:1px solid var(--line);border-radius:999px;background:#fff;text-decoration:none;font-weight:600;font-size:.92rem}
+.resource-group{margin-top:28px}
+.resource-sub{margin:18px 0 10px;font-size:1.05rem}
+.product-card .byline{margin:0;color:var(--muted);font-size:.9rem}
+.product-card .age{font-size:.9rem}
+.product-actions{margin-top:auto;padding-top:8px;display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+.btn-sm{padding:7px 12px;font-size:.9rem}
+.book-card .byline{margin:0;color:var(--muted);font-size:.9rem}
+pre.prompt{white-space:pre-wrap;word-wrap:break-word;background:#fff;border:1px solid var(--line);border-radius:10px;padding:12px 14px;font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:.9rem;margin:.4em 0 .5em}
+.prompt-card{margin:0 0 14px}
+.copy-btn{font:inherit;font-size:.85rem;font-weight:700;padding:5px 10px;border-radius:8px;border:1px solid var(--teal);background:#fff;color:var(--teal-d);cursor:pointer}
+.tip-box{background:#f3fbfa;border:1px solid var(--teal);border-radius:var(--radius);padding:16px 18px;margin:18px 0}
+.tip-box h2{font-size:1.15rem}
 .county-tools .count{margin-top:6px}
 .county-tabs{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}
 .county-tab{display:inline-flex;align-items:center;gap:7px;min-height:44px;padding:8px 15px;border-radius:999px;border:1.5px solid var(--teal);background:#f3fbfa;color:var(--teal-d);font-weight:700;font-size:.95rem;text-decoration:none}
@@ -1264,6 +1358,18 @@ table.qf-compare thead a{color:#ffd97a}
 """
 
 JS = r"""(function(){
+  // Copy buttons for starter prompts
+  document.querySelectorAll('[data-copy]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var el = document.getElementById(btn.getAttribute('data-copy'));
+      if(!el) return;
+      var text = el.textContent;
+      var done = function(){ var t = btn.textContent; btn.textContent = 'Copied'; setTimeout(function(){ btn.textContent = t; }, 1500); };
+      if(navigator.clipboard && navigator.clipboard.writeText){ navigator.clipboard.writeText(text).then(done, function(){}); }
+      else { var ta = document.createElement('textarea'); ta.value = text; document.body.appendChild(ta); ta.select(); try { document.execCommand('copy'); done(); } catch(err) {} document.body.removeChild(ta); }
+    });
+  });
+
   function norm(s){return (s||'').toLowerCase().trim();}
   function tokens(q){return norm(q).split(/\s+/).filter(Boolean);}
   function matches(el,toks){var hay=el.getAttribute('data-search')||'';return toks.every(function(t){return hay.indexOf(t)!==-1;});}
@@ -1582,6 +1688,167 @@ def write(path, content):
     print("wrote", path)
 
 
+
+def _age_line(age):
+    return f'<p class="age"><strong>Age range:</strong> {e(age)}</p>' if age else ""
+
+
+def _product_card(it):
+    by = f'<p class="byline">{e(it["by"])}</p>' if it.get("by") else ""
+    return f"""<article class="card product-card">
+<h3>{e(it["name"])}</h3>
+{by}
+<p><strong>Why we like it:</strong> {e(it["why"])}</p>
+{_age_line(it.get("age", ""))}
+<div class="product-actions">{amazon_link(it["asin"], "View on Amazon")}</div>
+</article>"""
+
+
+def build_resources_page(data):
+    groups = data["groups"]
+    jump = "".join(f'<li><a href="#{e(g["id"])}">{e(g["title"])}</a></li>' for g in groups)
+    jump += '<li><a href="' + url("resources/books/") + '">Book Lists</a></li>'
+    sections = []
+    for g in groups:
+        if g.get("subgroups"):
+            inner = []
+            for sg in g["subgroups"]:
+                cards = "\n".join(_product_card(it) for it in sg["items"])
+                inner.append(f'<h3 class="resource-sub">{e(sg["title"])}</h3>\n<div class="grid grid-3">\n{cards}\n</div>')
+            content = "\n".join(inner)
+        else:
+            cards = "\n".join(_product_card(it) for it in g["items"])
+            content = f'<div class="grid grid-3">\n{cards}\n</div>'
+        sections.append(f"""<section class="resource-group" id="{e(g["id"])}">
+<h2>{e(g["title"])}</h2>
+<p class="muted">{e(g["blurb"])}</p>
+{content}
+</section>""")
+    body = f"""<section class="page-hero"><div class="wrap">
+<p class="kicker">For homeschool families</p>
+<h1>Parent Resources</h1>
+<p class="lead">Homeschool products our family finds useful, grouped by subject. Each card has a short note on why we like it and an age range where the manufacturer or Amazon listing gives one.</p>
+</div></section>
+<section class="section"><div class="wrap">
+{amazon_note()}
+<ul class="resource-jump">{jump}</ul>
+<div class="tip-box" id="step-up-parent-tip">
+<p class="kicker">Parent tip</p>
+<h2>For Step Up families</h2>
+<p>In our experience, Step Up reimbursements go faster when we buy an Amazon gift card first and pay for eligible items with it. That way we don&rsquo;t have to dig up and share credit card statement details.</p>
+<p class="small muted">This is our family&rsquo;s own experience, not official advice. Before you buy, check Step Up For Students&rsquo; current reimbursement rules in EMA. Only eligible items qualify. For official rules, see <a href="https://www.stepupforstudents.org/" target="_blank" rel="noopener noreferrer">stepupforstudents.org</a>.</p>
+</div>
+{''.join(sections)}
+<section class="resource-group" id="book-lists">
+<h2>Book Lists</h2>
+<p>Read-alouds, early readers, middle-grade classics, high school literature, and history and science living books, grouped by age.</p>
+<p><a class="btn btn-primary" href="{url('resources/books/')}">Browse the book lists &rarr;</a></p>
+</section>
+<p class="muted small">Product notes are based on each product&rsquo;s description from the manufacturer or its Amazon listing. Age ranges are included only where a source gives one. Always check the current listing for details.</p>
+</div></section>"""
+    return layout("resources/", "Parent Resources",
+                  "Parent resources for homeschool families: geography and history, STEM and robotics kits, reading, math manipulatives, planners, homeschool tools, and book lists.", body)
+
+
+def _book_card(b):
+    return f"""<article class="card book-card">
+<h3>{e(b["title"])}</h3>
+<p class="byline">{e(b["author"])}</p>
+<p>{e(b["note"])}</p>
+{_age_line(b.get("age", ""))}
+<div class="product-actions">{amazon_link(b["asin"], "View on Amazon")}</div>
+</article>"""
+
+
+def build_books_page(data):
+    groups = data["groups"]
+    jump = "".join(f'<li><a href="#{e(g["id"])}">{e(g["title"])}</a></li>' for g in groups)
+    sections = []
+    for g in groups:
+        cards = "\n".join(_book_card(b) for b in g["items"])
+        sections.append(f"""<section class="resource-group" id="{e(g["id"])}">
+<h2>{e(g["title"])}</h2>
+<p class="muted">{e(g["blurb"])}</p>
+<div class="grid grid-3">
+{cards}
+</div>
+</section>""")
+    body = f"""<section class="page-hero"><div class="wrap">
+<p class="kicker"><a href="{url('resources/')}">Parent Resources</a></p>
+<h1>Homeschool Book Lists</h1>
+<p class="lead">Books our family likes for homeschool reading, grouped by age and subject. Age guidance is included only where a publisher or listing gives it.</p>
+</div></section>
+<section class="section"><div class="wrap">
+{amazon_note()}
+<ul class="resource-jump">{jump}</ul>
+{''.join(sections)}
+<p><a href="{url('resources/')}">&larr; Back to Parent Resources</a></p>
+</div></section>"""
+    return layout("resources/books/", "Homeschool Book Lists",
+                  "Homeschool book lists grouped by age and subject: read-alouds, early readers, middle-grade classics, high school literature, and history and science living books.", body)
+
+
+AI_PROMPTS = [
+    ("Story time", "Tell a gentle bedtime story for a young child about a little owl who learns to share. Keep it under five minutes to read aloud, use simple words, and end with the owl feeling proud and sleepy."),
+    ("Story time", "Make up a funny read-aloud adventure starring our child's favorite characters, with a theme of being kind and thankful. Pause at three points and ask the listener what should happen next."),
+    ("Tutoring", "Act as a patient tutor. Ask my child one question at a time about fractions, starting with halves and quarters. If the answer is wrong, give a hint instead of the answer, and use pizza or chocolate bar examples."),
+    ("Tutoring", "My child is stuck on a math word problem. Don't solve it. Ask guiding questions that help them figure out what the problem is asking and which operation to use."),
+    ("Tutoring", "Help my child revise this paragraph. Point out one thing that works well and two things to improve, and explain why. Don't rewrite it for them. [paste paragraph]"),
+    ("Lesson planning", "Help me plan a one-week homeschool unit on the water cycle for a mixed-age group. Include a short daily lesson, one hands-on activity, a read-aloud idea, and a simple way to check understanding."),
+    ("Lesson planning", "Suggest five hands-on history activities that go with a chapter about ancient Egypt, using supplies we probably have at home."),
+    ("Lesson planning", "Turn this list of topics into a simple weekly checklist I can print: [paste topics]. Group them by day and leave room for notes."),
+    ("Reading together", "Give me five discussion questions about [book title] for a read-aloud with kids, from simple recall questions to questions about why characters made their choices."),
+    ("Study help", "Quiz me on [topic] with ten questions, one at a time. After each answer, tell me if it's right and explain the idea briefly before moving on."),
+]
+
+
+def build_ai_page():
+    prompts = []
+    for i, (kind, text) in enumerate(AI_PROMPTS, 1):
+        prompts.append(f"""<div class="prompt-card">
+<p class="small muted"><strong>{e(kind)}</strong></p>
+<pre class="prompt" id="prompt-{i}">{e(text)}</pre>
+<button type="button" class="copy-btn" data-copy="prompt-{i}">Copy prompt</button>
+</div>""")
+    body = f"""<section class="page-hero"><div class="wrap">
+<p class="kicker">From our family</p>
+<h1>Homeschooling with AI</h1>
+<p class="lead">How our family uses AI assistants for story time, tutoring, and lesson planning, plus the rules we follow and some starter prompts for parents.</p>
+</div></section>
+<section class="section"><div class="wrap prose">
+<h2>How we use AI assistants</h2>
+<ul>
+<li><strong>A story-time storyteller.</strong> A parent asks an AI assistant for a story, often built around characters the kids already love or a theme like kindness. The parent reads it aloud, and the kids help decide what happens next.</li>
+<li><strong>A tutor for each child.</strong> We use AI as a patient tutor that explains an idea in a different way, asks practice questions one at a time, and gives hints when a child is stuck, while a parent stays nearby.</li>
+<li><strong>Lesson planning.</strong> AI helps us sketch weekly plans, suggest hands-on activities, and turn a list of topics into a checklist. We review and change every plan before we use it.</li>
+</ul>
+
+<h2>Our safe-AI rules for kids</h2>
+<ul class="checklist">
+<li><strong>A parent stays in the loop.</strong> Kids use AI with a parent present or reviewing what was asked and answered.</li>
+<li><strong>Keep it age-appropriate.</strong> We tell the assistant the content should be age-appropriate, and we stop or redirect anything that isn&rsquo;t.</li>
+<li><strong>Use AI to learn, not to do the homework.</strong> AI can explain, quiz, and give hints. The child still does the thinking and the work.</li>
+<li><strong>Protect privacy.</strong> Don&rsquo;t share names, addresses, school names, photos, passwords, or other personal information with an AI assistant.</li>
+<li><strong>Check the answers.</strong> AI can be wrong. We check facts against a book or another reliable source.</li>
+<li><strong>Follow each tool&rsquo;s age rules.</strong> Check the minimum age and parental settings for any AI tool before a child uses it.</li>
+</ul>
+
+<h2>Starter prompts for parents</h2>
+<p>Copy a prompt, change the details in brackets, and adjust it for your child.</p>
+{''.join(prompts)}
+
+<h2>Tools we use</h2>
+<div class="grid grid-3 cards-plain">
+<div class="card"><h3><a href="https://grok.com" target="_blank" rel="noopener noreferrer">Grok Bot</a></h3><p>The AI assistant our family uses for story time, tutoring, and lesson planning.</p></div>
+<div class="card"><h3><a href="https://www.khanmigo.ai/" target="_blank" rel="noopener noreferrer">Khanmigo</a></h3><p>Khan Academy&rsquo;s AI-powered tutor and teaching assistant.</p></div>
+<div class="card"><h3><a href="https://chatgpt.com/" target="_blank" rel="noopener noreferrer">ChatGPT</a></h3><p>OpenAI&rsquo;s conversational AI assistant.</p></div>
+</div>
+<p class="muted small">These are independent tools. Florida Homeschool Directory is not affiliated with them. Features and age requirements can change, so check each tool&rsquo;s current terms.</p>
+</div></section>"""
+    return layout("ai/", "Homeschooling with AI",
+                  "How our family uses AI assistants for story time, tutoring, and lesson planning, with safe-AI rules for kids, starter prompts for parents, and the tools we use.", body)
+
+
 def main():
     providers = load("providers-hillsborough.json")
     evaluators = load("evaluators-florida.json")
@@ -1603,6 +1870,9 @@ def main():
     write("hillsborough-homeschool-coops/index.html", build_coops(coops))
     write("step-up-guide/index.html", build_guide(curricula))
     write("curricula/index.html", build_curricula_page(curricula))
+    write("resources/index.html", build_resources_page(load("resources.json")))
+    write("resources/books/index.html", build_books_page(load("books.json")))
+    write("ai/index.html", build_ai_page())
     write("for-providers/index.html", build_providers_page())
     write("privacy/index.html", build_privacy_page())
     write("terms/index.html", build_terms_page())
@@ -1616,6 +1886,7 @@ def main():
     urls = [SITE["base_url"] + p["path"] for p in SITE["pages"]]
     urls.append(SITE["base_url"] + "counties/")
     urls.append(SITE["base_url"] + "curricula/")
+    urls.extend(SITE["base_url"] + p for p in ("resources/", "resources/books/", "ai/"))
     urls.extend(SITE["base_url"] + p for p in ("privacy/", "terms/", "disclosure/"))
     urls.append(SITE["base_url"] + "counties/hillsborough/")
     urls.extend(SITE["base_url"] + "counties/" + c["slug"] + "/" for c in counties)

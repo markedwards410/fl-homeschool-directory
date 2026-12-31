@@ -1,0 +1,249 @@
+{
+  "groups": [
+    {
+      "id": "read-alouds",
+      "title": "Read-Alouds",
+      "blurb": "Picture books and story collections to read aloud together.",
+      "items": [
+        {
+          "title": "Goodnight Moon",
+          "author": "Margaret Wise Brown, illustrated by Clement Hurd",
+          "asin": "0694003611",
+          "age": "Ages 0–4 (per the Amazon listing title)",
+          "note": "A bedtime story in which a little bunny says goodnight to everything in the room."
+        },
+        {
+          "title": "The Tale of Peter Rabbit",
+          "author": "Beatrix Potter",
+          "asin": "0241790751",
+          "age": "Grade level 1–2 (per the Amazon listing)",
+          "note": "Peter Rabbit sneaks into Mr. McGregor's garden. A short classic with Potter's original illustrations."
+        },
+        {
+          "title": "Where the Wild Things Are",
+          "author": "Maurice Sendak",
+          "asin": "0064431789",
+          "age": "",
+          "note": "Max sails to the land of the Wild Things and back home again."
+        },
+        {
+          "title": "Make Way for Ducklings",
+          "author": "Robert McCloskey",
+          "asin": "0670451541",
+          "age": "",
+          "note": "Mrs. Mallard leads her ducklings across busy Boston streets."
+        },
+        {
+          "title": "The Complete Tales of Winnie-the-Pooh",
+          "author": "A. A. Milne",
+          "asin": "0525457232",
+          "age": "",
+          "note": "The Winnie-the-Pooh stories collected in one volume for reading aloud."
+        },
+        {
+          "title": "The Wind in the Willows",
+          "author": "Kenneth Grahame",
+          "asin": "068971310X",
+          "age": "Interest level grades 4–6 (per the publisher listing)",
+          "note": "The adventures of Mole, Rat, Badger, and Toad, told in chapters that work well as a read-aloud."
+        }
+      ]
+    },
+    {
+      "id": "early-readers",
+      "title": "Early Readers",
+      "blurb": "Short chapter books for children who are starting to read on their own.",
+      "items": [
+        {
+          "title": "Frog and Toad Are Friends",
+          "author": "Arnold Lobel",
+          "asin": "0064440206",
+          "age": "",
+          "note": "Five short stories about the friendship between Frog and Toad."
+        },
+        {
+          "title": "Little Bear (Anniversary Edition)",
+          "author": "Else Holmelund Minarik, illustrated by Maurice Sendak",
+          "asin": "0060242418",
+          "age": "",
+          "note": "Gentle stories about Little Bear and his mother."
+        },
+        {
+          "title": "Henry and Mudge: The First Book",
+          "author": "Cynthia Rylant",
+          "asin": "1664413006",
+          "age": "",
+          "note": "Henry gets a big dog named Mudge, in short chapters for new readers."
+        },
+        {
+          "title": "Bob Books, Set 1: Beginning Readers",
+          "author": "Bobby Lynn Maslen",
+          "asin": "0439845009",
+          "age": "Ages 4 and up, kindergarten (per the Amazon listing title)",
+          "note": "Phonics-based first books for children just starting to read."
+        },
+        {
+          "title": "The Boxcar Children",
+          "author": "Gertrude Chandler Warner",
+          "asin": "0590426907",
+          "age": "",
+          "note": "Four orphaned siblings make a home in an abandoned boxcar."
+        }
+      ]
+    },
+    {
+      "id": "middle-grade",
+      "title": "Middle-Grade Classics",
+      "blurb": "Classic novels for independent readers.",
+      "items": [
+        {
+          "title": "Charlotte's Web",
+          "author": "E. B. White",
+          "asin": "0064400557",
+          "age": "",
+          "note": "Wilbur the pig and Charlotte the spider, a Newbery Honor book."
+        },
+        {
+          "title": "The Trumpet of the Swan",
+          "author": "E. B. White",
+          "asin": "0064400484",
+          "age": "",
+          "note": "Louis, a trumpeter swan born without a voice, learns to play the trumpet."
+        },
+        {
+          "title": "The Lion, the Witch and the Wardrobe",
+          "author": "C. S. Lewis",
+          "asin": "0064404994",
+          "age": "",
+          "note": "Four children step through a wardrobe into Narnia."
+        },
+        {
+          "title": "Little House on the Prairie",
+          "author": "Laura Ingalls Wilder",
+          "asin": "0673704149",
+          "age": "",
+          "note": "The Ingalls family travels west and builds a home on the Kansas prairie."
+        },
+        {
+          "title": "Anne of Green Gables (Puffin Classics)",
+          "author": "L. M. Montgomery",
+          "asin": "0141321598",
+          "age": "",
+          "note": "An imaginative orphan is sent by mistake to live with Marilla and Matthew Cuthbert."
+        },
+        {
+          "title": "The Jungle Book (Puffin Classics)",
+          "author": "Rudyard Kipling",
+          "asin": "0141325291",
+          "age": "",
+          "note": "Mowgli is raised by wolves in the jungle."
+        }
+      ]
+    },
+    {
+      "id": "high-school",
+      "title": "High School Literature",
+      "blurb": "Classic novels, drama, and epic poetry often read in the high school years.",
+      "items": [
+        {
+          "title": "The Hobbit",
+          "author": "J. R. R. Tolkien",
+          "asin": "0618260307",
+          "age": "",
+          "note": "Bilbo Baggins joins a company of dwarves on a quest. The listing describes it as a YA classic."
+        },
+        {
+          "title": "To Kill a Mockingbird",
+          "author": "Harper Lee",
+          "asin": "0060935464",
+          "age": "",
+          "note": "Scout Finch's story of her father, Atticus, defending a Black man accused of a crime in the Depression-era South."
+        },
+        {
+          "title": "Pride and Prejudice (Penguin Classics)",
+          "author": "Jane Austen",
+          "asin": "0141439513",
+          "age": "",
+          "note": "Elizabeth Bennet and Mr. Darcy, a classic of manners and misunderstanding."
+        },
+        {
+          "title": "The Adventures of Huckleberry Finn (AmazonClassics Edition)",
+          "author": "Mark Twain",
+          "asin": "1542047390",
+          "age": "",
+          "note": "Huck and Jim travel down the Mississippi River."
+        },
+        {
+          "title": "Fahrenheit 451",
+          "author": "Ray Bradbury",
+          "asin": "1451673310",
+          "age": "",
+          "note": "A fireman whose job is to burn books begins to question his world."
+        },
+        {
+          "title": "The Odyssey (translated by Robert Fagles)",
+          "author": "Homer",
+          "asin": "0140268863",
+          "age": "",
+          "note": "Odysseus's long journey home after the Trojan War."
+        },
+        {
+          "title": "Romeo and Juliet (Folger Shakespeare Library)",
+          "author": "William Shakespeare",
+          "asin": "0812416554",
+          "age": "",
+          "note": "Shakespeare's tragedy, in an edition with notes for readers."
+        }
+      ]
+    },
+    {
+      "id": "living-books",
+      "title": "History & Science Living Books",
+      "blurb": "Narrative nonfiction and historical fiction that bring history and science to life.",
+      "items": [
+        {
+          "title": "The Story of the World, Volume 1: Ancient Times",
+          "author": "Susan Wise Bauer",
+          "asin": "0971412960",
+          "age": "Read-aloud for grades 1–4; grades 5–8 can read it on their own (per the publisher's description, as listed by Christianbook)",
+          "note": "Narrative world history from the earliest nomads through ancient Rome."
+        },
+        {
+          "title": "The Story of the World, Volume 2: The Middle Ages",
+          "author": "Susan Wise Bauer",
+          "asin": "1933339098",
+          "age": "",
+          "note": "Continues the story from the fall of Rome to the rise of the Renaissance."
+        },
+        {
+          "title": "The Story of Mankind (Updated Edition, Liveright Classics)",
+          "author": "Hendrik Willem van Loon",
+          "asin": "B015X43YKU",
+          "age": "",
+          "note": "A single-volume narrative history written for young readers, first published in 1921."
+        },
+        {
+          "title": "Carry On, Mr. Bowditch",
+          "author": "Jean Lee Latham",
+          "asin": "0395068819",
+          "age": "",
+          "note": "A biographical novel about Nathaniel Bowditch, who taught himself mathematics and navigation."
+        },
+        {
+          "title": "Pagoo",
+          "author": "Holling C. Holling and Lucille Webster Holling",
+          "asin": "0395539641",
+          "age": "",
+          "note": "The life of a hermit crab, told as a story alongside tide-pool science."
+        },
+        {
+          "title": "The Burgess Bird Book for Children (Dover Children's Classics)",
+          "author": "Thornton W. Burgess",
+          "asin": "0486428400",
+          "age": "",
+          "note": "Bird facts told through stories about the birds that visit the Old Orchard."
+        }
+      ]
+    }
+  ]
+}
