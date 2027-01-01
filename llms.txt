@@ -1,6 +1,6 @@
 # Florida Homeschool Directory
 
-> Florida homeschool & Step Up for Students resources, compiled from public listings. An independent directory covering all 67 Florida counties, with 302 provider and co-op listings, 7 Florida homeschool evaluators, 14 curriculum options, and 8 free online resources for advanced learners.
+> Florida homeschool & Step Up for Students resources, compiled from public listings. An independent directory covering all 67 Florida counties, with 386 provider and co-op listings, 7 Florida homeschool evaluators, 14 curriculum options, and 8 free online resources for advanced learners.
 
 Florida Homeschool Directory is an independent guide and is not affiliated with, endorsed by, or sponsored by Step Up For Students, the Florida Department of Education, or any Florida school district. Listings describe what each organization publicly states on its own website as of December 2026. Listings are compiled from public sources and are not vetted or background-checked. Always confirm details with the provider and your Step Up EMA portal.
 
@@ -21,7 +21,7 @@ Florida Homeschool Directory is an independent guide and is not affiliated with,
 
 ## Counties with the most listings
 
-- [Hillsborough County](https://floridahomeschooldirectory.com/counties/hillsborough/): 22 provider and co-op listings
+- [Hillsborough County](https://floridahomeschooldirectory.com/counties/hillsborough/): 106 provider and co-op listings
 - [Alachua County](https://floridahomeschooldirectory.com/counties/alachua/): 11 provider and co-op listings
 - [Orange County](https://floridahomeschooldirectory.com/counties/orange/): 9 provider and co-op listings
 - [Palm Beach County](https://floridahomeschooldirectory.com/counties/palm-beach/): 9 provider and co-op listings

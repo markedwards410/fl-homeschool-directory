@@ -821,9 +821,13 @@ def build_index(providers, evaluators, coops, curricula, counties=None, advanced
 def build_providers(providers):
     cats = sorted({p["category"] for p in providers["listings"]})
     cards = "\n".join(provider_card(p) for p in providers["listings"])
-    su_count = sum(1 for p in providers["listings"] if p.get("step_up") != "not-stated")
+    su_count = sum(1 for p in providers["listings"] if p.get("step_up") not in ("not-stated", "confirm", "mentions"))
+    mention_count = sum(1 for p in providers["listings"] if p.get("step_up") == "mentions")
+    su_phrase = f"{su_count} that state on their own websites that they work with Step Up for Students"
+    if mention_count:
+        su_phrase += f", plus {mention_count} that mention Step Up For Students on their websites"
     body = page_hero("Hillsborough County · Tampa Bay", "Hillsborough & Tampa Bay Step Up & Homeschool Providers",
-                     f"{len(providers['listings'])} programs that publicly serve homeschoolers, including {su_count} that state on their own websites that they work with Step Up for Students. Each summary reflects what the provider's site says.")
+                     f"{len(providers['listings'])} Hillsborough and Tampa Bay programs, including {su_phrase}. Each summary reflects what the provider's site says.")
     body += f"""
 <section class="section"><div class="wrap">
 {ema_note()}
@@ -1890,8 +1894,15 @@ def main():
     urls.extend(SITE["base_url"] + p for p in ("privacy/", "terms/", "disclosure/"))
     urls.append(SITE["base_url"] + "counties/hillsborough/")
     urls.extend(SITE["base_url"] + "counties/" + c["slug"] + "/" for c in counties)
+    lastmod = SITE.get("sitemap_lastmod", {})
+
+    def _sitemap_entry(u):
+        lm = lastmod.get(u)
+        extra = f"<lastmod>{html.escape(lm)}</lastmod>" if lm else ""
+        return f"  <url><loc>{html.escape(u)}</loc>{extra}</url>\n"
+
     sitemap = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + "".join(
-        f"  <url><loc>{html.escape(u)}</loc></url>\n" for u in urls) + "</urlset>\n"
+        _sitemap_entry(u) for u in urls) + "</urlset>\n"
     write("sitemap.xml", sitemap)
     write("llms.txt", build_llms_txt(providers, evaluators, coops, curricula, counties, advanced))
     write("robots.txt", f"User-agent: *\nAllow: /\nSitemap: {SITE['base_url']}sitemap.xml\n")

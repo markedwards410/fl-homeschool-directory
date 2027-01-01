@@ -273,6 +273,1625 @@
       "step_up": "not-stated",
       "step_up_note": "We did not find a Step Up statement on the pages we checked. Ask the provider and check EMA.",
       "summary": "Family-owned education center serving Tampa Bay since 2008 with homeschool classes, music lessons, musical theatre, private and small-group tutoring, and homeschool evaluations. Describes a secular, hybrid microschool model inspired by Waldorf and Montessori approaches."
+    },
+    {
+      "name": "Barrett School of Music",
+      "url": "https://musicschoolintampa.com/",
+      "location": "Tampa (South Tampa)",
+      "areas": [
+        "Tampa",
+        "South Tampa"
+      ],
+      "category": "Music Lessons",
+      "tags": [
+        "music",
+        "piano",
+        "guitar",
+        "voice",
+        "violin"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "Tampa music school offering piano, guitar, voice, violin, viola, cello, bass, and drum lessons, plus summer music programs including musical theater, rock band, and songwriting camps."
+    },
+    {
+      "name": "The Leopold School of Music",
+      "url": "https://www.theleopoldschool.com/",
+      "location": "Tampa (Hyde Park)",
+      "areas": [
+        "Tampa",
+        "Hyde Park"
+      ],
+      "category": "Music Lessons",
+      "tags": [
+        "music",
+        "voice",
+        "piano",
+        "guitar",
+        "harp"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "Hyde Park music school offering voice, piano, guitar, and harp lessons, a Stretch & Sing group class, and recital performance opportunities."
+    },
+    {
+      "name": "Rockatar Music Academy",
+      "url": "https://rockataracademy.com/",
+      "location": "Tampa (Westchase & South Tampa)",
+      "areas": [
+        "Tampa",
+        "Westchase",
+        "South Tampa"
+      ],
+      "category": "Music Lessons",
+      "tags": [
+        "music",
+        "voice",
+        "performance",
+        "online lessons",
+        "camps"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "Music academy offering in-person and online lessons for all instruments, voice, and performance, plus summer camps. Says it is a registered Music Enrichment Program provider with Hillsborough County Public Schools."
+    },
+    {
+      "name": "Citrus Park Music School",
+      "url": "https://citrusparkmusicschool.com/",
+      "location": "Tampa (Citrus Park)",
+      "areas": [
+        "Tampa",
+        "Citrus Park"
+      ],
+      "category": "Music Lessons",
+      "tags": [
+        "music",
+        "piano",
+        "guitar",
+        "voice"
+      ],
+      "step_up": "mentions",
+      "step_up_label": "Mentions Step Up For Students on its website",
+      "step_up_note": "Mentions Step Up For Students on its website. Families should confirm eligibility in EMA.",
+      "summary": "Citrus Park music school offering piano, guitar, voice, and other music lessons for all ages, with instrument rentals and camps."
+    },
+    {
+      "name": "Riverview Piano Studio",
+      "url": "https://riverviewpianostudio.com/",
+      "location": "Riverview",
+      "areas": [
+        "Riverview"
+      ],
+      "category": "Music Lessons",
+      "tags": [
+        "music",
+        "piano",
+        "virtual lessons"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "Riverview piano studio offering beginner and advanced piano lessons, virtual piano lessons, and student performances."
+    },
+    {
+      "name": "Creative Keys Music School",
+      "url": "https://creativekeysmusicschool.com/",
+      "location": "Tampa (Carrollwood)",
+      "areas": [
+        "Tampa",
+        "Carrollwood"
+      ],
+      "category": "Music Lessons",
+      "tags": [
+        "music",
+        "piano",
+        "strings",
+        "homeschool classes",
+        "camps"
+      ],
+      "step_up": "mentions",
+      "step_up_label": "Mentions Step Up For Students on its website",
+      "step_up_note": "Mentions Step Up For Students on its website. Families should confirm eligibility in EMA.",
+      "summary": "Music school with a Tampa (Carrollwood) location and a Dunedin location, offering private lessons on most instruments, homeschool classes, online lessons, and summer camps."
+    },
+    {
+      "name": "Excel Music School",
+      "url": "https://excelmusic.org/",
+      "location": "Tampa (New Tampa)",
+      "areas": [
+        "Tampa",
+        "New Tampa"
+      ],
+      "category": "Music Lessons",
+      "tags": [
+        "music",
+        "piano",
+        "guitar",
+        "drums",
+        "online lessons"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "Music school offering in-person and online private lessons, classes, and ensembles, including piano, guitar, and drums, in Tampa and Wesley Chapel."
+    },
+    {
+      "name": "Jessica's Piano Studio",
+      "url": "https://www.jessicaspianostudio.com/",
+      "location": "Tampa / Lutz",
+      "areas": [
+        "Tampa",
+        "Lutz"
+      ],
+      "category": "Music Lessons",
+      "tags": [
+        "music",
+        "piano"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "Private piano lesson studio in the Tampa Bay area since 2013, with teachers listed for Tampa, Lutz, and Wesley Chapel."
+    },
+    {
+      "name": "Lumina Youth Choirs",
+      "url": "https://www.luminayouthchoirs.com/",
+      "location": "Tampa (Hyde Park)",
+      "areas": [
+        "Tampa",
+        "Hyde Park"
+      ],
+      "category": "Music & Performing Arts",
+      "tags": [
+        "music",
+        "choir",
+        "grades 2-12"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "Youth choral organization for singers in grades 2 through 12, with auditions and performances."
+    },
+    {
+      "name": "Rose Guitar Lessons",
+      "url": "https://www.roseguitarlessons.com/",
+      "location": "Brandon",
+      "areas": [
+        "Brandon"
+      ],
+      "category": "Music Lessons",
+      "tags": [
+        "music",
+        "guitar",
+        "ages 8+"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "Professional guitar lessons for ages 8 through adult."
+    },
+    {
+      "name": "Stand Out School of Music",
+      "url": "https://www.standoutschoolofmusic.com/",
+      "location": "Tampa (South Tampa)",
+      "areas": [
+        "Tampa",
+        "South Tampa"
+      ],
+      "category": "Music Lessons",
+      "tags": [
+        "music",
+        "piano",
+        "guitar",
+        "voice",
+        "homeschool group piano",
+        "camps"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "South Tampa music school offering personalized lessons in singing, piano, guitar, ukulele, drums, violin, and saxophone, plus homeschool group piano, lessons for 3-year-olds, and music camps."
+    },
+    {
+      "name": "String Ensemble Academy",
+      "url": "https://www.stringensembleacademy.com/",
+      "location": "Tampa (South Tampa)",
+      "areas": [
+        "Tampa",
+        "South Tampa"
+      ],
+      "category": "Music Lessons",
+      "tags": [
+        "music",
+        "violin",
+        "viola",
+        "cello",
+        "piano"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "South Tampa music school offering violin, viola, cello, and piano lessons for children, teens, and adults, through private lessons and classes."
+    },
+    {
+      "name": "Tampa Bay Music Academy",
+      "url": "https://tampabaymusicacademy.com/",
+      "location": "Lutz",
+      "areas": [
+        "Lutz"
+      ],
+      "category": "Music Lessons",
+      "tags": [
+        "music",
+        "piano",
+        "strings",
+        "guitar",
+        "drums"
+      ],
+      "step_up": "mentions",
+      "step_up_label": "Mentions Step Up For Students on its website",
+      "step_up_note": "Mentions Step Up For Students on its website. Families should confirm eligibility in EMA.",
+      "summary": "Lutz music academy offering private lessons including cello, drum, guitar, piano, saxophone, viola, and violin. Says it offers daytime lesson options for homeschool families."
+    },
+    {
+      "name": "TRIBE Seminole Heights",
+      "url": "https://www.tribeseminoleheights.com/",
+      "location": "Tampa (Seminole Heights)",
+      "areas": [
+        "Tampa",
+        "Seminole Heights"
+      ],
+      "category": "Community Center & Family Programs",
+      "tags": [
+        "community",
+        "children's programs",
+        "crafts",
+        "family support"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "Nonprofit community center in Seminole Heights offering children's programs and family activities, a community closet, and lists of local resources for families."
+    },
+    {
+      "name": "Allegro Grove Music (formerly Hallie's Studio)",
+      "url": "https://www.allegrogrovemusic.com/",
+      "location": "Tampa (Carrollwood)",
+      "areas": [
+        "Tampa",
+        "Carrollwood"
+      ],
+      "category": "Music Lessons",
+      "tags": [
+        "music",
+        "music together",
+        "flute",
+        "preschool"
+      ],
+      "step_up": "mentions",
+      "step_up_label": "Mentions Step Up For Students on its website",
+      "step_up_note": "Mentions Step Up For Students on its website. Families should confirm eligibility in EMA.",
+      "summary": "Carrollwood studio, formerly Hallie's Studio, offering Music Together classes and Suzuki flute lessons."
+    },
+    {
+      "name": "iCasting Kids",
+      "url": "https://www.icastingkids.com/",
+      "location": "Ruskin",
+      "areas": [
+        "Ruskin"
+      ],
+      "category": "Music & Performing Arts",
+      "tags": [
+        "acting",
+        "kids",
+        "teens"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "Acting workshop offering classes for kids and teens, including a 9-week course."
+    },
+    {
+      "name": "Stageworks Theatre (Youth Ensemble Acting)",
+      "url": "https://stageworkstheatre.org/education/youth-ensemble-acting/",
+      "location": "Tampa",
+      "areas": [
+        "Tampa"
+      ],
+      "category": "Music & Performing Arts",
+      "tags": [
+        "acting",
+        "drama",
+        "youth"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "Youth ensemble acting and improvisational drama program at Stageworks Theatre, where students work with a master teacher and professional actor."
+    },
+    {
+      "name": "DeArmon CAST",
+      "url": "https://dearmoncast.com/",
+      "location": "Lutz",
+      "areas": [
+        "Lutz"
+      ],
+      "category": "Music & Performing Arts",
+      "tags": [
+        "performing arts",
+        "singing",
+        "dance",
+        "acting"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "Family-friendly arts and performance program where children can explore singing, dancing, and acting."
+    },
+    {
+      "name": "Mary Jo's Performing Arts Academy",
+      "url": "https://mjpaa.com/",
+      "location": "Tampa (Northdale/Carrollwood)",
+      "areas": [
+        "Tampa",
+        "Northdale",
+        "Carrollwood"
+      ],
+      "category": "Music & Performing Arts",
+      "tags": [
+        "dance",
+        "acting",
+        "voice",
+        "music"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "Tampa performing arts academy offering classes in dance, acting, voice, and music."
+    },
+    {
+      "name": "Stagelights Performing Arts Center",
+      "url": "https://www.stagelightspac.com/",
+      "location": "Tampa (Northdale)",
+      "areas": [
+        "Tampa",
+        "Northdale"
+      ],
+      "category": "Music & Performing Arts",
+      "tags": [
+        "dance",
+        "voice",
+        "acting",
+        "piano",
+        "theatre",
+        "camps"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "Northdale performing arts center offering classes, private lessons, and summer camps in dance, voice, acting, piano, and theater, plus musical productions."
+    },
+    {
+      "name": "Entertainment Revue",
+      "url": "https://www.entertainmentrevue.com/",
+      "location": "Tampa (South Tampa)",
+      "areas": [
+        "Tampa",
+        "South Tampa"
+      ],
+      "category": "Music & Performing Arts",
+      "tags": [
+        "performing arts",
+        "girls",
+        "shows"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "South Tampa performing group for girls, with auditions and shows."
+    },
+    {
+      "name": "Hands In Motion Music School & Productions",
+      "url": "https://www.handsinmotionmusic.com/",
+      "location": "Brandon",
+      "areas": [
+        "Brandon"
+      ],
+      "category": "Music Lessons",
+      "tags": [
+        "music",
+        "lessons",
+        "production"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "Brandon music school that also runs a music production studio, offering music lessons and production services."
+    },
+    {
+      "name": "New Tampa Piano and Pedagogy Academy",
+      "url": "https://newtampappa.com/",
+      "location": "Tampa (New Tampa)",
+      "areas": [
+        "Tampa",
+        "New Tampa"
+      ],
+      "category": "Music Lessons",
+      "tags": [
+        "music",
+        "piano",
+        "all ages"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "Piano lessons for students of all ages, serving New Tampa, Wesley Chapel, Temple Terrace, and nearby areas."
+    },
+    {
+      "name": "Yellow Bird Studio",
+      "url": "https://www.yellowbirdstudiotampa.com/",
+      "location": "Tampa (South Tampa / Seminole Heights)",
+      "areas": [
+        "Tampa",
+        "South Tampa",
+        "Seminole Heights"
+      ],
+      "category": "Art Classes",
+      "tags": [
+        "art",
+        "crafts",
+        "sewing",
+        "camps"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "Art studio offering art classes, summer camps, and schools-out camps, with studios in Tampa."
+    },
+    {
+      "name": "Vanessa's Art Studio (Vanessa Montenegro)",
+      "url": "http://vanessamontenegro.com/",
+      "location": "Tampa (Citrus Park/Westchase)",
+      "areas": [
+        "Tampa",
+        "Citrus Park",
+        "Westchase"
+      ],
+      "category": "Art Classes",
+      "tags": [
+        "art",
+        "drawing",
+        "painting",
+        "online classes",
+        "camps"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "Art studio of visual artist Vanessa Montenegro offering in-person and online art classes, group classes, and summer camps."
+    },
+    {
+      "name": "Allison Milliron Art Studio",
+      "url": "https://www.allisonmilliron.com/",
+      "location": "Brandon",
+      "areas": [
+        "Brandon"
+      ],
+      "category": "Art Classes",
+      "tags": [
+        "art",
+        "children",
+        "teens",
+        "camps",
+        "private lessons"
+      ],
+      "step_up": "mentions",
+      "step_up_label": "Mentions Step Up For Students on its website",
+      "step_up_note": "Mentions Step Up For Students on its website. Families should confirm eligibility in EMA.",
+      "summary": "Home-based art studio in Brandon providing art education to children, teens, and adults, with group and virtual classes, summer art camps, and private lessons."
+    },
+    {
+      "name": "Happy Industries Art Studio",
+      "url": "https://www.happy-industries.com/",
+      "location": "Tampa (Westshore)",
+      "areas": [
+        "Tampa",
+        "Westshore"
+      ],
+      "category": "Art Classes",
+      "tags": [
+        "art",
+        "drawing",
+        "painting",
+        "pottery",
+        "kids"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "Art studio near Westshore Blvd in Tampa offering art classes for kids using drawing and painting techniques, plus pottery workshops."
+    },
+    {
+      "name": "Vosler Young Artists' Studio",
+      "url": "https://www.vosleryoungartistsstudio.com/",
+      "location": "Brandon",
+      "areas": [
+        "Brandon"
+      ],
+      "category": "Art Classes",
+      "tags": [
+        "art",
+        "drawing",
+        "pre-teens",
+        "teens"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "Brandon art studio offering a classical drawing program for teens and pre-teens."
+    },
+    {
+      "name": "Twinkle Art Studio",
+      "url": "https://www.twinkleartstudio.com/",
+      "location": "Valrico",
+      "areas": [
+        "Valrico"
+      ],
+      "category": "Art Classes",
+      "tags": [
+        "art",
+        "kids",
+        "ages 5-13"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "In-home art studio in Valrico offering art classes for children ages 5 to 13."
+    },
+    {
+      "name": "FishHawk Martial Arts Academy",
+      "url": "https://fhmaa.com/",
+      "location": "Valrico / Lithia (FishHawk)",
+      "areas": [
+        "Valrico",
+        "Lithia",
+        "FishHawk"
+      ],
+      "category": "Sports & PE",
+      "tags": [
+        "martial arts",
+        "karate",
+        "jiu jitsu",
+        "kids",
+        "ages 4+"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "Martial arts school in Valrico teaching karate, jiu jitsu, aikijujutsu, Japanese sword, and tai chi, with kids classes for ages 4 and up. Serves Brandon, Bloomingdale, and FishHawk."
+    },
+    {
+      "name": "Torin Martial Arts",
+      "url": "https://torinmartialarts.com/",
+      "location": "Valrico",
+      "areas": [
+        "Valrico"
+      ],
+      "category": "Sports & PE",
+      "tags": [
+        "martial arts",
+        "karate",
+        "kickboxing",
+        "kids",
+        "teens"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "Valrico martial arts academy offering classes for kids, teens, and adults that blend freestyle karate, kickboxing, and combat submission wrestling."
+    },
+    {
+      "name": "Watermelon Swim",
+      "url": "https://watermelonswim.com/",
+      "location": "Riverview / Tampa / Lutz",
+      "areas": [
+        "Riverview",
+        "Tampa",
+        "Lutz"
+      ],
+      "category": "Sports & PE",
+      "tags": [
+        "swimming",
+        "kids",
+        "water babies"
+      ],
+      "step_up": "mentions",
+      "step_up_label": "Mentions Step Up For Students on its website",
+      "step_up_note": "Mentions Step Up For Students on its website. Families should confirm eligibility in EMA.",
+      "summary": "Swim school offering classes for children, including Water Babies, parent-tot classes, learn-to-swim, and stroke development, with Hillsborough locations including Riverview, South Tampa, and Lutz."
+    },
+    {
+      "name": "Apollo Beach Swim (Apollo Beach Recreation Center)",
+      "url": "https://www.apollobeachswim.com/",
+      "location": "Apollo Beach",
+      "areas": [
+        "Apollo Beach"
+      ],
+      "category": "Sports & PE",
+      "tags": [
+        "swimming",
+        "swim team",
+        "water safety"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "Swimming lessons and aquatics programs in Apollo Beach, including a swim team and water safety."
+    },
+    {
+      "name": "Bay Area Gymnastics (Tampa Gymnastics Academy)",
+      "url": "https://www.bayareagymnasticsfl.com/",
+      "location": "Tampa (Westchase)",
+      "areas": [
+        "Tampa",
+        "Westchase"
+      ],
+      "category": "Sports & PE",
+      "tags": [
+        "gymnastics",
+        "kids"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "Gymnastics academy in the Westchase area of Tampa offering gymnastics classes."
+    },
+    {
+      "name": "LaFleur's Gymnastics & Little Flipper Swim School",
+      "url": "https://www.lafleurstampa.com/",
+      "location": "Tampa (Carrollwood)",
+      "areas": [
+        "Tampa",
+        "Carrollwood"
+      ],
+      "category": "Sports & PE",
+      "tags": [
+        "gymnastics",
+        "swimming",
+        "kids"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "Carrollwood facility offering gymnastics programs and Little Flipper Swim School."
+    },
+    {
+      "name": "Dance Quest International",
+      "url": "https://dancequestintl.com/",
+      "location": "Brandon",
+      "areas": [
+        "Brandon"
+      ],
+      "category": "Sports & PE",
+      "tags": [
+        "dance",
+        "ballet",
+        "jazz",
+        "tap",
+        "ages 2+"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "Brandon dance studio offering ballet, jazz, tap, hip hop, acro, and more for ages 2 to adult, in the studio and at partner sites."
+    },
+    {
+      "name": "Electric Motion Dance Studio",
+      "url": "https://www.electricmotiondance.com/",
+      "location": "Valrico",
+      "areas": [
+        "Valrico"
+      ],
+      "category": "Sports & PE",
+      "tags": [
+        "dance",
+        "contemporary",
+        "hip hop",
+        "jazz"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "Valrico dance studio offering contemporary, hip hop, jazz, and other dance classes for kids, teens, and adults, plus a competition team."
+    },
+    {
+      "name": "Judy's Dance Academy",
+      "url": "https://www.judysdanceacademy.com/",
+      "location": "Valrico",
+      "areas": [
+        "Valrico"
+      ],
+      "category": "Sports & PE",
+      "tags": [
+        "dance",
+        "competition"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "Valrico dance academy offering classes for all skill levels, with a competition program."
+    },
+    {
+      "name": "Armetta's Grand Jete Studio of Dance",
+      "url": "https://www.danceatgrandjete.com/",
+      "location": "Apollo Beach",
+      "areas": [
+        "Apollo Beach"
+      ],
+      "category": "Sports & PE",
+      "tags": [
+        "dance",
+        "ballet",
+        "tap",
+        "jazz",
+        "toddlers"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "Dance studio serving Apollo Beach, Ruskin, Riverview, and Sun City Center, offering ballet, tap, jazz, lyrical, and hip hop for ages 2 and up, plus creative dance for toddlers."
+    },
+    {
+      "name": "Victory Martial Arts Academy",
+      "url": "https://www.vmadojo.com/",
+      "location": "Apollo Beach / Riverview / Lithia / Ruskin",
+      "areas": [
+        "Apollo Beach",
+        "Riverview",
+        "Lithia",
+        "Ruskin"
+      ],
+      "category": "Sports & PE",
+      "tags": [
+        "martial arts",
+        "kids",
+        "teens"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "Martial arts academy for kids, teens, and adults with Hillsborough locations in Apollo Beach, Riverview, FishHawk, and Ruskin."
+    },
+    {
+      "name": "Ingram's Karate",
+      "url": "https://www.ingramskarate.com/",
+      "location": "Tampa (Carrollwood)",
+      "areas": [
+        "Tampa",
+        "Carrollwood"
+      ],
+      "category": "Sports & PE",
+      "tags": [
+        "martial arts",
+        "karate",
+        "kids",
+        "afterschool",
+        "camps"
+      ],
+      "step_up": "mentions",
+      "step_up_label": "Mentions Step Up For Students on its website",
+      "step_up_note": "Mentions Step Up For Students on its website. Families should confirm eligibility in EMA.",
+      "summary": "Carrollwood karate school offering kids' karate, teen and adult classes, a competition team, an afterschool program, and summer camp."
+    },
+    {
+      "name": "Karate Champions Club",
+      "url": "https://karatechampionsclub.com/",
+      "location": "Tampa (Temple Terrace area)",
+      "areas": [
+        "Tampa",
+        "Temple Terrace area"
+      ],
+      "category": "Sports & PE",
+      "tags": [
+        "martial arts",
+        "karate",
+        "kids",
+        "after school",
+        "camps"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "Karate classes in the Temple Terrace area of Tampa for kids ages 4 and up, teens, and adults, plus after-school care and summer camp."
+    },
+    {
+      "name": "Carrollwood Black Belt Academy",
+      "url": "https://martialartstampa.com/",
+      "location": "Tampa (Carrollwood)",
+      "areas": [
+        "Tampa",
+        "Carrollwood"
+      ],
+      "category": "Sports & PE",
+      "tags": [
+        "martial arts",
+        "tae kwon do",
+        "after school"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "Carrollwood martial arts academy offering Tae Kwon Do, including an after-school program, and classes such as Little Dragons and Young Warriors."
+    },
+    {
+      "name": "Gracie PAC MMA",
+      "url": "https://graciepac.com/",
+      "location": "Tampa (Carrollwood)",
+      "areas": [
+        "Tampa",
+        "Carrollwood"
+      ],
+      "category": "Sports & PE",
+      "tags": [
+        "martial arts",
+        "jiu jitsu",
+        "kids",
+        "teens"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "Carrollwood martial arts school offering kids' martial arts, teens' martial arts, Brazilian Jiu-Jitsu, and adult MMA."
+    },
+    {
+      "name": "Gracie Tampa",
+      "url": "https://gracietampa.com/",
+      "location": "Tampa / Brandon / Lutz",
+      "areas": [
+        "Tampa",
+        "Brandon",
+        "Lutz"
+      ],
+      "category": "Sports & PE",
+      "tags": [
+        "martial arts",
+        "jiu jitsu",
+        "kids",
+        "ages 5-12"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "Brazilian Jiu-Jitsu school with locations including South Tampa, Brandon, and Lutz, offering kids' jiu jitsu for ages 5 to 12."
+    },
+    {
+      "name": "Koenig Martial Arts",
+      "url": "https://www.koenigmartialarts.com/",
+      "location": "Tampa (Carrollwood)",
+      "areas": [
+        "Tampa",
+        "Carrollwood"
+      ],
+      "category": "Sports & PE",
+      "tags": [
+        "martial arts",
+        "karate"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "Carrollwood martial arts school offering karate instruction."
+    },
+    {
+      "name": "New Tampa Karate",
+      "url": "https://newtampakarate.com/",
+      "location": "Tampa (New Tampa)",
+      "areas": [
+        "Tampa",
+        "New Tampa"
+      ],
+      "category": "Sports & PE",
+      "tags": [
+        "martial arts",
+        "karate",
+        "kids"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "New Tampa karate school offering Lil' Champions, kids karate for ages 8 and up, and teen and adult karate."
+    },
+    {
+      "name": "South Tampa Jiu-Jitsu & MMA",
+      "url": "https://southtampajiujitsu.com/",
+      "location": "Tampa (South Tampa)",
+      "areas": [
+        "Tampa",
+        "South Tampa"
+      ],
+      "category": "Sports & PE",
+      "tags": [
+        "martial arts",
+        "jiu jitsu",
+        "kids"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "South Tampa jiu-jitsu and MMA gym offering kids Brazilian Jiu-Jitsu."
+    },
+    {
+      "name": "Tae Kwon Do Tampa",
+      "url": "https://www.taekwondotampa.net/",
+      "location": "Tampa",
+      "areas": [
+        "Tampa"
+      ],
+      "category": "Sports & PE",
+      "tags": [
+        "martial arts",
+        "taekwondo",
+        "kids",
+        "after school",
+        "camps"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "Taekwondo programs for children and adults, including Little Tigers, kids, and teen classes, plus day programs, after-school pickup, and summer camp."
+    },
+    {
+      "name": "Tampa Bay Tang Soo Do Center",
+      "url": "https://tbtsdc.com/",
+      "location": "Tampa",
+      "areas": [
+        "Tampa"
+      ],
+      "category": "Sports & PE",
+      "tags": [
+        "martial arts",
+        "tang soo do",
+        "family"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "Traditional family martial arts center in Tampa offering Tang Soo Do classes."
+    },
+    {
+      "name": "Traditional Taekwondo Center of South Tampa",
+      "url": "https://www.southtampataekwondo.com/",
+      "location": "Tampa (South Tampa)",
+      "areas": [
+        "Tampa",
+        "South Tampa"
+      ],
+      "category": "Sports & PE",
+      "tags": [
+        "martial arts",
+        "taekwondo",
+        "kids",
+        "after school",
+        "camps"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "South Tampa school offering traditional taekwondo for children, teens, and adults, plus boxing, after school, and summer camp."
+    },
+    {
+      "name": "Westchase Impact Martial Arts",
+      "url": "https://www.westchaseima.com/",
+      "location": "Tampa (Westchase)",
+      "areas": [
+        "Tampa",
+        "Westchase"
+      ],
+      "category": "Sports & PE",
+      "tags": [
+        "martial arts",
+        "taekwondo",
+        "kids",
+        "after school",
+        "camps"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "Westchase martial arts school offering kids' taekwondo, after-school programs, and camps."
+    },
+    {
+      "name": "Eric Dobsha Tennis",
+      "url": "https://www.dobshatennis.com/",
+      "location": "Brandon / Tampa / Odessa",
+      "areas": [
+        "Brandon",
+        "Tampa",
+        "Odessa"
+      ],
+      "category": "Sports & PE",
+      "tags": [
+        "tennis",
+        "junior tennis"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "Junior and adult tennis lessons in Tampa, Brandon, and Odessa, including beginner programs, private lessons, and high-performance training."
+    },
+    {
+      "name": "Supreme Fencing Academy",
+      "url": "https://www.supremefencingacademy.com/",
+      "location": "Tampa",
+      "areas": [
+        "Tampa"
+      ],
+      "category": "Sports & PE",
+      "tags": [
+        "fencing",
+        "private lessons"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "Fencing academy in Tampa offering fencing classes and private lessons."
+    },
+    {
+      "name": "ARES BJJ Plant City",
+      "url": "https://www.aresbjjplantcity.com/",
+      "location": "Plant City",
+      "areas": [
+        "Plant City"
+      ],
+      "category": "Sports & PE",
+      "tags": [
+        "martial arts",
+        "jiu jitsu",
+        "karate",
+        "afterschool"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "Plant City martial arts school offering Brazilian Jiu-Jitsu, karate, kickboxing, and an afterschool program."
+    },
+    {
+      "name": "Plant City Krav Maga",
+      "url": "https://plantcitymaga.com/",
+      "location": "Plant City",
+      "areas": [
+        "Plant City"
+      ],
+      "category": "Sports & PE",
+      "tags": [
+        "martial arts",
+        "self defense",
+        "kids"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "Plant City self-defense and fitness school offering Krav Maga, including a Krav Maga for Kids program."
+    },
+    {
+      "name": "Oliver Martial Arts Academy",
+      "url": "https://omakarate.com/",
+      "location": "Riverview",
+      "areas": [
+        "Riverview"
+      ],
+      "category": "Sports & PE",
+      "tags": [
+        "martial arts",
+        "karate",
+        "kids"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "Riverview martial arts academy offering structured martial arts training for kids and adults."
+    },
+    {
+      "name": "Ms. Emma's Swim and Survival Academy",
+      "url": "https://msemmasswimacademy.com/",
+      "location": "Tampa (New Tampa)",
+      "areas": [
+        "Tampa",
+        "New Tampa"
+      ],
+      "category": "Sports & PE",
+      "tags": [
+        "swimming",
+        "water safety"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "Swim school offering individualized swimming lessons for children 6 months and up, focused on water safety and survival skills."
+    },
+    {
+      "name": "Blue Shark Swim School",
+      "url": "https://www.bluesharkswimschool.com/",
+      "location": "Tampa",
+      "areas": [
+        "Tampa"
+      ],
+      "category": "Sports & PE",
+      "tags": [
+        "swimming",
+        "kids"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "Tampa swim school offering swimming lessons for kids from age 4 through adults."
+    },
+    {
+      "name": "Macie's School of Dance and Yoga",
+      "url": "https://www.maciesschoolofdance.com/",
+      "location": "Plant City",
+      "areas": [
+        "Plant City"
+      ],
+      "category": "Sports & PE",
+      "tags": [
+        "dance",
+        "yoga"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "Plant City studio offering dance and yoga classes."
+    },
+    {
+      "name": "In The Breeze Ranch",
+      "url": "https://inthebreezeranch.com/index.html",
+      "location": "Tampa (Citrus Park)",
+      "areas": [
+        "Tampa",
+        "Citrus Park"
+      ],
+      "category": "Sports & PE",
+      "tags": [
+        "horseback riding",
+        "horse camp"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "Citrus Park ranch offering horseback riding lessons and horse camp."
+    },
+    {
+      "name": "Dream Athletics",
+      "url": "https://dream-athletics.com/",
+      "location": "Wimauma",
+      "areas": [
+        "Wimauma"
+      ],
+      "category": "Sports & PE",
+      "tags": [
+        "cheer",
+        "tumbling",
+        "stunts"
+      ],
+      "step_up": "mentions",
+      "step_up_label": "Mentions Step Up For Students on its website",
+      "step_up_note": "Mentions Step Up For Students on its website. Families should confirm eligibility in EMA.",
+      "summary": "Wimauma gym offering cheer, tumbling, and stunt classes, serving Apollo Beach, Riverview, Brandon, Ruskin, and surrounding communities."
+    },
+    {
+      "name": "New Tampa Dance Theatre",
+      "url": "https://newtampadancetheatre.com/",
+      "location": "Tampa (New Tampa)",
+      "areas": [
+        "Tampa",
+        "New Tampa"
+      ],
+      "category": "Sports & PE",
+      "tags": [
+        "dance",
+        "professional training"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "New Tampa dance studio offering professional dance training, established in 1995."
+    },
+    {
+      "name": "BSDA Dance Studio",
+      "url": "https://www.bsdadancestudio.com/",
+      "location": "Seffner/Brandon & Tampa",
+      "areas": [
+        "Seffner",
+        "Brandon",
+        "Tampa"
+      ],
+      "category": "Sports & PE",
+      "tags": [
+        "dance",
+        "ballet",
+        "tap",
+        "jazz",
+        "ages 18 months+"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "Dance studios in Tampa and Brandon offering ballet, tap, jazz, contemporary, hip hop, and more for children ages 18 months and older."
+    },
+    {
+      "name": "Ms. Lisa's Dance",
+      "url": "https://mslisasdancestudio.com/",
+      "location": "Tampa (South Tampa)",
+      "areas": [
+        "Tampa",
+        "South Tampa"
+      ],
+      "category": "Sports & PE",
+      "tags": [
+        "dance",
+        "acro",
+        "tumbling",
+        "toddlers"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "South Tampa studios offering dance, acro, and tumbling classes for ages 10 months to adult, including baby, toddler, preschool, and youth classes."
+    },
+    {
+      "name": "Brucie Klay's Dance Center",
+      "url": "https://brucieklays.com/",
+      "location": "Tampa (South Tampa)",
+      "areas": [
+        "Tampa",
+        "South Tampa"
+      ],
+      "category": "Sports & PE",
+      "tags": [
+        "dance",
+        "camps"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "South Tampa dance center offering dance classes and summer camps."
+    },
+    {
+      "name": "The Reading Coach",
+      "url": "https://www.theproreadingcoach.com/",
+      "location": "Tampa (South Tampa)",
+      "areas": [
+        "Tampa",
+        "South Tampa"
+      ],
+      "category": "Tutoring",
+      "tags": [
+        "reading",
+        "dyslexia",
+        "tutoring"
+      ],
+      "step_up": "mentions",
+      "step_up_label": "Mentions Step Up For Students on its website",
+      "step_up_note": "Mentions Step Up For Students on its website. Families should confirm eligibility in EMA.",
+      "summary": "South Tampa reading tutoring practice focused on reading support, including for dyslexia and learning differences."
+    },
+    {
+      "name": "Foxtail Learning",
+      "url": "https://www.foxtaillearning.com/",
+      "location": "Temple Terrace",
+      "areas": [
+        "Temple Terrace"
+      ],
+      "category": "Tutoring",
+      "tags": [
+        "tutoring",
+        "prek-8",
+        "high school",
+        "speech therapy",
+        "music"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "Temple Terrace tutoring center offering PreK-8 and high school tutoring, along with speech therapy and music."
+    },
+    {
+      "name": "Bright Builders Camp",
+      "url": "https://brightbuilderscamp.com/",
+      "location": "Brandon",
+      "areas": [
+        "Brandon"
+      ],
+      "category": "STEM & Camps",
+      "tags": [
+        "STEM",
+        "robotics",
+        "LEGO",
+        "camps",
+        "ages 5-12"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "Hands-on camp in Brandon for ages 5 to 12, with stations including LEGO engineering, STEM projects, robotics builds, and an optional Junior Bakers Lab."
+    },
+    {
+      "name": "CodeFu Tampa",
+      "url": "https://codefu.co/tampa",
+      "location": "Tampa / Brandon",
+      "areas": [
+        "Tampa",
+        "Brandon"
+      ],
+      "category": "STEM & Coding",
+      "tags": [
+        "coding",
+        "kids"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "Coding program for kids, run by a licensed local CodeFu operator serving Tampa, Brandon, and neighboring areas."
+    },
+    {
+      "name": "Fun With Bots",
+      "url": "http://funwithbots.com/",
+      "location": "Apollo Beach",
+      "areas": [
+        "Apollo Beach"
+      ],
+      "category": "STEM & Robotics",
+      "tags": [
+        "robotics",
+        "science",
+        "camps"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "Apollo Beach program offering robotics and science programs and camps for kids."
+    },
+    {
+      "name": "STEMSmarts Inc.",
+      "url": "https://www.stemsmartsinc.com/",
+      "location": "Lutz",
+      "areas": [
+        "Lutz"
+      ],
+      "category": "STEM & Robotics",
+      "tags": [
+        "robotics",
+        "STEM",
+        "ages 6-16",
+        "camps"
+      ],
+      "step_up": "mentions",
+      "step_up_label": "Mentions Step Up For Students on its website",
+      "step_up_note": "Mentions Step Up For Students on its website. Families should confirm eligibility in EMA.",
+      "summary": "After-school STEAM robotics learning center in Lutz for children ages 6 to 16, offering robotics lessons, clubs, teams, camps, and workshops."
+    },
+    {
+      "name": "Tampa Bay Tutors",
+      "url": "https://tampabaytutors.com/",
+      "location": "Tampa (Town 'n' Country)",
+      "areas": [
+        "Tampa",
+        "Town 'n' Country"
+      ],
+      "category": "Tutoring",
+      "tags": [
+        "tutoring",
+        "math",
+        "english",
+        "prek-college"
+      ],
+      "step_up": "mentions",
+      "step_up_label": "Mentions Step Up For Students on its website",
+      "step_up_note": "Mentions Step Up For Students on its website. Families should confirm eligibility in EMA.",
+      "summary": "Town 'n' Country tutoring service offering one-on-one math and English tutoring for Pre-K through college."
+    },
+    {
+      "name": "Treasured Hearts ABA",
+      "url": "https://treasuredheartsaba.com/",
+      "location": "Valrico",
+      "areas": [
+        "Valrico"
+      ],
+      "category": "Pediatric Therapy",
+      "tags": [
+        "ABA",
+        "therapy"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "ABA therapy provider with a center in Valrico. Programs are developed by Board Certified Behavior Analysts."
+    },
+    {
+      "name": "Tampa Bay Institute for Music Therapy",
+      "url": "https://musictherapyfl.com/index.html",
+      "location": "Temple Terrace",
+      "areas": [
+        "Temple Terrace"
+      ],
+      "category": "Pediatric Therapy",
+      "tags": [
+        "music therapy",
+        "therapy"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "Temple Terrace music therapy practice offering sessions for individuals, including in the home, and services through healthcare and educational organizations."
+    },
+    {
+      "name": "Thriving Joy Pediatric Therapy",
+      "url": "https://www.thrivingjoy.com/",
+      "location": "Lutz",
+      "areas": [
+        "Lutz"
+      ],
+      "category": "Pediatric Therapy",
+      "tags": [
+        "pediatric therapy",
+        "speech",
+        "occupational therapy"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "Pediatric therapy practice in Lutz offering speech therapy, feeding therapy, parent coaching, and caregiver classes."
+    },
+    {
+      "name": "Family First Therapy, Inc.",
+      "url": "https://www.familyfirsttherapyinc.com/",
+      "location": "Lutz",
+      "areas": [
+        "Lutz"
+      ],
+      "category": "Pediatric Therapy",
+      "tags": [
+        "speech therapy",
+        "occupational therapy",
+        "pediatric"
+      ],
+      "step_up": "mentions",
+      "step_up_label": "Mentions Step Up For Students on its website",
+      "step_up_note": "Mentions Step Up For Students on its website. Families should confirm eligibility in EMA.",
+      "summary": "Lutz practice offering pediatric speech and occupational therapy."
+    },
+    {
+      "name": "Amazing Kidz Therapy, PLLC",
+      "url": "https://amazingkidztherapy.com/",
+      "location": "Brandon",
+      "areas": [
+        "Brandon"
+      ],
+      "category": "Pediatric Therapy",
+      "tags": [
+        "pediatric therapy",
+        "occupational therapy",
+        "speech"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "Brandon practice offering pediatric therapy, including occupational and speech therapy."
+    },
+    {
+      "name": "Talk The Talk Pediatric Therapy",
+      "url": "https://www.tttpediatrictherapy.com/",
+      "location": "Apollo Beach",
+      "areas": [
+        "Apollo Beach"
+      ],
+      "category": "Pediatric Therapy",
+      "tags": [
+        "speech therapy",
+        "occupational therapy",
+        "pediatric"
+      ],
+      "step_up": "mentions",
+      "step_up_label": "Mentions Step Up For Students on its website",
+      "step_up_note": "Mentions Step Up For Students on its website. Families should confirm eligibility in EMA.",
+      "summary": "Apollo Beach practice offering pediatric speech and occupational therapy."
+    },
+    {
+      "name": "Chatterbug Pediatric Therapy",
+      "url": "https://www.chatbugtherapy.com/",
+      "location": "Riverview",
+      "areas": [
+        "Riverview"
+      ],
+      "category": "Pediatric Therapy",
+      "tags": [
+        "speech therapy",
+        "reading intervention",
+        "pediatric"
+      ],
+      "step_up": "mentions",
+      "step_up_label": "Mentions Step Up For Students on its website",
+      "step_up_note": "Mentions Step Up For Students on its website. Families should confirm eligibility in EMA.",
+      "summary": "Pediatric speech therapy practice serving Riverview, Apollo Beach, and Ruskin, offering evaluations, speech and language therapy, and reading intervention."
+    },
+    {
+      "name": "Apollo Beach Therapy Center",
+      "url": "https://www.apollobeachtherapycenter.com/",
+      "location": "Apollo Beach",
+      "areas": [
+        "Apollo Beach"
+      ],
+      "category": "Pediatric Therapy",
+      "tags": [
+        "occupational therapy",
+        "speech therapy",
+        "pediatric"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "Apollo Beach center offering pediatric occupational and speech therapy, including indoor, outdoor, and aquatic therapy."
+    },
+    {
+      "name": "Awesome Kids Therapy",
+      "url": "https://www.awesomekidstherapy.com/",
+      "location": "Tampa (Carrollwood/Northdale)",
+      "areas": [
+        "Tampa",
+        "Carrollwood",
+        "Northdale"
+      ],
+      "category": "Pediatric Therapy",
+      "tags": [
+        "speech therapy",
+        "ages 0-4"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "Carrollwood and Northdale area practice offering in-person speech and language evaluations, therapy, and caregiver coaching for children ages 0 to 4."
+    },
+    {
+      "name": "Alyssa Campbell Therapies, P.A.",
+      "url": "https://alyssacampbelltherapies.com/",
+      "location": "Tampa",
+      "areas": [
+        "Tampa"
+      ],
+      "category": "Pediatric Therapy",
+      "tags": [
+        "speech therapy",
+        "occupational therapy",
+        "feeding therapy"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "Tampa Bay pediatric speech, language, occupational, and feeding therapy, with in-home, school, and teletherapy options."
+    },
+    {
+      "name": "Chatterbox Pediatric Speech Therapy",
+      "url": "https://chatterboxslp.org/",
+      "location": "Lutz / Carrollwood (mobile)",
+      "areas": [
+        "Lutz",
+        "Carrollwood"
+      ],
+      "category": "Pediatric Therapy",
+      "tags": [
+        "speech therapy",
+        "pediatric",
+        "in-home",
+        "virtual"
+      ],
+      "step_up": "mentions",
+      "step_up_label": "Mentions Step Up For Students on its website",
+      "step_up_note": "Mentions Step Up For Students on its website. Families should confirm eligibility in EMA.",
+      "summary": "Pediatric speech therapy serving Lutz, Carrollwood, Land O' Lakes, and nearby areas, with in-home, daycare, and virtual services."
     }
   ]
 }

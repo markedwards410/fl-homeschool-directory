@@ -66,5 +66,11 @@
       "title": "For Providers"
     }
   ],
-  "contact_email": "hello@floridahomeschooldirectory.com"
+  "contact_email": "hello@floridahomeschooldirectory.com",
+  "sitemap_lastmod": {
+    "https://floridahomeschooldirectory.com/": "2027-01-01",
+    "https://floridahomeschooldirectory.com/counties/": "2027-01-01",
+    "https://floridahomeschooldirectory.com/hillsborough-step-up-providers/": "2027-01-01",
+    "https://floridahomeschooldirectory.com/counties/hillsborough/": "2027-01-01"
+  }
 }
