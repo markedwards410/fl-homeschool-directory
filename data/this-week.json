@@ -6,6 +6,9 @@
     {
       "title": "First Day Hike at Bahia Honda State Park",
       "date": "Friday, January 1, 2027 · 2:00–3:00 PM EST",
+      "start_date": "2027-01-01",
+      "time": "2:00–3:00 PM EST",
+      "start_datetime": "2027-01-01T14:00:00-05:00",
       "place": "Bahia Honda State Park, 36850 Overseas Hwy, Big Pine Key",
       "county": "Monroe",
       "county_slug": "monroe",
@@ -16,6 +19,9 @@
     {
       "title": "Grayton Beach First Day Hike 2027",
       "date": "Friday, January 1, 2027 · 9:00–11:00 AM CST",
+      "start_date": "2027-01-01",
+      "time": "9:00–11:00 AM CST",
+      "start_datetime": "2027-01-01T09:00:00-06:00",
       "place": "Grayton Beach State Park, 357 Main Park Rd, Santa Rosa Beach",
       "county": "Walton",
       "county_slug": "walton",
@@ -26,6 +32,9 @@
     {
       "title": "2nd Saturday Day of Action: Coastal Cleanup",
       "date": "Saturday, January 9, 2027 · 9:00–11:00 AM EST",
+      "start_date": "2027-01-09",
+      "time": "9:00–11:00 AM EST",
+      "start_datetime": "2027-01-09T09:00:00-05:00",
       "place": "Bill Baggs Cape Florida State Park, 1200 Crandon Blvd, Key Biscayne",
       "county": "Miami-Dade",
       "county_slug": "miami-dade",
@@ -36,6 +45,9 @@
     {
       "title": "Elementary Homeschool Program: Weapons of the Wild",
       "date": "Monday, January 11, 2027 · Ages 9–12: 10:00 AM–12:00 PM; Ages 5–8: 2:00–4:00 PM EST",
+      "start_date": "2027-01-11",
+      "time": "Ages 9–12: 10:00 AM–12:00 PM; Ages 5–8: 2:00–4:00 PM EST",
+      "start_datetime": "2027-01-11T10:00:00-05:00",
       "place": "Brevard Zoo, Melbourne",
       "county": "Brevard",
       "county_slug": "brevard",
@@ -46,6 +58,9 @@
     {
       "title": "Homeschool Hours: All About Florida",
       "date": "Wednesday, January 13, 2027 · 10:00 AM–12:00 PM EST",
+      "start_date": "2027-01-13",
+      "time": "10:00 AM–12:00 PM EST",
+      "start_datetime": "2027-01-13T10:00:00-05:00",
       "place": "Museum of Fine Arts, 255 Beach Dr NE, St. Petersburg",
       "county": "Pinellas",
       "county_slug": "pinellas",

@@ -1687,6 +1687,75 @@ table.qf-compare thead a{color:#ffd97a}
 @media (max-width: 719px) {
   .combo-row { grid-template-columns: minmax(0, 1fr); }
 }
+
+/* Batch 3: visual resources, weekly agenda, and field trip categories */
+.tone-teal{--tone-bg:#e6f4f2;--tone-fg:#0b5a54}
+.tone-purple{--tone-bg:#f0eafa;--tone-fg:#5d3d83}
+.tone-gold{--tone-bg:#fff4d6;--tone-fg:#79540b}
+.tone-blue{--tone-bg:#e7f1fb;--tone-fg:#1d4a8b}
+.tone-coral{--tone-bg:#fcece5;--tone-fg:#93452d}
+.tone-navy{--tone-bg:#e9eef3;--tone-fg:#12324a}
+.tone-green{--tone-bg:#e9f4e5;--tone-fg:#2d6537}
+.visual-icon{width:22px;height:22px;flex:none;display:inline-block;vertical-align:middle}
+.resource-tiles{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin:16px 0}
+.resource-tiles li{min-width:0}
+.resource-tiles a.resource-tile{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:5px;height:100%;min-height:76px;padding:8px 4px;border:1px solid var(--line);border-radius:12px;background:var(--tone-bg);color:var(--tone-fg);text-align:center;font-size:.78rem;line-height:1.2;text-decoration:none;overflow-wrap:break-word}
+.resource-tiles a.resource-tile:hover,.resource-tiles a.resource-tile:focus-visible{border-color:var(--tone-fg);color:var(--tone-fg);box-shadow:var(--shadow)}
+.tile-icon{display:flex;align-items:center;justify-content:center;width:32px;height:32px;border-radius:50%;background:#fff}
+.resource-tiles .visual-icon{width:21px;height:21px}
+@media(max-width:719px){.resource-tiles li:last-child:nth-child(3n+1){grid-column:1/-1}.resource-tiles li:last-child:nth-child(3n+1) a.resource-tile{flex-direction:row;min-height:44px;padding:5px 10px;gap:10px}.resource-tiles li:last-child:nth-child(3n+1) .tile-icon{width:30px;height:30px}}
+@media(min-width:720px){.resource-tiles{grid-template-columns:repeat(7,minmax(0,1fr));gap:10px}.resource-tiles a.resource-tile{font-size:.86rem;padding:12px 6px;min-height:112px;gap:8px}.tile-icon{width:44px;height:44px}.resource-tiles .visual-icon{width:25px;height:25px}}
+.book-jump{gap:8px;margin:16px 0}
+.book-jump a{display:inline-flex;align-items:center;min-height:40px;padding:7px 14px;border:1.5px solid var(--teal);color:var(--teal-d);background:#e6f4f2;font-weight:700;font-size:.88rem}
+.book-jump a:hover,.book-jump a:focus-visible{background:var(--navy);border-color:var(--navy);color:#fff}
+.resource-group{scroll-margin-top:80px}
+.resource-tip{padding:12px 16px}.resource-tip .kicker{margin:0 0 4px}.resource-tip p,.resource-tip h2{margin:6px 0}.resource-tip p{font-size:.93rem}
+.visual-card,.agenda-event{min-width:0;overflow-wrap:anywhere}
+.visual-book-head{display:grid;grid-template-columns:100px minmax(0,1fr);gap:14px;align-items:center;margin-bottom:10px}
+.card .book-note{margin:8px 0 0;line-height:1.45}
+.visual-book-head{align-items:center}
+.book-card .age-details,.product-card .age-details{margin-top:0}
+.visual-card-title{min-width:0}
+.visual-card-title h3{font-size:1.08rem;line-height:1.25;margin:0 0 6px}
+.visual-card .byline,.visual-card-title .meta{margin:4px 0 0;color:var(--muted);font-size:.88rem;line-height:1.35}
+.book-cover{position:relative;display:flex;flex-direction:column;justify-content:space-between;gap:6px;width:100px;min-height:124px;padding:10px 7px 9px 12px;border-radius:3px 6px 6px 3px;background:var(--cover-color);color:#fff;font-family:ui-serif,Georgia,"Times New Roman",serif;text-align:center;box-shadow:3px 3px 0 #e6e0d4,4px 4px 8px rgba(18,50,74,.12);overflow-wrap:break-word;outline:1px solid rgba(255,255,255,.3);outline-offset:-4px}
+.book-cover::before{content:"";position:absolute;inset:0 auto 0 4px;width:2px;background:rgba(255,255,255,.25)}
+.cover-title{font-size:.78rem;font-weight:700;line-height:1.17;margin:auto 0}
+.cover-long .cover-title{font-size:.67rem;line-height:1.15}
+.cover-author{font-size:.6rem;line-height:1.15;border-top:1px solid rgba(255,255,255,.4);padding-top:5px}
+.cover-navy{--cover-color:#12324a}.cover-teal{--cover-color:#0b5a54}.cover-plum{--cover-color:#60417d}.cover-rust{--cover-color:#93452d}.cover-blue{--cover-color:#1d4a8b}.cover-forest{--cover-color:#2d6537}
+.product-band{display:flex;align-items:center;gap:8px;margin:-18px -18px 12px;padding:6px 14px;border-radius:13px 13px 0 0;background:var(--tone-bg);color:var(--tone-fg);font-size:.78rem;font-weight:700;line-height:1.25}
+.band-icon{display:inline-flex}.product-band .visual-icon{width:21px;height:21px}
+.card .age-chip-row{margin:5px 0}
+.age-chip{display:inline-block;max-width:100%;padding:2px 9px;border-radius:12px;background:#fff4d6;color:#12324a;border:1px solid #f0dfb5;font-size:.78rem;font-weight:700;line-height:1.4}
+.age-details{margin-top:5px;font-size:.82rem;color:var(--muted)}
+.age-details summary{cursor:pointer;color:var(--teal-d);min-height:28px;padding:3px 0}
+.age-details p{margin-top:4px}
+@media(max-width:350px){.visual-book-head{grid-template-columns:82px minmax(0,1fr);gap:10px}.book-cover{width:82px;padding-left:9px;padding-right:5px}}
+.weekly-agenda{display:grid;gap:12px}
+.agenda-event{display:grid;grid-template-columns:62px minmax(0,1fr);gap:12px;align-items:start;padding:14px}
+.agenda-body{min-width:0}
+.date-tile{display:block;width:62px;border:1px solid #d5e3e1;border-radius:10px;background:#f0f8f6;color:var(--navy);text-align:center;overflow:hidden}
+.date-tile-inner{display:flex;flex-direction:column;align-items:center;padding-bottom:5px}
+.date-month{display:block;align-self:stretch;background:var(--teal-d);color:#fff;font-size:.73rem;font-weight:800;letter-spacing:.06em;text-transform:uppercase;line-height:1.2;padding:4px 2px}
+.date-day{font-family:ui-serif,Georgia,"Times New Roman",serif;font-size:1.85rem;font-weight:700;line-height:1.1;padding-top:2px}
+.date-weekday{font-size:.8rem;font-weight:700;line-height:1.2}
+.agenda-event h3{font-size:1.08rem;margin:0 0 5px}
+.agenda-event .agenda-time{font-weight:600;color:var(--navy)}
+.agenda-event .agenda-body>.meta{font-size:.9rem;line-height:1.45}
+.agenda-fallback{grid-template-columns:minmax(0,1fr)}
+@media(max-width:350px){.agenda-event{grid-template-columns:52px minmax(0,1fr);gap:10px;padding:12px 10px}.date-tile{width:52px}}
+@media(min-width:720px){.agenda-event{grid-template-columns:88px minmax(0,1fr);gap:22px;padding:18px 22px}.date-tile{width:88px}.date-day{font-size:2.35rem}.agenda-event h3{font-size:1.3rem}}
+.pick-grid .card{min-width:0;overflow-wrap:anywhere}
+@media(min-width:760px) and (max-width:1099px){.pick-grid .visual-book-head{grid-template-columns:minmax(0,1fr);gap:10px}.pick-grid .book-cover{justify-self:start}}
+.ft-visual{background:linear-gradient(180deg,var(--tone-bg) 0,var(--card) 100%);border-top:4px solid var(--tone-fg);min-width:0;overflow-wrap:anywhere}
+.ft-band{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:4px 10px;margin:-18px -18px 12px;padding:7px 14px;border-radius:10px 10px 0 0;background:var(--tone-bg);color:var(--tone-fg);font-size:.8rem;line-height:1.3}
+.ft-category{display:inline-flex;align-items:center;gap:7px;font-weight:700}
+.ft-category .visual-icon{width:20px;height:20px}
+.ft-region{color:var(--ink);font-size:.78rem}
+.ft-chip{display:inline-flex;align-items:center;gap:6px;background:var(--tone-bg);color:var(--tone-fg);border-color:var(--tone-fg)}
+.ft-chip .visual-icon{width:17px;height:17px}
+.ft-chip.is-active,.ft-chip[aria-pressed="true"]{background:var(--navy);border-color:var(--navy);color:#fff}
 """
 
 JS = r"""(function(){
@@ -2434,35 +2503,121 @@ def write(path, content):
 
 
 
-def _age_line(age):
-    return f'<p class="age"><strong>Age range:</strong> {e(age)}</p>' if age else ""
+# Batch 3: resource illustrations, book covers, and agenda date tiles
+from datetime import date as _Date, datetime as _DateTime, timezone as _Timezone
+import zlib as _zlib
 
+VISUAL_ICONS = {
+    "globe": '<circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3.2 4.5 6.2 4.5 9S15 17.8 12 21M12 3C9 6.2 7.5 9.2 7.5 12S9 17.8 12 21"/>',
+    "flask": '<path d="M9 3h6M10 3v6l-5.5 9.5A1.7 1.7 0 0 0 6 21h12a1.7 1.7 0 0 0 1.5-2.5L14 9V3"/><path d="M7.5 15h9"/>',
+    "book": '<path d="M12 5.5C9.5 3.8 6 3.5 3 4.5v14c3-1 6.5-.7 9 1 2.5-1.7 6-2 9-1v-14c-3-1-6.5-.7-9 1Z"/><path d="M12 5.5v14"/>',
+    "blocks": '<rect x="3" y="12" width="8" height="8" rx="1"/><rect x="13" y="12" width="8" height="8" rx="1"/><rect x="8" y="3" width="8" height="8" rx="1"/>',
+    "calendar": '<rect x="3.5" y="5" width="17" height="15.5" rx="2"/><path d="M8 3v4M16 3v4M3.5 10h17M8 14h2M14 14h2M8 17h2"/>',
+    "tools": '<path d="M4 20l7-7M14 4a5 5 0 0 0-6 6L3 15l3 3 5-5a5 5 0 0 0 6-6l-3 3-3-3 3-3Z"/><path d="m14 14 6 6"/>',
+    "library": '<path d="M3 4h4v16H3zM9 4h4v16H9zM15 5l4-1 4 15-4 1z"/>',
+    "museum": '<path d="M3 9.5 12 4l9 5.5H3ZM5 12v6M10 12v6M14 12v6M19 12v6M3 21h18"/>',
+    "tree": '<path d="M12 3 5 12h4l-5 6h16l-5-6h4L12 3ZM12 18v4"/>',
+    "waves": '<path d="M2 9c2.5-3 5-3 7.5 0S14.5 12 17 9s3.5-2 5-1M2 15c2.5-3 5-3 7.5 0s5 3 7.5 0 3.5-2 5-1"/>',
+    "paw": '<circle cx="6" cy="10" r="1.8"/><circle cx="10" cy="5.5" r="1.8"/><circle cx="15" cy="5.5" r="1.8"/><circle cx="19" cy="10" r="1.8"/><path d="M12.5 11c-3 0-6.5 4.5-6.5 7 0 2 2 2.5 3.5 2 2-.7 4-.7 6 0 1.5.5 3.5 0 3.5-2 0-2.5-3.5-7-6.5-7Z"/>',
+    "rocket": '<path d="M14 5c2.5-2 5-2 7-2 0 2 0 4.5-2 7l-7 7-5-5 7-7Z"/><circle cx="16" cy="8" r="1.5"/><path d="m9 8-5 1-2 5 5-1M16 15l-1 5-5 2 1-5M6 18l-3 3"/>',
+    "leaf": '<path d="M20 4C10 3 4 8 4 14c0 3.5 2.5 6 6 6 6 0 10-7 10-16Z"/><path d="M4 21 15 10"/>',
+    "star": '<path d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1-5.4-2.9-5.4 2.9 1-6.1-4.4-4.3 6.1-.9L12 3Z"/>',
+}
 
-def _product_card(it):
+def visual_icon(name):
+    return ('<svg class="visual-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" '
+            'stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">'
+            + VISUAL_ICONS.get(name, VISUAL_ICONS["star"]) + '</svg>')
+
+RESOURCE_STYLES = {
+    "geography-history": ("globe", "purple"),
+    "stem-robotics": ("flask", "gold"),
+    "reading": ("book", "blue"),
+    "math": ("blocks", "teal"),
+    "planners": ("calendar", "coral"),
+    "homeschool-tools": ("tools", "navy"),
+    "books": ("library", "teal"),
+}
+
+FT_STYLES = {
+    "Science Museum": ("flask", "gold"),
+    "Art & History Museum": ("museum", "purple"),
+    "National & State Parks": ("tree", "teal"),
+    "Aquarium & Marine Science": ("waves", "blue"),
+    "Zoo & Wildlife": ("paw", "green"),
+    "Space & Aviation": ("rocket", "navy"),
+    "Natural History & Science": ("leaf", "green"),
+    "Children's Museum": ("star", "coral"),
+}
+
+def book_cover(title, author=""):
+    colors = ["navy", "teal", "plum", "rust", "blue", "forest"]
+    color = "navy" if title == "My Side of the Mountain" else colors[_zlib.crc32(title.encode("utf-8")) % len(colors)]
+    cover_author = author.split(", illustrated by ")[0]
+    size = " cover-long" if len(title) > 36 else ""
+    author_html = f'<span class="cover-author">{e(cover_author)}</span>' if cover_author else ""
+    return (f'<div class="book-cover cover-{color}{size}" aria-hidden="true">'
+            f'<span class="cover-title">{e(title)}</span>{author_html}</div>')
+
+def _age_chip(age):
+    if not age:
+        return ""
+    short = re.sub(r"\s*\(per\s+.*\)\s*$", "", age).strip()
+    special = re.fullmatch(r"Read-aloud for grades (\d+–\d+); grades (\d+–\d+) can read it on their own", short)
+    if special:
+        short = f"Grades {special.group(1)} read-aloud; {special.group(2)} independent"
+    return f'<p class="age-chip-row"><span class="age-chip">{e(short or age)}</span></p>'
+
+def _age_details(age):
+    if not age:
+        return ""
+    return (f'<details class="age-details"><summary>Age details and source</summary>'
+            f'<p class="age"><strong>Age range:</strong> {e(age)}</p></details>')
+
+def _is_resource_book(it):
+    if it.get("type"):
+        return it["type"] == "book"
+    known = {b["asin"] for g in load("books.json")["groups"] for b in g["items"]}
+    known.update({"1933339055", "0838814603"})
+    return it.get("asin") in known
+
+def _product_card(it, group=None):
+    group = group or {}
+    gid = group.get("id", "")
     by = f'<p class="byline">{e(it["by"])}</p>' if it.get("by") else ""
-    return f"""<article class="card product-card">
-<h3>{e(it["name"])}</h3>
-{by}
+    heading = f'<div class="visual-card-title"><h3>{e(it["name"])}</h3>{_age_chip(it.get("age", ""))}{by}</div>'
+    if _is_resource_book(it):
+        top = f'<div class="visual-book-head">{book_cover(it["name"], it.get("by", ""))}{heading}</div>'
+    else:
+        icon, tone = RESOURCE_STYLES.get(gid, ("star", "teal"))
+        top = (f'<div class="product-band tone-{tone}"><span class="band-icon">{visual_icon(icon)}</span>'
+               f'<span>{e(group.get("title", "Resource"))}</span></div>{heading}')
+    return f"""<article class="card product-card visual-card">
+{top}
 <p><strong>Why we like it:</strong> {e(it["why"])}</p>
-{_age_line(it.get("age", ""))}
+{_age_details(it.get("age", ""))}
 <div class="product-actions">{amazon_link(it["asin"], "View on Amazon")}</div>
 </article>"""
 
 
 def build_resources_page(data):
     groups = data["groups"]
-    jump = "".join(f'<li><a href="#{e(g["id"])}">{e(g["title"])}</a></li>' for g in groups)
-    jump += '<li><a href="' + url("resources/books/") + '">Book Lists</a></li>'
+    def tile(href, gid, title):
+        icon, tone = RESOURCE_STYLES.get(gid, ("book", "teal"))
+        return (f'<li><a class="resource-tile tone-{tone}" href="{href}">'
+                f'<span class="tile-icon">{visual_icon(icon)}</span><span>{e(title)}</span></a></li>')
+    jump = "".join(tile("#" + e(g["id"]), g["id"], g["title"]) for g in groups)
+    jump += tile(url("resources/books/"), "books", "Book Lists")
     sections = []
     for g in groups:
         if g.get("subgroups"):
             inner = []
             for sg in g["subgroups"]:
-                cards = "\n".join(_product_card(it) for it in sg["items"])
+                cards = "\n".join(_product_card(it, g) for it in sg["items"])
                 inner.append(f'<h3 class="resource-sub">{e(sg["title"])}</h3>\n<div class="grid grid-3">\n{cards}\n</div>')
             content = "\n".join(inner)
         else:
-            cards = "\n".join(_product_card(it) for it in g["items"])
+            cards = "\n".join(_product_card(it, g) for it in g["items"])
             content = f'<div class="grid grid-3">\n{cards}\n</div>'
         sections.append(f"""<section class="resource-group" id="{e(g["id"])}">
 <h2>{e(g["title"])}</h2>
@@ -2476,8 +2631,8 @@ def build_resources_page(data):
 </div></section>
 <section class="section"><div class="wrap">
 {amazon_note()}
-<ul class="resource-jump">{jump}</ul>
-<div class="tip-box" id="step-up-parent-tip">
+<ul class="resource-jump resource-tiles">{jump}</ul>
+<div class="tip-box resource-tip" id="step-up-parent-tip">
 <p class="kicker">Parent tip</p>
 <h2>For Step Up families</h2>
 <p>In our experience, Step Up reimbursements go faster when we buy an Amazon gift card first and pay for eligible items with it. That way we don&rsquo;t have to dig up and share credit card statement details.</p>
@@ -2496,11 +2651,14 @@ def build_resources_page(data):
 
 
 def _book_card(b):
-    return f"""<article class="card book-card">
+    return f"""<article class="card book-card visual-card">
+<div class="visual-book-head">{book_cover(b["title"], b["author"])}<div class="visual-card-title">
 <h3>{e(b["title"])}</h3>
+{_age_chip(b.get("age", ""))}
 <p class="byline">{e(b["author"])}</p>
+</div></div>
 <p>{e(b["note"])}</p>
-{_age_line(b.get("age", ""))}
+{_age_details(b.get("age", ""))}
 <div class="product-actions">{amazon_link(b["asin"], "View on Amazon")}</div>
 </article>"""
 
@@ -2525,7 +2683,7 @@ def build_books_page(data):
 </div></section>
 <section class="section"><div class="wrap">
 {amazon_note()}
-<ul class="resource-jump">{jump}</ul>
+<ul class="resource-jump book-jump">{jump}</ul>
 {''.join(sections)}
 <p><a href="{url('resources/')}">&larr; Back to Parent Resources</a></p>
 </div></section>"""
@@ -2633,17 +2791,75 @@ def this_week_teaser_html(tw):
 </div></section>"""
 
 
-def build_this_week_page(tw):
-    ev_cards = []
-    for ev in tw["events"]:
-        county_link = f'<a href="{url("counties/" + ev["county_slug"] + "/")}">{e(ev["county"])} County</a>' if ev.get("county_slug") else e(ev["county"])
-        ev_cards.append(f"""<article class="card">
-  <div class="card-top"><span class="badge">{e(ev["county"])} County</span></div>
+def _event_start(ev):
+    value = ev.get("start_date")
+    if not isinstance(value, str) or not re.fullmatch(r"\d{4}-\d{2}-\d{2}", value):
+        return None
+    try:
+        return _Date.fromisoformat(value)
+    except ValueError:
+        return None
+
+def _event_sort_clock(ev, day):
+    value = ev.get("start_datetime")
+    if not isinstance(value, str):
+        return None
+    try:
+        parsed = _DateTime.fromisoformat(value)
+        if parsed.date() != day or parsed.tzinfo is None or parsed.utcoffset() is None:
+            return None
+        return parsed.astimezone(_Timezone.utc)
+    except ValueError:
+        return None
+
+def _weekly_events(events):
+    # Legacy or mixed files retain the editor's original order.
+    if not events or any(_event_start(ev) is None for ev in events):
+        return list(events)
+
+    def key(pair):
+        index, ev = pair
+        day = _event_start(ev)
+        clock = _event_sort_clock(ev, day)
+        return (day, 0 if clock else 1, clock.timestamp() if clock else 0, index)
+    return [ev for _, ev in sorted(enumerate(events), key=key)]
+
+def _weekly_event(ev):
+    county_link = f'<a href="{url("counties/" + ev["county_slug"] + "/")}">{e(ev["county"])} County</a>' if ev.get("county_slug") else e(ev["county"])
+    day = _event_start(ev)
+    months = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"]
+    full_months = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"]
+    weekdays = ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"]
+    tile = ""
+    if day:
+        weekday = weekdays[day.weekday()]
+        full = f"{weekday}, {full_months[day.month - 1]} {day.day}, {day.year}"
+        tile = (f'<time class="date-tile" datetime="{day.isoformat()}">'
+                f'<span class="sr-only">{full}</span>'
+                f'<span aria-hidden="true" class="date-tile-inner"><span class="date-month">{months[day.month - 1]}</span>'
+                f'<span class="date-day">{day.day}</span><span class="date-weekday">{weekday[:3]}</span></span></time>')
+        display_time = ev.get("time")
+        if isinstance(display_time, str) and display_time.strip():
+            when = f'<p class="meta agenda-time">{e(display_time)} · {county_link}</p>'
+        else:
+            when = f'<p class="meta agenda-time">{e(ev["date"])}</p>'
+    else:
+        when = f'<p class="meta agenda-time"><strong>When:</strong> {e(ev["date"])}</p>'
+    cls = "card agenda-event" if day else "card agenda-event agenda-fallback"
+    return f"""<article class="{cls}">
+  {tile}
+  <div class="agenda-body">
   <h3>{e(ev["title"])}</h3>
-  <p class="meta"><strong>When:</strong> {e(ev["date"])}<br><strong>Where:</strong> {e(ev["place"])} ({county_link})</p>
+  {when}
+  <p class="meta"><strong>Where:</strong> {e(ev["place"])} ({county_link})</p>
   <p>{e(ev["summary"])}</p>
   <p class="card-actions"><a class="btn btn-outline btn-sm" href="{e(ev["source_url"])}" target="_blank" rel="noopener noreferrer">Official event page ({e(ev["source_name"])})</a></p>
-</article>""")
+  </div>
+</article>"""
+
+
+def build_this_week_page(tw):
+    ev_cards = [_weekly_event(ev) for ev in _weekly_events(tw["events"])]
 
     bp = tw["book_pick"]
     ra = tw["read_aloud_pick"]
@@ -2660,28 +2876,34 @@ def build_this_week_page(tw):
 
   <h2>Florida field trips &amp; events ({e(tw["week_label"])})</h2>
   <p class="muted">Confirm times, park entry fees, and registration directly on each host&rsquo;s official page before heading out. Looking for more options? Browse our <a href="{url('field-trips/')}">statewide Field Trips &amp; Events calendar</a>.</p>
-  <div class="grid grid-2">{"".join(ev_cards)}</div>
+  <div class="weekly-agenda">{"".join(ev_cards)}</div>
 
   <h2 style="margin-top:34px">This week&rsquo;s picks</h2>
   <div class="pick-grid">
     <article class="card">
       <div class="card-top"><span class="badge">Book Pick of the Week</span></div>
+      <div class="visual-book-head">{book_cover(bp["title"], bp["author"])}<div class="visual-card-title">
       <h3>{e(bp["title"])}</h3>
-      <p class="meta">by {e(bp["author"])} · {e(bp["ages"])}</p>
+      {_age_chip(bp.get("ages", ""))}
+      <p class="meta">by {e(bp["author"])}</p>
+      </div></div>
       <p>{e(bp["why"])}</p>
       <p class="card-actions">{amazon_link(bp["asin"], "View on Amazon")}</p>
     </article>
     <article class="card">
       <div class="card-top"><span class="badge">Read-Aloud for Little Ones</span></div>
+      <div class="visual-book-head">{book_cover(ra["title"], ra["author"])}<div class="visual-card-title">
       <h3>{e(ra["title"])}</h3>
-      <p class="meta">by {e(ra["author"])} · {e(ra["ages"])}</p>
+      {_age_chip(ra.get("ages", ""))}
+      <p class="meta">by {e(ra["author"])}</p>
+      </div></div>
       <p>{e(ra["why"])}</p>
       <p class="card-actions">{amazon_link(ra["asin"], "View on Amazon")}</p>
     </article>
     <article class="card">
       <div class="card-top"><span class="badge">Highlighted Resource</span></div>
       <h3>{e(pp["title"])}</h3>
-      <p class="meta">{e(pp["ages"])}</p>
+      {_age_chip(pp.get("ages", ""))}
       <p>{e(pp["why"])}</p>
       <p class="card-actions">{amazon_link(pp["asin"], "View on Amazon")}</p>
     </article>
@@ -2809,7 +3031,7 @@ def build_field_trips_page(data):
         cat_counts[it["category"]] = cat_counts.get(it["category"], 0) + 1
     ordered_cats = [c for c in preferred if c in cat_counts] + sorted(c for c in cat_counts if c not in preferred)
     ft_category_chips = "".join(
-        f'<button type="button" class="filter-chip" data-ft-category="{e(c)}" aria-pressed="false">{e(c)} ({cat_counts[c]})</button>'
+        f'<button type="button" class="filter-chip ft-chip tone-{FT_STYLES.get(c, ("star", "teal"))[1]}" data-ft-category="{e(c)}" aria-pressed="false">{visual_icon(FT_STYLES.get(c, ("star", "teal"))[0])}{e(c)} ({cat_counts[c]})</button>'
         for c in ordered_cats
     )
 
@@ -2822,10 +3044,11 @@ def build_field_trips_page(data):
             else "Statewide"
         )
         stext = search_text(it["name"], it["city"], it["county"], it["region"], it["category"], it["schedule"], it["notes"])
-        cards.append(f"""<article class="card ft-card" data-county="{e(it["county_slug"])}" data-region="{e(it["region"])}" data-category="{e(it["category"])}" data-search="{stext}">
-  <div class="card-top">
-    <span class="badge">{e(it["region"])}</span>
-    <span class="badge">{e(it["category"])}</span>
+        ft_icon, ft_tone = FT_STYLES.get(it["category"], ("star", "teal"))
+        cards.append(f"""<article class="card ft-card ft-visual tone-{ft_tone}" data-county="{e(it["county_slug"])}" data-region="{e(it["region"])}" data-category="{e(it["category"])}" data-search="{stext}">
+  <div class="ft-band">
+    <span class="ft-category">{visual_icon(ft_icon)}<span>{e(it["category"])}</span></span>
+    <span class="ft-region">{e(it["region"])}</span>
   </div>
   <h3>{e(it["name"])}</h3>
   <p class="meta"><strong>Location:</strong> {e(it["city"])} · {county_link}</p>
