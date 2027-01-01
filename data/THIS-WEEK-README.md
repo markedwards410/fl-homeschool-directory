@@ -28,3 +28,10 @@ The `/this-week/` page and the homepage teaser block both read from a single fil
    python3 generate.py
    ```
 3. Commit and push to `main` so GitHub Pages publishes the update.
+
+## Generated weekly pages and RSS
+
+Rebuilding with `python3 generate.py` also updates the homepage teaser and generates `this-week/feed.xml`, published at https://floridahomeschooldirectory.com/this-week/feed.xml. The RSS feed contains the current issue, with a stable item identifier based on `week_of`. Update `week_of` for each new issue and commit the generated feed along with the HTML. The feed does not need to be added to the sitemap.
+
+The newsletter signup currently opens the visitor's email app. Its HTML retains `BREVO_FORM_EMBED_PLACEHOLDER` in `generate.py` for a future Brevo form.
+

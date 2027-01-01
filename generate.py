@@ -441,12 +441,14 @@ def layout(path, title, description, body):
     nav = "\n".join(
         f'<a href="{url("") + p if p.startswith("#") else url(p)}"{" aria-current=\"page\"" if (p == path or (p == "counties/" and path.startswith("counties/"))) else ""}>{e(label)}</a>' for p, label in NAV
     )
+    newsletter_target = "#weekly-signup" if path == "this-week/" else url("this-week/") + "#weekly-signup"
+    nav += '\n' + f'<a class="nav-newsletter" href="{newsletter_target}">Newsletter</a>'
     nav_links = {}
-    for nav_path, link in zip((item[0] for item in NAV), nav.split("\n")):
+    for nav_path, link in zip([item[0] for item in NAV] + ["newsletter"], nav.split("\n")):
         nav_links[nav_path] = link
     groups = [
         ("Directory", ["", "counties/"]),
-        ("Plan the week", ["this-week/", "field-trips/"]),
+        ("Plan the week", ["this-week/", "field-trips/", "newsletter"]),
         ("Parent help", ["step-up-dates/", "printables/", "resources/", "ai/"]),
     ]
     grouped = {n for _, items in groups for n in items}
@@ -467,6 +469,7 @@ def layout(path, title, description, body):
 <title>{e(title) if path == "" else e(title) + " | " + e(SITE["name"])}</title>
 <meta name="description" content="{e(description)}">
 <link rel="canonical" href="{e(canonical)}">
+<link rel="alternate" type="application/rss+xml" title="Florida Homeschool Directory — This Week" href="{e(SITE["base_url"] + "this-week/feed.xml")}">
 <link rel="icon" href="{url('assets/favicon.svg')}" type="image/svg+xml">
 <link rel="stylesheet" href="{url('assets/style.css')}">
 <meta property="og:title" content="{e(title)}">
@@ -1756,6 +1759,124 @@ table.qf-compare thead a{color:#ffd97a}
 .ft-chip{display:inline-flex;align-items:center;gap:6px;background:var(--tone-bg);color:var(--tone-fg);border-color:var(--tone-fg)}
 .ft-chip .visual-icon{width:17px;height:17px}
 .ft-chip.is-active,.ft-chip[aria-pressed="true"]{background:var(--navy);border-color:var(--navy);color:#fff}
+
+/* Batch 4: magazine-style weekly issue and newsletter */
+.nav a.nav-newsletter{font-size:.82rem}
+.nav a.nav-newsletter{align-self:center}
+@media(min-width:961px) and (max-width:1180px){.nav{gap:2px 10px}.nav a{font-size:.84rem}.nav a.nav-newsletter{font-size:.78rem}}
+.issue-hero{background:var(--cream);border-bottom:3px double var(--navy);text-align:center}
+.issue-hero .wrap{border-top:3px solid var(--navy);padding-top:18px}
+.issue-hero h1{font-size:clamp(2rem,5vw,3.4rem);letter-spacing:-.02em;margin-bottom:.35em}
+.issue-week{font-family:ui-serif,Georgia,"Times New Roman",serif;font-style:italic;color:var(--teal-d);font-size:1.1rem;margin:0 0 12px}
+.issue-jump{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:2px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line);margin:0 auto 16px;max-width:720px}
+.issue-jump a{display:inline-flex;align-items:center;justify-content:center;min-height:42px;padding:4px 12px;font-weight:700;font-size:.9rem;text-decoration:none}
+.issue-jump a+a::before{content:"·";margin-right:12px;margin-left:-4px;color:var(--muted)}
+.issue-jump a:hover{text-decoration:underline}
+.issue-hero .lead{margin:0 auto;max-width:68ch}
+.issue-section{padding-top:26px;padding-bottom:36px}
+.issue-block,#product-pick,#step-up,#weekly-signup{scroll-margin-top:88px}
+.issue-block+.issue-block{margin-top:34px;padding-top:24px;border-top:1px solid var(--line)}
+.issue-picks,.issue-secondary{display:grid;gap:16px;grid-template-columns:minmax(0,1fr)}
+.issue-picks .card{min-width:0;overflow-wrap:break-word}
+.issue-feature{background:#fff;border-top:5px solid var(--navy);padding:22px}
+.issue-feature h3{font-size:clamp(1.65rem,3.5vw,2.35rem);line-height:1.12}
+.issue-feature .issue-feature-head{grid-template-columns:120px minmax(0,1fr);gap:20px;margin-bottom:18px}
+.issue-feature .book-cover{width:120px;min-height:170px;padding:14px 10px 12px 15px}
+.issue-feature .cover-title{font-size:1rem;line-height:1.2}
+.issue-feature .cover-author{font-size:.72rem}
+.issue-feature-why{font-family:ui-serif,Georgia,"Times New Roman",serif;font-size:1.15rem;line-height:1.5}
+.issue-product{background:#fffdf7}
+.issue-product .kicker{margin-bottom:4px}
+.issue-secondary h3{font-size:1.08rem}
+.issue-secondary .visual-book-head{grid-template-columns:84px minmax(0,1fr);gap:12px}
+.issue-secondary .book-cover{width:84px;min-height:112px}
+@media(max-width:350px){
+ .issue-jump{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}
+ .issue-jump a+a::before{display:none}
+ .issue-feature{padding:15px}
+ .issue-feature .issue-feature-head{grid-template-columns:96px minmax(0,1fr);gap:12px}
+ .issue-feature .book-cover{width:96px;min-height:140px;padding:10px 6px 9px 11px}
+ .issue-feature .cover-title{font-size:.8rem}
+}
+@media(min-width:800px){
+ .issue-picks{grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);align-items:stretch}
+ .issue-feature{padding:28px}
+ .issue-feature .issue-feature-head{grid-template-columns:minmax(0,1fr);gap:20px}
+ .issue-feature .book-cover{width:160px;min-height:210px;justify-self:start}
+}
+@media(min-width:1050px){
+ .issue-feature .issue-feature-head{grid-template-columns:160px minmax(0,1fr);gap:24px}
+}
+.tip-box.issue-stepup,.teaser-stepup{background:#fff4d6;border:1px solid #e7c66e;border-left:6px solid #d9a62e;color:var(--navy)}
+.tip-box.issue-stepup{margin-top:32px;padding:22px}
+.issue-stepup .kicker,.teaser-stepup .kicker{color:#79540b}
+.issue-stepup h2{font-size:clamp(1.4rem,3vw,1.9rem)}
+.issue-stepup .meta{color:#3f4650}
+.newsletter-band,.signup-box.newsletter-band{background:var(--navy);color:#fff;border:0;border-radius:14px;padding:28px 0;scroll-margin-top:88px}
+.newsletter-wide{border-radius:0!important}
+.newsletter-inner,.newsletter-compact{display:grid;grid-template-columns:minmax(0,1fr);gap:16px;align-items:center}
+.newsletter-band h2,.newsletter-band h3{color:#fff;margin:0 0 8px;font-size:clamp(1.5rem,3vw,2.1rem)}
+.newsletter-band p{margin:0;color:#fff}
+.newsletter-copy{min-width:0}
+.newsletter-action{min-width:0;display:flex;flex-direction:column;align-items:flex-start}
+.newsletter-band a.btn{background:var(--sun);color:#12324a;border-color:var(--sun)}
+.newsletter-band a.btn:hover{background:#ffd071;color:#12324a}
+.newsletter-band .signup-note{font-size:.84rem;color:#e6eef3;margin-top:8px;line-height:1.4;overflow-wrap:anywhere}
+.newsletter-band code{color:inherit;overflow-wrap:anywhere}
+.newsletter-band .newsletter-rss{margin-top:8px;font-size:.86rem}
+.newsletter-band .newsletter-rss a{color:#fff;text-decoration:underline}
+.newsletter-band a:focus-visible,.issue-jump a:focus-visible{outline:3px solid var(--sun);outline-offset:3px}
+@media(min-width:800px){
+ .newsletter-wide{padding:36px 0}
+ .newsletter-inner,.signup-box.newsletter-compact{grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:36px}
+}
+.signup-box.newsletter-compact{padding:18px;gap:12px}
+.newsletter-compact h3{font-size:1.35rem}
+.newsletter-compact .newsletter-copy p{font-size:.92rem;line-height:1.45}
+.teaser-grid.teaser-magazine{gap:14px;grid-template-columns:minmax(0,1fr)}
+.teaser-issue{padding:18px;border-top:5px solid var(--navy)}
+.teaser-heading{padding-bottom:12px;margin-bottom:14px;border-bottom:1px solid var(--line)}
+.teaser-heading h2{margin:0}
+.teaser-heading .kicker{margin-bottom:5px;letter-spacing:.04em}
+.teaser-columns{display:grid;grid-template-columns:minmax(0,1fr);gap:16px}
+.teaser-columns>*{min-width:0}
+.teaser-issue .teaser-events{gap:7px;margin:0}
+.teaser-issue .teaser-events li{display:flex;flex-direction:column;gap:1px;padding:0 0 7px;font-size:.9rem;line-height:1.3}
+.teaser-issue .teaser-events li:last-child{padding:0}
+.teaser-issue .teaser-events .meta{font-size:.8rem}
+.teaser-feature{display:grid;grid-template-columns:76px minmax(0,1fr);gap:12px;align-items:center;text-decoration:none;background:#fffaf2;border-radius:10px;padding:10px;color:var(--ink)}
+.teaser-feature>*{min-width:0}
+.teaser-feature .book-cover{width:76px;min-height:100px;padding:7px 5px 7px 9px;gap:4px}
+.teaser-feature .cover-title{font-size:.7rem}
+.teaser-feature .cover-author{font-size:.55rem;padding-top:3px}
+.teaser-feature strong{display:block;font-family:ui-serif,Georgia,"Times New Roman",serif;font-size:1.2rem;line-height:1.2;color:var(--navy);margin-bottom:3px}
+.teaser-feature .kicker{display:block;font-size:.68rem;margin-bottom:4px}
+.teaser-feature .meta{display:block;font-size:.82rem;line-height:1.3;margin-bottom:4px}
+.teaser-minor{list-style:none;padding:0;margin:8px 0 0;display:grid;gap:4px;font-size:.88rem;line-height:1.35}
+.teaser-minor .meta{font-size:.78rem;font-weight:700;margin-right:4px}
+.teaser-minor .meta::after{content:":"}
+.teaser-stepup{margin-top:14px;padding:9px 12px;border-radius:8px;font-size:.9rem;line-height:1.4}
+.teaser-stepup .kicker{font-size:.7rem;margin-right:5px}
+.teaser-stepup a{color:var(--navy);font-weight:700}
+.teaser-actions{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-top:14px}
+.teaser-actions .btn{padding:7px 11px;font-size:.86rem}
+.teaser-newsletter{display:none}
+@media(min-width:800px){
+ .teaser-issue{padding:24px}
+ .teaser-columns{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px}
+}
+@media(max-width:760px){.weekly-teaser{padding:26px 0}}
+@media(max-width:600px){
+ .issue-hero .issue-jump{display:grid;grid-template-columns:repeat(4,auto);justify-content:center;gap:0}
+ .issue-jump a{padding:4px 3px;font-size:.82rem;white-space:nowrap}
+ .issue-jump a+a::before{display:none}
+}
+@media(min-width:961px) and (max-width:1100px){
+ .header-inner{gap:12px;flex-wrap:nowrap}
+ .header-inner .brand{font-size:.95rem;white-space:nowrap}
+ .nav{gap:2px 8px;flex-wrap:wrap}
+ .nav a{font-size:.8rem}
+}
 """
 
 JS = r"""(function(){
@@ -2753,38 +2874,68 @@ def build_ai_page():
 
 
 def signup_box_html(compact=False):
-    heading = "Get the weekly edition by email" if compact else "Subscribe to This Week in Florida Homeschooling"
+    heading = "Get this roundup every Monday."
     tag = "h3" if compact else "h2"
     mailto = (
         "mailto:hello@floridahomeschooldirectory.com"
         "?subject=Subscribe%20-%20Florida%20Homeschool%20Weekly"
         "&body=Hi%2C%20please%20add%20my%20email%20address%20to%20the%20Florida%20Homeschool%20Weekly%20list."
     )
-    return f"""<aside class="signup-box" id="weekly-signup">
+    cls = "signup-box newsletter-band newsletter-compact" if compact else "signup-box newsletter-band"
+    inner = f"""<aside class="{cls if compact else "newsletter-inner"}" id="{"weekly-signup" if compact else "weekly-signup-content"}">"""
+    content = f"""
+  <div class="newsletter-copy">
   <{tag}>{heading}</{tag}>
   <p>One short Monday email with Florida field trips, a book pick, a read-aloud pick, and Step Up date reminders. Free, no spam, unsubscribe anytime.</p>
+  </div>
   <!-- BREVO_FORM_EMBED_PLACEHOLDER: List ID 8 ("Florida Homeschool Weekly") — Paste hosted Brevo double opt-in form embed or iframe here once Forms are enabled in Brevo -->
+  <div class="newsletter-action">
   <p><a class="btn btn-primary" href="{mailto}">Subscribe via email</a></p>
-  <p class="signup-note">Opens your email app addressed to <code>hello@floridahomeschooldirectory.com</code> while our hosted one-click double opt-in form is being enabled.</p>
+  <p class="signup-note">Opens your email app addressed to <code>hello@floridahomeschooldirectory.com</code>.</p>
+  <p class="newsletter-rss"><a href="{url('this-week/feed.xml')}">Follow via RSS</a></p>
+  </div>
 </aside>"""
+    if compact:
+        return inner + content
+    return '<aside class="newsletter-band newsletter-wide" id="weekly-signup"><div class="wrap newsletter-inner">' + content.replace("</aside>", "</div>") + "</aside>"
 
 
 def this_week_teaser_html(tw):
     ev_items = []
     for ev in tw["events"][:3]:
         ev_items.append(
-            f'<li><strong>{e(ev["title"])}</strong><br>'
+            f'<li><strong>{e(ev["title"])}</strong>'
             f'<span class="meta">{e(ev["date"])} · {e(ev["county"])} County</span></li>'
         )
+    bp = tw["book_pick"]
+    ra = tw["read_aloud_pick"]
+    pp = tw["product_pick"]
+    st = tw["step_up_tip"]
     return f"""<section class="section weekly-teaser" aria-labelledby="weekly-teaser-title"><div class="wrap">
-  <div class="teaser-grid">
-    <div class="teaser-card">
+  <div class="teaser-grid teaser-magazine">
+    <div class="teaser-card teaser-issue">
+      <div class="teaser-heading">
       <p class="kicker">This Week in Florida Homeschooling · {e(tw["week_label"])}</p>
       <h2 id="weekly-teaser-title">What&rsquo;s happening this week</h2>
-      <p>{e(tw["intro"])}</p>
+      </div>
+      <div class="teaser-columns">
+      <div class="teaser-outings">
+      <p class="kicker">Outings</p>
       <ul class="teaser-events">{"".join(ev_items)}</ul>
-      <p class="meta"><strong>Plus:</strong> Book pick (<em>{e(tw["book_pick"]["title"])}</em>), read-aloud pick, STEM pick, and a Step Up reminder.</p>
-      <p style="margin-top:14px"><a class="btn btn-primary" href="{url('this-week/')}">Read this week&rsquo;s full issue</a> <a class="btn btn-outline" href="{url('field-trips/')}">Browse all field trips</a></p>
+      </div>
+      <div class="teaser-picks">
+        <a class="teaser-feature" href="{url('this-week/')}#books">
+          {book_cover(bp["title"], bp["author"])}
+          <span><span class="kicker">Book Pick of the Week</span><strong>{e(bp["title"])}</strong><span class="meta">by {e(bp["author"])}</span>{_age_chip(bp.get("ages", "")).replace('<p class="age-chip-row">', '<span class="age-chip-row">').replace('</p>', '</span>')}</span>
+        </a>
+        <ul class="teaser-minor">
+          <li><span class="meta">Read-aloud</span> <a href="{url('this-week/')}#books">{e(ra["title"])}</a></li>
+          <li><span class="meta">Product pick</span> <a href="{url('this-week/')}#product-pick">{e(pp["title"])}</a></li>
+        </ul>
+      </div>
+      </div>
+      <div class="teaser-stepup"><span class="kicker">Step Up</span> <a href="{url('this-week/')}#step-up">{e(st["headline"])}</a></div>
+      <div class="teaser-actions"><a class="btn btn-primary" href="{url('this-week/')}">Read this week&rsquo;s full issue</a> <a class="btn btn-outline" href="{url('field-trips/')}">Browse all field trips</a> <a class="teaser-newsletter" href="#weekly-signup">Newsletter</a></div>
     </div>
     {signup_box_html(compact=True)}
   </div>
@@ -2870,26 +3021,38 @@ def build_this_week_page(tw):
         for s in st["sources"]
     )
 
-    body = f"""{page_hero("Weekly Florida Homeschool Roundup", "This Week in Florida Homeschooling", tw["week_label"] + " — " + tw["intro"])}
-<section class="section"><div class="wrap">
+    body = f"""<section class="page-hero issue-hero"><div class="wrap">
+<p class="kicker">Weekly Florida Homeschool Roundup</p>
+<h1>This Week in Florida Homeschooling</h1>
+<p class="issue-week">{e(tw["week_label"])}</p>
+<nav class="issue-jump" aria-label="In this issue">
+<a href="#outings">Outings</a><a href="#books">Books</a><a href="#product-pick">Product pick</a><a href="#step-up">Step Up</a>
+</nav>
+<p class="lead">{e(tw["intro"])}</p>
+</div></section>
+<section class="section issue-section"><div class="wrap">
   {amazon_note()}
 
-  <h2>Florida field trips &amp; events ({e(tw["week_label"])})</h2>
+  <section class="issue-block" id="outings" aria-labelledby="outings-title">
+  <h2 id="outings-title">Florida field trips &amp; events ({e(tw["week_label"])})</h2>
   <p class="muted">Confirm times, park entry fees, and registration directly on each host&rsquo;s official page before heading out. Looking for more options? Browse our <a href="{url('field-trips/')}">statewide Field Trips &amp; Events calendar</a>.</p>
   <div class="weekly-agenda">{"".join(ev_cards)}</div>
+  </section>
 
-  <h2 style="margin-top:34px">This week&rsquo;s picks</h2>
-  <div class="pick-grid">
-    <article class="card">
+  <div class="issue-block" id="books">
+  <h2>This week&rsquo;s picks</h2>
+  <div class="issue-picks">
+    <article class="card issue-feature">
       <div class="card-top"><span class="badge">Book Pick of the Week</span></div>
-      <div class="visual-book-head">{book_cover(bp["title"], bp["author"])}<div class="visual-card-title">
+      <div class="visual-book-head issue-feature-head">{book_cover(bp["title"], bp["author"])}<div class="visual-card-title">
       <h3>{e(bp["title"])}</h3>
       {_age_chip(bp.get("ages", ""))}
       <p class="meta">by {e(bp["author"])}</p>
       </div></div>
-      <p>{e(bp["why"])}</p>
+      <p class="issue-feature-why">{e(bp["why"])}</p>
       <p class="card-actions">{amazon_link(bp["asin"], "View on Amazon")}</p>
     </article>
+    <div class="issue-secondary">
     <article class="card">
       <div class="card-top"><span class="badge">Read-Aloud for Little Ones</span></div>
       <div class="visual-book-head">{book_cover(ra["title"], ra["author"])}<div class="visual-card-title">
@@ -2900,28 +3063,103 @@ def build_this_week_page(tw):
       <p>{e(ra["why"])}</p>
       <p class="card-actions">{amazon_link(ra["asin"], "View on Amazon")}</p>
     </article>
-    <article class="card">
+    <article class="card issue-product" id="product-pick">
       <div class="card-top"><span class="badge">Highlighted Resource</span></div>
       <h3>{e(pp["title"])}</h3>
       {_age_chip(pp.get("ages", ""))}
       <p>{e(pp["why"])}</p>
       <p class="card-actions">{amazon_link(pp["asin"], "View on Amazon")}</p>
     </article>
+    </div>
+  </div>
   </div>
 
-  <aside class="tip-box" style="margin-top:30px">
+  <aside class="tip-box issue-stepup" id="step-up">
     <p class="kicker">Step Up Reminder</p>
     <h2>{e(st["headline"])}</h2>
     <p>{e(st["body"])}</p>
     <p class="meta"><strong>Official sources:</strong> {st_sources} · <a href="{url('step-up-dates/')}">See full Step Up Key Dates calendar</a></p>
   </aside>
-
-  <div style="margin-top:28px">
-    {signup_box_html(compact=False)}
-  </div>
-</div></section>"""
+</div></section>
+{signup_box_html(compact=False)}"""
     return layout("this-week/", "This Week in Florida Homeschooling",
                   f"This Week in Florida Homeschooling ({tw['week_label']}): Florida field trips and events, book pick, read-aloud pick, STEM resource, and Step Up date reminder.", body)
+
+
+def build_this_week_feed(tw):
+    import xml.etree.ElementTree as ET
+    from datetime import datetime
+    from email.utils import format_datetime
+    from zoneinfo import ZoneInfo
+
+    atom = "http://www.w3.org/2005/Atom"
+    ET.register_namespace("atom", atom)
+    base = SITE["base_url"]
+    page = base + "this-week/"
+    feed_url = page + "feed.xml"
+
+    rss = ET.Element("rss", {"version": "2.0"})
+    channel = ET.SubElement(rss, "channel")
+
+    def add(parent, tag, value, attrs=None):
+        el = ET.SubElement(parent, tag, attrs or {})
+        el.text = str(value)
+        return el
+
+    add(channel, "title", SITE["name"] + " — This Week in Florida Homeschooling")
+    add(channel, "link", page)
+    add(channel, "description", "Weekly Florida homeschool field trips, books, resources, and Step Up reminders.")
+    add(channel, "language", "en-us")
+    ET.SubElement(channel, "{" + atom + "}link", {"href": feed_url, "rel": "self", "type": "application/rss+xml"})
+
+    published = None
+    week = tw.get("week_of")
+    if isinstance(week, str):
+        try:
+            day = _Date.fromisoformat(week)
+            published = format_datetime(datetime(day.year, day.month, day.day, tzinfo=ZoneInfo("America/New_York")))
+        except ValueError:
+            published = None
+    if published:
+        add(channel, "lastBuildDate", published)
+
+    parts = [f"<p>{e(tw['intro'])}</p>", "<h2>Outings</h2>", "<ul>"]
+    for ev in _weekly_events(tw["events"]):
+        parts.append(
+            f'<li><a href="{e(ev["source_url"])}">{e(ev["title"])}</a> — '
+            f'{e(ev["date"])} · {e(ev["county"])} County. {e(ev["summary"])}</li>'
+        )
+    parts.append("</ul><h2>This week&rsquo;s picks</h2><ul>")
+    for label, key, anchor in [
+        ("Book pick", "book_pick", "books"),
+        ("Read-aloud", "read_aloud_pick", "books"),
+        ("Product pick", "product_pick", "product-pick"),
+    ]:
+        pick = tw[key]
+        author = f' by {e(pick["author"])}' if pick.get("author") else ""
+        ages = f' ({e(pick["ages"])})' if pick.get("ages") else ""
+        parts.append(f'<li><strong>{label}:</strong> <a href="{e(page + "#" + anchor)}">{e(pick["title"])}</a>{author}{ages}. {e(pick["why"])}</li>')
+    st = tw["step_up_tip"]
+    parts.append("</ul>")
+    parts.append(f'<h2>Step Up</h2><p><strong>{e(st["headline"])}</strong></p><p>{e(st["body"])}</p><ul>')
+    for source in st["sources"]:
+        parts.append(f'<li><a href="{e(source["url"])}">{e(source["label"])}</a></li>')
+    parts.append(f'</ul><p><a href="{e(page)}">Read the full weekly issue</a></p>')
+
+    item = ET.SubElement(channel, "item")
+    add(item, "title", "This Week in Florida Homeschooling — " + tw["week_label"])
+    issue_link = page + ("?week=" + quote(week) if isinstance(week, str) and week else "")
+    add(item, "link", page)
+    add(item, "guid", base + "this-week/issues/" + week if isinstance(week, str) and week else issue_link, {"isPermaLink": "false"})
+    if published:
+        add(item, "pubDate", published)
+    add(item, "description", "".join(parts))
+
+    ET.indent(rss, space="  ")
+    output = ET.tostring(rss, encoding="unicode", xml_declaration=False)
+    output = '<?xml version="1.0" encoding="UTF-8"?>\n' + output + "\n"
+    ET.fromstring(output.encode("utf-8"))
+    return output
 
 
 def build_step_up_dates_page(data):
@@ -3121,6 +3359,7 @@ def main():
     write("resources/books/index.html", build_books_page(load("books.json")))
     write("ai/index.html", build_ai_page())
     write("this-week/index.html", build_this_week_page(this_week))
+    write("this-week/feed.xml", build_this_week_feed(this_week))
     write("step-up-dates/index.html", build_step_up_dates_page(step_up_dates))
     write("printables/index.html", build_printables_page())
     write("field-trips/index.html", build_field_trips_page(field_trips))
