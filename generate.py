@@ -12,6 +12,7 @@ import html
 import json
 import os
 import re
+from urllib.parse import quote
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent
@@ -471,7 +472,7 @@ def layout(path, title, description, body):
     <p class="footer-brand">{e(SITE["name"])}</p>
     <p>{e(SITE["disclaimer"])}</p>
     <p class="footer-trademark">Independent directory &mdash; not affiliated with, endorsed by, or sponsored by Step Up For Students&reg;, the Florida Department of Education, or any Florida school district. All trademarks belong to their respective owners.</p>
-    <p class="muted">Last verified: {e(VERIFIED)}. Always confirm details with the provider and your Step Up EMA portal.</p>
+    <p class="muted">Always confirm details with the provider and your Step Up EMA portal.</p>
     <p><a href="{url('this-week/')}">This Week</a> · <a href="{url('step-up-guide/')}">Step Up Guide</a> · <a href="{url('step-up-dates/')}">Step Up Dates</a> · <a href="{url('field-trips/')}">Field Trips</a> · <a href="{url('printables/')}">Printables</a> · <a href="{url('resources/books/')}">Book Lists</a> · <a href="{url('curricula/')}">Curricula</a> · <a href="{url('for-providers/')}">For Providers</a> · <a href="{e(SITE['repo_url'])}" rel="noopener">GitHub</a></p>
     <p class="footer-legal"><a href="{url('privacy/')}">Privacy Policy</a> · <a href="{url('terms/')}">Terms &amp; Disclaimer</a> · <a href="{url('disclosure/')}">Affiliate Disclosure</a></p>
   </div>
@@ -484,10 +485,6 @@ def layout(path, title, description, body):
 
 def ema_note():
     return f'<aside class="note note-warn" role="note"><strong>Before you buy:</strong> {e(SITE["ema_reminder"])}</aside>'
-
-
-def verified_line():
-    return f'<p class="verified">Last verified: {e(VERIFIED)}</p>'
 
 
 def ext_link(href, label="Visit website"):
@@ -593,12 +590,11 @@ def filter_bar(categories, placeholder, stepup=False, prefix="f"):
 </div>"""
 
 
-def page_hero(kicker, title, lead, show_verified=True):
+def page_hero(kicker, title, lead):
     return f"""<section class="page-hero"><div class="wrap">
 <p class="kicker">{e(kicker)}</p>
 <h1>{e(title)}</h1>
 <p class="lead">{lead}</p>
-{verified_line() if show_verified else ""}
 </div></section>"""
 
 
@@ -887,7 +883,7 @@ def build_providers(providers):
 def build_evaluators(evaluators):
     cards = "\n".join(evaluator_card(v) for v in evaluators["listings"])
     formats = sorted({v["format"] for v in evaluators["listings"]})
-    body = page_hero("Florida statewide · Tampa Bay", "Florida Homeschool Evaluators",
+    body = page_hero("Florida statewide", "Florida Homeschool Evaluators",
                      f"{len(evaluators['listings'])} evaluation services for the annual home education evaluation required by Florida law, with fees as listed on each site.")
     body += f"""
 <section class="section"><div class="wrap prose">
@@ -1084,14 +1080,15 @@ def build_curricula_page(curricula):
 def build_providers_page():
     sub = SITE["provider_submission_url"]
     body = page_hero("For programs, co-ops & evaluators", "List Your Program",
-                     "Help Tampa Bay homeschool families find you. Basic listings are free.")
+                     "Help Florida homeschool families find you. Basic listings are free.")
     body += f"""
 <section class="section"><div class="wrap prose">
 <div class="grid grid-2 cards-plain">
   <div class="card"><span class="pill pill-live">Free</span><h2>Basic listing</h2>
     <ul><li>Your program name, area, category, and a short summary based on your public website</li><li>A link to your website</li><li>A note if your site says you accept Step Up for Students</li></ul></div>
   <div class="card"><span class="pill">Planned</span><h2>Featured listing</h2>
-    <ul><li>Highlighted placement at the top of your category</li><li>More room for photos, schedules, and offers</li><li>Details and pricing will be announced here</li></ul></div>
+    <ul><li>Highlighted placement at the top of your category</li><li>More room for photos, schedules, and offers</li><li>Details and pricing will be announced here</li></ul>
+    <p style="margin:16px 0 0"><a class="btn btn-primary" href="mailto:hello@floridahomeschooldirectory.com?subject={quote('Featured waitlist – [your program]', safe='')}">Join the featured waitlist</a></p></div>
 </div>
 <h2 id="ways-to-be-listed">Two ways to be listed with a Step Up badge</h2>
 <div class="grid grid-2 cards-plain">
@@ -2001,7 +1998,7 @@ def build_this_week_page(tw):
         for s in st["sources"]
     )
 
-    body = f"""{page_hero("Weekly Florida Homeschool Roundup", "This Week in Florida Homeschooling", tw["week_label"] + " — " + tw["intro"], show_verified=False)}
+    body = f"""{page_hero("Weekly Florida Homeschool Roundup", "This Week in Florida Homeschooling", tw["week_label"] + " — " + tw["intro"])}
 <section class="section"><div class="wrap">
   {amazon_note()}
 
@@ -2080,7 +2077,7 @@ def build_step_up_dates_page(data):
   </div>
 </section>""")
 
-    body = f"""{page_hero("Step Up For Students · 2026–27 & 2027–28", "Step Up For Students Key Dates Calendar", "Funding distribution dates, reimbursement windows, and application deadlines compiled solely from official Step Up For Students pages.", show_verified=False)}
+    body = f"""{page_hero("Step Up For Students · 2026–27 & 2027–28", "Step Up For Students Key Dates Calendar", "Funding distribution dates, reimbursement windows, and application deadlines compiled solely from official Step Up For Students pages.")}
 <section class="section"><div class="wrap">
   <p class="verified">Last checked: {e(data["last_checked"])}</p>
   <aside class="note note-warn" role="note"><strong>Confirm in EMA:</strong> Scholarship schedules, capacity limits, and reimbursement rules can change without notice. Always confirm your family&rsquo;s exact deadlines inside your <a href="{e(data["ema_url"])}" target="_blank" rel="noopener noreferrer">Step Up EMA portal</a>. New to Step Up? Read our <a href="{url('step-up-guide/')}">plain-English Step Up PEP &amp; FES-UA Guide</a>.</aside>
@@ -2125,7 +2122,7 @@ def build_printables_page():
   <p class="card-actions"><a class="btn btn-primary btn-sm" href="{url('printables/' + fname)}" download>Download PDF ({size_kb} KB)</a> <a class="btn btn-outline btn-sm" href="{url('printables/' + fname)}" target="_blank" rel="noopener">Preview</a></p>
 </article>""")
 
-    body = f"""{page_hero("Free Downloads · Printer-Friendly PDFs", "Free Homeschool Printables", "Simple, clean US Letter PDFs designed for Florida homeschool families—no email wall, no signup required.", show_verified=False)}
+    body = f"""{page_hero("Free Downloads · Printer-Friendly PDFs", "Free Homeschool Printables", "Simple, clean US Letter PDFs designed for Florida homeschool families—no email wall, no signup required.")}
 <section class="section"><div class="wrap">
   <div class="grid grid-3">{"".join(cards)}</div>
   <aside class="tip-box" style="margin-top:28px">
@@ -2172,7 +2169,7 @@ def build_field_trips_page(data):
   <p class="card-actions"><a class="btn btn-outline btn-sm" href="{e(it["source_url"])}" target="_blank" rel="noopener noreferrer">Official program page</a></p>
 </article>""")
 
-    body = f"""{page_hero("Statewide Field Trips & Homeschool Days", "Florida Homeschool Field Trips & Events", f"{len(entries)} recurring museum homeschool days, zoos, aquariums, national monuments, and Florida State Parks programs across Florida. Filter by county, region, or keyword.", show_verified=False)}
+    body = f"""{page_hero("Statewide Field Trips & Homeschool Days", "Florida Homeschool Field Trips & Events", f"{len(entries)} recurring museum homeschool days, zoos, aquariums, national monuments, and Florida State Parks programs across Florida. Filter by county, region, or keyword.")}
 <section class="section"><div class="wrap">
   <p class="verified">Last checked: {e(data["last_checked"])}. Schedules and registration requirements can change—confirm current dates and rates on each venue&rsquo;s official page before visiting.</p>
   <div class="ft-controls" role="region" aria-label="Filter field trips">

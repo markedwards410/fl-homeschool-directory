@@ -1,6 +1,6 @@
 # Sunshine Homeschool Directory
 
-A Florida homeschool and Step Up for Students (PEP / FES-UA) directory, starting with Hillsborough County and Tampa Bay.
+A Florida homeschool and Step Up for Students (PEP / FES-UA) directory covering all 67 Florida counties.
 
 ## Updating the site
 
