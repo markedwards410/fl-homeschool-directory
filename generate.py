@@ -441,6 +441,23 @@ def layout(path, title, description, body):
     nav = "\n".join(
         f'<a href="{url("") + p if p.startswith("#") else url(p)}"{" aria-current=\"page\"" if (p == path or (p == "counties/" and path.startswith("counties/"))) else ""}>{e(label)}</a>' for p, label in NAV
     )
+    nav_links = {}
+    for nav_path, link in zip((item[0] for item in NAV), nav.split("\n")):
+        nav_links[nav_path] = link
+    groups = [
+        ("Directory", ["", "counties/"]),
+        ("Plan the week", ["this-week/", "field-trips/"]),
+        ("Parent help", ["step-up-dates/", "printables/", "resources/", "ai/"]),
+    ]
+    grouped = {n for _, items in groups for n in items}
+    remaining = [n for n, _ in NAV if n not in grouped]
+    if remaining:
+        groups.append(("More", remaining))
+    mobile_groups = "".join(
+        '<div class="mobile-nav-group"><p class="mobile-nav-heading">' + e(title) + '</p><div class="mobile-nav-links">'
+        + "".join(nav_links[n] for n in items if n in nav_links) + '</div></div>'
+        for title, items in groups
+    )
     canonical = SITE["base_url"] + path
     return f"""<!doctype html>
 <html lang="en">
@@ -462,6 +479,10 @@ def layout(path, title, description, body):
   <div class="wrap header-inner">
     <a class="brand" href="{url()}">{SUN}<span>{e(SITE["name"])}</span></a>
     <nav class="nav" aria-label="Main">{nav}</nav>
+    <details class="mobile-menu">
+      <summary aria-label="Menu"><span class="menu-icon" aria-hidden="true"></span><span class="menu-open">Menu</span><span class="menu-close" aria-hidden="true">Close</span></summary>
+      <nav class="mobile-nav" aria-label="Main mobile">{mobile_groups}</nav>
+    </details>
   </div>
 </header>
 <main id="main">
@@ -741,11 +762,13 @@ def build_index(providers, evaluators, coops, curricula, counties=None, advanced
     coop_total = len(coops["listings"]) + sum(len(c.get("coops", [])) for c in counties)
     listing_total = provider_total + coop_total
     body = f"""
-<section class="hero"><div class="wrap hero-grid">
-  <div>
+<section class="hero home-hero"><div class="wrap home-hero-layout">
+  <div class="home-heading">
     <p class="kicker">Florida homeschool families · Step Up PEP &amp; FES-UA</p>
     <h1>Find homeschool help near you, without the guesswork.</h1>
-    <p class="lead">Local providers &amp; co-ops compiled from public listings (not vetted or background-checked), annual portfolio evaluators (verify active FLDOE educator certification directly), and a plain-English Step Up guide across all {live_counties} Florida counties.</p>
+    <p class="lead">Find local providers, co-ops, and parent resources across all {live_counties} Florida counties.</p>
+  </div>
+  <div class="home-search-block">
     <div class="hero-search">
       <label class="sr-only" for="home-search">Search the directory</label>
       <input type="search" id="home-search" class="search search-lg" placeholder="Search providers, evaluators, co-ops, curriculum…" autocomplete="off">
@@ -754,23 +777,17 @@ def build_index(providers, evaluators, coops, curricula, counties=None, advanced
     </div>
     <div class="hero-actions">
       <a class="btn btn-primary" href="{url('counties/')}">Browse All {live_counties} Counties</a>
-      <a class="btn btn-outline" href="#quick-facts">Quick Facts for Parents</a>
-      <a class="btn btn-outline" href="{url('step-up-guide/')}">Read the Step Up guide</a>
-      <a class="btn btn-outline" href="#advanced-learners">Advanced Learners</a>
-      <a class="btn btn-outline" href="{url('curricula/')}">Homeschool Curricula</a>
-      <a class="btn btn-outline" href="#parent-tips">Parent Tips</a>
-      <a class="btn btn-outline" href="#provider-resources">Provider Resources</a>
     </div>
   </div>
-  <aside class="hero-card">
-    <h2>Starting out?</h2>
-    <ol class="steps">
-      <li><a href="#quick-facts">See how Home Education, PEP &amp; FES-UA differ</a></li>
-      <li><a href="{url('step-up-guide/')}">Learn how PEP &amp; FES-UA funds work</a></li>
-      <li><a href="{url('counties/')}">Pick your county for providers &amp; co-ops</a></li>
-      <li><a href="{url('florida-homeschool-evaluators/')}">Find an annual evaluator</a></li>
-    </ol>
-  </aside>
+  <div class="home-start">
+    <nav class="start-tiles" aria-label="Choose a starting point">
+      <a class="start-tile" href="#quick-facts"><span class="start-icon start-icon-start" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v16H6.5A2.5 2.5 0 0 0 4 21.5z"/><path d="M4 5.5v16M8 7h8M8 11h6"/></svg></span><span class="start-copy"><strong>I'm just starting</strong><span>See how Home Education, PEP &amp; FES-UA differ.</span></span></a>
+      <a class="start-tile" href="{url('counties/')}"><span class="start-icon start-icon-local" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="M20 10c0 6-8 11-8 11S4 16 4 10a8 8 0 1 1 16 0z"/><circle cx="12" cy="10" r="2.5"/></svg></span><span class="start-copy"><strong>Find a local co-op or provider</strong><span>Pick your county for providers &amp; co-ops.</span></span></a>
+      <a class="start-tile" href="{url('field-trips/')}"><span class="start-icon start-icon-outing" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" focusable="false"><circle cx="12" cy="12" r="9"/><path d="m15.5 8.5-2 5-5 2 2-5z"/></svg></span><span class="start-copy"><strong>Plan this week's outing</strong><span>Florida field trips &amp; museum homeschool days.</span></span></a>
+      <a class="start-tile" href="{url('step-up-guide/')}"><span class="start-icon start-icon-stepup" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" focusable="false"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M16 3v4M8 3v4M3 10h18m-13 5 3 3 5-5"/></svg></span><span class="start-copy"><strong>Using Step Up</strong><span>Read the Step Up guide and check key dates.</span></span></a>
+    </nav>
+    <p class="home-disclaimer">Local providers &amp; co-ops compiled from public listings (not vetted or background-checked), annual portfolio evaluators (verify active FLDOE educator certification directly), and a plain-English Step Up guide across all {live_counties} Florida counties.</p>
+  </div>
 </div></section>
 
 {this_week_teaser_html(this_week) if this_week else ""}
@@ -783,6 +800,14 @@ def build_index(providers, evaluators, coops, curricula, counties=None, advanced
     <a class="tile" href="{url('step-up-guide/')}"><span class="tile-icon">☀️</span><h3>Step Up Guide</h3><p>PEP vs. FES-UA, direct pay vs. reimbursement, and the receipt &amp; credentials checklist.</p></a>
     <a class="tile" href="{url('curricula/')}"><span class="tile-icon">📚</span><h3>Homeschool Curricula Options</h3><p>{len(curricula['listings'])} homeschool curricula compared by subject and grade.</p></a>
   </div>
+  <nav class="explore-more" aria-label="More parent and provider resources">
+    <a href="#advanced-learners">Advanced Learners</a>
+    <a href="{url('curricula/')}">Homeschool Curricula</a>
+    <a href="#parent-tips">Parent Tips</a>
+    <a href="#provider-resources">Provider Resources</a>
+    <a href="{url('florida-homeschool-evaluators/')}">Find an annual evaluator</a>
+    <a href="{url('step-up-dates/')}">Step Up key dates</a>
+  </nav>
 </div></section>
 
 {quick_facts_section()}
@@ -1420,6 +1445,111 @@ table.qf-compare thead a{color:#ffd97a}
 @media(min-width:760px){.pick-grid{grid-template-columns:repeat(3,1fr)}}
 @media(max-width:520px){.county-tab{flex:1 1 calc(50% - 8px);justify-content:center}}
 #provider-resources{scroll-margin-top:80px}
+
+/* Batch 1: homepage starting points and compact mobile navigation */
+.home-hero{padding:36px 0 28px}
+.home-hero-layout{display:grid;grid-template-columns:minmax(0,1fr);gap:20px}
+.home-heading .lead{margin:0}
+.home-search-block{min-width:0}
+.home-search-block .hero-search{margin:0 0 12px}
+.start-tiles{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.start-tile{display:flex;align-items:flex-start;gap:12px;min-height:44px;padding:16px;background:#fff;border:1px solid var(--line);border-radius:var(--radius);text-decoration:none;color:var(--ink);box-shadow:var(--shadow);transition:border-color .15s,transform .15s}
+.start-tile:hover{border-color:var(--teal);transform:translateY(-2px)}
+.start-tile:focus-visible,.mobile-menu summary:focus-visible,.mobile-nav a:focus-visible,.explore-more a:focus-visible,.home-extra-links a:focus-visible{outline:3px solid var(--teal);outline-offset:3px}
+.start-icon{display:inline-flex;align-items:center;justify-content:center;flex:none;width:40px;height:40px;border-radius:12px;background:#e6f4f2;color:var(--teal-d)}
+.start-icon svg{width:23px;height:23px}
+.start-icon-start{background:#fff1cc;color:#805500}
+.start-icon-outing{background:#e7f0fa;color:#1d4a6b}
+.start-icon-stepup{background:#f0eafa;color:#5d4082}
+.start-copy{display:block;min-width:0}
+.start-copy strong{display:block;font-family:ui-serif,Georgia,"Times New Roman",serif;font-size:1.08rem;line-height:1.25;color:var(--navy);margin-bottom:5px}
+.start-copy>span{display:block;color:var(--muted);font-size:.9rem;line-height:1.4}
+.home-extra-links{display:flex;flex-wrap:wrap;gap:0 20px;margin-top:8px;font-size:.9rem;font-weight:600}
+.home-extra-links a{display:inline-flex;align-items:center;min-height:36px}
+.home-disclaimer{margin:12px 0 0;color:var(--muted);font-size:.85rem;line-height:1.5}
+.explore-more{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+.explore-more a{display:inline-flex;align-items:center;min-height:44px;padding:8px 14px;border:1px solid var(--line);border-radius:999px;background:#fff;color:var(--teal-d);font-weight:600;text-decoration:none;font-size:.94rem}
+.explore-more a:hover{border-color:var(--teal);background:#f3fbfa}
+@media(min-width:880px){
+ .home-hero-layout{grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);align-items:center;column-gap:40px;row-gap:26px}
+ .home-start{grid-column:1/-1}
+ .start-tiles{grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+ .start-tile{flex-direction:column;padding:18px}
+}
+.mobile-menu{display:none}
+@media(max-width:960px){
+ .header-inner{position:relative;flex-wrap:nowrap;padding-top:8px;padding-bottom:8px;gap:8px}
+ .brand{min-width:0;min-height:44px}
+ .nav{display:none}
+ .mobile-menu{display:block;flex:none;margin-left:auto}
+ .mobile-menu>summary{display:flex;align-items:center;justify-content:center;gap:8px;min-height:44px;min-width:76px;padding:8px 12px;border:1.5px solid var(--line);border-radius:10px;background:var(--cream);color:var(--navy);font-weight:700;font-size:.95rem;line-height:1;cursor:pointer;list-style:none}
+ .mobile-menu>summary::-webkit-details-marker{display:none}
+ .menu-icon,.menu-icon::before,.menu-icon::after{display:block;width:18px;height:2px;background:currentColor;border-radius:2px}
+ .menu-icon{position:relative}
+ .menu-icon::before,.menu-icon::after{content:"";position:absolute;left:0}
+ .menu-icon::before{top:-6px}.menu-icon::after{top:6px}
+ .menu-close{display:none}
+ .mobile-menu[open] .menu-open{display:none}
+ .mobile-menu[open] .menu-close{display:inline}
+ .mobile-menu[open] .menu-icon{background:transparent}
+ .mobile-menu[open] .menu-icon::before{top:0;transform:rotate(45deg)}
+ .mobile-menu[open] .menu-icon::after{top:0;transform:rotate(-45deg)}
+ .mobile-nav{position:absolute;z-index:10;top:100%;left:12px;right:12px;max-height:calc(100vh - 76px);max-height:calc(100dvh - 76px);overflow-y:auto;padding:12px;background:#fff;border:1px solid var(--line);border-radius:12px;box-shadow:0 12px 30px rgba(18,50,74,.18)}
+ .mobile-nav-group+.mobile-nav-group{border-top:1px solid var(--line);margin-top:8px;padding-top:10px}
+ .mobile-nav-heading{margin:2px 8px 4px;color:var(--muted);font-size:.75rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase}
+ .mobile-nav-links{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:4px}
+ .mobile-nav a{display:flex;align-items:center;min-height:44px;padding:8px 10px;border-radius:8px;color:var(--navy-2);font-weight:600;text-decoration:none;line-height:1.25;font-size:.98rem}
+ .mobile-nav a:hover{background:var(--cream);color:var(--navy)}
+ .mobile-nav a[aria-current=page]{background:var(--sun-soft);color:var(--navy);box-shadow:inset 3px 0 0 var(--sun)}
+}
+@media(max-width:760px){
+ .hero,.page-hero,.home-hero{padding:22px 0}
+ .btn{min-height:44px;min-width:44px}
+ .home-extra-links a{min-height:44px}
+}
+@media(max-width:560px){
+ .home-hero-layout{gap:16px}
+ .start-tiles{grid-template-columns:minmax(0,1fr);gap:8px}
+ .start-tile,.start-tile:hover{align-items:center;padding:11px 12px;transform:none}
+ .start-copy strong{font-size:1rem;margin-bottom:2px}
+ .start-copy>span{font-size:.86rem}
+ .home-extra-links{margin-top:4px;gap:0 16px}
+}
+@media(max-width:370px){
+ .header-inner .brand{font-size:.95rem;gap:5px;line-height:1.15}
+ .header-inner .logo-sun{width:26px;height:26px}
+ .mobile-menu>summary{padding:8px;min-width:44px}
+}
+@media(max-width:330px){
+ .mobile-menu .menu-open,.mobile-menu[open] .menu-close{display:none}
+ .header-inner .brand{font-size:.85rem}
+}
+@media(max-width:960px){
+ .header-inner .brand{font-size:.94rem;gap:6px;white-space:nowrap}
+ .header-inner .logo-sun{width:28px;height:28px}
+ .mobile-menu>summary{padding:6px 10px;gap:6px;min-width:44px}
+ .header-inner{padding-top:6px;padding-bottom:6px}
+}
+@media(max-width:560px){
+ .start-tiles{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+ .start-tile,.start-tile:hover{flex-direction:column;align-items:flex-start;gap:7px;padding:11px}
+ .start-icon{width:32px;height:32px;border-radius:9px}
+ .start-icon svg{width:20px;height:20px}
+ .start-copy strong{font-size:.98rem;line-height:1.2;margin-bottom:4px}
+ .start-copy>span{font-size:.82rem;line-height:1.35}
+ .home-hero .kicker{font-size:.68rem;letter-spacing:.025em}
+}
+@media(max-width:360px){
+ .header-inner .brand{font-size:.82rem;gap:4px}
+ .header-inner .logo-sun{width:23px;height:23px}
+ .mobile-menu .menu-open,.mobile-menu[open] .menu-close{display:none}
+ .mobile-menu>summary{padding:6px 10px}
+}
+@media(max-width:300px){
+ .start-tiles{grid-template-columns:minmax(0,1fr)}
+}
+@media(prefers-reduced-motion:reduce){.start-tile{transition:none}.start-tile:hover{transform:none}}
+@media print{.mobile-menu{display:none!important}}
 """
 
 JS = r"""(function(){
@@ -1559,6 +1689,22 @@ JS = r"""(function(){
     ftSearch.addEventListener('input',applyFT);
     applyFT();
   }
+  // Mobile navigation: native details works without JavaScript.
+  document.querySelectorAll('.mobile-menu').forEach(function(menu){
+    var summary=menu.querySelector('summary');
+    menu.querySelectorAll('a').forEach(function(link){
+      link.addEventListener('click',function(){menu.open=false;});
+    });
+    document.addEventListener('keydown',function(ev){
+      if(ev.key==='Escape' && menu.open){menu.open=false;summary.focus();}
+    });
+    document.addEventListener('click',function(ev){
+      if(menu.open && !menu.contains(ev.target)){menu.open=false;}
+    });
+    window.addEventListener('resize',function(){
+      if(window.innerWidth>960){menu.open=false;}
+    });
+  });
 })();
 """
 

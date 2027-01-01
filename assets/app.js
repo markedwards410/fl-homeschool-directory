@@ -135,4 +135,20 @@
     ftSearch.addEventListener('input',applyFT);
     applyFT();
   }
+  // Mobile navigation: native details works without JavaScript.
+  document.querySelectorAll('.mobile-menu').forEach(function(menu){
+    var summary=menu.querySelector('summary');
+    menu.querySelectorAll('a').forEach(function(link){
+      link.addEventListener('click',function(){menu.open=false;});
+    });
+    document.addEventListener('keydown',function(ev){
+      if(ev.key==='Escape' && menu.open){menu.open=false;summary.focus();}
+    });
+    document.addEventListener('click',function(ev){
+      if(menu.open && !menu.contains(ev.target)){menu.open=false;}
+    });
+    window.addEventListener('resize',function(){
+      if(window.innerWidth>960){menu.open=false;}
+    });
+  });
 })();
