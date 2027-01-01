@@ -111,4 +111,28 @@
     }
     cs.addEventListener('input',applyC); subj.addEventListener('change',applyC); applyC();
   }
+  var ftCounty=document.getElementById('ft-county');
+  if(ftCounty){
+    var ftRegion=document.getElementById('ft-region'), ftSearch=document.getElementById('ft-search'), ftCards=document.querySelectorAll('#ft-list .ft-card'), ftCount=document.getElementById('ft-count'), ftEmpty=document.getElementById('ft-empty');
+    try{
+      var qp=new URLSearchParams(window.location.search).get('county');
+      if(qp){ftCounty.value=qp;}
+    }catch(err){}
+    function applyFT(){
+      var c=ftCounty.value, reg=ftRegion.value, toks=tokens(ftSearch.value), n=0;
+      ftCards.forEach(function(card){
+        var ok=(!c||card.getAttribute('data-county')===c||card.getAttribute('data-county')==='statewide'&&c==='statewide')
+          &&(!reg||card.getAttribute('data-region')===reg)
+          &&matches(card,toks);
+        card.hidden=!ok;
+        if(ok)n++;
+      });
+      ftCount.textContent='Showing '+n+' of '+ftCards.length+' field trip programs';
+      ftEmpty.hidden=n!==0;
+    }
+    ftCounty.addEventListener('change',applyFT);
+    ftRegion.addEventListener('change',applyFT);
+    ftSearch.addEventListener('input',applyFT);
+    applyFT();
+  }
 })();

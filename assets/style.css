@@ -149,5 +149,27 @@ table.qf-compare th[scope=row]{background:#f6f2ea;color:var(--navy);font-weight:
 table.qf-compare thead a{color:#ffd97a}
 .qf-extra{align-items:stretch}
 .qf-note{margin-top:16px}
+.weekly-teaser{background:linear-gradient(180deg,#fffdf7 0%,#fffaf2 100%);border-bottom:1px solid var(--line)}
+.teaser-grid{display:grid;gap:20px;grid-template-columns:1fr}
+@media(min-width:860px){.teaser-grid{grid-template-columns:1.45fr 1fr;align-items:start}}
+.teaser-card{background:#fff;border:1px solid var(--line);border-top:4px solid var(--sun);border-radius:var(--radius);padding:20px 22px;box-shadow:var(--shadow)}
+.teaser-events{list-style:none;padding:0;margin:12px 0 14px;display:grid;gap:10px}
+.teaser-events li{padding-bottom:10px;border-bottom:1px solid var(--line)}
+.teaser-events li:last-child{padding-bottom:0;border-bottom:none}
+.signup-box{background:#f3fbfa;border:1.5px solid var(--teal);border-radius:var(--radius);padding:20px 22px}
+.signup-box h3,.signup-box h2{margin-top:0;color:var(--navy)}
+.signup-note{font-size:.86rem;color:var(--muted);margin:.6em 0 0}
+.status-pill{display:inline-block;font-size:.76rem;font-weight:700;padding:2px 9px;border-radius:999px;text-transform:uppercase;letter-spacing:.04em}
+.status-upcoming{background:#fff4d6;color:#7a4f00;border:1px solid #f0c36a}
+.status-active{background:#e6f6f3;color:#0b5a54;border:1px solid #9ad3cb}
+.status-past{background:#eef1f4;color:#5b6b76;border:1px solid #d5dde3}
+.status-tbd{background:#f6f2ea;color:#4a5568;border:1px solid #d6cfc2}
+.ft-controls{display:grid;gap:12px;grid-template-columns:1fr;margin:16px 0 14px;background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:16px}
+@media(min-width:720px){.ft-controls{grid-template-columns:1fr 1fr 1.2fr;align-items:end}}
+.ft-field label{display:block;font-size:.84rem;font-weight:700;color:var(--navy);margin-bottom:4px}
+.ft-field select,.ft-field input{width:100%;min-height:42px;padding:8px 10px;border:1px solid #c9d2d8;border-radius:9px;font:inherit;background:#fff}
+.pdf-meta{font-size:.88rem;color:var(--muted);margin:.3em 0 .8em}
+.pick-grid{display:grid;gap:16px;grid-template-columns:1fr}
+@media(min-width:760px){.pick-grid{grid-template-columns:repeat(3,1fr)}}
 @media(max-width:520px){.county-tab{flex:1 1 calc(50% - 8px);justify-content:center}}
 #provider-resources{scroll-margin-top:80px}

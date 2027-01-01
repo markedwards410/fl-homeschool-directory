@@ -1,0 +1,302 @@
+{
+  "last_checked": "January 1, 2027",
+  "entries": [
+    {
+      "name": "MOSI — Homeschool SEED",
+      "city": "Tampa",
+      "county": "Hillsborough",
+      "county_slug": "hillsborough",
+      "region": "Tampa Bay",
+      "category": "Science Museum",
+      "schedule": "Monthly homeschool science experiences (SEED) during the school year, divided into ages 5–7 and ages 8–10.",
+      "notes": "Hands-on STEAM workshops designed to complement homeschool curricula.",
+      "source_url": "https://mosi.org/program/homeschool-seed-detail/"
+    },
+    {
+      "name": "The Florida Aquarium — Homeschool Classes",
+      "city": "Tampa",
+      "county": "Hillsborough",
+      "county_slug": "hillsborough",
+      "region": "Tampa Bay",
+      "category": "Aquarium & Marine Science",
+      "schedule": "Scheduled 2026–27 school-year homeschool classes by age group (e.g., ages 6–8 afternoon classroom programs) plus Homeschool Learning Pass options.",
+      "notes": "Includes hands-on marine science experiments and aquarium tours; advance registration required.",
+      "source_url": "https://www.flaquarium.org/programs/for-families/homeschool/"
+    },
+    {
+      "name": "Glazer Children's Museum — School Year Field Trips",
+      "city": "Tampa",
+      "county": "Hillsborough",
+      "county_slug": "hillsborough",
+      "region": "Tampa Bay",
+      "category": "Children's Museum",
+      "schedule": "School-year chaperone-led field trips by reservation (minimum 15 children for group field trip rates).",
+      "notes": "Hands-on interactive exhibits designed by educators; good fit for homeschool co-ops.",
+      "source_url": "https://glazermuseum.org/schoolyearfieldtrips/"
+    },
+    {
+      "name": "Museum of Fine Arts, St. Petersburg — Homeschool Hours",
+      "city": "St. Petersburg",
+      "county": "Pinellas",
+      "county_slug": "pinellas",
+      "region": "Tampa Bay",
+      "category": "Art & History Museum",
+      "schedule": "Scheduled monthly Homeschool Hours sessions (e.g., January 13, 2027, 10:00 AM–12:00 PM).",
+      "notes": "Themed art and history exploration designed for Tampa Bay homeschool families.",
+      "source_url": "https://mfastpete.org/events-calendar/category/homeschool-hours/"
+    },
+    {
+      "name": "Clearwater Marine Aquarium — Group Visits for Homeschool Co-ops",
+      "city": "Clearwater",
+      "county": "Pinellas",
+      "county_slug": "pinellas",
+      "region": "Tampa Bay",
+      "category": "Aquarium & Marine Science",
+      "schedule": "Available every day by reservation for groups of 10 or more (registered schools and registered homeschool co-ops).",
+      "notes": "Discounted group admission to explore marine life rescue and rehabilitation.",
+      "source_url": "https://cmaquarium.org/visit/group-visits/"
+    },
+    {
+      "name": "Orlando Science Center — Homeschool Adventure Days",
+      "city": "Orlando",
+      "county": "Orange",
+      "county_slug": "orange",
+      "region": "Central Florida",
+      "category": "Science Museum",
+      "schedule": "Monthly themed Homeschool Adventure Days for Grades K–8 from September through May (excluding January).",
+      "notes": "Includes a standards-based Discovery Lab and exhibit access.",
+      "source_url": "https://www.osc.org/learn/school-programs/homeschool/"
+    },
+    {
+      "name": "Kennedy Space Center Visitor Complex — Educational Field Trips",
+      "city": "Merritt Island",
+      "county": "Brevard",
+      "county_slug": "brevard",
+      "region": "Central Florida",
+      "category": "Space & Aviation",
+      "schedule": "Year-round educational field trips by advance reservation.",
+      "notes": "Students explore Space Shuttle Atlantis, NASA history, and spaceflight exhibits.",
+      "source_url": "https://www.kennedyspacecenter.com/camps-and-education/information-for-educators/educational-field-trips/"
+    },
+    {
+      "name": "Brevard Zoo — Elementary Homeschool Programs",
+      "city": "Melbourne",
+      "county": "Brevard",
+      "county_slug": "brevard",
+      "region": "Central Florida",
+      "category": "Zoo & Wildlife",
+      "schedule": "Monthly themed homeschool classes during the school year for ages 5–8 and 9–12 (e.g., January 11 & 25, 2027).",
+      "notes": "Hands-on wildlife science lessons with live animal encounters.",
+      "source_url": "https://brevardzoo.org/education/hs-elementary/"
+    },
+    {
+      "name": "Central Florida Zoo & Botanical Gardens — Kids Education Programs",
+      "city": "Sanford",
+      "county": "Seminole",
+      "county_slug": "seminole",
+      "region": "Central Florida",
+      "category": "Zoo & Wildlife",
+      "schedule": "Recurring youth education programs, guided hikes, and group learning experiences throughout the year.",
+      "notes": "Animal encounters and conservation-focused classes in Seminole County.",
+      "source_url": "https://www.centralfloridazoo.org/education-beyond-the-classroom-kids-programs-at-the-central-florida-zoo-botanical-gardens/"
+    },
+    {
+      "name": "Canaveral National Seashore — Environmental & Cultural Education",
+      "city": "Titusville / New Smyrna Beach",
+      "county": "Volusia",
+      "county_slug": "volusia",
+      "region": "Central Florida",
+      "category": "National & State Parks",
+      "schedule": "In-person field trip reservations during the 2026–27 school year.",
+      "notes": "National Park Service coastal ecosystem and cultural history field programs.",
+      "source_url": "https://www.nps.gov/cana/learn/education/index.htm"
+    },
+    {
+      "name": "Museum of Discovery and Science (MODS) — Homeschool Experiences",
+      "city": "Fort Lauderdale",
+      "county": "Broward",
+      "county_slug": "broward",
+      "region": "South Florida",
+      "category": "Science Museum",
+      "schedule": "Custom homeschool group field trips by reservation (minimum 12 learners).",
+      "notes": "Access to science shows, labs, Makerspace activities, and optional IMAX films.",
+      "source_url": "https://mods.org/homeschool-experiences/"
+    },
+    {
+      "name": "Everglades National Park — Self-Guided Educational Field Trips",
+      "city": "Homestead",
+      "county": "Miami-Dade",
+      "county_slug": "miami-dade",
+      "region": "South Florida",
+      "category": "National & State Parks",
+      "schedule": "Year-round self-guided educational field trips; academic fee waivers available by application.",
+      "notes": "National Park Service curriculum guides and trail ideas for studying Everglades ecosystems.",
+      "source_url": "https://www.nps.gov/ever/learn/education/self-guided-field-trips.htm"
+    },
+    {
+      "name": "Loggerhead Marinelife Center — Guided Tours & School Programs",
+      "city": "Juno Beach",
+      "county": "Palm Beach",
+      "county_slug": "palm-beach",
+      "region": "South Florida",
+      "category": "Aquarium & Marine Science",
+      "schedule": "Recurring guided outdoor sea turtle hospital tours and scheduled field trip / outreach programs.",
+      "notes": "Focuses on sea turtle rehabilitation and ocean conservation.",
+      "source_url": "https://marinelife.org/field-trips-school-outreach/"
+    },
+    {
+      "name": "The Ringling — Homeschool Third Thursdays",
+      "city": "Sarasota",
+      "county": "Sarasota",
+      "county_slug": "sarasota",
+      "region": "Southwest Florida",
+      "category": "Art & History Museum",
+      "schedule": "Third Thursday of the month (January 21 – April 15, 2027); free hands-on program for homeschool families and small groups.",
+      "notes": "Connects museum art collections to English/Language Arts and interdisciplinary learning.",
+      "source_url": "https://www.ringling.org/event/home-school-third-thursdays/"
+    },
+    {
+      "name": "Mote Marine Laboratory & Aquarium — Homeschool Programs",
+      "city": "Sarasota",
+      "county": "Sarasota",
+      "county_slug": "sarasota",
+      "region": "Southwest Florida",
+      "category": "Aquarium & Marine Science",
+      "schedule": "Annual school-year Homeschool Advanced Program (2026–27 applications closed; check for 2027–28 cycle) plus drop-in science events.",
+      "notes": "Marine science research and aquarium education in Sarasota.",
+      "source_url": "https://mote.org/education/programs/sarasota-homeschool-programs/"
+    },
+    {
+      "name": "The Bishop Museum of Science and Nature — Learning Programs",
+      "city": "Bradenton",
+      "county": "Manatee",
+      "county_slug": "manatee",
+      "region": "Southwest Florida",
+      "category": "Science Museum",
+      "schedule": "Recurring hands-on gallery programs, Backyard Science experiments, and live Planetarium shows.",
+      "notes": "Check the museum's calendar for seasonal homeschool and youth sessions.",
+      "source_url": "https://bishopscience.org/learning-programs/"
+    },
+    {
+      "name": "Edison and Ford Winter Estates — Youth S.T.E.A.M. & Education Programs",
+      "city": "Fort Myers",
+      "county": "Lee",
+      "county_slug": "lee",
+      "region": "Southwest Florida",
+      "category": "Art & History Museum",
+      "schedule": "Seasonal school-break S.T.E.A.M. camps (Grades K–5) and recurring educational tours of the historic estates and laboratory.",
+      "notes": "Hands-on history, botany, and invention learning in Fort Myers.",
+      "source_url": "https://www.edisonfordwinterestates.org/education/"
+    },
+    {
+      "name": "Florida Museum of Natural History — Educator & Field Trip Programs",
+      "city": "Gainesville",
+      "county": "Alachua",
+      "county_slug": "alachua",
+      "region": "North Central Florida",
+      "category": "Natural History & Science",
+      "schedule": "Year-round field trip planning, outreach programs, and educator learning resources.",
+      "notes": "Florida fossils, biodiversity exhibits, and downloadable classroom/homeschool resources.",
+      "source_url": "https://www.floridamuseum.ufl.edu/educators/"
+    },
+    {
+      "name": "Jacksonville Zoo and Botanical Gardens — Guided & Self-Guided Field Trips",
+      "city": "Jacksonville",
+      "county": "Duval",
+      "county_slug": "duval",
+      "region": "Northeast Florida",
+      "category": "Zoo & Wildlife",
+      "schedule": "Year-round self-guided field trips and optional educator-led Guided Tours by reservation.",
+      "notes": "Topics span biology, ecosystems, genetics, and geography for students of all ages.",
+      "source_url": "https://www.jacksonvillezoo.org/self-guided-zoo-field-trips"
+    },
+    {
+      "name": "Castillo de San Marcos National Monument — Education Programs",
+      "city": "St. Augustine",
+      "county": "St. Johns",
+      "county_slug": "st-johns",
+      "region": "Northeast Florida",
+      "category": "National & State Parks",
+      "schedule": "Year-round National Park Service field trips, Travel Backpacks, and online primary-source programs.",
+      "notes": "Explore the oldest masonry fort in the continental United States.",
+      "source_url": "https://www.nps.gov/casa/learn/education/index.htm"
+    },
+    {
+      "name": "St. Augustine Lighthouse & Maritime Museum — Student Tours",
+      "city": "St. Augustine",
+      "county": "St. Johns",
+      "county_slug": "st-johns",
+      "region": "Northeast Florida",
+      "category": "Art & History Museum",
+      "schedule": "Guided and self-guided K–12 educational student tours by reservation.",
+      "notes": "Nation's Oldest Port programs covering Florida maritime history and coastal science.",
+      "source_url": "https://www.staugustinelighthouse.org/explore-buy/education/"
+    },
+    {
+      "name": "Tallahassee Museum — Homeschool Programs & Workshops",
+      "city": "Tallahassee",
+      "county": "Leon",
+      "county_slug": "leon",
+      "region": "Northwest / Panhandle",
+      "category": "Natural History & Science",
+      "schedule": "Monthly K–5 Home School Program sessions (morning and afternoon options, e.g., February 4, 2027) plus hands-on living history workshops.",
+      "notes": "Outdoor wildlife trails, historic buildings, and themed homeschool classes.",
+      "source_url": "https://tallahasseemuseum.org/events/"
+    },
+    {
+      "name": "Museum of Florida History — Educational Programs",
+      "city": "Tallahassee",
+      "county": "Leon",
+      "county_slug": "leon",
+      "region": "Northwest / Panhandle",
+      "category": "Art & History Museum",
+      "schedule": "Scheduled museum educational programs for all ages plus free online learning resources.",
+      "notes": "Florida standards-aligned multidisciplinary history activities.",
+      "source_url": "https://www.museumoffloridahistory.com/learn/"
+    },
+    {
+      "name": "Emerald Coast Science Center — Pathways Middle School Homeschool Workshops",
+      "city": "Fort Walton Beach",
+      "county": "Okaloosa",
+      "county_slug": "okaloosa",
+      "region": "Northwest / Panhandle",
+      "category": "Science Museum",
+      "schedule": "Recurring drop-off homeschool STEM workshops tailored for students ages 11–14.",
+      "notes": "Students design, build, and test engineering and science challenges.",
+      "source_url": "https://www.ecscience.org/home-school-middle"
+    },
+    {
+      "name": "National Naval Aviation Museum — Flight to Excellence Field Trips",
+      "city": "Pensacola",
+      "county": "Escambia",
+      "county_slug": "escambia",
+      "region": "Northwest / Panhandle",
+      "category": "Space & Aviation",
+      "schedule": "K–12 educational field trip program by reservation.",
+      "notes": "Combines historic naval aircraft exhibits with Giant Screen Digital Theater educational films.",
+      "source_url": "https://navalaviationmuseum.org/field-trips/"
+    },
+    {
+      "name": "Florida State Parks — Junior Ranger Program",
+      "city": "Participating parks across Florida",
+      "county": "Statewide",
+      "county_slug": "statewide",
+      "region": "Statewide",
+      "category": "National & State Parks",
+      "schedule": "Year-round self-guided and ranger-led programs at participating Florida State Parks (plus Virtual Junior Ranger).",
+      "notes": "Free activity guides and badges teaching Florida natural and cultural stewardship.",
+      "source_url": "https://www.floridastateparks.org/Junior-Ranger"
+    },
+    {
+      "name": "Florida State Parks — Ranger-Led Programs & Guided Hikes",
+      "city": "Parks across all 67 counties",
+      "county": "Statewide",
+      "county_slug": "statewide",
+      "region": "Statewide",
+      "category": "National & State Parks",
+      "schedule": "Ongoing calendar of guided nature walks, First Day Hikes, living-history demonstrations, and coastal cleanups.",
+      "notes": "Most ranger programs are free with regular state park entry fees.",
+      "source_url": "https://www.floridastateparks.org/programs"
+    }
+  ]
+}

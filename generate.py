@@ -78,12 +78,13 @@ SUN = '<svg class="logo-sun" viewBox="0 0 40 40" aria-hidden="true"><circle cx="
 
 NAV = [
     ("", "Home"),
+    ("this-week/", "This Week"),
     ("counties/", "Counties"),
-    ("#quick-facts", "Quick Facts"),
-    ("step-up-guide/", "Step Up Guide"),
+    ("field-trips/", "Field Trips"),
+    ("step-up-dates/", "Step Up Dates"),
+    ("printables/", "Printables"),
     ("resources/", "Resources"),
-    ("ai/", "Homeschooling with AI"),
-    ("for-providers/", "For Providers"),
+    ("ai/", "AI"),
 ]
 
 STATUTE_1002_41 = "https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=1000-1099/1002/Sections/1002.41.html"
@@ -225,6 +226,10 @@ SUBPAGES = {
     "resources/": ("Parent Resources", [("Parent Resources", "resources/")]),
     "resources/books/": ("Homeschool Book Lists", [("Parent Resources", "resources/"), ("Book Lists", "resources/books/")]),
     "ai/": ("Homeschooling with AI", [("Homeschooling with AI", "ai/")]),
+    "this-week/": ("This Week in Florida Homeschooling", [("This Week", "this-week/")]),
+    "step-up-dates/": ("Step Up For Students Key Dates Calendar", [("Step Up Key Dates", "step-up-dates/")]),
+    "printables/": ("Free Homeschool Printables", [("Free Printables", "printables/")]),
+    "field-trips/": ("Florida Homeschool Field Trips & Events Calendar", [("Field Trips", "field-trips/")]),
 }
 
 AMAZON_TAG = "mefromdm-20"
@@ -286,6 +291,33 @@ def _books_jsonld():
     return ld
 
 
+def _field_trips_jsonld():
+    base = SITE["base_url"]
+    page_url = base + "field-trips/"
+    data = load("field-trips.json")
+    entries = [(f'{it["name"]} ({it["county"]})', it["source_url"]) for it in data["entries"]]
+    ld = _subpage_jsonld("field-trips/", "Statewide calendar of Florida museum homeschool days, zoo and aquarium programs, and Florida State Parks field trips filterable by county.")
+    ld["@graph"][0]["@type"] = "CollectionPage"
+    ld["@graph"][0]["mainEntity"] = {"@id": page_url + "#list"}
+    ld["@graph"].append(_item_list(page_url, "Florida Homeschool Field Trips & Programs", entries))
+    return ld
+
+
+def _printables_jsonld():
+    base = SITE["base_url"]
+    page_url = base + "printables/"
+    entries = [
+        ("Weekly Homeschool Planner (PDF)", base + "printables/weekly-homeschool-planner.pdf"),
+        ("Homeschool Reading Log (PDF)", base + "printables/homeschool-reading-log.pdf"),
+        ("Florida Field Trip Checklist & Log (PDF)", base + "printables/field-trip-checklist.pdf"),
+    ]
+    ld = _subpage_jsonld("printables/", "Free printer-friendly US Letter PDF printables for Florida homeschool families: weekly planner, reading log, and field trip checklist.")
+    ld["@graph"][0]["@type"] = "CollectionPage"
+    ld["@graph"][0]["mainEntity"] = {"@id": page_url + "#list"}
+    ld["@graph"].append(_item_list(page_url, "Free Homeschool Printables", entries))
+    return ld
+
+
 def _group_items(g):
     if g.get("subgroups"):
         return [it for sg in g["subgroups"] for it in sg["items"]]
@@ -337,6 +369,10 @@ def add_jsonld(path, content):
         data = _resources_jsonld()
     elif path == "resources/books/index.html":
         data = _books_jsonld()
+    elif path == "field-trips/index.html":
+        data = _field_trips_jsonld()
+    elif path == "printables/index.html":
+        data = _printables_jsonld()
     elif path.endswith("/index.html") and path[: -len("index.html")] in SUBPAGES:
         data = _subpage_jsonld(path[: -len("index.html")], _meta_description(content))
     if data is None or 'application/ld+json' in content:
@@ -370,6 +406,10 @@ def build_llms_txt(providers, evaluators, coops, curricula, counties, advanced):
 - [Homeschool Curricula Options]({base}curricula/): compare curricula by subject, grade, format, and approach.
 - [Parent Resources]({base}resources/): curated homeschool products grouped by subject, with age guidance and Amazon affiliate links.
 - [Homeschool Book Lists]({base}resources/books/): read-alouds, early readers, middle-grade classics, high school literature, and history and science living books.
+- [This Week in Florida Homeschooling]({base}this-week/): weekly Florida field trips and events, book pick, read-aloud pick, highlighted resource, and Step Up reminder.
+- [Step Up For Students Key Dates Calendar]({base}step-up-dates/): 2026–27 and upcoming 2027–28 funding, reimbursement, and application dates cited from official Step Up For Students pages.
+- [Florida Homeschool Field Trips & Events]({base}field-trips/): statewide recurring museum homeschool days, zoos, aquariums, and state park programs filterable by county.
+- [Free Homeschool Printables]({base}printables/): free US Letter PDF downloads for a weekly homeschool planner, reading log, and field trip checklist.
 - [Homeschooling with AI]({base}ai/): how our family uses AI assistants, safe-AI rules for kids, starter prompts for parents, and tools we use.
 - [Free Online Courses for Advanced Learners]({base}#advanced-learners): free course platforms for advanced students.
 - [Parent Tips]({base}#parent-tips)
@@ -432,7 +472,7 @@ def layout(path, title, description, body):
     <p>{e(SITE["disclaimer"])}</p>
     <p class="footer-trademark">Independent directory &mdash; not affiliated with, endorsed by, or sponsored by Step Up For Students&reg;, the Florida Department of Education, or any Florida school district. All trademarks belong to their respective owners.</p>
     <p class="muted">Last verified: {e(VERIFIED)}. Always confirm details with the provider and your Step Up EMA portal.</p>
-    <p><a href="{url('curricula/')}">Homeschool Curricula Options</a> · <a href="{url('for-providers/')}">List your program</a> · <a href="{e(SITE['repo_url'])}" rel="noopener">Source on GitHub</a></p>
+    <p><a href="{url('this-week/')}">This Week</a> · <a href="{url('step-up-guide/')}">Step Up Guide</a> · <a href="{url('step-up-dates/')}">Step Up Dates</a> · <a href="{url('field-trips/')}">Field Trips</a> · <a href="{url('printables/')}">Printables</a> · <a href="{url('resources/books/')}">Book Lists</a> · <a href="{url('curricula/')}">Curricula</a> · <a href="{url('for-providers/')}">For Providers</a> · <a href="{e(SITE['repo_url'])}" rel="noopener">GitHub</a></p>
     <p class="footer-legal"><a href="{url('privacy/')}">Privacy Policy</a> · <a href="{url('terms/')}">Terms &amp; Disclaimer</a> · <a href="{url('disclosure/')}">Affiliate Disclosure</a></p>
   </div>
 </footer>
@@ -676,7 +716,7 @@ def advanced_learners_section(advanced):
 </div></section>"""
 
 
-def build_index(providers, evaluators, coops, curricula, counties=None, advanced=None):
+def build_index(providers, evaluators, coops, curricula, counties=None, advanced=None, this_week=None):
     counties = counties or []
     all_items = []
     for p in providers["listings"]:
@@ -736,6 +776,8 @@ def build_index(providers, evaluators, coops, curricula, counties=None, advanced
     </ol>
   </aside>
 </div></section>
+
+{this_week_teaser_html(this_week) if this_week else ""}
 
 <section class="section"><div class="wrap">
   <h2>Explore the directory</h2>
@@ -1357,6 +1399,28 @@ table.qf-compare th[scope=row]{background:#f6f2ea;color:var(--navy);font-weight:
 table.qf-compare thead a{color:#ffd97a}
 .qf-extra{align-items:stretch}
 .qf-note{margin-top:16px}
+.weekly-teaser{background:linear-gradient(180deg,#fffdf7 0%,#fffaf2 100%);border-bottom:1px solid var(--line)}
+.teaser-grid{display:grid;gap:20px;grid-template-columns:1fr}
+@media(min-width:860px){.teaser-grid{grid-template-columns:1.45fr 1fr;align-items:start}}
+.teaser-card{background:#fff;border:1px solid var(--line);border-top:4px solid var(--sun);border-radius:var(--radius);padding:20px 22px;box-shadow:var(--shadow)}
+.teaser-events{list-style:none;padding:0;margin:12px 0 14px;display:grid;gap:10px}
+.teaser-events li{padding-bottom:10px;border-bottom:1px solid var(--line)}
+.teaser-events li:last-child{padding-bottom:0;border-bottom:none}
+.signup-box{background:#f3fbfa;border:1.5px solid var(--teal);border-radius:var(--radius);padding:20px 22px}
+.signup-box h3,.signup-box h2{margin-top:0;color:var(--navy)}
+.signup-note{font-size:.86rem;color:var(--muted);margin:.6em 0 0}
+.status-pill{display:inline-block;font-size:.76rem;font-weight:700;padding:2px 9px;border-radius:999px;text-transform:uppercase;letter-spacing:.04em}
+.status-upcoming{background:#fff4d6;color:#7a4f00;border:1px solid #f0c36a}
+.status-active{background:#e6f6f3;color:#0b5a54;border:1px solid #9ad3cb}
+.status-past{background:#eef1f4;color:#5b6b76;border:1px solid #d5dde3}
+.status-tbd{background:#f6f2ea;color:#4a5568;border:1px solid #d6cfc2}
+.ft-controls{display:grid;gap:12px;grid-template-columns:1fr;margin:16px 0 14px;background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:16px}
+@media(min-width:720px){.ft-controls{grid-template-columns:1fr 1fr 1.2fr;align-items:end}}
+.ft-field label{display:block;font-size:.84rem;font-weight:700;color:var(--navy);margin-bottom:4px}
+.ft-field select,.ft-field input{width:100%;min-height:42px;padding:8px 10px;border:1px solid #c9d2d8;border-radius:9px;font:inherit;background:#fff}
+.pdf-meta{font-size:.88rem;color:var(--muted);margin:.3em 0 .8em}
+.pick-grid{display:grid;gap:16px;grid-template-columns:1fr}
+@media(min-width:760px){.pick-grid{grid-template-columns:repeat(3,1fr)}}
 @media(max-width:520px){.county-tab{flex:1 1 calc(50% - 8px);justify-content:center}}
 #provider-resources{scroll-margin-top:80px}
 """
@@ -1473,6 +1537,30 @@ JS = r"""(function(){
       ce.hidden=n!==0;
     }
     cs.addEventListener('input',applyC); subj.addEventListener('change',applyC); applyC();
+  }
+  var ftCounty=document.getElementById('ft-county');
+  if(ftCounty){
+    var ftRegion=document.getElementById('ft-region'), ftSearch=document.getElementById('ft-search'), ftCards=document.querySelectorAll('#ft-list .ft-card'), ftCount=document.getElementById('ft-count'), ftEmpty=document.getElementById('ft-empty');
+    try{
+      var qp=new URLSearchParams(window.location.search).get('county');
+      if(qp){ftCounty.value=qp;}
+    }catch(err){}
+    function applyFT(){
+      var c=ftCounty.value, reg=ftRegion.value, toks=tokens(ftSearch.value), n=0;
+      ftCards.forEach(function(card){
+        var ok=(!c||card.getAttribute('data-county')===c||card.getAttribute('data-county')==='statewide'&&c==='statewide')
+          &&(!reg||card.getAttribute('data-region')===reg)
+          &&matches(card,toks);
+        card.hidden=!ok;
+        if(ok)n++;
+      });
+      ftCount.textContent='Showing '+n+' of '+ftCards.length+' field trip programs';
+      ftEmpty.hidden=n!==0;
+    }
+    ftCounty.addEventListener('change',applyFT);
+    ftRegion.addEventListener('change',applyFT);
+    ftSearch.addEventListener('input',applyFT);
+    applyFT();
   }
 })();
 """
@@ -1853,18 +1941,281 @@ def build_ai_page():
                   "How our family uses AI assistants for story time, tutoring, and lesson planning, with safe-AI rules for kids, starter prompts for parents, and the tools we use.", body)
 
 
+def signup_box_html(compact=False):
+    heading = "Get the weekly edition by email" if compact else "Subscribe to This Week in Florida Homeschooling"
+    tag = "h3" if compact else "h2"
+    mailto = (
+        "mailto:hello@floridahomeschooldirectory.com"
+        "?subject=Subscribe%20-%20Florida%20Homeschool%20Weekly"
+        "&body=Hi%2C%20please%20add%20my%20email%20address%20to%20the%20Florida%20Homeschool%20Weekly%20list."
+    )
+    return f"""<aside class="signup-box" id="weekly-signup">
+  <{tag}>{heading}</{tag}>
+  <p>One short Monday email with Florida field trips, a book pick, a read-aloud pick, and Step Up date reminders. Free, no spam, unsubscribe anytime.</p>
+  <!-- BREVO_FORM_EMBED_PLACEHOLDER: List ID 8 ("Florida Homeschool Weekly") — Paste hosted Brevo double opt-in form embed or iframe here once Forms are enabled in Brevo -->
+  <p><a class="btn btn-primary" href="{mailto}">Subscribe via email</a></p>
+  <p class="signup-note">Opens your email app addressed to <code>hello@floridahomeschooldirectory.com</code> while our hosted one-click double opt-in form is being enabled.</p>
+</aside>"""
+
+
+def this_week_teaser_html(tw):
+    ev_items = []
+    for ev in tw["events"][:3]:
+        ev_items.append(
+            f'<li><strong>{e(ev["title"])}</strong><br>'
+            f'<span class="meta">{e(ev["date"])} · {e(ev["county"])} County</span></li>'
+        )
+    return f"""<section class="section weekly-teaser" aria-labelledby="weekly-teaser-title"><div class="wrap">
+  <div class="teaser-grid">
+    <div class="teaser-card">
+      <p class="kicker">This Week in Florida Homeschooling · {e(tw["week_label"])}</p>
+      <h2 id="weekly-teaser-title">What&rsquo;s happening this week</h2>
+      <p>{e(tw["intro"])}</p>
+      <ul class="teaser-events">{"".join(ev_items)}</ul>
+      <p class="meta"><strong>Plus:</strong> Book pick (<em>{e(tw["book_pick"]["title"])}</em>), read-aloud pick, STEM pick, and a Step Up reminder.</p>
+      <p style="margin-top:14px"><a class="btn btn-primary" href="{url('this-week/')}">Read this week&rsquo;s full issue</a> <a class="btn btn-outline" href="{url('field-trips/')}">Browse all field trips</a></p>
+    </div>
+    {signup_box_html(compact=True)}
+  </div>
+</div></section>"""
+
+
+def build_this_week_page(tw):
+    ev_cards = []
+    for ev in tw["events"]:
+        county_link = f'<a href="{url("counties/" + ev["county_slug"] + "/")}">{e(ev["county"])} County</a>' if ev.get("county_slug") else e(ev["county"])
+        ev_cards.append(f"""<article class="card">
+  <div class="card-top"><span class="badge">{e(ev["county"])} County</span></div>
+  <h3>{e(ev["title"])}</h3>
+  <p class="meta"><strong>When:</strong> {e(ev["date"])}<br><strong>Where:</strong> {e(ev["place"])} ({county_link})</p>
+  <p>{e(ev["summary"])}</p>
+  <p class="card-actions"><a class="btn btn-outline btn-sm" href="{e(ev["source_url"])}" target="_blank" rel="noopener noreferrer">Official event page ({e(ev["source_name"])})</a></p>
+</article>""")
+
+    bp = tw["book_pick"]
+    ra = tw["read_aloud_pick"]
+    pp = tw["product_pick"]
+    st = tw["step_up_tip"]
+    st_sources = " · ".join(
+        f'<a href="{e(s["url"])}" target="_blank" rel="noopener noreferrer">{e(s["label"])}</a>'
+        for s in st["sources"]
+    )
+
+    body = f"""{page_hero("Weekly Florida Homeschool Roundup", "This Week in Florida Homeschooling", tw["week_label"] + " — " + tw["intro"])}
+<section class="section"><div class="wrap">
+  {amazon_note()}
+
+  <h2>Florida field trips &amp; events ({e(tw["week_label"])})</h2>
+  <p class="muted">Confirm times, park entry fees, and registration directly on each host&rsquo;s official page before heading out. Looking for more options? Browse our <a href="{url('field-trips/')}">statewide Field Trips &amp; Events calendar</a>.</p>
+  <div class="grid grid-2">{"".join(ev_cards)}</div>
+
+  <h2 style="margin-top:34px">This week&rsquo;s picks</h2>
+  <div class="pick-grid">
+    <article class="card">
+      <div class="card-top"><span class="badge">Book Pick of the Week</span></div>
+      <h3>{e(bp["title"])}</h3>
+      <p class="meta">by {e(bp["author"])} · {e(bp["ages"])}</p>
+      <p>{e(bp["why"])}</p>
+      <p class="card-actions">{amazon_link(bp["asin"], "View on Amazon")}</p>
+    </article>
+    <article class="card">
+      <div class="card-top"><span class="badge">Read-Aloud for Little Ones</span></div>
+      <h3>{e(ra["title"])}</h3>
+      <p class="meta">by {e(ra["author"])} · {e(ra["ages"])}</p>
+      <p>{e(ra["why"])}</p>
+      <p class="card-actions">{amazon_link(ra["asin"], "View on Amazon")}</p>
+    </article>
+    <article class="card">
+      <div class="card-top"><span class="badge">Highlighted Resource</span></div>
+      <h3>{e(pp["title"])}</h3>
+      <p class="meta">{e(pp["ages"])}</p>
+      <p>{e(pp["why"])}</p>
+      <p class="card-actions">{amazon_link(pp["asin"], "View on Amazon")}</p>
+    </article>
+  </div>
+
+  <aside class="tip-box" style="margin-top:30px">
+    <p class="kicker">Step Up Reminder</p>
+    <h2>{e(st["headline"])}</h2>
+    <p>{e(st["body"])}</p>
+    <p class="meta"><strong>Official sources:</strong> {st_sources} · <a href="{url('step-up-dates/')}">See full Step Up Key Dates calendar</a></p>
+  </aside>
+
+  <div style="margin-top:28px">
+    {signup_box_html(compact=False)}
+  </div>
+</div></section>"""
+    return layout("this-week/", "This Week in Florida Homeschooling",
+                  f"This Week in Florida Homeschooling ({tw['week_label']}): Florida field trips and events, book pick, read-aloud pick, STEM resource, and Step Up date reminder.", body)
+
+
+def build_step_up_dates_page(data):
+    status_labels = {
+        "upcoming": ("Upcoming", "status-upcoming"),
+        "active": ("Open / Active", "status-active"),
+        "past": ("Passed", "status-past"),
+        "tbd": ("Not Yet Announced", "status-tbd"),
+    }
+    jump = " · ".join(f'<a href="#{e(sec["id"])}">{e(sec["title"])}</a>' for sec in data["sections"])
+    sections_html = []
+    for sec in data["sections"]:
+        rows_html = []
+        for r in sec["rows"]:
+            lbl, cls = status_labels.get(r["status"], (r["status"], "status-tbd"))
+            rows_html.append(f"""<tr>
+  <td><strong>{e(r["date"])}</strong></td>
+  <td>{e(r["event"])}</td>
+  <td>{e(r["programs"])}</td>
+  <td><span class="status-pill {cls}">{e(lbl)}</span></td>
+  <td><a href="{e(r["source_url"])}" target="_blank" rel="noopener noreferrer">{e(r["source_label"])}</a></td>
+</tr>""")
+        sections_html.append(f"""<section class="county-sec" id="{e(sec["id"])}" style="margin-top:28px">
+  <h2>{e(sec["title"])}</h2>
+  <p>{e(sec["intro"])}</p>
+  <div class="table-wrap">
+    <table>
+      <thead><tr><th>Date / Window</th><th>Milestone</th><th>Programs</th><th>Status</th><th>Official Source</th></tr></thead>
+      <tbody>{"".join(rows_html)}</tbody>
+    </table>
+  </div>
+</section>""")
+
+    body = f"""{page_hero("Step Up For Students · 2026–27 & 2027–28", "Step Up For Students Key Dates Calendar", "Funding distribution dates, reimbursement windows, and application deadlines compiled solely from official Step Up For Students pages.")}
+<section class="section"><div class="wrap">
+  <p class="verified">Last checked: {e(data["last_checked"])}</p>
+  <aside class="note note-warn" role="note"><strong>Confirm in EMA:</strong> Scholarship schedules, capacity limits, and reimbursement rules can change without notice. Always confirm your family&rsquo;s exact deadlines inside your <a href="{e(data["ema_url"])}" target="_blank" rel="noopener noreferrer">Step Up EMA portal</a>. New to Step Up? Read our <a href="{url('step-up-guide/')}">plain-English Step Up PEP &amp; FES-UA Guide</a>.</aside>
+  <p class="meta"><strong>Jump to:</strong> {jump}</p>
+  {"".join(sections_html)}
+</div></section>"""
+    return layout("step-up-dates/", "Step Up For Students Key Dates Calendar",
+                  "Official 2026–27 and upcoming 2027–28 Step Up For Students quarterly funding dates, reimbursement windows, and application deadlines, with official source links.", body)
+
+
+def build_printables_page():
+    items = [
+        (
+            "Weekly Homeschool Planner",
+            "weekly-homeschool-planner.pdf",
+            "One-page Monday–Friday subject grid with weekly learning goals, field trips & co-op notes, supplies/library holds, and a quick Florida portfolio attendance checklist.",
+            "Best for: All grade levels · Weekly planning & annual evaluation records",
+        ),
+        (
+            "Homeschool Reading Log",
+            "homeschool-reading-log.pdf",
+            "Clean 18-row reading log for independent books, family read-alouds, and audiobooks, with columns for date finished, title, author, pages/minutes, and 5-star ratings.",
+            "Best for: Elementary through high school · Portfolio book lists",
+        ),
+        (
+            "Florida Field Trip Checklist & Log",
+            "field-trip-checklist.pdf",
+            "Pre-trip prep (including a Step Up EMA receipt reminder), Florida packing checklist, student reflection prompts, sketch box, and after-trip portfolio checklist.",
+            "Best for: State parks, museums & co-op outings · Keepsakes & evaluations",
+        ),
+    ]
+    cards = []
+    for title, fname, desc, best_for in items:
+        fpath = ROOT / "printables" / fname
+        size_kb = max(1, round(fpath.stat().st_size / 1024)) if fpath.exists() else 0
+        cards.append(f"""<article class="card">
+  <div class="card-top"><span class="badge">Free PDF · US Letter</span></div>
+  <h3>{e(title)}</h3>
+  <p class="pdf-meta">Size: {size_kb} KB · 1 page · Printer-friendly</p>
+  <p>{e(desc)}</p>
+  <p class="meta">{e(best_for)}</p>
+  <p class="card-actions"><a class="btn btn-primary btn-sm" href="{url('printables/' + fname)}" download>Download PDF ({size_kb} KB)</a> <a class="btn btn-outline btn-sm" href="{url('printables/' + fname)}" target="_blank" rel="noopener">Preview</a></p>
+</article>""")
+
+    body = f"""{page_hero("Free Downloads · Printer-Friendly PDFs", "Free Homeschool Printables", "Simple, clean US Letter PDFs designed for Florida homeschool families—no email wall, no signup required.")}
+<section class="section"><div class="wrap">
+  <div class="grid grid-3">{"".join(cards)}</div>
+  <aside class="tip-box" style="margin-top:28px">
+    <h2>Using printables for your Florida annual evaluation</h2>
+    <p>Under Florida Statute 1002.41, Home Education families maintain a portfolio of contemporaneously dated records and reading materials for two years. Slipping completed weekly planners, reading logs, and field trip reflections into a binder gives your <a href="{url('florida-homeschool-evaluators/')}">annual portfolio evaluator</a> a clear snapshot of the year.</p>
+    <p class="meta">Looking for book ideas to fill your reading log? Browse our <a href="{url('resources/books/')}">age-grouped Homeschool Book Lists</a>.</p>
+  </aside>
+</div></section>"""
+    return layout("printables/", "Free Homeschool Printables",
+                  "Free printer-friendly US Letter PDF printables for Florida homeschool families: a weekly homeschool planner, reading log, and field trip checklist.", body)
+
+
+def build_field_trips_page(data):
+    entries = data["entries"]
+    counties_seen = sorted({(it["county_slug"], it["county"]) for it in entries}, key=lambda x: (x[0] == "statewide", x[1]))
+    regions_seen = sorted({it["region"] for it in entries}, key=lambda r: (r == "Statewide", r))
+
+    county_opts = ['<option value="">All counties &amp; statewide</option>'] + [
+        f'<option value="{e(slug)}">{e(name)}{" County" if slug != "statewide" else ""}</option>'
+        for slug, name in counties_seen
+    ]
+    region_opts = ['<option value="">All Florida regions</option>'] + [
+        f'<option value="{e(r)}">{e(r)}</option>' for r in regions_seen
+    ]
+
+    cards = []
+    for it in entries:
+        county_badge = "Statewide" if it["county_slug"] == "statewide" else f'{it["county"]} County'
+        county_link = (
+            f'<a href="{url("counties/" + it["county_slug"] + "/")}">{e(it["county"])} County</a>'
+            if it["county_slug"] != "statewide"
+            else "Statewide"
+        )
+        stext = search_text(it["name"], it["city"], it["county"], it["region"], it["category"], it["schedule"], it["notes"])
+        cards.append(f"""<article class="card ft-card" data-county="{e(it["county_slug"])}" data-region="{e(it["region"])}" data-search="{stext}">
+  <div class="card-top">
+    <span class="badge">{e(it["region"])}</span>
+    <span class="badge">{e(it["category"])}</span>
+  </div>
+  <h3>{e(it["name"])}</h3>
+  <p class="meta"><strong>Location:</strong> {e(it["city"])} · {county_link}</p>
+  <p><strong>Schedule:</strong> {e(it["schedule"])}</p>
+  <p class="muted">{e(it["notes"])}</p>
+  <p class="card-actions"><a class="btn btn-outline btn-sm" href="{e(it["source_url"])}" target="_blank" rel="noopener noreferrer">Official program page</a></p>
+</article>""")
+
+    body = f"""{page_hero("Statewide Field Trips & Homeschool Days", "Florida Homeschool Field Trips & Events", f"{len(entries)} recurring museum homeschool days, zoos, aquariums, national monuments, and Florida State Parks programs across Florida. Filter by county, region, or keyword.")}
+<section class="section"><div class="wrap">
+  <p class="verified">Last checked: {e(data["last_checked"])}. Schedules and registration requirements can change—confirm current dates and rates on each venue&rsquo;s official page before visiting.</p>
+  <div class="ft-controls" role="region" aria-label="Filter field trips">
+    <div class="ft-field">
+      <label for="ft-county">Filter by County</label>
+      <select id="ft-county">{"".join(county_opts)}</select>
+    </div>
+    <div class="ft-field">
+      <label for="ft-region">Filter by Region</label>
+      <select id="ft-region">{"".join(region_opts)}</select>
+    </div>
+    <div class="ft-field">
+      <label for="ft-search">Search venues or topics</label>
+      <input type="search" id="ft-search" placeholder="e.g., aquarium, space, planetarium, ranger…">
+    </div>
+  </div>
+  <p id="ft-count" class="count" aria-live="polite">Showing {len(entries)} of {len(entries)} field trip programs</p>
+  <div id="ft-list" class="grid grid-2">{"".join(cards)}</div>
+  <p id="ft-empty" class="empty" hidden>No field trips match that filter yet. Try switching the county filter to &ldquo;All counties &amp; statewide&rdquo; or clearing your search.</p>
+  <aside class="tip-box" style="margin-top:28px">
+    <h2>Planning a trip?</h2>
+    <p>Grab our free <a href="{url('printables/field-trip-checklist.pdf')}" download>Florida Field Trip Checklist &amp; Log (PDF)</a> before you go, or check <a href="{url('this-week/')}">This Week in Florida Homeschooling</a> for dated events happening right now.</p>
+  </aside>
+</div></section>"""
+    return layout("field-trips/", "Florida Homeschool Field Trips & Events Calendar",
+                  f"Statewide directory of {len(entries)} recurring Florida museum homeschool days, zoos, aquariums, and state park programs, filterable by county and region.", body)
+
+
 def main():
     providers = load("providers-hillsborough.json")
     evaluators = load("evaluators-florida.json")
     coops = load("coops-hillsborough.json")
     curricula = load("curricula.json")
     advanced = load("advanced-courses.json")
+    this_week = load("this-week.json")
+    step_up_dates = load("step-up-dates.json")
+    field_trips = load("field-trips.json")
 
     counties = load_counties()
     _LD_CONTEXT["counties"] = {c["slug"]: c for c in counties}
     _LD_CONTEXT["counties"]["hillsborough"] = hillsborough_county(providers, coops)
     _LD_CONTEXT["evaluators"] = evaluators
-    write("index.html", build_index(providers, evaluators, coops, curricula, counties, advanced))
+    write("index.html", build_index(providers, evaluators, coops, curricula, counties, advanced, this_week))
     write("counties/index.html", build_counties_hub(providers, coops, counties))
     write("counties/hillsborough/index.html", build_county_page(hillsborough_county(providers, coops), evaluators))
     for county in counties:
@@ -1877,6 +2228,10 @@ def main():
     write("resources/index.html", build_resources_page(load("resources.json")))
     write("resources/books/index.html", build_books_page(load("books.json")))
     write("ai/index.html", build_ai_page())
+    write("this-week/index.html", build_this_week_page(this_week))
+    write("step-up-dates/index.html", build_step_up_dates_page(step_up_dates))
+    write("printables/index.html", build_printables_page())
+    write("field-trips/index.html", build_field_trips_page(field_trips))
     write("for-providers/index.html", build_providers_page())
     write("privacy/index.html", build_privacy_page())
     write("terms/index.html", build_terms_page())
@@ -1890,7 +2245,7 @@ def main():
     urls = [SITE["base_url"] + p["path"] for p in SITE["pages"]]
     urls.append(SITE["base_url"] + "counties/")
     urls.append(SITE["base_url"] + "curricula/")
-    urls.extend(SITE["base_url"] + p for p in ("resources/", "resources/books/", "ai/"))
+    urls.extend(SITE["base_url"] + p for p in ("this-week/", "step-up-dates/", "printables/", "field-trips/", "resources/", "resources/books/", "ai/"))
     urls.extend(SITE["base_url"] + p for p in ("privacy/", "terms/", "disclosure/"))
     urls.append(SITE["base_url"] + "counties/hillsborough/")
     urls.extend(SITE["base_url"] + "counties/" + c["slug"] + "/" for c in counties)

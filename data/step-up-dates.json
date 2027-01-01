@@ -1,0 +1,154 @@
+{
+  "last_checked": "January 1, 2027",
+  "ema_url": "https://ema.stepupforstudents.org/",
+  "sections": [
+    {
+      "id": "funding-2026-27",
+      "title": "2026–27 Quarterly Funding Distribution",
+      "intro": "Dates by which Step Up For Students receives quarterly funds from the Florida Department of Education (FLDOE). Step Up states it takes up to two weeks after receipt for student accounts to be funded. Families must also complete the quarterly Public School Attestation (deadlines align with quarterly funding dates).",
+      "rows": [
+        {
+          "date": "August 1, 2026 (Renewal) / September 1, 2026 (New & late renewals)",
+          "event": "Quarter 1 Funding (July 1 – September 30, 2026)",
+          "programs": "PEP, Unique Abilities (FES-UA), Private School",
+          "status": "past",
+          "source_label": "Step Up 2026–27 Deadlines & Payment Schedules FAQ",
+          "source_url": "https://www.stepupforstudents.org/faq/faqs-for-2026-27-scholarship-deadlines-and-payment-schedules/"
+        },
+        {
+          "date": "November 1, 2026",
+          "event": "Quarter 2 Funding (October 1 – December 31, 2026)",
+          "programs": "All funded students (PEP, FES-UA, Private School)",
+          "status": "past",
+          "source_label": "Step Up 2026–27 Deadlines & Payment Schedules FAQ",
+          "source_url": "https://www.stepupforstudents.org/faq/faqs-for-2026-27-scholarship-deadlines-and-payment-schedules/"
+        },
+        {
+          "date": "February 1, 2027",
+          "event": "Quarter 3 Funding (January 1 – March 31, 2027)",
+          "programs": "All funded students (PEP, FES-UA, Private School)",
+          "status": "upcoming",
+          "source_label": "Step Up 2026–27 Deadlines & Payment Schedules FAQ",
+          "source_url": "https://www.stepupforstudents.org/faq/faqs-for-2026-27-scholarship-deadlines-and-payment-schedules/"
+        },
+        {
+          "date": "April 1, 2027",
+          "event": "Quarter 4 Funding (April 1 – June 30, 2027)",
+          "programs": "All funded students (PEP, FES-UA, Private School)",
+          "status": "upcoming",
+          "source_label": "Step Up 2026–27 Deadlines & Payment Schedules FAQ",
+          "source_url": "https://www.stepupforstudents.org/faq/faqs-for-2026-27-scholarship-deadlines-and-payment-schedules/"
+        }
+      ]
+    },
+    {
+      "id": "reimbursements-2026-27",
+      "title": "2026–27 Spending & Reimbursement Windows",
+      "intro": "Reimbursements are tied to the school year in which eligible purchases are made. Processing may take up to 60 days. Account balance caps apply at each quarter's deadline (PEP: $24,000; FES-UA: $50,000).",
+      "rows": [
+        {
+          "date": "October 31, 2026",
+          "event": "2025–26 Reimbursement Request Deadline (for purchases July 1, 2025 – June 30, 2026)",
+          "programs": "PEP & ESA scholarships",
+          "status": "past",
+          "source_label": "Step Up PEP Reimbursement",
+          "source_url": "https://www.stepupforstudents.org/scholarships/personalized-education-program/reimbursement/"
+        },
+        {
+          "date": "July 1, 2026 – June 30, 2027",
+          "event": "2026–27 Eligible Purchase & Spending Window",
+          "programs": "PEP, FES-UA, Private School",
+          "status": "active",
+          "source_label": "Step Up PEP Reimbursement",
+          "source_url": "https://www.stepupforstudents.org/scholarships/personalized-education-program/reimbursement/"
+        },
+        {
+          "date": "July 1, 2026 – July 31, 2027",
+          "event": "2026–27 Reimbursement Request Submission Window (including eligible pre-year purchases and qualifying advance services)",
+          "programs": "PEP & ESA scholarships",
+          "status": "active",
+          "source_label": "Step Up PEP Reimbursement",
+          "source_url": "https://www.stepupforstudents.org/scholarships/personalized-education-program/reimbursement/"
+        },
+        {
+          "date": "July 31, 2027",
+          "event": "Final Deadline to Submit 2026–27 Reimbursement Requests",
+          "programs": "PEP & ESA scholarships",
+          "status": "upcoming",
+          "source_label": "Step Up 2026–27 Deadlines & Payment Schedules FAQ",
+          "source_url": "https://www.stepupforstudents.org/faq/faqs-for-2026-27-scholarship-deadlines-and-payment-schedules/"
+        }
+      ]
+    },
+    {
+      "id": "other-2026-27",
+      "title": "Other 2026–27 Application, Enrollment & Exception Dates",
+      "intro": "Note: PEP and Unique Abilities (FES-UA) students do not require private school EMA enrollment.",
+      "rows": [
+        {
+          "date": "January 15, 2027",
+          "event": "Private School EMA Enrollment Deadline (for students not yet enrolled after Quarter 3 to be considered for any 2026–27 funding)",
+          "programs": "Private School Scholarship",
+          "status": "upcoming",
+          "source_label": "Step Up 2026–27 Deadlines & Payment Schedules FAQ",
+          "source_url": "https://www.stepupforstudents.org/faq/faqs-for-2026-27-scholarship-deadlines-and-payment-schedules/"
+        },
+        {
+          "date": "February 15, 2027",
+          "event": "Quarter 4 Private School Transfer EMA Enrollment Deadline",
+          "programs": "Private School Scholarship (transfers)",
+          "status": "upcoming",
+          "source_label": "Step Up 2026–27 Deadlines & Payment Schedules FAQ",
+          "source_url": "https://www.stepupforstudents.org/faq/faqs-for-2026-27-scholarship-deadlines-and-payment-schedules/"
+        },
+        {
+          "date": "April 15, 2027 (follow-up due May 15, 2027)",
+          "event": "Exception Application Deadline (certain Private School and PEP students; funding not guaranteed)",
+          "programs": "Private School Scholarship, PEP",
+          "status": "upcoming",
+          "source_label": "Step Up 2026–27 Deadlines & Payment Schedules FAQ",
+          "source_url": "https://www.stepupforstudents.org/faq/faqs-for-2026-27-scholarship-deadlines-and-payment-schedules/"
+        }
+      ]
+    },
+    {
+      "id": "year-2027-28",
+      "title": "Upcoming 2027–28 School Year Dates",
+      "intro": "Official 2027–28 dates published by Step Up For Students as of January 1, 2027. Items not yet published officially are marked below.",
+      "rows": [
+        {
+          "date": "Open now",
+          "event": "2027–28 Scholarship Interest List (sign up for official launch alerts)",
+          "programs": "PEP, FES-UA, Private School",
+          "status": "active",
+          "source_label": "Step Up 2027–28 Scholarship Interest List",
+          "source_url": "https://go.stepupforstudents.org/scholarship-interest-list-2027-28"
+        },
+        {
+          "date": "February 1, 2027",
+          "event": "2027–28 Personalized Education Program (PEP) Applications Open",
+          "programs": "PEP Scholarship",
+          "status": "upcoming",
+          "source_label": "Step Up Personalized Education Program (PEP)",
+          "source_url": "https://www.stepupforstudents.org/scholarships/personalized-education-program/"
+        },
+        {
+          "date": "Not yet announced",
+          "event": "2027–28 Unique Abilities (FES-UA) Application Opening & Capacity Deadlines",
+          "programs": "Unique Abilities (FES-UA)",
+          "status": "tbd",
+          "source_label": "Step Up Unique Abilities Apply",
+          "source_url": "https://www.stepupforstudents.org/scholarships/unique-abilities/apply/"
+        },
+        {
+          "date": "Not yet announced",
+          "event": "2027–28 Renewal Deadlines, Student Learning Plan (SLP) Deadlines, Quarterly Funding Schedule & Reimbursement Deadlines",
+          "programs": "PEP, FES-UA, Private School",
+          "status": "tbd",
+          "source_label": "Step Up 2026–27 Deadlines & Payment Schedules FAQ",
+          "source_url": "https://www.stepupforstudents.org/faq/faqs-for-2026-27-scholarship-deadlines-and-payment-schedules/"
+        }
+      ]
+    }
+  ]
+}
