@@ -526,19 +526,94 @@ def search_text(*parts):
     return e(" ".join(flat).lower())
 
 
+
+GROUP_DEFS = [
+    ("coop", "Co-ops & Hybrid"),
+    ("tutoring", "Tutoring"),
+    ("stem", "STEM"),
+    ("arts", "Arts & Music"),
+    ("sports", "Sports & PE"),
+]
+
+
+def listing_groups(item, kind="provider"):
+    text = " ".join([
+        item.get("category") or "",
+        item.get("type") or "",
+        " ".join(item.get("tags") or []),
+    ]).lower()
+    groups = []
+    if kind == "coop" or re.search(r"co-?op|hybrid|micro-?school|learning pods?|\bpods\b|drop-off|instructional program|umbrella|learning center", text):
+        groups.append("coop")
+    if re.search(r"tutor|test prep", text):
+        groups.append("tutoring")
+    if re.search(r"\bstem\b|\bsteam\b|robot|coding|\bscience\b", text):
+        groups.append("stem")
+    arts_text = text.replace("martial arts", " ")
+    if re.search(r"\bart|\bmusic|theat|performing|\bpiano|\bdance|\bguitar|\bviolin", arts_text):
+        groups.append("arts")
+    if re.search(r"sport|\bpe\b|fitness|basketball|soccer|martial|karate|swim|jiu", text):
+        groups.append("sports")
+    return groups
+
+
+def short_location(loc):
+    loc = loc or ""
+    if " (" in loc:
+        return loc.split(" (", 1)[0]
+    return loc
+
+
+def preview_text(text, n=180):
+    text = (text or "").strip()
+    if len(text) <= n:
+        return text, False
+    cut = text[:n].rsplit(" ", 1)[0].rstrip(" ,;:")
+    return cut + "…", True
+
+
+def listing_more(summary, location, short_loc, note, tags):
+    bits = []
+    if summary:
+        bits.append(f"<p>{e(summary)}</p>")
+    if location and location != short_loc:
+        bits.append(f'<p class="meta">📍 {e(location)}</p>')
+    if note:
+        bits.append(f'<p class="su-note">{e(note)}</p>')
+    if tags:
+        bits.append(f'<div class="card-tags">{chips(tags)}</div>')
+    if not bits:
+        return ""
+    return '<details class="listing-more"><summary>More details</summary>' + "".join(bits) + "</details>"
+
+
 def provider_card(p):
     su = p.get("step_up", "not-stated")
-    su_class = su_badge_class(su)
     label = p.get("step_up_label") or STEP_UP_LABELS.get(su, "Confirm in EMA / directly")
     mentions = su not in ("not-stated", "confirm")
-    return f"""<article class="card listing" data-search="{search_text(p['name'], p['location'], p.get('category'), p.get('tags'), p['summary'], p.get('areas'), p.get('step_up_note'))}" data-category="{e(p.get('category', ''))}" data-stepup="{'yes' if mentions else 'no'}" data-su-tier="{su_tier(su)}">
-  <div class="card-top"><span class="badge">{e(p.get('category', ''))}</span><span class="badge {su_class}">{e(label)}</span></div>
+    loc = p.get("location") or ""
+    short = short_location(loc)
+    summary = p.get("summary") or ""
+    preview, truncated = preview_text(summary)
+    tags = list(p.get("tags") or [])
+    shown_tags = tags[:2]
+    extra_tags = tags[2:]
+    note = p.get("step_up_note") or ""
+    more = ""
+    if truncated or (loc and loc != short) or note or extra_tags:
+        more = listing_more(summary if truncated else "", loc, short, note, extra_tags)
+    cat = p.get("category") or ""
+    meta_bits = [b for b in (short, cat) if b]
+    groups = " ".join(listing_groups(p, "provider"))
+    tag_html = f'<div class="card-tags">{chips(shown_tags)}</div>' if shown_tags else ""
+    return f"""<article class="card listing listing-compact" data-search="{search_text(p['name'], p['location'], p.get('category'), p.get('tags'), p['summary'], p.get('areas'), p.get('step_up_note'))}" data-category="{e(cat)}" data-groups="{e(groups)}" data-stepup="{'yes' if mentions else 'no'}" data-su-tier="{su_tier(su)}">
   <h3>{e(p['name'])}</h3>
-  <p class="meta">📍 {e(p['location'])}</p>
-  <p>{e(p['summary'])}</p>
-  <p class="su-note">{e(p.get('step_up_note', ''))}</p>
-  <div class="card-tags">{chips(p.get('tags', []))}</div>
-  <div class="card-actions">{ext_link(p['url'])}</div>
+  <p class="listing-meta">{e(" · ".join(meta_bits))}</p>
+  <p class="listing-su">{e(label)}</p>
+  <p class="listing-preview">{e(preview)}</p>
+  {tag_html}
+  {more}
+  <div class="card-actions">{ext_link(p['url'])}<span class="source-note">Source: provider's website</span></div>
 </article>"""
 
 
@@ -555,23 +630,32 @@ def evaluator_card(v):
 
 
 def coop_card(c, show_step_up=False):
-    badge = ""
     su_attr = ""
+    label = ""
     note = ""
     if show_step_up or c.get("step_up"):
         su = c.get("step_up", "not-stated")
-        su_class = su_badge_class(su)
         label = c.get("step_up_label") or STEP_UP_LABELS.get(su, "Confirm in EMA / directly")
-        badge = f'<span class="badge {su_class}">{e(label)}</span>'
         su_attr = ' data-stepup="%s" data-su-tier="%s"' % ("yes" if su not in ("not-stated", "confirm") else "no", su_tier(su))
-        if c.get("step_up_note"):
-            note = f'<p class="su-note">{e(c["step_up_note"])}</p>'
-    return f"""<article class="card listing" data-search="{search_text(c['name'], c['location'], c['type'], c['summary'], c.get('areas'), c.get('step_up_note'))}" data-category="{e(c['type'])}"{su_attr}>
-  <div class="card-top"><span class="badge">{e(c['type'])}</span>{badge}</div>
+        note = c.get("step_up_note") or ""
+    loc = c.get("location") or ""
+    short = short_location(loc)
+    summary = c.get("summary") or ""
+    preview, truncated = preview_text(summary)
+    more = ""
+    if truncated or (loc and loc != short) or note:
+        more = listing_more(summary if truncated else "", loc, short, note, [])
+    kind = c.get("type") or ""
+    meta_bits = [b for b in (short, kind) if b]
+    groups = " ".join(listing_groups(c, "coop"))
+    su_html = f'<p class="listing-su">{e(label)}</p>' if label else ""
+    return f"""<article class="card listing listing-compact" data-search="{search_text(c['name'], c['location'], c['type'], c['summary'], c.get('areas'), c.get('step_up_note'))}" data-category="{e(kind)}" data-groups="{e(groups)}"{su_attr}>
   <h3>{e(c['name'])}</h3>
-  <p class="meta">📍 {e(c['location'])}</p>
-  <p>{e(c['summary'])}</p>
-{('  ' + note + chr(10)) if note else ''}  <div class="card-actions">{ext_link(c['url'])}</div>
+  <p class="listing-meta">{e(" · ".join(meta_bits))}</p>
+  {su_html}
+  <p class="listing-preview">{e(preview)}</p>
+  {more}
+  <div class="card-actions">{ext_link(c['url'])}<span class="source-note">Source: provider's website</span></div>
 </article>"""
 
 
@@ -585,8 +669,9 @@ def tier_filter(listings, prefix="f", get_su=None):
     opts = [
         ("all", f"All ({len(listings)})"),
         ("direct", f"Step Up Direct Pay / Approved ({n_direct})"),
-        ("reimb", f"Reimbursement-ready ({n_reimb})"),
     ]
+    if n_reimb:
+        opts.append(("reimb", f"Reimbursement-ready ({n_reimb})"))
     btns = "".join(
         f'<button type="button" class="seg-btn{" is-active" if v == "all" else ""}" data-tier="{v}" aria-pressed="{"true" if v == "all" else "false"}">{e(t)}</button>'
         for v, t in opts
@@ -757,6 +842,10 @@ def build_index(providers, evaluators, coops, curricula, counties=None, advanced
         for kind, name, loc, link, summ, cat in all_items
     )
     county_cards = county_cards_html(providers, coops, counties)
+    home_county_options = '<option value="hillsborough">Hillsborough County</option>' + "".join(
+        f'<option value="{e(c["slug"])}">{e(c["name"])} County</option>'
+        for c in sorted(counties, key=lambda c: c["name"])
+    )
     live_counties = 1 + len(counties)
     provider_total = len(providers["listings"]) + sum(len(c.get("providers", [])) for c in counties)
     coop_total = len(coops["listings"]) + sum(len(c.get("coops", [])) for c in counties)
@@ -770,8 +859,16 @@ def build_index(providers, evaluators, coops, curricula, counties=None, advanced
   </div>
   <div class="home-search-block">
     <div class="hero-search">
-      <label class="sr-only" for="home-search">Search the directory</label>
-      <input type="search" id="home-search" class="search search-lg" placeholder="Search providers, evaluators, co-ops, curriculum…" autocomplete="off">
+      <form class="combo-search" id="home-combo" role="search" action="{url('counties/')}" method="get">
+        <label class="sr-only" for="home-search">Search the directory</label>
+        <input type="search" id="home-search" name="q" class="search search-lg" placeholder="Search providers, co-ops, evaluators…" autocomplete="off">
+        <label class="sr-only" for="home-county">Choose a county</label>
+        <select id="home-county" name="county" class="select">
+          <option value="">All {live_counties} counties</option>
+          {home_county_options}
+        </select>
+        <button type="submit" class="btn btn-primary combo-submit">Search</button>
+      </form>
       <ul id="home-results" class="results" hidden>{idx}</ul>
       <p id="home-count" class="count" aria-live="polite"></p>
     </div>
@@ -1550,6 +1647,46 @@ table.qf-compare thead a{color:#ffd97a}
 }
 @media(prefers-reduced-motion:reduce){.start-tile{transition:none}.start-tile:hover{transform:none}}
 @media print{.mobile-menu{display:none!important}}
+
+/* Batch 2: compact listing cards, combined search, filter chips */
+[hidden]{display:none!important}
+.show-more-wrap:has([hidden]){display:none}
+
+.teaser-grid > * { min-width: 0; }
+.teaser-card, .signup-box { min-width: 0; overflow-wrap: anywhere; }
+.signup-box code { overflow-wrap: anywhere; word-break: break-word; }
+.listing-compact { padding: 16px 18px; }
+.listing-compact h3 { margin: 0 0 .25em; }
+.listing-meta { margin: 0 0 .35em; color: var(--muted); font-size: .92rem; }
+.listing-su { margin: .15em 0 .4em; color: var(--navy); font-size: .9rem; font-weight: 650; }
+.listing-preview { margin: .2em 0 .4em; display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
+.listing-more { margin: .2em 0 .4em; }
+.listing-more summary { cursor: pointer; color: var(--teal-d); font-weight: 700; font-size: .92rem; min-height: 32px; }
+.listing-more p { margin: .4em 0; }
+.source-note { display: block; margin-top: 6px; color: var(--muted); font-size: .82rem; }
+.listing.is-deferred { display: none !important; }
+.show-more-wrap { margin: 16px 0 0; }
+.combo-search { display: grid; gap: 8px; min-width: 0; }
+.combo-row { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 8px; align-items: center; }
+#home-combo { grid-template-columns: minmax(0, 1fr); }
+.combo-submit { min-height: 44px; white-space: nowrap; }
+.chip-row { display: flex; gap: 8px; overflow-x: auto; padding: 10px 0 4px; -webkit-overflow-scrolling: touch; }
+.filter-chip { flex: none; min-height: 40px; padding: 7px 12px; border-radius: 999px; border: 1.5px solid var(--teal); background: #fff; color: var(--teal-d); font: inherit; font-weight: 700; font-size: .9rem; cursor: pointer; }
+.filter-chip.is-active, .filter-chip[aria-pressed="true"] { background: var(--navy); border-color: var(--navy); color: #fff; }
+.more-filters { margin-top: 8px; background: #fff; border: 1px solid var(--line); border-radius: 12px; padding: 4px 12px; }
+.more-filters summary { cursor: pointer; font-weight: 700; color: var(--navy); min-height: 40px; display: flex; align-items: center; }
+.more-filters-body { display: grid; gap: 8px; padding: 4px 0 10px; }
+.more-filters-body label { font-weight: 700; color: var(--navy); font-size: .9rem; }
+.active-filters { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 8px; }
+.active-chip { display: inline-flex; align-items: center; gap: 6px; min-height: 36px; padding: 4px 10px; border-radius: 999px; border: 1px solid var(--line); background: var(--sun-soft); color: var(--navy); font: inherit; font-size: .88rem; cursor: pointer; }
+.filter-status { display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap; margin-top: 6px; }
+.clear-filters { border: 0; background: none; color: var(--teal-d); font: inherit; font-weight: 700; text-decoration: underline; cursor: pointer; min-height: 40px; }
+@media (min-width: 720px) {
+  #home-combo { grid-template-columns: minmax(0, 1.4fr) minmax(180px, .8fr) auto; align-items: center; }
+}
+@media (max-width: 719px) {
+  .combo-row { grid-template-columns: minmax(0, 1fr); }
+}
 """
 
 JS = r"""(function(){
@@ -1667,28 +1804,360 @@ JS = r"""(function(){
   }
   var ftCounty=document.getElementById('ft-county');
   if(ftCounty){
+    var ftCat='';
+    var ftChipBtns=document.querySelectorAll('[data-ft-category]');
+    var ftClear=document.getElementById('ft-clear');
     var ftRegion=document.getElementById('ft-region'), ftSearch=document.getElementById('ft-search'), ftCards=document.querySelectorAll('#ft-list .ft-card'), ftCount=document.getElementById('ft-count'), ftEmpty=document.getElementById('ft-empty');
     try{
-      var qp=new URLSearchParams(window.location.search).get('county');
+      var params=new URLSearchParams(window.location.search);
+      var qp=params.get('county');
       if(qp){ftCounty.value=qp;}
+      var rp=params.get('region');
+      if(rp){ftRegion.value=rp;}
+      var sq=params.get('q');
+      if(sq){ftSearch.value=sq;}
+      var cq=params.get('category');
+      if(cq){
+        ftCat=cq;
+        ftChipBtns.forEach(function(x){
+          var on=(x.getAttribute('data-ft-category')||'')===ftCat;
+          x.classList.toggle('is-active', on);
+          x.setAttribute('aria-pressed', on?'true':'false');
+        });
+      }
     }catch(err){}
     function applyFT(){
       var c=ftCounty.value, reg=ftRegion.value, toks=tokens(ftSearch.value), n=0;
       ftCards.forEach(function(card){
-        var ok=(!c||card.getAttribute('data-county')===c||card.getAttribute('data-county')==='statewide'&&c==='statewide')
+        var county=card.getAttribute('data-county');
+        var ok=(!c||county===c||county==='statewide'&&c==='statewide')
           &&(!reg||card.getAttribute('data-region')===reg)
+          &&(!ftCat||card.getAttribute('data-category')===ftCat)
           &&matches(card,toks);
         card.hidden=!ok;
         if(ok)n++;
       });
       ftCount.textContent='Showing '+n+' of '+ftCards.length+' field trip programs';
       ftEmpty.hidden=n!==0;
+      if(ftClear) ftClear.hidden=!(c||reg||ftSearch.value.trim()||ftCat);
+      setQuery({county:c, region:reg, q:ftSearch.value.trim(), category:ftCat});
+    }
+    ftChipBtns.forEach(function(btn){
+      btn.addEventListener('click', function(){
+        ftCat=btn.getAttribute('data-ft-category')||'';
+        ftChipBtns.forEach(function(x){
+          var on=x===btn;
+          x.classList.toggle('is-active', on);
+          x.setAttribute('aria-pressed', on?'true':'false');
+        });
+        applyFT();
+      });
+    });
+    if(ftClear){
+      ftClear.addEventListener('click', function(){
+        ftCounty.value='';
+        ftRegion.value='';
+        ftSearch.value='';
+        ftCat='';
+        ftChipBtns.forEach(function(x){
+          var on=(x.getAttribute('data-ft-category')||'')==='';
+          x.classList.toggle('is-active', on);
+          x.setAttribute('aria-pressed', on?'true':'false');
+        });
+        applyFT();
+      });
     }
     ftCounty.addEventListener('change',applyFT);
     ftRegion.addEventListener('change',applyFT);
     ftSearch.addEventListener('input',applyFT);
     applyFT();
   }
+
+  function setQuery(params){
+    try {
+      var url = new URL(window.location.href);
+      Object.keys(params).forEach(function(k){
+        var v = params[k];
+        if(v) url.searchParams.set(k, v);
+        else url.searchParams.delete(k);
+      });
+      history.replaceState(null, '', url.pathname + url.search + url.hash);
+    } catch (err) {}
+  }
+  function readParam(name){
+    try { return new URLSearchParams(window.location.search).get(name) || ''; }
+    catch (err) { return ''; }
+  }
+
+  var homeCombo = document.getElementById('home-combo');
+  if(hs && homeCombo){
+    var homeCounty = document.getElementById('home-county');
+    var homeList = document.getElementById('home-results');
+    var homeItems = homeList.querySelectorAll('.result');
+    var homeCount = document.getElementById('home-count');
+    function homeCountyMatch(li){
+      var slug = homeCounty ? homeCounty.value : '';
+      if(!slug) return true;
+      var a = li.querySelector('a');
+      var href = a ? a.getAttribute('href') || '' : '';
+      return href.indexOf('/counties/' + slug + '/') !== -1;
+    }
+    function applyHome(){
+      var toks = tokens(hs.value), n = 0;
+      var slug = homeCounty ? homeCounty.value : '';
+      if(!toks.length){
+        homeList.hidden = true;
+        homeCount.textContent = '';
+        setQuery({q:'', county: slug});
+        return;
+      }
+      homeItems.forEach(function(li){
+        var ok = matches(li, toks) && homeCountyMatch(li);
+        li.hidden = !ok;
+        if(ok) n++;
+      });
+      homeList.hidden = false;
+      homeCount.textContent = n ? n + ' match' + (n === 1 ? '' : 'es') : 'No matches. Try another word.';
+      setQuery({q: hs.value.trim(), county: slug});
+    }
+    var initialQ = readParam('q');
+    var initialCounty = readParam('county');
+    if(initialQ) hs.value = initialQ;
+    if(initialCounty && homeCounty){
+      for(var i=0;i<homeCounty.options.length;i++){
+        if(homeCounty.options[i].value === initialCounty) homeCounty.value = initialCounty;
+      }
+    }
+    hs.addEventListener('input', applyHome);
+    if(homeCounty) homeCounty.addEventListener('change', applyHome);
+    homeCombo.addEventListener('submit', function(ev){
+      ev.preventDefault();
+      var slug = homeCounty ? homeCounty.value : '';
+      var q = hs.value.trim();
+      if(slug){
+        window.location.href = '/counties/' + encodeURIComponent(slug) + '/' + (q ? '?q=' + encodeURIComponent(q) : '');
+        return;
+      }
+      applyHome();
+    });
+    if(initialQ || initialCounty) applyHome();
+  }
+
+  var countyTools = document.querySelector('[data-county-tools]');
+  if(countyTools && countySearch){
+    var group = '';
+    var stepChip = false;
+    var tier = 'all';
+    var cat = '';
+    var expanded = false;
+    var providerScope = document.querySelector('#providers');
+    var providerCards = providerScope ? providerScope.querySelectorAll('.listing') : [];
+    var showMore = document.querySelector('[data-show-more]');
+    var catSelect = countyTools.querySelector('[data-provider-category]');
+    var tierBtns = countyTools.querySelectorAll('[data-tier]');
+    var activeBox = countyTools.querySelector('[data-active-filters]');
+    var clearBtn = countyTools.querySelector('[data-clear-filters]');
+    var groupButtons = countyTools.querySelectorAll('[data-group]');
+    var stepButton = countyTools.querySelector('[data-stepup-chip]');
+    var groupLabels = {coop:'Co-ops & Hybrid', tutoring:'Tutoring', stem:'STEM', arts:'Arts & Music', sports:'Sports & PE'};
+
+    function providerMatches(card){
+      var groups = (card.getAttribute('data-groups') || '').split(/\s+/);
+      var okGroup = !group || groups.indexOf(group) !== -1;
+      var okStep = !stepChip || card.getAttribute('data-stepup') === 'yes';
+      var okTier = tier === 'all' || card.getAttribute('data-su-tier') === tier;
+      var okCat = !cat || card.getAttribute('data-category') === cat;
+      return okGroup && okStep && okTier && okCat && countyOk(card);
+    }
+    function filtersActive(){
+      return !!(countySearch.value.trim() || group || stepChip || tier !== 'all' || cat);
+    }
+    function renderActive(){
+      if(!activeBox) return;
+      var bits = [];
+      if(countySearch.value.trim()) bits.push(['q', 'Search: ' + countySearch.value.trim()]);
+      if(group) bits.push(['group', groupLabels[group] || group]);
+      if(stepChip) bits.push(['stepup', 'Mentions Step Up']);
+      if(cat) bits.push(['cat', cat]);
+      if(tier === 'direct') bits.push(['tier', 'Step Up Direct Pay / Approved']);
+      if(tier === 'reimb') bits.push(['tier', 'Reimbursement-ready']);
+      activeBox.innerHTML = '';
+      bits.forEach(function(pair){
+        var b = document.createElement('button');
+        b.type = 'button';
+        b.className = 'active-chip';
+        b.setAttribute('data-remove', pair[0]);
+        b.textContent = pair[1] + ' ×';
+        activeBox.appendChild(b);
+      });
+      activeBox.hidden = bits.length === 0;
+      if(clearBtn) clearBtn.hidden = bits.length === 0;
+    }
+    function applyProviders(){
+      var n = 0, visible = 0;
+      var limit = !expanded && !filtersActive();
+      providerCards.forEach(function(card){
+        var ok = providerMatches(card);
+        card.hidden = !ok;
+        card.classList.remove('is-deferred');
+        if(ok){
+          n++;
+          visible++;
+          if(limit && visible > 18) card.classList.add('is-deferred');
+        }
+      });
+      if(showMore){
+        var deferred = providerScope ? providerScope.querySelectorAll('.listing.is-deferred').length : 0;
+        showMore.hidden = deferred === 0;
+      }
+      var cnt = countyTools.querySelector('[data-county-count]');
+      if(cnt) cnt.textContent = 'Showing ' + n + ' of ' + providerCards.length + ' listings';
+      renderActive();
+      setQuery({
+        q: countySearch.value.trim(),
+        group: group,
+        stepup: stepChip ? '1' : '',
+        tier: tier === 'all' ? '' : tier,
+        cat: cat
+      });
+    }
+    function refreshCounty(){
+      countyToks = tokens(countySearch.value);
+      applyProviders();
+      refreshers.forEach(function(f){ f(); });
+    }
+    groupButtons.forEach(function(btn){
+      btn.addEventListener('click', function(){
+        group = btn.getAttribute('data-group') || '';
+        groupButtons.forEach(function(x){
+          var on = x === btn;
+          x.classList.toggle('is-active', on);
+          x.setAttribute('aria-pressed', on ? 'true' : 'false');
+        });
+        expanded = false;
+        refreshCounty();
+      });
+    });
+    if(stepButton){
+      stepButton.addEventListener('click', function(){
+        stepChip = !stepChip;
+        stepButton.classList.toggle('is-active', stepChip);
+        stepButton.setAttribute('aria-pressed', stepChip ? 'true' : 'false');
+        refreshCounty();
+      });
+    }
+    tierBtns.forEach(function(b){
+      b.addEventListener('click', function(){
+        tier = b.getAttribute('data-tier') || 'all';
+        tierBtns.forEach(function(x){
+          var on = x === b;
+          x.classList.toggle('is-active', on);
+          x.setAttribute('aria-pressed', on ? 'true' : 'false');
+        });
+        refreshCounty();
+      });
+    });
+    if(catSelect){
+      catSelect.addEventListener('change', function(){
+        cat = catSelect.value;
+        refreshCounty();
+      });
+    }
+    countySearch.addEventListener('input', refreshCounty);
+    var countyForm = countyTools.querySelector('[data-county-form]');
+    if(countyForm) countyForm.addEventListener('submit', function(ev){ ev.preventDefault(); refreshCounty(); });
+    if(showMore){
+      showMore.addEventListener('click', function(){
+        expanded = true;
+        applyProviders();
+      });
+    }
+    if(activeBox){
+      activeBox.addEventListener('click', function(ev){
+        var btn = ev.target.closest('[data-remove]');
+        if(!btn) return;
+        var key = btn.getAttribute('data-remove');
+        if(key === 'q') countySearch.value = '';
+        if(key === 'group'){
+          group = '';
+          groupButtons.forEach(function(x){
+            var on = (x.getAttribute('data-group') || '') === '';
+            x.classList.toggle('is-active', on);
+            x.setAttribute('aria-pressed', on ? 'true' : 'false');
+          });
+        }
+        if(key === 'stepup'){
+          stepChip = false;
+          if(stepButton){ stepButton.classList.remove('is-active'); stepButton.setAttribute('aria-pressed','false'); }
+        }
+        if(key === 'cat'){ cat = ''; if(catSelect) catSelect.value = ''; }
+        if(key === 'tier'){
+          tier = 'all';
+          tierBtns.forEach(function(x){
+            var on = x.getAttribute('data-tier') === 'all';
+            x.classList.toggle('is-active', on);
+            x.setAttribute('aria-pressed', on ? 'true' : 'false');
+          });
+        }
+        refreshCounty();
+      });
+    }
+    if(clearBtn){
+      clearBtn.addEventListener('click', function(){
+        countySearch.value = '';
+        group = '';
+        stepChip = false;
+        tier = 'all';
+        cat = '';
+        expanded = false;
+        groupButtons.forEach(function(x){
+          var on = (x.getAttribute('data-group') || '') === '';
+          x.classList.toggle('is-active', on);
+          x.setAttribute('aria-pressed', on ? 'true' : 'false');
+        });
+        if(stepButton){ stepButton.classList.remove('is-active'); stepButton.setAttribute('aria-pressed','false'); }
+        if(catSelect) catSelect.value = '';
+        tierBtns.forEach(function(x){
+          var on = x.getAttribute('data-tier') === 'all';
+          x.classList.toggle('is-active', on);
+          x.setAttribute('aria-pressed', on ? 'true' : 'false');
+        });
+        refreshCounty();
+      });
+    }
+    var q0 = readParam('q');
+    var g0 = readParam('group');
+    var s0 = readParam('stepup');
+    var t0 = readParam('tier');
+    var c0 = readParam('cat');
+    if(q0) countySearch.value = q0;
+    if(g0 && groupLabels[g0]){
+      group = g0;
+      groupButtons.forEach(function(x){
+        var on = (x.getAttribute('data-group') || '') === group;
+        x.classList.toggle('is-active', on);
+        x.setAttribute('aria-pressed', on ? 'true' : 'false');
+      });
+    }
+    if(s0 === '1'){
+      stepChip = true;
+      if(stepButton){ stepButton.classList.add('is-active'); stepButton.setAttribute('aria-pressed','true'); }
+    }
+    if(t0 === 'direct' || t0 === 'reimb'){
+      tier = t0;
+      tierBtns.forEach(function(x){
+        var on = x.getAttribute('data-tier') === tier;
+        x.classList.toggle('is-active', on);
+        x.setAttribute('aria-pressed', on ? 'true' : 'false');
+      });
+    }
+    if(c0 && catSelect){
+      cat = c0;
+      catSelect.value = c0;
+    }
+    refreshCounty();
+  }
+
   // Mobile navigation: native details works without JavaScript.
   document.querySelectorAll('.mobile-menu').forEach(function(menu){
     var summary=menu.querySelector('summary');
@@ -1845,6 +2314,31 @@ def county_tabs(nprov, ncoop, neval):
     return f'<nav class="county-tabs" aria-label="Jump to a section of this county page">{items}</nav>'
 
 
+
+def provider_group_chips(providers):
+    counts = {key: 0 for key, _ in GROUP_DEFS}
+    mentions = 0
+    for item in providers:
+        for g in listing_groups(item, "provider"):
+            counts[g] += 1
+        su = item.get("step_up", "not-stated")
+        if su not in ("not-stated", "confirm"):
+            mentions += 1
+    chips_html = [
+        f'<button type="button" class="filter-chip is-active" data-group="" aria-pressed="true">All ({len(providers)})</button>'
+    ]
+    for key, label in GROUP_DEFS:
+        if counts[key]:
+            chips_html.append(
+                f'<button type="button" class="filter-chip" data-group="{key}" aria-pressed="false">{e(label)} ({counts[key]})</button>'
+            )
+    if mentions:
+        chips_html.append(
+            f'<button type="button" class="filter-chip" data-stepup-chip aria-pressed="false">Mentions Step Up ({mentions})</button>'
+        )
+    return '<div class="chip-row" data-group-chips role="group" aria-label="Filter providers">' + "".join(chips_html) + "</div>"
+
+
 def build_county_page(county, evaluators=None):
     evaluators = evaluators or {"listings": []}
     evals = evaluators["listings"]
@@ -1866,27 +2360,43 @@ def build_county_page(county, evaluators=None):
             f'<a href="{url(href)}">{e(label)}</a>' for label, href in county["legacy"]) + "</p>"
     body += f"""
 <section class="county-tools" data-county-tools><div class="wrap">
-  <label class="county-search-label" for="county-search">Search {e(name)} County listings</label>
-  <input type="search" id="county-search" class="search search-lg" data-county-search placeholder="Search {e(name)} providers, co-ops &amp; evaluators (e.g. math, art, online)" autocomplete="off">
-  <p class="count" data-county-count aria-live="polite"></p>
+  <form class="combo-search" role="search" data-county-form>
+    <label class="county-search-label" for="county-search">Search {e(name)} County listings</label>
+    <div class="combo-row">
+      <input type="search" id="county-search" name="q" class="search search-lg" data-county-search placeholder="Search {e(name)} providers, co-ops &amp; evaluators (e.g. math, art, online)" autocomplete="off">
+      <button type="submit" class="btn btn-primary combo-submit">Search</button>
+    </div>
+  </form>
+  {provider_group_chips(providers)}
+  <details class="more-filters">
+    <summary>More filters</summary>
+    <div class="more-filters-body">
+      <label for="p-category">Provider category</label>
+      <select id="p-category" class="select" data-provider-category><option value="">All categories</option>{"".join(f'<option value="{e(c)}">{e(c)}</option>' for c in prov_cats)}</select>
+      {tier_filter(providers, prefix="p")}
+    </div>
+  </details>
+  <div class="active-filters" data-active-filters hidden></div>
+  <div class="filter-status">
+    <p class="count" data-county-count aria-live="polite">Showing {len(providers)} of {len(providers)} listings</p>
+    <button type="button" class="clear-filters" data-clear-filters hidden>Clear filters</button>
+  </div>
+  <noscript><p class="muted small">All listings are shown below. Search and filters need JavaScript.</p></noscript>
   {county_tabs(len(providers), len(coops), len(evals))}
 </div></section>
 
 <section class="section section-alt county-sec" id="providers"><div class="wrap" data-listing-scope>
   <h2>Providers ({len(providers)})</h2>
   {ema_note()}
-  {filter_bar(prov_cats, f"Filter {name} providers", stepup=True, prefix="p")}
-  {tier_filter(providers, prefix="p")}
-  <div class="grid grid-3 listings">
+  <div class="grid grid-3 listings" data-provider-list>
   {prov_cards}
   </div>
+  <p class="show-more-wrap"><button type="button" class="btn btn-outline" data-show-more hidden>Show more providers</button></p>
   <p class="empty" data-filter-empty hidden>No listings match. Try a different search.</p>
 </div></section>
 
 <section class="section county-sec" id="coops"><div class="wrap" data-listing-scope>
   <h2>Co-ops &amp; Groups ({len(coops)})</h2>
-  {filter_bar(coop_types, f"Filter {name} co-ops and groups", stepup=True, prefix="c")}
-  {tier_filter(coops, prefix="c")}
   <div class="grid grid-3 listings">
   {coop_cards}
   </div>
@@ -2293,6 +2803,15 @@ def build_field_trips_page(data):
     region_opts = ['<option value="">All Florida regions</option>'] + [
         f'<option value="{e(r)}">{e(r)}</option>' for r in regions_seen
     ]
+    preferred = ["Science Museum", "Art & History Museum", "National & State Parks", "Aquarium & Marine Science", "Zoo & Wildlife"]
+    cat_counts = {}
+    for it in entries:
+        cat_counts[it["category"]] = cat_counts.get(it["category"], 0) + 1
+    ordered_cats = [c for c in preferred if c in cat_counts] + sorted(c for c in cat_counts if c not in preferred)
+    ft_category_chips = "".join(
+        f'<button type="button" class="filter-chip" data-ft-category="{e(c)}" aria-pressed="false">{e(c)} ({cat_counts[c]})</button>'
+        for c in ordered_cats
+    )
 
     cards = []
     for it in entries:
@@ -2303,7 +2822,7 @@ def build_field_trips_page(data):
             else "Statewide"
         )
         stext = search_text(it["name"], it["city"], it["county"], it["region"], it["category"], it["schedule"], it["notes"])
-        cards.append(f"""<article class="card ft-card" data-county="{e(it["county_slug"])}" data-region="{e(it["region"])}" data-search="{stext}">
+        cards.append(f"""<article class="card ft-card" data-county="{e(it["county_slug"])}" data-region="{e(it["region"])}" data-category="{e(it["category"])}" data-search="{stext}">
   <div class="card-top">
     <span class="badge">{e(it["region"])}</span>
     <span class="badge">{e(it["category"])}</span>
@@ -2332,7 +2851,14 @@ def build_field_trips_page(data):
       <input type="search" id="ft-search" placeholder="e.g., aquarium, space, planetarium, ranger…">
     </div>
   </div>
-  <p id="ft-count" class="count" aria-live="polite">Showing {len(entries)} of {len(entries)} field trip programs</p>
+  <div class="chip-row" data-ft-chips role="group" aria-label="Filter by category">
+    <button type="button" class="filter-chip is-active" data-ft-category="" aria-pressed="true">All ({len(entries)})</button>
+    {ft_category_chips}
+  </div>
+  <div class="filter-status">
+    <p id="ft-count" class="count" aria-live="polite">Showing {len(entries)} of {len(entries)} field trip programs</p>
+    <button type="button" class="clear-filters" id="ft-clear" hidden>Clear filters</button>
+  </div>
   <div id="ft-list" class="grid grid-2">{"".join(cards)}</div>
   <p id="ft-empty" class="empty" hidden>No field trips match that filter yet. Try switching the county filter to &ldquo;All counties &amp; statewide&rdquo; or clearing your search.</p>
   <aside class="tip-box" style="margin-top:28px">

@@ -241,95 +241,96 @@
 <p class="lead">Homeschool providers, enrichment classes, co-ops, and support groups in Charlotte County, including Port Charlotte, Punta Gorda, and Englewood.</p>
 </div></section>
 <section class="county-tools" data-county-tools><div class="wrap">
-  <label class="county-search-label" for="county-search">Search Charlotte County listings</label>
-  <input type="search" id="county-search" class="search search-lg" data-county-search placeholder="Search Charlotte providers, co-ops &amp; evaluators (e.g. math, art, online)" autocomplete="off">
-  <p class="count" data-county-count aria-live="polite"></p>
+  <form class="combo-search" role="search" data-county-form>
+    <label class="county-search-label" for="county-search">Search Charlotte County listings</label>
+    <div class="combo-row">
+      <input type="search" id="county-search" name="q" class="search search-lg" data-county-search placeholder="Search Charlotte providers, co-ops &amp; evaluators (e.g. math, art, online)" autocomplete="off">
+      <button type="submit" class="btn btn-primary combo-submit">Search</button>
+    </div>
+  </form>
+  <div class="chip-row" data-group-chips role="group" aria-label="Filter providers"><button type="button" class="filter-chip is-active" data-group="" aria-pressed="true">All (2)</button><button type="button" class="filter-chip" data-group="stem" aria-pressed="false">STEM (1)</button><button type="button" class="filter-chip" data-group="arts" aria-pressed="false">Arts &amp; Music (1)</button><button type="button" class="filter-chip" data-group="sports" aria-pressed="false">Sports &amp; PE (1)</button><button type="button" class="filter-chip" data-stepup-chip aria-pressed="false">Mentions Step Up (2)</button></div>
+  <details class="more-filters">
+    <summary>More filters</summary>
+    <div class="more-filters-body">
+      <label for="p-category">Provider category</label>
+      <select id="p-category" class="select" data-provider-category><option value="">All categories</option><option value="Homeschool Soccer &amp; Sports Academy">Homeschool Soccer &amp; Sports Academy</option><option value="Secular Homeschool Enrichment Classes">Secular Homeschool Enrichment Classes</option></select>
+      <div class="tier-filter" role="group" aria-label="Filter by Step Up payment option" data-filter-tier>
+  <span class="tier-label">Step Up payment:</span>
+  <div class="seg"><button type="button" class="seg-btn is-active" data-tier="all" aria-pressed="true">All (2)</button><button type="button" class="seg-btn" data-tier="direct" aria-pressed="false">Step Up Direct Pay / Approved (2)</button></div>
+  <p class="tier-help muted small">Reimbursement-ready listings are independent tutors or instructors who say they can provide the credentials and itemized receipts Step Up asks for. <a href="/step-up-guide/#reimbursement-ready">See the receipt &amp; credentials checklist</a>.</p>
+</div>
+    </div>
+  </details>
+  <div class="active-filters" data-active-filters hidden></div>
+  <div class="filter-status">
+    <p class="count" data-county-count aria-live="polite">Showing 2 of 2 listings</p>
+    <button type="button" class="clear-filters" data-clear-filters hidden>Clear filters</button>
+  </div>
+  <noscript><p class="muted small">All listings are shown below. Search and filters need JavaScript.</p></noscript>
   <nav class="county-tabs" aria-label="Jump to a section of this county page"><a class="county-tab" href="#providers">Providers <span class="tab-count">2</span></a><a class="county-tab" href="#coops">Co-ops &amp; Groups <span class="tab-count">4</span></a><a class="county-tab" href="#evaluators">Evaluators <span class="tab-count">7</span></a><a class="county-tab" href="#office">Home Ed Office</a></nav>
 </div></section>
 
 <section class="section section-alt county-sec" id="providers"><div class="wrap" data-listing-scope>
   <h2>Providers (2)</h2>
   <aside class="note note-warn" role="note"><strong>Before you buy:</strong> Scholarship approval can change. Before you buy, confirm the provider&#x27;s current direct-pay status and your eligibility inside your Step Up EMA portal.</aside>
-  <div class="filters" data-filter-root>
-  <label class="sr-only" for="p-search">Search listings</label>
-  <input type="search" id="p-search" class="search" data-filter-search placeholder="Filter Charlotte providers" autocomplete="off">
-  <label class="sr-only" for="p-category">Filter by category</label>
-  <select id="p-category" class="select" data-filter-category><option value="">All categories</option><option value="Homeschool Soccer &amp; Sports Academy">Homeschool Soccer &amp; Sports Academy</option><option value="Secular Homeschool Enrichment Classes">Secular Homeschool Enrichment Classes</option></select>
-  <label class="check"><input type="checkbox" id="p-stepup" data-filter-stepup> Only those that mention Step Up</label>
-  <p class="count" id="p-count" data-filter-count aria-live="polite"></p>
-</div>
-  <div class="tier-filter" role="group" aria-label="Filter by Step Up payment option" data-filter-tier>
-  <span class="tier-label">Step Up payment:</span>
-  <div class="seg"><button type="button" class="seg-btn is-active" data-tier="all" aria-pressed="true">All (2)</button><button type="button" class="seg-btn" data-tier="direct" aria-pressed="false">Step Up Direct Pay / Approved (2)</button><button type="button" class="seg-btn" data-tier="reimb" aria-pressed="false">Reimbursement-ready (0)</button></div>
-  <p class="tier-help muted small">Reimbursement-ready listings are independent tutors or instructors who say they can provide the credentials and itemized receipts Step Up asks for. <a href="/step-up-guide/#reimbursement-ready">See the receipt &amp; credentials checklist</a>.</p>
-</div>
-  <div class="grid grid-3 listings">
-  <article class="card listing" data-search="peace river homeschoolers port charlotte (classes at love your selfie studio) secular homeschool enrichment classes secular enrichment art stem creative secular homeschool classes and community in port charlotte, florida, offering hands-on, creative enrichment such as its monthly creative lab (art, science, history, and culture projects), in partnership with love your selfie studio. port charlotte charlotte its homepage says “step up for students direct provider” and “eligible families can use scholarship funds for approved programs and workshops through ema.”" data-category="Secular Homeschool Enrichment Classes" data-stepup="yes" data-su-tier="direct">
-  <div class="card-top"><span class="badge">Secular Homeschool Enrichment Classes</span><span class="badge badge-su">Says it is a Step Up direct-pay provider</span></div>
+  <div class="grid grid-3 listings" data-provider-list>
+  <article class="card listing listing-compact" data-search="peace river homeschoolers port charlotte (classes at love your selfie studio) secular homeschool enrichment classes secular enrichment art stem creative secular homeschool classes and community in port charlotte, florida, offering hands-on, creative enrichment such as its monthly creative lab (art, science, history, and culture projects), in partnership with love your selfie studio. port charlotte charlotte its homepage says “step up for students direct provider” and “eligible families can use scholarship funds for approved programs and workshops through ema.”" data-category="Secular Homeschool Enrichment Classes" data-groups="stem arts" data-stepup="yes" data-su-tier="direct">
   <h3>Peace River Homeschoolers</h3>
-  <p class="meta">📍 Port Charlotte (classes at Love Your SELFie Studio)</p>
-  <p>Secular homeschool classes and community in Port Charlotte, Florida, offering hands-on, creative enrichment such as its monthly Creative Lab (art, science, history, and culture projects), in partnership with Love Your SELFie Studio.</p>
-  <p class="su-note">Its homepage says “Step Up for Students Direct Provider” and “Eligible families can use scholarship funds for approved programs and workshops through EMA.”</p>
-  <div class="card-tags"><span class="chip">secular</span><span class="chip">enrichment</span><span class="chip">art</span><span class="chip">STEM</span><span class="chip">creative</span></div>
-  <div class="card-actions"><a class="btn btn-outline" href="https://www.peaceriverhomeschoolers.com/" target="_blank" rel="noopener noreferrer">Visit website <span aria-hidden="true">↗</span></a></div>
+  <p class="listing-meta">Port Charlotte · Secular Homeschool Enrichment Classes</p>
+  <p class="listing-su">Says it is a Step Up direct-pay provider</p>
+  <p class="listing-preview">Secular homeschool classes and community in Port Charlotte, Florida, offering hands-on, creative enrichment such as its monthly Creative Lab (art, science, history, and culture…</p>
+  <div class="card-tags"><span class="chip">secular</span><span class="chip">enrichment</span></div>
+  <details class="listing-more"><summary>More details</summary><p>Secular homeschool classes and community in Port Charlotte, Florida, offering hands-on, creative enrichment such as its monthly Creative Lab (art, science, history, and culture projects), in partnership with Love Your SELFie Studio.</p><p class="meta">📍 Port Charlotte (classes at Love Your SELFie Studio)</p><p class="su-note">Its homepage says “Step Up for Students Direct Provider” and “Eligible families can use scholarship funds for approved programs and workshops through EMA.”</p><div class="card-tags"><span class="chip">art</span><span class="chip">STEM</span><span class="chip">creative</span></div></details>
+  <div class="card-actions"><a class="btn btn-outline" href="https://www.peaceriverhomeschoolers.com/" target="_blank" rel="noopener noreferrer">Visit website <span aria-hidden="true">↗</span></a><span class="source-note">Source: provider's website</span></div>
 </article>
-<article class="card listing" data-search="fc way homeschool academy port charlotte, fl homeschool soccer &amp; sports academy soccer sports enrichment homeschool soccer academy from fc way soccer offering homeschool soccer sessions for homeschool families in port charlotte, fl. port charlotte charlotte fc way publishes a step up for students page for its programs. confirm current direct-pay status in ema before paying." data-category="Homeschool Soccer &amp; Sports Academy" data-stepup="yes" data-su-tier="direct">
-  <div class="card-top"><span class="badge">Homeschool Soccer &amp; Sports Academy</span><span class="badge badge-su">Says it is a Step Up direct-pay provider</span></div>
+<article class="card listing listing-compact" data-search="fc way homeschool academy port charlotte, fl homeschool soccer &amp; sports academy soccer sports enrichment homeschool soccer academy from fc way soccer offering homeschool soccer sessions for homeschool families in port charlotte, fl. port charlotte charlotte fc way publishes a step up for students page for its programs. confirm current direct-pay status in ema before paying." data-category="Homeschool Soccer &amp; Sports Academy" data-groups="sports" data-stepup="yes" data-su-tier="direct">
   <h3>FC Way Homeschool Academy</h3>
-  <p class="meta">📍 Port Charlotte, FL</p>
-  <p>Homeschool soccer academy from FC Way Soccer offering homeschool soccer sessions for homeschool families in Port Charlotte, FL.</p>
-  <p class="su-note">FC Way publishes a Step Up for Students page for its programs. Confirm current direct-pay status in EMA before paying.</p>
-  <div class="card-tags"><span class="chip">soccer</span><span class="chip">sports</span><span class="chip">enrichment</span></div>
-  <div class="card-actions"><a class="btn btn-outline" href="https://fcwaysoccer.com/pages/fc-way-homeschool-academy" target="_blank" rel="noopener noreferrer">Visit website <span aria-hidden="true">↗</span></a></div>
+  <p class="listing-meta">Port Charlotte, FL · Homeschool Soccer &amp; Sports Academy</p>
+  <p class="listing-su">Says it is a Step Up direct-pay provider</p>
+  <p class="listing-preview">Homeschool soccer academy from FC Way Soccer offering homeschool soccer sessions for homeschool families in Port Charlotte, FL.</p>
+  <div class="card-tags"><span class="chip">soccer</span><span class="chip">sports</span></div>
+  <details class="listing-more"><summary>More details</summary><p class="su-note">FC Way publishes a Step Up for Students page for its programs. Confirm current direct-pay status in EMA before paying.</p><div class="card-tags"><span class="chip">enrichment</span></div></details>
+  <div class="card-actions"><a class="btn btn-outline" href="https://fcwaysoccer.com/pages/fc-way-homeschool-academy" target="_blank" rel="noopener noreferrer">Visit website <span aria-hidden="true">↗</span></a><span class="source-note">Source: provider's website</span></div>
 </article>
   </div>
+  <p class="show-more-wrap"><button type="button" class="btn btn-outline" data-show-more hidden>Show more providers</button></p>
   <p class="empty" data-filter-empty hidden>No listings match. Try a different search.</p>
 </div></section>
 
 <section class="section county-sec" id="coops"><div class="wrap" data-listing-scope>
   <h2>Co-ops &amp; Groups (4)</h2>
-  <div class="filters" data-filter-root>
-  <label class="sr-only" for="c-search">Search listings</label>
-  <input type="search" id="c-search" class="search" data-filter-search placeholder="Filter Charlotte co-ops and groups" autocomplete="off">
-  <label class="sr-only" for="c-category">Filter by category</label>
-  <select id="c-category" class="select" data-filter-category><option value="">All categories</option><option value="Christian co-op">Christian co-op</option><option value="Classical Christian community">Classical Christian community</option><option value="Secular, volunteer-based co-op">Secular, volunteer-based co-op</option></select>
-  <label class="check"><input type="checkbox" id="c-stepup" data-filter-stepup> Only those that mention Step Up</label>
-  <p class="count" id="c-count" data-filter-count aria-live="polite"></p>
-</div>
-  <div class="tier-filter" role="group" aria-label="Filter by Step Up payment option" data-filter-tier>
-  <span class="tier-label">Step Up payment:</span>
-  <div class="seg"><button type="button" class="seg-btn is-active" data-tier="all" aria-pressed="true">All (4)</button><button type="button" class="seg-btn" data-tier="direct" aria-pressed="false">Step Up Direct Pay / Approved (0)</button><button type="button" class="seg-btn" data-tier="reimb" aria-pressed="false">Reimbursement-ready (0)</button></div>
-  <p class="tier-help muted small">Reimbursement-ready listings are independent tutors or instructors who say they can provide the credentials and itemized receipts Step Up asks for. <a href="/step-up-guide/#reimbursement-ready">See the receipt &amp; credentials checklist</a>.</p>
-</div>
   <div class="grid grid-3 listings">
-  <article class="card listing" data-search="englewood area christian co-op (teach) rotonda west / englewood area christian co-op the englewood area christian homeschool co-op (teach), whose mission is to encourage, support, and build up homeschooling families and bring glory to jesus christ. listed by fpea on its charlotte county group page. englewood rotonda west charlotte" data-category="Christian co-op" data-stepup="no" data-su-tier="other">
-  <div class="card-top"><span class="badge">Christian co-op</span><span class="badge badge-muted">No Step Up statement found on its site</span></div>
+  <article class="card listing listing-compact" data-search="englewood area christian co-op (teach) rotonda west / englewood area christian co-op the englewood area christian homeschool co-op (teach), whose mission is to encourage, support, and build up homeschooling families and bring glory to jesus christ. listed by fpea on its charlotte county group page. englewood rotonda west charlotte" data-category="Christian co-op" data-groups="coop" data-stepup="no" data-su-tier="other">
   <h3>Englewood Area Christian Co-op (TEACH)</h3>
-  <p class="meta">📍 Rotonda West / Englewood area</p>
-  <p>The Englewood Area Christian Homeschool Co-op (TEACH), whose mission is to encourage, support, and build up homeschooling families and bring glory to Jesus Christ. Listed by FPEA on its Charlotte County group page.</p>
-  <div class="card-actions"><a class="btn btn-outline" href="https://fpea.com/groups/englewood-area-christian-co-op" target="_blank" rel="noopener noreferrer">Visit website <span aria-hidden="true">↗</span></a></div>
+  <p class="listing-meta">Rotonda West / Englewood area · Christian co-op</p>
+  <p class="listing-su">No Step Up statement found on its site</p>
+  <p class="listing-preview">The Englewood Area Christian Homeschool Co-op (TEACH), whose mission is to encourage, support, and build up homeschooling families and bring glory to Jesus Christ. Listed by FPEA…</p>
+  <details class="listing-more"><summary>More details</summary><p>The Englewood Area Christian Homeschool Co-op (TEACH), whose mission is to encourage, support, and build up homeschooling families and bring glory to Jesus Christ. Listed by FPEA on its Charlotte County group page.</p></details>
+  <div class="card-actions"><a class="btn btn-outline" href="https://fpea.com/groups/englewood-area-christian-co-op" target="_blank" rel="noopener noreferrer">Visit website <span aria-hidden="true">↗</span></a><span class="source-note">Source: provider's website</span></div>
 </article>
-<article class="card listing" data-search="crew – christian, ready, equipped, and willing port charlotte, fl 33954 christian co-op christian homeschool co-op that supports member families in the home education of their children. meets tuesdays for science, history, geography, language arts, and american government/economics, and thursdays for art. port charlotte charlotte" data-category="Christian co-op" data-stepup="no" data-su-tier="other">
-  <div class="card-top"><span class="badge">Christian co-op</span><span class="badge badge-muted">No Step Up statement found on its site</span></div>
+<article class="card listing listing-compact" data-search="crew – christian, ready, equipped, and willing port charlotte, fl 33954 christian co-op christian homeschool co-op that supports member families in the home education of their children. meets tuesdays for science, history, geography, language arts, and american government/economics, and thursdays for art. port charlotte charlotte" data-category="Christian co-op" data-groups="coop" data-stepup="no" data-su-tier="other">
   <h3>CREW – Christian, Ready, Equipped, and Willing</h3>
-  <p class="meta">📍 Port Charlotte, FL 33954</p>
-  <p>Christian homeschool co-op that supports member families in the home education of their children. Meets Tuesdays for science, history, geography, language arts, and American Government/Economics, and Thursdays for Art.</p>
-  <div class="card-actions"><a class="btn btn-outline" href="https://fpea.com/groups/crew-christian-ready-equipped-and-willing" target="_blank" rel="noopener noreferrer">Visit website <span aria-hidden="true">↗</span></a></div>
+  <p class="listing-meta">Port Charlotte, FL 33954 · Christian co-op</p>
+  <p class="listing-su">No Step Up statement found on its site</p>
+  <p class="listing-preview">Christian homeschool co-op that supports member families in the home education of their children. Meets Tuesdays for science, history, geography, language arts, and American…</p>
+  <details class="listing-more"><summary>More details</summary><p>Christian homeschool co-op that supports member families in the home education of their children. Meets Tuesdays for science, history, geography, language arts, and American Government/Economics, and Thursdays for Art.</p></details>
+  <div class="card-actions"><a class="btn btn-outline" href="https://fpea.com/groups/crew-christian-ready-equipped-and-willing" target="_blank" rel="noopener noreferrer">Visit website <span aria-hidden="true">↗</span></a><span class="source-note">Source: provider's website</span></div>
 </article>
-<article class="card listing" data-search="classical conversations – central sw fl central southwest florida (includes port charlotte) classical christian community classical, christian homeschool communities that meet once a week for academic classes and support, with locations across central sw fl including bradenton, sarasota, venice, port charlotte, fort myers, and naples. port charlotte charlotte sarasota southwest florida" data-category="Classical Christian community" data-stepup="no" data-su-tier="other">
-  <div class="card-top"><span class="badge">Classical Christian community</span><span class="badge badge-muted">No Step Up statement found on its site</span></div>
+<article class="card listing listing-compact" data-search="classical conversations – central sw fl central southwest florida (includes port charlotte) classical christian community classical, christian homeschool communities that meet once a week for academic classes and support, with locations across central sw fl including bradenton, sarasota, venice, port charlotte, fort myers, and naples. port charlotte charlotte sarasota southwest florida" data-category="Classical Christian community" data-groups="coop" data-stepup="no" data-su-tier="other">
   <h3>Classical Conversations – Central SW FL</h3>
-  <p class="meta">📍 Central Southwest Florida (includes Port Charlotte)</p>
-  <p>Classical, Christian homeschool communities that meet once a week for academic classes and support, with locations across Central SW FL including Bradenton, Sarasota, Venice, Port Charlotte, Fort Myers, and Naples.</p>
-  <div class="card-actions"><a class="btn btn-outline" href="https://fpea.com/groups/classical-conversations-central-sw-fl" target="_blank" rel="noopener noreferrer">Visit website <span aria-hidden="true">↗</span></a></div>
+  <p class="listing-meta">Central Southwest Florida · Classical Christian community</p>
+  <p class="listing-su">No Step Up statement found on its site</p>
+  <p class="listing-preview">Classical, Christian homeschool communities that meet once a week for academic classes and support, with locations across Central SW FL including Bradenton, Sarasota, Venice, Port…</p>
+  <details class="listing-more"><summary>More details</summary><p>Classical, Christian homeschool communities that meet once a week for academic classes and support, with locations across Central SW FL including Bradenton, Sarasota, Venice, Port Charlotte, Fort Myers, and Naples.</p><p class="meta">📍 Central Southwest Florida (includes Port Charlotte)</p></details>
+  <div class="card-actions"><a class="btn btn-outline" href="https://fpea.com/groups/classical-conversations-central-sw-fl" target="_blank" rel="noopener noreferrer">Visit website <span aria-hidden="true">↗</span></a><span class="source-note">Source: provider's website</span></div>
 </article>
-<article class="card listing" data-search="lemon bay homeschool explorers venice / south sarasota county (lemon bay area) secular, volunteer-based co-op project-based, hands-on, volunteer-based, family-centered co-operative learning group located in south sarasota county near the lemon bay area, serving families near the charlotte county line. all-inclusive, secular, and with no religious affiliation; not a drop-off. lemon bay englewood south sarasota county site states: “we do not participate in any scholarship programs.”" data-category="Secular, volunteer-based co-op" data-stepup="no" data-su-tier="other">
-  <div class="card-top"><span class="badge">Secular, volunteer-based co-op</span><span class="badge badge-muted">No Step Up statement found on its site</span></div>
+<article class="card listing listing-compact" data-search="lemon bay homeschool explorers venice / south sarasota county (lemon bay area) secular, volunteer-based co-op project-based, hands-on, volunteer-based, family-centered co-operative learning group located in south sarasota county near the lemon bay area, serving families near the charlotte county line. all-inclusive, secular, and with no religious affiliation; not a drop-off. lemon bay englewood south sarasota county site states: “we do not participate in any scholarship programs.”" data-category="Secular, volunteer-based co-op" data-groups="coop" data-stepup="no" data-su-tier="other">
   <h3>Lemon Bay Homeschool Explorers</h3>
-  <p class="meta">📍 Venice / South Sarasota County (Lemon Bay area)</p>
-  <p>Project-based, hands-on, volunteer-based, family-centered co-operative learning group located in South Sarasota County near the Lemon Bay area, serving families near the Charlotte County line. All-inclusive, secular, and with no religious affiliation; not a drop-off.</p>
-  <p class="su-note">Site states: “We do not participate in any scholarship programs.”</p>
-  <div class="card-actions"><a class="btn btn-outline" href="https://lbhexplorers.wixsite.com/co-op" target="_blank" rel="noopener noreferrer">Visit website <span aria-hidden="true">↗</span></a></div>
+  <p class="listing-meta">Venice / South Sarasota County · Secular, volunteer-based co-op</p>
+  <p class="listing-su">No Step Up statement found on its site</p>
+  <p class="listing-preview">Project-based, hands-on, volunteer-based, family-centered co-operative learning group located in South Sarasota County near the Lemon Bay area, serving families near the Charlotte…</p>
+  <details class="listing-more"><summary>More details</summary><p>Project-based, hands-on, volunteer-based, family-centered co-operative learning group located in South Sarasota County near the Lemon Bay area, serving families near the Charlotte County line. All-inclusive, secular, and with no religious affiliation; not a drop-off.</p><p class="meta">📍 Venice / South Sarasota County (Lemon Bay area)</p><p class="su-note">Site states: “We do not participate in any scholarship programs.”</p></details>
+  <div class="card-actions"><a class="btn btn-outline" href="https://lbhexplorers.wixsite.com/co-op" target="_blank" rel="noopener noreferrer">Visit website <span aria-hidden="true">↗</span></a><span class="source-note">Source: provider's website</span></div>
 </article>
   </div>
   <p class="empty" data-filter-empty hidden>No listings match. Try a different search.</p>
@@ -391,7 +392,7 @@
   <p class="meta">📍 Florida, online (no appointment required)</p>
   <p>Online portfolio evaluations. After upload, reviewers check the student&#x27;s work and email feedback plus a signed evaluation letter ready to submit to the school district.</p>
   <p class="fee"><strong>Fees listed on its site:</strong> $50 for 1 student; $80 for 2; $105 for 3; $120 for 4+; optional 30-minute live portfolio evaluation +$25</p>
-  
+
   <div class="card-actions"><a class="btn btn-outline" href="https://www.thehomeschoolwell.com/florida-portfolio-evaluations" target="_blank" rel="noopener noreferrer">Visit website <span aria-hidden="true">↗</span></a></div>
 </article>
 <article class="card listing" data-search="inspire studios – homeschool evaluations lutz / land o&#x27; lakes (tampa bay) portfolio review and/or oral or written evaluation florida homeschool evaluation options, from a quick portfolio review to an evaluation plus a 20-minute planning consultation with curriculum suggestions." data-category="Portfolio review and/or oral or written evaluation">
@@ -400,7 +401,7 @@
   <p class="meta">📍 Lutz / Land O&#x27; Lakes (Tampa Bay)</p>
   <p>Florida homeschool evaluation options, from a quick portfolio review to an evaluation plus a 20-minute planning consultation with curriculum suggestions.</p>
   <p class="fee"><strong>Fees listed on its site:</strong> Portfolio review $50; oral or written evaluation $50; portfolio + oral or written evaluation $75; evaluation + support (with planning session) $150</p>
-  
+
   <div class="card-actions"><a class="btn btn-outline" href="https://www.inspirestudiosfl.com/homeschool-evaluations.html" target="_blank" rel="noopener noreferrer">Visit website <span aria-hidden="true">↗</span></a></div>
 </article>
   </div>
@@ -417,7 +418,7 @@
   <div class="card-actions office-links"><a class="btn btn-outline" href="https://www.yourcharlotteschools.net/homeeducation" target="_blank" rel="noopener noreferrer">Official Home Education page <span aria-hidden="true">↗</span></a></div>
 </article>
   <p><a href="/counties/">All counties</a> · <a href="mailto:hello@floridahomeschooldirectory.com">Suggest a listing or correction</a></p>
-  
+
 </div></section>
 
 </main>

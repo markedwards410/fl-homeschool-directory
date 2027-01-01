@@ -241,92 +241,95 @@
 <p class="lead">Homeschool providers, co-ops, and support groups in Miami-Dade County, including Miami, Kendall, Hialeah, Palmetto Bay, and Homestead.</p>
 </div></section>
 <section class="county-tools" data-county-tools><div class="wrap">
-  <label class="county-search-label" for="county-search">Search Miami-Dade County listings</label>
-  <input type="search" id="county-search" class="search search-lg" data-county-search placeholder="Search Miami-Dade providers, co-ops &amp; evaluators (e.g. math, art, online)" autocomplete="off">
-  <p class="count" data-county-count aria-live="polite"></p>
+  <form class="combo-search" role="search" data-county-form>
+    <label class="county-search-label" for="county-search">Search Miami-Dade County listings</label>
+    <div class="combo-row">
+      <input type="search" id="county-search" name="q" class="search search-lg" data-county-search placeholder="Search Miami-Dade providers, co-ops &amp; evaluators (e.g. math, art, online)" autocomplete="off">
+      <button type="submit" class="btn btn-primary combo-submit">Search</button>
+    </div>
+  </form>
+  <div class="chip-row" data-group-chips role="group" aria-label="Filter providers"><button type="button" class="filter-chip is-active" data-group="" aria-pressed="true">All (1)</button><button type="button" class="filter-chip" data-group="coop" aria-pressed="false">Co-ops &amp; Hybrid (1)</button><button type="button" class="filter-chip" data-stepup-chip aria-pressed="false">Mentions Step Up (1)</button></div>
+  <details class="more-filters">
+    <summary>More filters</summary>
+    <div class="more-filters-body">
+      <label for="p-category">Provider category</label>
+      <select id="p-category" class="select" data-provider-category><option value="">All categories</option><option value="Home Education Instructional Program with Therapy Support">Home Education Instructional Program with Therapy Support</option></select>
+      <div class="tier-filter" role="group" aria-label="Filter by Step Up payment option" data-filter-tier>
+  <span class="tier-label">Step Up payment:</span>
+  <div class="seg"><button type="button" class="seg-btn is-active" data-tier="all" aria-pressed="true">All (1)</button><button type="button" class="seg-btn" data-tier="direct" aria-pressed="false">Step Up Direct Pay / Approved (1)</button></div>
+  <p class="tier-help muted small">Reimbursement-ready listings are independent tutors or instructors who say they can provide the credentials and itemized receipts Step Up asks for. <a href="/step-up-guide/#reimbursement-ready">See the receipt &amp; credentials checklist</a>.</p>
+</div>
+    </div>
+  </details>
+  <div class="active-filters" data-active-filters hidden></div>
+  <div class="filter-status">
+    <p class="count" data-county-count aria-live="polite">Showing 1 of 1 listings</p>
+    <button type="button" class="clear-filters" data-clear-filters hidden>Clear filters</button>
+  </div>
+  <noscript><p class="muted small">All listings are shown below. Search and filters need JavaScript.</p></noscript>
   <nav class="county-tabs" aria-label="Jump to a section of this county page"><a class="county-tab" href="#providers">Providers <span class="tab-count">1</span></a><a class="county-tab" href="#coops">Co-ops &amp; Groups <span class="tab-count">5</span></a><a class="county-tab" href="#evaluators">Evaluators <span class="tab-count">7</span></a><a class="county-tab" href="#office">Home Ed Office</a></nav>
 </div></section>
 
 <section class="section section-alt county-sec" id="providers"><div class="wrap" data-listing-scope>
   <h2>Providers (1)</h2>
   <aside class="note note-warn" role="note"><strong>Before you buy:</strong> Scholarship approval can change. Before you buy, confirm the provider&#x27;s current direct-pay status and your eligibility inside your Step Up EMA portal.</aside>
-  <div class="filters" data-filter-root>
-  <label class="sr-only" for="p-search">Search listings</label>
-  <input type="search" id="p-search" class="search" data-filter-search placeholder="Filter Miami-Dade providers" autocomplete="off">
-  <label class="sr-only" for="p-category">Filter by category</label>
-  <select id="p-category" class="select" data-filter-category><option value="">All categories</option><option value="Home Education Instructional Program with Therapy Support">Home Education Instructional Program with Therapy Support</option></select>
-  <label class="check"><input type="checkbox" id="p-stepup" data-filter-stepup> Only those that mention Step Up</label>
-  <p class="count" id="p-count" data-filter-count aria-live="polite"></p>
-</div>
-  <div class="tier-filter" role="group" aria-label="Filter by Step Up payment option" data-filter-tier>
-  <span class="tier-label">Step Up payment:</span>
-  <div class="seg"><button type="button" class="seg-btn is-active" data-tier="all" aria-pressed="true">All (1)</button><button type="button" class="seg-btn" data-tier="direct" aria-pressed="false">Step Up Direct Pay / Approved (1)</button><button type="button" class="seg-btn" data-tier="reimb" aria-pressed="false">Reimbursement-ready (0)</button></div>
-  <p class="tier-help muted small">Reimbursement-ready listings are independent tutors or instructors who say they can provide the credentials and itemized receipts Step Up asks for. <a href="/step-up-guide/#reimbursement-ready">See the receipt &amp; credentials checklist</a>.</p>
-</div>
-  <div class="grid grid-3 listings">
-  <article class="card listing" data-search="speech and language connection services – home education instructional program hialeah gardens (10550 nw 77th ct #224, hialeah gardens, fl 33016) home education instructional program with therapy support k-12 special needs speech therapy occupational therapy small groups in-person home education instructional program for k–12 at the hialeah gardens center, running monday through friday, 9:00 am to 2:00 pm, with small groups, self-paced instruction, and integrated speech, occupational, and music therapy support. works alongside a child&#x27;s aba team (rbt and bcba) and notes that a scholarship home education instructional program is not the same as florida&#x27;s legal home education program under s. 1002.41. hialeah gardens miami-dade site states it is a “fes-ua provider in ema marketplace” and that the service “is available exclusively for fes-ua scholarship families through ema.”" data-category="Home Education Instructional Program with Therapy Support" data-stepup="yes" data-su-tier="direct">
-  <div class="card-top"><span class="badge">Home Education Instructional Program with Therapy Support</span><span class="badge badge-su">Says it is an approved Step Up provider</span></div>
+  <div class="grid grid-3 listings" data-provider-list>
+  <article class="card listing listing-compact" data-search="speech and language connection services – home education instructional program hialeah gardens (10550 nw 77th ct #224, hialeah gardens, fl 33016) home education instructional program with therapy support k-12 special needs speech therapy occupational therapy small groups in-person home education instructional program for k–12 at the hialeah gardens center, running monday through friday, 9:00 am to 2:00 pm, with small groups, self-paced instruction, and integrated speech, occupational, and music therapy support. works alongside a child&#x27;s aba team (rbt and bcba) and notes that a scholarship home education instructional program is not the same as florida&#x27;s legal home education program under s. 1002.41. hialeah gardens miami-dade site states it is a “fes-ua provider in ema marketplace” and that the service “is available exclusively for fes-ua scholarship families through ema.”" data-category="Home Education Instructional Program with Therapy Support" data-groups="coop" data-stepup="yes" data-su-tier="direct">
   <h3>Speech and Language Connection Services – Home Education Instructional Program</h3>
-  <p class="meta">📍 Hialeah Gardens (10550 NW 77th Ct #224, Hialeah Gardens, FL 33016)</p>
-  <p>In-person home education instructional program for K–12 at the Hialeah Gardens center, running Monday through Friday, 9:00 AM to 2:00 PM, with small groups, self-paced instruction, and integrated speech, occupational, and music therapy support. Works alongside a child&#x27;s ABA team (RBT and BCBA) and notes that a scholarship home education instructional program is not the same as Florida&#x27;s legal home education program under s. 1002.41.</p>
-  <p class="su-note">Site states it is a “FES-UA Provider in EMA Marketplace” and that the service “is available exclusively for FES-UA scholarship families through EMA.”</p>
-  <div class="card-tags"><span class="chip">K-12</span><span class="chip">special needs</span><span class="chip">speech therapy</span><span class="chip">occupational therapy</span><span class="chip">small groups</span></div>
-  <div class="card-actions"><a class="btn btn-outline" href="https://speechtherapy305.com/services/home-education/" target="_blank" rel="noopener noreferrer">Visit website <span aria-hidden="true">↗</span></a></div>
+  <p class="listing-meta">Hialeah Gardens · Home Education Instructional Program with Therapy Support</p>
+  <p class="listing-su">Says it is an approved Step Up provider</p>
+  <p class="listing-preview">In-person home education instructional program for K–12 at the Hialeah Gardens center, running Monday through Friday, 9:00 AM to 2:00 PM, with small groups, self-paced…</p>
+  <div class="card-tags"><span class="chip">K-12</span><span class="chip">special needs</span></div>
+  <details class="listing-more"><summary>More details</summary><p>In-person home education instructional program for K–12 at the Hialeah Gardens center, running Monday through Friday, 9:00 AM to 2:00 PM, with small groups, self-paced instruction, and integrated speech, occupational, and music therapy support. Works alongside a child&#x27;s ABA team (RBT and BCBA) and notes that a scholarship home education instructional program is not the same as Florida&#x27;s legal home education program under s. 1002.41.</p><p class="meta">📍 Hialeah Gardens (10550 NW 77th Ct #224, Hialeah Gardens, FL 33016)</p><p class="su-note">Site states it is a “FES-UA Provider in EMA Marketplace” and that the service “is available exclusively for FES-UA scholarship families through EMA.”</p><div class="card-tags"><span class="chip">speech therapy</span><span class="chip">occupational therapy</span><span class="chip">small groups</span></div></details>
+  <div class="card-actions"><a class="btn btn-outline" href="https://speechtherapy305.com/services/home-education/" target="_blank" rel="noopener noreferrer">Visit website <span aria-hidden="true">↗</span></a><span class="source-note">Source: provider's website</span></div>
 </article>
   </div>
+  <p class="show-more-wrap"><button type="button" class="btn btn-outline" data-show-more hidden>Show more providers</button></p>
   <p class="empty" data-filter-empty hidden>No listings match. Try a different search.</p>
 </div></section>
 
 <section class="section county-sec" id="coops"><div class="wrap" data-listing-scope>
   <h2>Co-ops &amp; Groups (5)</h2>
-  <div class="filters" data-filter-root>
-  <label class="sr-only" for="c-search">Search listings</label>
-  <input type="search" id="c-search" class="search" data-filter-search placeholder="Filter Miami-Dade co-ops and groups" autocomplete="off">
-  <label class="sr-only" for="c-category">Filter by category</label>
-  <select id="c-category" class="select" data-filter-category><option value="">All categories</option><option value="Catholic homeschool co-op">Catholic homeschool co-op</option><option value="Christian homeschool co-op &amp; support group">Christian homeschool co-op &amp; support group</option><option value="Homeschool support group">Homeschool support group</option><option value="Secular homeschool co-op &amp; support group">Secular homeschool co-op &amp; support group</option></select>
-  <label class="check"><input type="checkbox" id="c-stepup" data-filter-stepup> Only those that mention Step Up</label>
-  <p class="count" id="c-count" data-filter-count aria-live="polite"></p>
-</div>
-  <div class="tier-filter" role="group" aria-label="Filter by Step Up payment option" data-filter-tier>
-  <span class="tier-label">Step Up payment:</span>
-  <div class="seg"><button type="button" class="seg-btn is-active" data-tier="all" aria-pressed="true">All (5)</button><button type="button" class="seg-btn" data-tier="direct" aria-pressed="false">Step Up Direct Pay / Approved (0)</button><button type="button" class="seg-btn" data-tier="reimb" aria-pressed="false">Reimbursement-ready (0)</button></div>
-  <p class="tier-help muted small">Reimbursement-ready listings are independent tutors or instructors who say they can provide the credentials and itemized receipts Step Up asks for. <a href="/step-up-guide/#reimbursement-ready">See the receipt &amp; credentials checklist</a>.</p>
-</div>
   <div class="grid grid-3 listings">
-  <article class="card listing" data-search="path (parents&#x27; association for teaching at home) kendall (co-op classes at riverside baptist church, 10775 sw 104th st) secular homeschool co-op &amp; support group secular, nonprofit homeschooling co-op and support group run by parent volunteers, supporting families in miami-dade county who educate their children at home. all miami-dade homeschoolers are welcome regardless of faith, culture, or beliefs. path families meet for co-op classes on thursdays during the fall and winter terms; 2026–2027 member registration is open. kendall miami miami-dade" data-category="Secular homeschool co-op &amp; support group" data-stepup="no" data-su-tier="other">
-  <div class="card-top"><span class="badge">Secular homeschool co-op &amp; support group</span><span class="badge badge-muted">No Step Up statement found on its site</span></div>
+  <article class="card listing listing-compact" data-search="path (parents&#x27; association for teaching at home) kendall (co-op classes at riverside baptist church, 10775 sw 104th st) secular homeschool co-op &amp; support group secular, nonprofit homeschooling co-op and support group run by parent volunteers, supporting families in miami-dade county who educate their children at home. all miami-dade homeschoolers are welcome regardless of faith, culture, or beliefs. path families meet for co-op classes on thursdays during the fall and winter terms; 2026–2027 member registration is open. kendall miami miami-dade" data-category="Secular homeschool co-op &amp; support group" data-groups="coop" data-stepup="no" data-su-tier="other">
   <h3>PATH (Parents&#x27; Association for Teaching at Home)</h3>
-  <p class="meta">📍 Kendall (co-op classes at Riverside Baptist Church, 10775 SW 104th St)</p>
-  <p>Secular, nonprofit homeschooling co-op and support group run by parent volunteers, supporting families in Miami-Dade County who educate their children at home. All Miami-Dade homeschoolers are welcome regardless of faith, culture, or beliefs. PATH families meet for co-op classes on Thursdays during the fall and winter terms; 2026–2027 member registration is open.</p>
-  <div class="card-actions"><a class="btn btn-outline" href="https://www.pathhomeschool.org/" target="_blank" rel="noopener noreferrer">Visit website <span aria-hidden="true">↗</span></a></div>
+  <p class="listing-meta">Kendall · Secular homeschool co-op &amp; support group</p>
+  <p class="listing-su">No Step Up statement found on its site</p>
+  <p class="listing-preview">Secular, nonprofit homeschooling co-op and support group run by parent volunteers, supporting families in Miami-Dade County who educate their children at home. All Miami-Dade…</p>
+  <details class="listing-more"><summary>More details</summary><p>Secular, nonprofit homeschooling co-op and support group run by parent volunteers, supporting families in Miami-Dade County who educate their children at home. All Miami-Dade homeschoolers are welcome regardless of faith, culture, or beliefs. PATH families meet for co-op classes on Thursdays during the fall and winter terms; 2026–2027 member registration is open.</p><p class="meta">📍 Kendall (co-op classes at Riverside Baptist Church, 10775 SW 104th St)</p></details>
+  <div class="card-actions"><a class="btn btn-outline" href="https://www.pathhomeschool.org/" target="_blank" rel="noopener noreferrer">Visit website <span aria-hidden="true">↗</span></a><span class="source-note">Source: provider's website</span></div>
 </article>
-<article class="card listing" data-search="pace (parents&#x27; association for christian enrichment of miami) miami (10775 sw 104th st, miami, fl 33176) christian homeschool co-op &amp; support group south florida nonprofit, volunteer-based corporation incorporated in 2001 that provides general homeschooling support and a forum for enrichment classes from a christian worldview for families that home educate. offers fall and spring enrichment registration plus support group registration. miami south florida" data-category="Christian homeschool co-op &amp; support group" data-stepup="no" data-su-tier="other">
-  <div class="card-top"><span class="badge">Christian homeschool co-op &amp; support group</span><span class="badge badge-muted">No Step Up statement found on its site</span></div>
+<article class="card listing listing-compact" data-search="pace (parents&#x27; association for christian enrichment of miami) miami (10775 sw 104th st, miami, fl 33176) christian homeschool co-op &amp; support group south florida nonprofit, volunteer-based corporation incorporated in 2001 that provides general homeschooling support and a forum for enrichment classes from a christian worldview for families that home educate. offers fall and spring enrichment registration plus support group registration. miami south florida" data-category="Christian homeschool co-op &amp; support group" data-groups="coop" data-stepup="no" data-su-tier="other">
   <h3>PACE (Parents&#x27; Association for Christian Enrichment of Miami)</h3>
-  <p class="meta">📍 Miami (10775 SW 104th St, Miami, FL 33176)</p>
-  <p>South Florida nonprofit, volunteer-based corporation incorporated in 2001 that provides general homeschooling support and a forum for enrichment classes from a Christian worldview for families that home educate. Offers fall and spring enrichment registration plus support group registration.</p>
-  <div class="card-actions"><a class="btn btn-outline" href="https://pacemiami.org/" target="_blank" rel="noopener noreferrer">Visit website <span aria-hidden="true">↗</span></a></div>
+  <p class="listing-meta">Miami · Christian homeschool co-op &amp; support group</p>
+  <p class="listing-su">No Step Up statement found on its site</p>
+  <p class="listing-preview">South Florida nonprofit, volunteer-based corporation incorporated in 2001 that provides general homeschooling support and a forum for enrichment classes from a Christian worldview…</p>
+  <details class="listing-more"><summary>More details</summary><p>South Florida nonprofit, volunteer-based corporation incorporated in 2001 that provides general homeschooling support and a forum for enrichment classes from a Christian worldview for families that home educate. Offers fall and spring enrichment registration plus support group registration.</p><p class="meta">📍 Miami (10775 SW 104th St, Miami, FL 33176)</p></details>
+  <div class="card-actions"><a class="btn btn-outline" href="https://pacemiami.org/" target="_blank" rel="noopener noreferrer">Visit website <span aria-hidden="true">↗</span></a><span class="source-note">Source: provider's website</span></div>
 </article>
-<article class="card listing" data-search="chrism (catholic homeschoolers renewing individuals&#x27; sacred mission) palmetto bay (fl 33157) catholic homeschool co-op catholic homeschool co-op supporting each family on its journey, with the goal of providing quality educational enrichment and upholding parents as the primary educators of their children. offers annual family enrollment for all grades, nursery through high school, in early spring. palmetto bay south miami-dade" data-category="Catholic homeschool co-op" data-stepup="no" data-su-tier="other">
-  <div class="card-top"><span class="badge">Catholic homeschool co-op</span><span class="badge badge-muted">No Step Up statement found on its site</span></div>
+<article class="card listing listing-compact" data-search="chrism (catholic homeschoolers renewing individuals&#x27; sacred mission) palmetto bay (fl 33157) catholic homeschool co-op catholic homeschool co-op supporting each family on its journey, with the goal of providing quality educational enrichment and upholding parents as the primary educators of their children. offers annual family enrollment for all grades, nursery through high school, in early spring. palmetto bay south miami-dade" data-category="Catholic homeschool co-op" data-groups="coop" data-stepup="no" data-su-tier="other">
   <h3>CHRISM (Catholic Homeschoolers Renewing Individuals&#x27; Sacred Mission)</h3>
-  <p class="meta">📍 Palmetto Bay (FL 33157)</p>
-  <p>Catholic homeschool co-op supporting each family on its journey, with the goal of providing quality educational enrichment and upholding parents as the primary educators of their children. Offers annual family enrollment for all grades, nursery through high school, in early spring.</p>
-  <div class="card-actions"><a class="btn btn-outline" href="https://fpea.com/groups/chrism-catholic-homeschoolers-renewing-individuals-sacred-mission" target="_blank" rel="noopener noreferrer">Visit website <span aria-hidden="true">↗</span></a></div>
+  <p class="listing-meta">Palmetto Bay · Catholic homeschool co-op</p>
+  <p class="listing-su">No Step Up statement found on its site</p>
+  <p class="listing-preview">Catholic homeschool co-op supporting each family on its journey, with the goal of providing quality educational enrichment and upholding parents as the primary educators of their…</p>
+  <details class="listing-more"><summary>More details</summary><p>Catholic homeschool co-op supporting each family on its journey, with the goal of providing quality educational enrichment and upholding parents as the primary educators of their children. Offers annual family enrollment for all grades, nursery through high school, in early spring.</p><p class="meta">📍 Palmetto Bay (FL 33157)</p></details>
+  <div class="card-actions"><a class="btn btn-outline" href="https://fpea.com/groups/chrism-catholic-homeschoolers-renewing-individuals-sacred-mission" target="_blank" rel="noopener noreferrer">Visit website <span aria-hidden="true">↗</span></a><span class="source-note">Source: provider's website</span></div>
 </article>
-<article class="card listing" data-search="dade broward homeschoolers hialeah (fl 33014); events centered in north dade and south broward homeschool support group homeschool support group providing fun, friendship, and enriching educational activities for homeschool families since 2011, with parents or guardians attending events with their children. events center on north dade and south broward (miami lakes, palm springs north, hialeah, pembroke pines, miramar, and davie); new members are enrolled in june or december. hialeah miami lakes pembroke pines miramar davie" data-category="Homeschool support group" data-stepup="no" data-su-tier="other">
-  <div class="card-top"><span class="badge">Homeschool support group</span><span class="badge badge-muted">No Step Up statement found on its site</span></div>
+<article class="card listing listing-compact" data-search="dade broward homeschoolers hialeah (fl 33014); events centered in north dade and south broward homeschool support group homeschool support group providing fun, friendship, and enriching educational activities for homeschool families since 2011, with parents or guardians attending events with their children. events center on north dade and south broward (miami lakes, palm springs north, hialeah, pembroke pines, miramar, and davie); new members are enrolled in june or december. hialeah miami lakes pembroke pines miramar davie" data-category="Homeschool support group" data-groups="coop" data-stepup="no" data-su-tier="other">
   <h3>Dade Broward Homeschoolers</h3>
-  <p class="meta">📍 Hialeah (FL 33014); events centered in North Dade and South Broward</p>
-  <p>Homeschool support group providing fun, friendship, and enriching educational activities for homeschool families since 2011, with parents or guardians attending events with their children. Events center on North Dade and South Broward (Miami Lakes, Palm Springs North, Hialeah, Pembroke Pines, Miramar, and Davie); new members are enrolled in June or December.</p>
-  <div class="card-actions"><a class="btn btn-outline" href="https://fpea.com/groups/dade-broward-homeschoolers" target="_blank" rel="noopener noreferrer">Visit website <span aria-hidden="true">↗</span></a></div>
+  <p class="listing-meta">Hialeah · Homeschool support group</p>
+  <p class="listing-su">No Step Up statement found on its site</p>
+  <p class="listing-preview">Homeschool support group providing fun, friendship, and enriching educational activities for homeschool families since 2011, with parents or guardians attending events with their…</p>
+  <details class="listing-more"><summary>More details</summary><p>Homeschool support group providing fun, friendship, and enriching educational activities for homeschool families since 2011, with parents or guardians attending events with their children. Events center on North Dade and South Broward (Miami Lakes, Palm Springs North, Hialeah, Pembroke Pines, Miramar, and Davie); new members are enrolled in June or December.</p><p class="meta">📍 Hialeah (FL 33014); events centered in North Dade and South Broward</p></details>
+  <div class="card-actions"><a class="btn btn-outline" href="https://fpea.com/groups/dade-broward-homeschoolers" target="_blank" rel="noopener noreferrer">Visit website <span aria-hidden="true">↗</span></a><span class="source-note">Source: provider's website</span></div>
 </article>
-<article class="card listing" data-search="south miami and homestead homeschoolers miami (fl 33196) homeschool support group homeschooling support group within miami-dade county for children ages 5 through high school, where families discuss all homeschooling topics regardless of religion, race, or teaching style. south miami homestead" data-category="Homeschool support group" data-stepup="no" data-su-tier="other">
-  <div class="card-top"><span class="badge">Homeschool support group</span><span class="badge badge-muted">No Step Up statement found on its site</span></div>
+<article class="card listing listing-compact" data-search="south miami and homestead homeschoolers miami (fl 33196) homeschool support group homeschooling support group within miami-dade county for children ages 5 through high school, where families discuss all homeschooling topics regardless of religion, race, or teaching style. south miami homestead" data-category="Homeschool support group" data-groups="coop" data-stepup="no" data-su-tier="other">
   <h3>South Miami and Homestead Homeschoolers</h3>
-  <p class="meta">📍 Miami (FL 33196)</p>
-  <p>Homeschooling support group within Miami-Dade County for children ages 5 through high school, where families discuss all homeschooling topics regardless of religion, race, or teaching style.</p>
-  <div class="card-actions"><a class="btn btn-outline" href="https://fpea.com/groups/south-miami-and-homestead-homeschoolers" target="_blank" rel="noopener noreferrer">Visit website <span aria-hidden="true">↗</span></a></div>
+  <p class="listing-meta">Miami · Homeschool support group</p>
+  <p class="listing-su">No Step Up statement found on its site</p>
+  <p class="listing-preview">Homeschooling support group within Miami-Dade County for children ages 5 through high school, where families discuss all homeschooling topics regardless of religion, race, or…</p>
+  <details class="listing-more"><summary>More details</summary><p>Homeschooling support group within Miami-Dade County for children ages 5 through high school, where families discuss all homeschooling topics regardless of religion, race, or teaching style.</p><p class="meta">📍 Miami (FL 33196)</p></details>
+  <div class="card-actions"><a class="btn btn-outline" href="https://fpea.com/groups/south-miami-and-homestead-homeschoolers" target="_blank" rel="noopener noreferrer">Visit website <span aria-hidden="true">↗</span></a><span class="source-note">Source: provider's website</span></div>
 </article>
   </div>
   <p class="empty" data-filter-empty hidden>No listings match. Try a different search.</p>
@@ -388,7 +391,7 @@
   <p class="meta">📍 Florida, online (no appointment required)</p>
   <p>Online portfolio evaluations. After upload, reviewers check the student&#x27;s work and email feedback plus a signed evaluation letter ready to submit to the school district.</p>
   <p class="fee"><strong>Fees listed on its site:</strong> $50 for 1 student; $80 for 2; $105 for 3; $120 for 4+; optional 30-minute live portfolio evaluation +$25</p>
-  
+
   <div class="card-actions"><a class="btn btn-outline" href="https://www.thehomeschoolwell.com/florida-portfolio-evaluations" target="_blank" rel="noopener noreferrer">Visit website <span aria-hidden="true">↗</span></a></div>
 </article>
 <article class="card listing" data-search="inspire studios – homeschool evaluations lutz / land o&#x27; lakes (tampa bay) portfolio review and/or oral or written evaluation florida homeschool evaluation options, from a quick portfolio review to an evaluation plus a 20-minute planning consultation with curriculum suggestions." data-category="Portfolio review and/or oral or written evaluation">
@@ -397,7 +400,7 @@
   <p class="meta">📍 Lutz / Land O&#x27; Lakes (Tampa Bay)</p>
   <p>Florida homeschool evaluation options, from a quick portfolio review to an evaluation plus a 20-minute planning consultation with curriculum suggestions.</p>
   <p class="fee"><strong>Fees listed on its site:</strong> Portfolio review $50; oral or written evaluation $50; portfolio + oral or written evaluation $75; evaluation + support (with planning session) $150</p>
-  
+
   <div class="card-actions"><a class="btn btn-outline" href="https://www.inspirestudiosfl.com/homeschool-evaluations.html" target="_blank" rel="noopener noreferrer">Visit website <span aria-hidden="true">↗</span></a></div>
 </article>
   </div>
@@ -414,7 +417,7 @@
   <div class="card-actions office-links"><a class="btn btn-outline" href="https://attendanceservices.dadeschools.net/" target="_blank" rel="noopener noreferrer">Official Home Education page <span aria-hidden="true">↗</span></a><a class="btn btn-outline" href="http://api.dadeschools.net/WMSFiles/59/Home%20Education/Enrollment/Procedures%20for%20Parents%20of%20Home%20Education%20Students%20April%202022.pdf" target="_blank" rel="noopener noreferrer">Home Education Parent Procedures (PDF) <span aria-hidden="true">↗</span></a></div>
 </article>
   <p><a href="/counties/">All counties</a> · <a href="mailto:hello@floridahomeschooldirectory.com">Suggest a listing or correction</a></p>
-  
+
 </div></section>
 
 </main>

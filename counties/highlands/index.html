@@ -208,71 +208,71 @@
 <p class="lead">Homeschool learning centers, co-ops, and support groups in Highlands County, including Sebring, Avon Park, and Lake Placid.</p>
 </div></section>
 <section class="county-tools" data-county-tools><div class="wrap">
-  <label class="county-search-label" for="county-search">Search Highlands County listings</label>
-  <input type="search" id="county-search" class="search search-lg" data-county-search placeholder="Search Highlands providers, co-ops &amp; evaluators (e.g. math, art, online)" autocomplete="off">
-  <p class="count" data-county-count aria-live="polite"></p>
+  <form class="combo-search" role="search" data-county-form>
+    <label class="county-search-label" for="county-search">Search Highlands County listings</label>
+    <div class="combo-row">
+      <input type="search" id="county-search" name="q" class="search search-lg" data-county-search placeholder="Search Highlands providers, co-ops &amp; evaluators (e.g. math, art, online)" autocomplete="off">
+      <button type="submit" class="btn btn-primary combo-submit">Search</button>
+    </div>
+  </form>
+  <div class="chip-row" data-group-chips role="group" aria-label="Filter providers"><button type="button" class="filter-chip is-active" data-group="" aria-pressed="true">All (1)</button><button type="button" class="filter-chip" data-group="tutoring" aria-pressed="false">Tutoring (1)</button><button type="button" class="filter-chip" data-stepup-chip aria-pressed="false">Mentions Step Up (1)</button></div>
+  <details class="more-filters">
+    <summary>More filters</summary>
+    <div class="more-filters-body">
+      <label for="p-category">Provider category</label>
+      <select id="p-category" class="select" data-provider-category><option value="">All categories</option><option value="Math &amp; Reading Intervention, Tutoring &amp; Enrichment">Math &amp; Reading Intervention, Tutoring &amp; Enrichment</option></select>
+      <div class="tier-filter" role="group" aria-label="Filter by Step Up payment option" data-filter-tier>
+  <span class="tier-label">Step Up payment:</span>
+  <div class="seg"><button type="button" class="seg-btn is-active" data-tier="all" aria-pressed="true">All (1)</button><button type="button" class="seg-btn" data-tier="direct" aria-pressed="false">Step Up Direct Pay / Approved (1)</button></div>
+  <p class="tier-help muted small">Reimbursement-ready listings are independent tutors or instructors who say they can provide the credentials and itemized receipts Step Up asks for. <a href="/step-up-guide/#reimbursement-ready">See the receipt &amp; credentials checklist</a>.</p>
+</div>
+    </div>
+  </details>
+  <div class="active-filters" data-active-filters hidden></div>
+  <div class="filter-status">
+    <p class="count" data-county-count aria-live="polite">Showing 1 of 1 listings</p>
+    <button type="button" class="clear-filters" data-clear-filters hidden>Clear filters</button>
+  </div>
+  <noscript><p class="muted small">All listings are shown below. Search and filters need JavaScript.</p></noscript>
   <nav class="county-tabs" aria-label="Jump to a section of this county page"><a class="county-tab" href="#providers">Providers <span class="tab-count">1</span></a><a class="county-tab" href="#coops">Co-ops &amp; Groups <span class="tab-count">2</span></a><a class="county-tab" href="#evaluators">Evaluators <span class="tab-count">7</span></a><a class="county-tab" href="#office">Home Ed Office</a></nav>
 </div></section>
 
 <section class="section section-alt county-sec" id="providers"><div class="wrap" data-listing-scope>
   <h2>Providers (1)</h2>
   <aside class="note note-warn" role="note"><strong>Before you buy:</strong> Scholarship approval can change. Before you buy, confirm the provider&#x27;s current direct-pay status and your eligibility inside your Step Up EMA portal.</aside>
-  <div class="filters" data-filter-root>
-  <label class="sr-only" for="p-search">Search listings</label>
-  <input type="search" id="p-search" class="search" data-filter-search placeholder="Filter Highlands providers" autocomplete="off">
-  <label class="sr-only" for="p-category">Filter by category</label>
-  <select id="p-category" class="select" data-filter-category><option value="">All categories</option><option value="Math &amp; Reading Intervention, Tutoring &amp; Enrichment">Math &amp; Reading Intervention, Tutoring &amp; Enrichment</option></select>
-  <label class="check"><input type="checkbox" id="p-stepup" data-filter-stepup> Only those that mention Step Up</label>
-  <p class="count" id="p-count" data-filter-count aria-live="polite"></p>
-</div>
-  <div class="tier-filter" role="group" aria-label="Filter by Step Up payment option" data-filter-tier>
-  <span class="tier-label">Step Up payment:</span>
-  <div class="seg"><button type="button" class="seg-btn is-active" data-tier="all" aria-pressed="true">All (1)</button><button type="button" class="seg-btn" data-tier="direct" aria-pressed="false">Step Up Direct Pay / Approved (1)</button><button type="button" class="seg-btn" data-tier="reimb" aria-pressed="false">Reimbursement-ready (0)</button></div>
-  <p class="tier-help muted small">Reimbursement-ready listings are independent tutors or instructors who say they can provide the credentials and itemized receipts Step Up asks for. <a href="/step-up-guide/#reimbursement-ready">See the receipt &amp; credentials checklist</a>.</p>
-</div>
-  <div class="grid grid-3 listings">
-  <article class="card listing" data-search="legibee learning academy sebring (939 state road 17 n, sebring, fl 33870) math &amp; reading intervention, tutoring &amp; enrichment tutoring math reading intervention enrichment small group teacher-led math and reading intervention academy in sebring, florida, offering diagnostic assessments, micro-group intervention capped at small groups, tutoring, and enrichment classes. it says it accepts public, private, and homeschool students. phone: 1 (863) 288-0197; school hours tuesday–friday, 12 pm–5 pm. listed as a highlands county homeschool learning community by florida homeschool resource and the homeschool hive. sebring avon park highlands its homepage says “approved provider step up for students accepted: use pep &amp; fes-ua scholarships for tuition &amp; materials!” and “100% step up approved pep &amp; fes-ua direct scholarship friendly.” confirm in ema before paying." data-category="Math &amp; Reading Intervention, Tutoring &amp; Enrichment" data-stepup="yes" data-su-tier="direct">
-  <div class="card-top"><span class="badge">Math &amp; Reading Intervention, Tutoring &amp; Enrichment</span><span class="badge badge-su">Says it is an approved Step Up provider</span></div>
+  <div class="grid grid-3 listings" data-provider-list>
+  <article class="card listing listing-compact" data-search="legibee learning academy sebring (939 state road 17 n, sebring, fl 33870) math &amp; reading intervention, tutoring &amp; enrichment tutoring math reading intervention enrichment small group teacher-led math and reading intervention academy in sebring, florida, offering diagnostic assessments, micro-group intervention capped at small groups, tutoring, and enrichment classes. it says it accepts public, private, and homeschool students. phone: 1 (863) 288-0197; school hours tuesday–friday, 12 pm–5 pm. listed as a highlands county homeschool learning community by florida homeschool resource and the homeschool hive. sebring avon park highlands its homepage says “approved provider step up for students accepted: use pep &amp; fes-ua scholarships for tuition &amp; materials!” and “100% step up approved pep &amp; fes-ua direct scholarship friendly.” confirm in ema before paying." data-category="Math &amp; Reading Intervention, Tutoring &amp; Enrichment" data-groups="tutoring" data-stepup="yes" data-su-tier="direct">
   <h3>Legibee Learning Academy</h3>
-  <p class="meta">📍 Sebring (939 State Road 17 N, Sebring, FL 33870)</p>
-  <p>Teacher-led math and reading intervention academy in Sebring, Florida, offering diagnostic assessments, micro-group intervention capped at small groups, tutoring, and enrichment classes. It says it accepts public, private, and homeschool students. Phone: 1 (863) 288-0197; school hours Tuesday–Friday, 12 PM–5 PM. Listed as a Highlands County homeschool learning community by Florida Homeschool Resource and The Homeschool Hive.</p>
-  <p class="su-note">Its homepage says “Approved Provider Step Up For Students Accepted: Use PEP &amp; FES-UA scholarships for tuition &amp; materials!” and “100% Step Up Approved PEP &amp; FES-UA direct scholarship friendly.” Confirm in EMA before paying.</p>
-  <div class="card-tags"><span class="chip">tutoring</span><span class="chip">math</span><span class="chip">reading</span><span class="chip">intervention</span><span class="chip">enrichment</span><span class="chip">small group</span></div>
-  <div class="card-actions"><a class="btn btn-outline" href="https://legibeeacademy.com/" target="_blank" rel="noopener noreferrer">Visit website <span aria-hidden="true">↗</span></a></div>
+  <p class="listing-meta">Sebring · Math &amp; Reading Intervention, Tutoring &amp; Enrichment</p>
+  <p class="listing-su">Says it is an approved Step Up provider</p>
+  <p class="listing-preview">Teacher-led math and reading intervention academy in Sebring, Florida, offering diagnostic assessments, micro-group intervention capped at small groups, tutoring, and enrichment…</p>
+  <div class="card-tags"><span class="chip">tutoring</span><span class="chip">math</span></div>
+  <details class="listing-more"><summary>More details</summary><p>Teacher-led math and reading intervention academy in Sebring, Florida, offering diagnostic assessments, micro-group intervention capped at small groups, tutoring, and enrichment classes. It says it accepts public, private, and homeschool students. Phone: 1 (863) 288-0197; school hours Tuesday–Friday, 12 PM–5 PM. Listed as a Highlands County homeschool learning community by Florida Homeschool Resource and The Homeschool Hive.</p><p class="meta">📍 Sebring (939 State Road 17 N, Sebring, FL 33870)</p><p class="su-note">Its homepage says “Approved Provider Step Up For Students Accepted: Use PEP &amp; FES-UA scholarships for tuition &amp; materials!” and “100% Step Up Approved PEP &amp; FES-UA direct scholarship friendly.” Confirm in EMA before paying.</p><div class="card-tags"><span class="chip">reading</span><span class="chip">intervention</span><span class="chip">enrichment</span><span class="chip">small group</span></div></details>
+  <div class="card-actions"><a class="btn btn-outline" href="https://legibeeacademy.com/" target="_blank" rel="noopener noreferrer">Visit website <span aria-hidden="true">↗</span></a><span class="source-note">Source: provider's website</span></div>
 </article>
   </div>
+  <p class="show-more-wrap"><button type="button" class="btn btn-outline" data-show-more hidden>Show more providers</button></p>
   <p class="empty" data-filter-empty hidden>No listings match. Try a different search.</p>
 </div></section>
 
 <section class="section county-sec" id="coops"><div class="wrap" data-listing-scope>
   <h2>Co-ops &amp; Groups (2)</h2>
-  <div class="filters" data-filter-root>
-  <label class="sr-only" for="c-search">Search listings</label>
-  <input type="search" id="c-search" class="search" data-filter-search placeholder="Filter Highlands co-ops and groups" autocomplete="off">
-  <label class="sr-only" for="c-category">Filter by category</label>
-  <select id="c-category" class="select" data-filter-category><option value="">All categories</option><option value="Classical Christian homeschool community">Classical Christian homeschool community</option><option value="FPEA county group directory">FPEA county group directory</option></select>
-  <label class="check"><input type="checkbox" id="c-stepup" data-filter-stepup> Only those that mention Step Up</label>
-  <p class="count" id="c-count" data-filter-count aria-live="polite"></p>
-</div>
-  <div class="tier-filter" role="group" aria-label="Filter by Step Up payment option" data-filter-tier>
-  <span class="tier-label">Step Up payment:</span>
-  <div class="seg"><button type="button" class="seg-btn is-active" data-tier="all" aria-pressed="true">All (2)</button><button type="button" class="seg-btn" data-tier="direct" aria-pressed="false">Step Up Direct Pay / Approved (0)</button><button type="button" class="seg-btn" data-tier="reimb" aria-pressed="false">Reimbursement-ready (0)</button></div>
-  <p class="tier-help muted small">Reimbursement-ready listings are independent tutors or instructors who say they can provide the credentials and itemized receipts Step Up asks for. <a href="/step-up-guide/#reimbursement-ready">See the receipt &amp; credentials checklist</a>.</p>
-</div>
   <div class="grid grid-3 listings">
-  <article class="card listing" data-search="classical conversations – central sw fl central &amp; southwest florida (includes a sebring location) classical christian homeschool community classical, christian homeschool communities that meet once a week for academic classes and support, with several locations across central and southwest florida, including sebring. listed by fpea under highlands county. sebring highlands wauchula" data-category="Classical Christian homeschool community" data-stepup="no" data-su-tier="other">
-  <div class="card-top"><span class="badge">Classical Christian homeschool community</span><span class="badge badge-muted">No Step Up statement found on its site</span></div>
+  <article class="card listing listing-compact" data-search="classical conversations – central sw fl central &amp; southwest florida (includes a sebring location) classical christian homeschool community classical, christian homeschool communities that meet once a week for academic classes and support, with several locations across central and southwest florida, including sebring. listed by fpea under highlands county. sebring highlands wauchula" data-category="Classical Christian homeschool community" data-groups="coop" data-stepup="no" data-su-tier="other">
   <h3>Classical Conversations – Central SW FL</h3>
-  <p class="meta">📍 Central &amp; Southwest Florida (includes a Sebring location)</p>
-  <p>Classical, Christian homeschool communities that meet once a week for academic classes and support, with several locations across Central and Southwest Florida, including Sebring. Listed by FPEA under Highlands County.</p>
-  <div class="card-actions"><a class="btn btn-outline" href="https://fpea.com/groups/classical-conversations-central-sw-fl" target="_blank" rel="noopener noreferrer">Visit website <span aria-hidden="true">↗</span></a></div>
+  <p class="listing-meta">Central &amp; Southwest Florida · Classical Christian homeschool community</p>
+  <p class="listing-su">No Step Up statement found on its site</p>
+  <p class="listing-preview">Classical, Christian homeschool communities that meet once a week for academic classes and support, with several locations across Central and Southwest Florida, including Sebring.…</p>
+  <details class="listing-more"><summary>More details</summary><p>Classical, Christian homeschool communities that meet once a week for academic classes and support, with several locations across Central and Southwest Florida, including Sebring. Listed by FPEA under Highlands County.</p><p class="meta">📍 Central &amp; Southwest Florida (includes a Sebring location)</p></details>
+  <div class="card-actions"><a class="btn btn-outline" href="https://fpea.com/groups/classical-conversations-central-sw-fl" target="_blank" rel="noopener noreferrer">Visit website <span aria-hidden="true">↗</span></a><span class="source-note">Source: provider's website</span></div>
 </article>
-<article class="card listing" data-search="highlands county groups on fpea highlands county, fl fpea county group directory the florida parent-educators association (fpea) county page listing homeschool support groups, co-ops, and umbrella schools associated with highlands county, including classical conversations – central sw fl (sebring location) and the statewide citizen&#x27;s high school umbrella program. highlands" data-category="FPEA county group directory" data-stepup="no" data-su-tier="other">
-  <div class="card-top"><span class="badge">FPEA county group directory</span><span class="badge badge-muted">No Step Up statement found on its site</span></div>
+<article class="card listing listing-compact" data-search="highlands county groups on fpea highlands county, fl fpea county group directory the florida parent-educators association (fpea) county page listing homeschool support groups, co-ops, and umbrella schools associated with highlands county, including classical conversations – central sw fl (sebring location) and the statewide citizen&#x27;s high school umbrella program. highlands" data-category="FPEA county group directory" data-groups="coop" data-stepup="no" data-su-tier="other">
   <h3>Highlands County groups on FPEA</h3>
-  <p class="meta">📍 Highlands County, FL</p>
-  <p>The Florida Parent-Educators Association (FPEA) county page listing homeschool support groups, co-ops, and umbrella schools associated with Highlands County, including Classical Conversations – Central SW FL (Sebring location) and the statewide Citizen&#x27;s High School umbrella program.</p>
-  <div class="card-actions"><a class="btn btn-outline" href="https://fpea.com/group-county/highlands" target="_blank" rel="noopener noreferrer">Visit website <span aria-hidden="true">↗</span></a></div>
+  <p class="listing-meta">Highlands County, FL · FPEA county group directory</p>
+  <p class="listing-su">No Step Up statement found on its site</p>
+  <p class="listing-preview">The Florida Parent-Educators Association (FPEA) county page listing homeschool support groups, co-ops, and umbrella schools associated with Highlands County, including Classical…</p>
+  <details class="listing-more"><summary>More details</summary><p>The Florida Parent-Educators Association (FPEA) county page listing homeschool support groups, co-ops, and umbrella schools associated with Highlands County, including Classical Conversations – Central SW FL (Sebring location) and the statewide Citizen&#x27;s High School umbrella program.</p></details>
+  <div class="card-actions"><a class="btn btn-outline" href="https://fpea.com/group-county/highlands" target="_blank" rel="noopener noreferrer">Visit website <span aria-hidden="true">↗</span></a><span class="source-note">Source: provider's website</span></div>
 </article>
   </div>
   <p class="empty" data-filter-empty hidden>No listings match. Try a different search.</p>
@@ -334,7 +334,7 @@
   <p class="meta">📍 Florida, online (no appointment required)</p>
   <p>Online portfolio evaluations. After upload, reviewers check the student&#x27;s work and email feedback plus a signed evaluation letter ready to submit to the school district.</p>
   <p class="fee"><strong>Fees listed on its site:</strong> $50 for 1 student; $80 for 2; $105 for 3; $120 for 4+; optional 30-minute live portfolio evaluation +$25</p>
-  
+
   <div class="card-actions"><a class="btn btn-outline" href="https://www.thehomeschoolwell.com/florida-portfolio-evaluations" target="_blank" rel="noopener noreferrer">Visit website <span aria-hidden="true">↗</span></a></div>
 </article>
 <article class="card listing" data-search="inspire studios – homeschool evaluations lutz / land o&#x27; lakes (tampa bay) portfolio review and/or oral or written evaluation florida homeschool evaluation options, from a quick portfolio review to an evaluation plus a 20-minute planning consultation with curriculum suggestions." data-category="Portfolio review and/or oral or written evaluation">
@@ -343,7 +343,7 @@
   <p class="meta">📍 Lutz / Land O&#x27; Lakes (Tampa Bay)</p>
   <p>Florida homeschool evaluation options, from a quick portfolio review to an evaluation plus a 20-minute planning consultation with curriculum suggestions.</p>
   <p class="fee"><strong>Fees listed on its site:</strong> Portfolio review $50; oral or written evaluation $50; portfolio + oral or written evaluation $75; evaluation + support (with planning session) $150</p>
-  
+
   <div class="card-actions"><a class="btn btn-outline" href="https://www.inspirestudiosfl.com/homeschool-evaluations.html" target="_blank" rel="noopener noreferrer">Visit website <span aria-hidden="true">↗</span></a></div>
 </article>
   </div>
@@ -360,7 +360,7 @@
   <div class="card-actions office-links"><a class="btn btn-outline" href="https://www.fldoe.org/schools/school-choice/home-edu/district-home-edu-contacts.stml" target="_blank" rel="noopener noreferrer">Official Home Education page <span aria-hidden="true">↗</span></a><a class="btn btn-outline" href="https://www.highlands.k12.fl.us/" target="_blank" rel="noopener noreferrer">School Board of Highlands County <span aria-hidden="true">↗</span></a></div>
 </article>
   <p><a href="/counties/">All counties</a> · <a href="mailto:hello@floridahomeschooldirectory.com">Suggest a listing or correction</a></p>
-  
+
 </div></section>
 
 </main>

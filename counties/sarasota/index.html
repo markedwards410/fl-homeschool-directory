@@ -241,96 +241,96 @@
 <p class="lead">Homeschool providers, co-ops, and support groups in Sarasota County, including Sarasota, Venice, and the Lemon Bay area.</p>
 </div></section>
 <section class="county-tools" data-county-tools><div class="wrap">
-  <label class="county-search-label" for="county-search">Search Sarasota County listings</label>
-  <input type="search" id="county-search" class="search search-lg" data-county-search placeholder="Search Sarasota providers, co-ops &amp; evaluators (e.g. math, art, online)" autocomplete="off">
-  <p class="count" data-county-count aria-live="polite"></p>
+  <form class="combo-search" role="search" data-county-form>
+    <label class="county-search-label" for="county-search">Search Sarasota County listings</label>
+    <div class="combo-row">
+      <input type="search" id="county-search" name="q" class="search search-lg" data-county-search placeholder="Search Sarasota providers, co-ops &amp; evaluators (e.g. math, art, online)" autocomplete="off">
+      <button type="submit" class="btn btn-primary combo-submit">Search</button>
+    </div>
+  </form>
+  <div class="chip-row" data-group-chips role="group" aria-label="Filter providers"><button type="button" class="filter-chip is-active" data-group="" aria-pressed="true">All (2)</button><button type="button" class="filter-chip" data-group="coop" aria-pressed="false">Co-ops &amp; Hybrid (1)</button><button type="button" class="filter-chip" data-group="stem" aria-pressed="false">STEM (1)</button><button type="button" class="filter-chip" data-stepup-chip aria-pressed="false">Mentions Step Up (2)</button></div>
+  <details class="more-filters">
+    <summary>More filters</summary>
+    <div class="more-filters-body">
+      <label for="p-category">Provider category</label>
+      <select id="p-category" class="select" data-provider-category><option value="">All categories</option><option value="Drop-Off Homeschool Program">Drop-Off Homeschool Program</option><option value="STEAM &amp; Robotics">STEAM &amp; Robotics</option></select>
+      <div class="tier-filter" role="group" aria-label="Filter by Step Up payment option" data-filter-tier>
+  <span class="tier-label">Step Up payment:</span>
+  <div class="seg"><button type="button" class="seg-btn is-active" data-tier="all" aria-pressed="true">All (2)</button><button type="button" class="seg-btn" data-tier="direct" aria-pressed="false">Step Up Direct Pay / Approved (2)</button></div>
+  <p class="tier-help muted small">Reimbursement-ready listings are independent tutors or instructors who say they can provide the credentials and itemized receipts Step Up asks for. <a href="/step-up-guide/#reimbursement-ready">See the receipt &amp; credentials checklist</a>.</p>
+</div>
+    </div>
+  </details>
+  <div class="active-filters" data-active-filters hidden></div>
+  <div class="filter-status">
+    <p class="count" data-county-count aria-live="polite">Showing 2 of 2 listings</p>
+    <button type="button" class="clear-filters" data-clear-filters hidden>Clear filters</button>
+  </div>
+  <noscript><p class="muted small">All listings are shown below. Search and filters need JavaScript.</p></noscript>
   <nav class="county-tabs" aria-label="Jump to a section of this county page"><a class="county-tab" href="#providers">Providers <span class="tab-count">2</span></a><a class="county-tab" href="#coops">Co-ops &amp; Groups <span class="tab-count">4</span></a><a class="county-tab" href="#evaluators">Evaluators <span class="tab-count">7</span></a><a class="county-tab" href="#office">Home Ed Office</a></nav>
 </div></section>
 
 <section class="section section-alt county-sec" id="providers"><div class="wrap" data-listing-scope>
   <h2>Providers (2)</h2>
   <aside class="note note-warn" role="note"><strong>Before you buy:</strong> Scholarship approval can change. Before you buy, confirm the provider&#x27;s current direct-pay status and your eligibility inside your Step Up EMA portal.</aside>
-  <div class="filters" data-filter-root>
-  <label class="sr-only" for="p-search">Search listings</label>
-  <input type="search" id="p-search" class="search" data-filter-search placeholder="Filter Sarasota providers" autocomplete="off">
-  <label class="sr-only" for="p-category">Filter by category</label>
-  <select id="p-category" class="select" data-filter-category><option value="">All categories</option><option value="Drop-Off Homeschool Program">Drop-Off Homeschool Program</option><option value="STEAM &amp; Robotics">STEAM &amp; Robotics</option></select>
-  <label class="check"><input type="checkbox" id="p-stepup" data-filter-stepup> Only those that mention Step Up</label>
-  <p class="count" id="p-count" data-filter-count aria-live="polite"></p>
-</div>
-  <div class="tier-filter" role="group" aria-label="Filter by Step Up payment option" data-filter-tier>
-  <span class="tier-label">Step Up payment:</span>
-  <div class="seg"><button type="button" class="seg-btn is-active" data-tier="all" aria-pressed="true">All (2)</button><button type="button" class="seg-btn" data-tier="direct" aria-pressed="false">Step Up Direct Pay / Approved (2)</button><button type="button" class="seg-btn" data-tier="reimb" aria-pressed="false">Reimbursement-ready (0)</button></div>
-  <p class="tier-help muted small">Reimbursement-ready listings are independent tutors or instructors who say they can provide the credentials and itemized receipts Step Up asks for. <a href="/step-up-guide/#reimbursement-ready">See the receipt &amp; credentials checklist</a>.</p>
-</div>
-  <div class="grid grid-3 listings">
-  <article class="card listing" data-search="thrive communities – sarasota campus sarasota (near whitfield ave and us-301, sarasota, fl 34243) drop-off homeschool program drop-off cohorts k-8 hands-on homeschool drop-off program offering one or two days per week of hands-on, in-person classes, meeting mondays and wednesdays, 9:00 am–2:00 pm. sarasota cohorts are k-1, 2-3, 4-5, and 6-8, capped at about 20 students. serves families across sarasota, lakewood ranch, fruitville, and the surrounding sarasota-manatee region. sarasota lakewood ranch fruitville site states: “we are a direct-pay provider on step up, with tuition and fees fully covered by the step up pep and ua scholarships.”" data-category="Drop-Off Homeschool Program" data-stepup="yes" data-su-tier="direct">
-  <div class="card-top"><span class="badge">Drop-Off Homeschool Program</span><span class="badge badge-su">Says it is a Step Up direct-pay provider</span></div>
+  <div class="grid grid-3 listings" data-provider-list>
+  <article class="card listing listing-compact" data-search="thrive communities – sarasota campus sarasota (near whitfield ave and us-301, sarasota, fl 34243) drop-off homeschool program drop-off cohorts k-8 hands-on homeschool drop-off program offering one or two days per week of hands-on, in-person classes, meeting mondays and wednesdays, 9:00 am–2:00 pm. sarasota cohorts are k-1, 2-3, 4-5, and 6-8, capped at about 20 students. serves families across sarasota, lakewood ranch, fruitville, and the surrounding sarasota-manatee region. sarasota lakewood ranch fruitville site states: “we are a direct-pay provider on step up, with tuition and fees fully covered by the step up pep and ua scholarships.”" data-category="Drop-Off Homeschool Program" data-groups="coop" data-stepup="yes" data-su-tier="direct">
   <h3>Thrive Communities – Sarasota Campus</h3>
-  <p class="meta">📍 Sarasota (near Whitfield Ave and US-301, Sarasota, FL 34243)</p>
-  <p>Homeschool drop-off program offering one or two days per week of hands-on, in-person classes, meeting Mondays and Wednesdays, 9:00 AM–2:00 PM. Sarasota cohorts are K-1, 2-3, 4-5, and 6-8, capped at about 20 students. Serves families across Sarasota, Lakewood Ranch, Fruitville, and the surrounding Sarasota-Manatee region.</p>
-  <p class="su-note">Site states: “We are a direct-pay provider on Step Up, with tuition and fees fully covered by the Step Up PEP and UA scholarships.”</p>
-  <div class="card-tags"><span class="chip">drop-off</span><span class="chip">cohorts</span><span class="chip">K-8</span><span class="chip">hands-on</span></div>
-  <div class="card-actions"><a class="btn btn-outline" href="https://learnatthrive.com/homeschool-programs-florida/thrive-communities-sarasota-campus" target="_blank" rel="noopener noreferrer">Visit website <span aria-hidden="true">↗</span></a></div>
+  <p class="listing-meta">Sarasota · Drop-Off Homeschool Program</p>
+  <p class="listing-su">Says it is a Step Up direct-pay provider</p>
+  <p class="listing-preview">Homeschool drop-off program offering one or two days per week of hands-on, in-person classes, meeting Mondays and Wednesdays, 9:00 AM–2:00 PM. Sarasota cohorts are K-1, 2-3, 4-5…</p>
+  <div class="card-tags"><span class="chip">drop-off</span><span class="chip">cohorts</span></div>
+  <details class="listing-more"><summary>More details</summary><p>Homeschool drop-off program offering one or two days per week of hands-on, in-person classes, meeting Mondays and Wednesdays, 9:00 AM–2:00 PM. Sarasota cohorts are K-1, 2-3, 4-5, and 6-8, capped at about 20 students. Serves families across Sarasota, Lakewood Ranch, Fruitville, and the surrounding Sarasota-Manatee region.</p><p class="meta">📍 Sarasota (near Whitfield Ave and US-301, Sarasota, FL 34243)</p><p class="su-note">Site states: “We are a direct-pay provider on Step Up, with tuition and fees fully covered by the Step Up PEP and UA scholarships.”</p><div class="card-tags"><span class="chip">K-8</span><span class="chip">hands-on</span></div></details>
+  <div class="card-actions"><a class="btn btn-outline" href="https://learnatthrive.com/homeschool-programs-florida/thrive-communities-sarasota-campus" target="_blank" rel="noopener noreferrer">Visit website <span aria-hidden="true">↗</span></a><span class="source-note">Source: provider's website</span></div>
 </article>
-<article class="card listing" data-search="homeschool steam sarasota (3757 s tuttle ave, sarasota, fl 34239) and parrish (hidden harbor park, 1740 fort hamer rd); serves sarasota &amp; manatee county steam &amp; robotics steam robotics science workshops ages 6-12 hands-on steam learning for curious kids ages 6 to 12 in sarasota and manatee county, including sphero robotics monthly workshops, a home education program, and free virtual family nights one tuesday a month. also offers mobile classes for small groups, microschools, private schools, libraries, and homeschooling groups. a steamventure open house is listed for january 15, 2027, ahead of spring 2027 enrollment. sarasota parrish manatee site states tickets “can be paid by reserving funds via the step up for students ema portal. use code stepup at checkout when paying via step up.”" data-category="STEAM &amp; Robotics" data-stepup="yes" data-su-tier="direct">
-  <div class="card-top"><span class="badge">STEAM &amp; Robotics</span><span class="badge badge-su">Says it is a Step Up direct-pay provider</span></div>
+<article class="card listing listing-compact" data-search="homeschool steam sarasota (3757 s tuttle ave, sarasota, fl 34239) and parrish (hidden harbor park, 1740 fort hamer rd); serves sarasota &amp; manatee county steam &amp; robotics steam robotics science workshops ages 6-12 hands-on steam learning for curious kids ages 6 to 12 in sarasota and manatee county, including sphero robotics monthly workshops, a home education program, and free virtual family nights one tuesday a month. also offers mobile classes for small groups, microschools, private schools, libraries, and homeschooling groups. a steamventure open house is listed for january 15, 2027, ahead of spring 2027 enrollment. sarasota parrish manatee site states tickets “can be paid by reserving funds via the step up for students ema portal. use code stepup at checkout when paying via step up.”" data-category="STEAM &amp; Robotics" data-groups="stem" data-stepup="yes" data-su-tier="direct">
   <h3>Homeschool STEAM</h3>
-  <p class="meta">📍 Sarasota (3757 S Tuttle Ave, Sarasota, FL 34239) and Parrish (Hidden Harbor Park, 1740 Fort Hamer Rd); serves Sarasota &amp; Manatee County</p>
-  <p>Hands-on STEAM learning for curious kids ages 6 to 12 in Sarasota and Manatee County, including Sphero robotics monthly workshops, a home education program, and free virtual family nights one Tuesday a month. Also offers mobile classes for small groups, microschools, private schools, libraries, and homeschooling groups. A STEAMventure open house is listed for January 15, 2027, ahead of Spring 2027 enrollment.</p>
-  <p class="su-note">Site states tickets “can be paid by reserving funds via the Step Up For Students EMA portal. Use code STEPUP at checkout when paying via Step Up.”</p>
-  <div class="card-tags"><span class="chip">STEAM</span><span class="chip">robotics</span><span class="chip">science</span><span class="chip">workshops</span><span class="chip">ages 6-12</span></div>
-  <div class="card-actions"><a class="btn btn-outline" href="https://www.homeschoolsteamfest.com/" target="_blank" rel="noopener noreferrer">Visit website <span aria-hidden="true">↗</span></a></div>
+  <p class="listing-meta">Sarasota · STEAM &amp; Robotics</p>
+  <p class="listing-su">Says it is a Step Up direct-pay provider</p>
+  <p class="listing-preview">Hands-on STEAM learning for curious kids ages 6 to 12 in Sarasota and Manatee County, including Sphero robotics monthly workshops, a home education program, and free virtual…</p>
+  <div class="card-tags"><span class="chip">STEAM</span><span class="chip">robotics</span></div>
+  <details class="listing-more"><summary>More details</summary><p>Hands-on STEAM learning for curious kids ages 6 to 12 in Sarasota and Manatee County, including Sphero robotics monthly workshops, a home education program, and free virtual family nights one Tuesday a month. Also offers mobile classes for small groups, microschools, private schools, libraries, and homeschooling groups. A STEAMventure open house is listed for January 15, 2027, ahead of Spring 2027 enrollment.</p><p class="meta">📍 Sarasota (3757 S Tuttle Ave, Sarasota, FL 34239) and Parrish (Hidden Harbor Park, 1740 Fort Hamer Rd); serves Sarasota &amp; Manatee County</p><p class="su-note">Site states tickets “can be paid by reserving funds via the Step Up For Students EMA portal. Use code STEPUP at checkout when paying via Step Up.”</p><div class="card-tags"><span class="chip">science</span><span class="chip">workshops</span><span class="chip">ages 6-12</span></div></details>
+  <div class="card-actions"><a class="btn btn-outline" href="https://www.homeschoolsteamfest.com/" target="_blank" rel="noopener noreferrer">Visit website <span aria-hidden="true">↗</span></a><span class="source-note">Source: provider's website</span></div>
 </article>
   </div>
+  <p class="show-more-wrap"><button type="button" class="btn btn-outline" data-show-more hidden>Show more providers</button></p>
   <p class="empty" data-filter-empty hidden>No listings match. Try a different search.</p>
 </div></section>
 
 <section class="section county-sec" id="coops"><div class="wrap" data-listing-scope>
   <h2>Co-ops &amp; Groups (4)</h2>
-  <div class="filters" data-filter-root>
-  <label class="sr-only" for="c-search">Search listings</label>
-  <input type="search" id="c-search" class="search" data-filter-search placeholder="Filter Sarasota co-ops and groups" autocomplete="off">
-  <label class="sr-only" for="c-category">Filter by category</label>
-  <select id="c-category" class="select" data-filter-category><option value="">All categories</option><option value="Christian homeschool support programs">Christian homeschool support programs</option><option value="Christian support group">Christian support group</option><option value="Faith-based homeschool co-op enrichment">Faith-based homeschool co-op enrichment</option><option value="Secular, volunteer-based co-op">Secular, volunteer-based co-op</option></select>
-  <label class="check"><input type="checkbox" id="c-stepup" data-filter-stepup> Only those that mention Step Up</label>
-  <p class="count" id="c-count" data-filter-count aria-live="polite"></p>
-</div>
-  <div class="tier-filter" role="group" aria-label="Filter by Step Up payment option" data-filter-tier>
-  <span class="tier-label">Step Up payment:</span>
-  <div class="seg"><button type="button" class="seg-btn is-active" data-tier="all" aria-pressed="true">All (4)</button><button type="button" class="seg-btn" data-tier="direct" aria-pressed="false">Step Up Direct Pay / Approved (1)</button><button type="button" class="seg-btn" data-tier="reimb" aria-pressed="false">Reimbursement-ready (0)</button></div>
-  <p class="tier-help muted small">Reimbursement-ready listings are independent tutors or instructors who say they can provide the credentials and itemized receipts Step Up asks for. <a href="/step-up-guide/#reimbursement-ready">See the receipt &amp; credentials checklist</a>.</p>
-</div>
   <div class="grid grid-3 listings">
-  <article class="card listing" data-search="the village community school of sarasota bee ridge, sarasota (fl 34233) faith-based homeschool co-op enrichment faith-based, hands-on homeschool co-op enrichment program for kindergarten through 9th grade in 2026–2027, with plans to expand to k–12 in 2027–2028. classes are held monday through wednesday, with a 3 full-day program (9:45 am–2:45 pm) and half-day programs (12:45–2:45 pm). afternoons focus on practical skills, projects, stewardship, leadership, and service. sarasota bee ridge site faq states: “the village community school of sarasota is a direct pay stepup provider. vcss gladly accepts eligible payments from pep and ua scholarships through the stepup marketplace.”" data-category="Faith-based homeschool co-op enrichment" data-stepup="yes" data-su-tier="direct">
-  <div class="card-top"><span class="badge">Faith-based homeschool co-op enrichment</span><span class="badge badge-su">Says it is a Step Up direct-pay provider</span></div>
+  <article class="card listing listing-compact" data-search="the village community school of sarasota bee ridge, sarasota (fl 34233) faith-based homeschool co-op enrichment faith-based, hands-on homeschool co-op enrichment program for kindergarten through 9th grade in 2026–2027, with plans to expand to k–12 in 2027–2028. classes are held monday through wednesday, with a 3 full-day program (9:45 am–2:45 pm) and half-day programs (12:45–2:45 pm). afternoons focus on practical skills, projects, stewardship, leadership, and service. sarasota bee ridge site faq states: “the village community school of sarasota is a direct pay stepup provider. vcss gladly accepts eligible payments from pep and ua scholarships through the stepup marketplace.”" data-category="Faith-based homeschool co-op enrichment" data-groups="coop" data-stepup="yes" data-su-tier="direct">
   <h3>The Village Community School of Sarasota</h3>
-  <p class="meta">📍 Bee Ridge, Sarasota (FL 34233)</p>
-  <p>Faith-based, hands-on homeschool co-op enrichment program for Kindergarten through 9th grade in 2026–2027, with plans to expand to K–12 in 2027–2028. Classes are held Monday through Wednesday, with a 3 full-day program (9:45 AM–2:45 PM) and half-day programs (12:45–2:45 PM). Afternoons focus on practical skills, projects, stewardship, leadership, and service.</p>
-  <p class="su-note">Site FAQ states: “The Village Community School of Sarasota is a Direct Pay StepUp Provider. VCSS gladly accepts eligible payments from PEP and UA Scholarships through the StepUp Marketplace.”</p>
-  <div class="card-actions"><a class="btn btn-outline" href="https://www.villagecommunityschoolsarasota.com/" target="_blank" rel="noopener noreferrer">Visit website <span aria-hidden="true">↗</span></a></div>
+  <p class="listing-meta">Bee Ridge, Sarasota · Faith-based homeschool co-op enrichment</p>
+  <p class="listing-su">Says it is a Step Up direct-pay provider</p>
+  <p class="listing-preview">Faith-based, hands-on homeschool co-op enrichment program for Kindergarten through 9th grade in 2026–2027, with plans to expand to K–12 in 2027–2028. Classes are held Monday…</p>
+  <details class="listing-more"><summary>More details</summary><p>Faith-based, hands-on homeschool co-op enrichment program for Kindergarten through 9th grade in 2026–2027, with plans to expand to K–12 in 2027–2028. Classes are held Monday through Wednesday, with a 3 full-day program (9:45 AM–2:45 PM) and half-day programs (12:45–2:45 PM). Afternoons focus on practical skills, projects, stewardship, leadership, and service.</p><p class="meta">📍 Bee Ridge, Sarasota (FL 34233)</p><p class="su-note">Site FAQ states: “The Village Community School of Sarasota is a Direct Pay StepUp Provider. VCSS gladly accepts eligible payments from PEP and UA Scholarships through the StepUp Marketplace.”</p></details>
+  <div class="card-actions"><a class="btn btn-outline" href="https://www.villagecommunityschoolsarasota.com/" target="_blank" rel="noopener noreferrer">Visit website <span aria-hidden="true">↗</span></a><span class="source-note">Source: provider's website</span></div>
 </article>
-<article class="card listing" data-search="lemon bay homeschool explorers venice / south sarasota county secular, volunteer-based co-op project-based, hands-on, volunteer-based, family-centered co-operative learning group in south sarasota county, located in venice. all-inclusive, secular, and with no religious affiliation, with fall and spring sessions focused on science, stem, earth science, history, local history, art, and self-awareness. not a drop-off; family membership is $50 per year. venice south sarasota county lemon bay site states: “we do not participate in any scholarship programs.”" data-category="Secular, volunteer-based co-op" data-stepup="no" data-su-tier="other">
-  <div class="card-top"><span class="badge">Secular, volunteer-based co-op</span><span class="badge badge-muted">No Step Up statement found on its site</span></div>
+<article class="card listing listing-compact" data-search="lemon bay homeschool explorers venice / south sarasota county secular, volunteer-based co-op project-based, hands-on, volunteer-based, family-centered co-operative learning group in south sarasota county, located in venice. all-inclusive, secular, and with no religious affiliation, with fall and spring sessions focused on science, stem, earth science, history, local history, art, and self-awareness. not a drop-off; family membership is $50 per year. venice south sarasota county lemon bay site states: “we do not participate in any scholarship programs.”" data-category="Secular, volunteer-based co-op" data-groups="coop" data-stepup="no" data-su-tier="other">
   <h3>Lemon Bay Homeschool Explorers</h3>
-  <p class="meta">📍 Venice / South Sarasota County</p>
-  <p>Project-based, hands-on, volunteer-based, family-centered co-operative learning group in South Sarasota County, located in Venice. All-inclusive, secular, and with no religious affiliation, with fall and spring sessions focused on science, STEM, earth science, history, local history, art, and self-awareness. Not a drop-off; family membership is $50 per year.</p>
-  <p class="su-note">Site states: “We do not participate in any scholarship programs.”</p>
-  <div class="card-actions"><a class="btn btn-outline" href="https://lbhexplorers.wixsite.com/co-op" target="_blank" rel="noopener noreferrer">Visit website <span aria-hidden="true">↗</span></a></div>
+  <p class="listing-meta">Venice / South Sarasota County · Secular, volunteer-based co-op</p>
+  <p class="listing-su">No Step Up statement found on its site</p>
+  <p class="listing-preview">Project-based, hands-on, volunteer-based, family-centered co-operative learning group in South Sarasota County, located in Venice. All-inclusive, secular, and with no religious…</p>
+  <details class="listing-more"><summary>More details</summary><p>Project-based, hands-on, volunteer-based, family-centered co-operative learning group in South Sarasota County, located in Venice. All-inclusive, secular, and with no religious affiliation, with fall and spring sessions focused on science, STEM, earth science, history, local history, art, and self-awareness. Not a drop-off; family membership is $50 per year.</p><p class="su-note">Site states: “We do not participate in any scholarship programs.”</p></details>
+  <div class="card-actions"><a class="btn btn-outline" href="https://lbhexplorers.wixsite.com/co-op" target="_blank" rel="noopener noreferrer">Visit website <span aria-hidden="true">↗</span></a><span class="source-note">Source: provider's website</span></div>
 </article>
-<article class="card listing" data-search="the bridge sarasota/suncoast sarasota/suncoast (site mentions bradenton, sarasota, brandon, and venice) christian homeschool support programs nonprofit 501(c)(3) created to serve homeschool families, offering three separate optional programs that exclusively support home educating families: a private school, academy classes, and a support group. says its teachers work with parents to help them provide a personalized education. sarasota bradenton venice" data-category="Christian homeschool support programs" data-stepup="no" data-su-tier="other">
-  <div class="card-top"><span class="badge">Christian homeschool support programs</span><span class="badge badge-muted">No Step Up statement found on its site</span></div>
+<article class="card listing listing-compact" data-search="the bridge sarasota/suncoast sarasota/suncoast (site mentions bradenton, sarasota, brandon, and venice) christian homeschool support programs nonprofit 501(c)(3) created to serve homeschool families, offering three separate optional programs that exclusively support home educating families: a private school, academy classes, and a support group. says its teachers work with parents to help them provide a personalized education. sarasota bradenton venice" data-category="Christian homeschool support programs" data-groups="coop" data-stepup="no" data-su-tier="other">
   <h3>The Bridge Sarasota/Suncoast</h3>
-  <p class="meta">📍 Sarasota/Suncoast (site mentions Bradenton, Sarasota, Brandon, and Venice)</p>
-  <p>Nonprofit 501(c)(3) created to serve homeschool families, offering three separate optional programs that exclusively support home educating families: a private school, academy classes, and a support group. Says its teachers work with parents to help them provide a personalized education.</p>
-  <div class="card-actions"><a class="btn btn-outline" href="https://thebridgesarasota.com/" target="_blank" rel="noopener noreferrer">Visit website <span aria-hidden="true">↗</span></a></div>
+  <p class="listing-meta">Sarasota/Suncoast · Christian homeschool support programs</p>
+  <p class="listing-su">No Step Up statement found on its site</p>
+  <p class="listing-preview">Nonprofit 501(c)(3) created to serve homeschool families, offering three separate optional programs that exclusively support home educating families: a private school, academy…</p>
+  <details class="listing-more"><summary>More details</summary><p>Nonprofit 501(c)(3) created to serve homeschool families, offering three separate optional programs that exclusively support home educating families: a private school, academy classes, and a support group. Says its teachers work with parents to help them provide a personalized education.</p><p class="meta">📍 Sarasota/Suncoast (site mentions Bradenton, Sarasota, Brandon, and Venice)</p></details>
+  <div class="card-actions"><a class="btn btn-outline" href="https://thebridgesarasota.com/" target="_blank" rel="noopener noreferrer">Visit website <span aria-hidden="true">↗</span></a><span class="source-note">Source: provider's website</span></div>
 </article>
-<article class="card listing" data-search="share homeschool support group bradenton (fpea lists 2616 27th avenue drive west, bradenton, fl 34205) christian support group s.h.a.r.e. describes itself as an organization for support, educational field trips, and socialization of home-school students and their families, upholding christian morals and values and open to all home-school families regardless of covering, reasons for home-schooling, and religious or political affiliations. its fpea listing says over 900 families have been involved in manatee, sarasota, and adjacent counties since 1991, with free membership and fees only for field trips and activities. bradenton manatee sarasota" data-category="Christian support group" data-stepup="no" data-su-tier="other">
-  <div class="card-top"><span class="badge">Christian support group</span><span class="badge badge-muted">No Step Up statement found on its site</span></div>
+<article class="card listing listing-compact" data-search="share homeschool support group bradenton (fpea lists 2616 27th avenue drive west, bradenton, fl 34205) christian support group s.h.a.r.e. describes itself as an organization for support, educational field trips, and socialization of home-school students and their families, upholding christian morals and values and open to all home-school families regardless of covering, reasons for home-schooling, and religious or political affiliations. its fpea listing says over 900 families have been involved in manatee, sarasota, and adjacent counties since 1991, with free membership and fees only for field trips and activities. bradenton manatee sarasota" data-category="Christian support group" data-groups="coop" data-stepup="no" data-su-tier="other">
   <h3>SHARE Homeschool Support Group</h3>
-  <p class="meta">📍 Bradenton (FPEA lists 2616 27th Avenue Drive West, Bradenton, FL 34205)</p>
-  <p>S.H.A.R.E. describes itself as an organization for support, educational field trips, and socialization of home-school students and their families, upholding Christian morals and values and open to all home-school families regardless of covering, reasons for home-schooling, and religious or political affiliations. Its FPEA listing says over 900 families have been involved in Manatee, Sarasota, and adjacent counties since 1991, with free membership and fees only for field trips and activities.</p>
-  <div class="card-actions"><a class="btn btn-outline" href="https://fpea.com/groups/share-homeschool-support-group" target="_blank" rel="noopener noreferrer">Visit website <span aria-hidden="true">↗</span></a></div>
+  <p class="listing-meta">Bradenton · Christian support group</p>
+  <p class="listing-su">No Step Up statement found on its site</p>
+  <p class="listing-preview">S.H.A.R.E. describes itself as an organization for support, educational field trips, and socialization of home-school students and their families, upholding Christian morals and…</p>
+  <details class="listing-more"><summary>More details</summary><p>S.H.A.R.E. describes itself as an organization for support, educational field trips, and socialization of home-school students and their families, upholding Christian morals and values and open to all home-school families regardless of covering, reasons for home-schooling, and religious or political affiliations. Its FPEA listing says over 900 families have been involved in Manatee, Sarasota, and adjacent counties since 1991, with free membership and fees only for field trips and activities.</p><p class="meta">📍 Bradenton (FPEA lists 2616 27th Avenue Drive West, Bradenton, FL 34205)</p></details>
+  <div class="card-actions"><a class="btn btn-outline" href="https://fpea.com/groups/share-homeschool-support-group" target="_blank" rel="noopener noreferrer">Visit website <span aria-hidden="true">↗</span></a><span class="source-note">Source: provider's website</span></div>
 </article>
   </div>
   <p class="empty" data-filter-empty hidden>No listings match. Try a different search.</p>
@@ -392,7 +392,7 @@
   <p class="meta">📍 Florida, online (no appointment required)</p>
   <p>Online portfolio evaluations. After upload, reviewers check the student&#x27;s work and email feedback plus a signed evaluation letter ready to submit to the school district.</p>
   <p class="fee"><strong>Fees listed on its site:</strong> $50 for 1 student; $80 for 2; $105 for 3; $120 for 4+; optional 30-minute live portfolio evaluation +$25</p>
-  
+
   <div class="card-actions"><a class="btn btn-outline" href="https://www.thehomeschoolwell.com/florida-portfolio-evaluations" target="_blank" rel="noopener noreferrer">Visit website <span aria-hidden="true">↗</span></a></div>
 </article>
 <article class="card listing" data-search="inspire studios – homeschool evaluations lutz / land o&#x27; lakes (tampa bay) portfolio review and/or oral or written evaluation florida homeschool evaluation options, from a quick portfolio review to an evaluation plus a 20-minute planning consultation with curriculum suggestions." data-category="Portfolio review and/or oral or written evaluation">
@@ -401,7 +401,7 @@
   <p class="meta">📍 Lutz / Land O&#x27; Lakes (Tampa Bay)</p>
   <p>Florida homeschool evaluation options, from a quick portfolio review to an evaluation plus a 20-minute planning consultation with curriculum suggestions.</p>
   <p class="fee"><strong>Fees listed on its site:</strong> Portfolio review $50; oral or written evaluation $50; portfolio + oral or written evaluation $75; evaluation + support (with planning session) $150</p>
-  
+
   <div class="card-actions"><a class="btn btn-outline" href="https://www.inspirestudiosfl.com/homeschool-evaluations.html" target="_blank" rel="noopener noreferrer">Visit website <span aria-hidden="true">↗</span></a></div>
 </article>
   </div>
@@ -418,7 +418,7 @@
   <div class="card-actions office-links"><a class="btn btn-outline" href="https://www.sarasotacountyschools.net/page/470-home-education-program" target="_blank" rel="noopener noreferrer">Official Home Education page <span aria-hidden="true">↗</span></a></div>
 </article>
   <p><a href="/counties/">All counties</a> · <a href="mailto:hello@floridahomeschooldirectory.com">Suggest a listing or correction</a></p>
-  
+
 </div></section>
 
 </main>

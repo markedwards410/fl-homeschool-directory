@@ -230,87 +230,88 @@
 <p class="lead">Homeschool providers, microschools, co-ops, and support groups in Collier County, including Naples and Golden Gate.</p>
 </div></section>
 <section class="county-tools" data-county-tools><div class="wrap">
-  <label class="county-search-label" for="county-search">Search Collier County listings</label>
-  <input type="search" id="county-search" class="search search-lg" data-county-search placeholder="Search Collier providers, co-ops &amp; evaluators (e.g. math, art, online)" autocomplete="off">
-  <p class="count" data-county-count aria-live="polite"></p>
+  <form class="combo-search" role="search" data-county-form>
+    <label class="county-search-label" for="county-search">Search Collier County listings</label>
+    <div class="combo-row">
+      <input type="search" id="county-search" name="q" class="search search-lg" data-county-search placeholder="Search Collier providers, co-ops &amp; evaluators (e.g. math, art, online)" autocomplete="off">
+      <button type="submit" class="btn btn-primary combo-submit">Search</button>
+    </div>
+  </form>
+  <div class="chip-row" data-group-chips role="group" aria-label="Filter providers"><button type="button" class="filter-chip is-active" data-group="" aria-pressed="true">All (2)</button><button type="button" class="filter-chip" data-group="coop" aria-pressed="false">Co-ops &amp; Hybrid (2)</button><button type="button" class="filter-chip" data-group="stem" aria-pressed="false">STEM (1)</button><button type="button" class="filter-chip" data-stepup-chip aria-pressed="false">Mentions Step Up (2)</button></div>
+  <details class="more-filters">
+    <summary>More filters</summary>
+    <div class="more-filters-body">
+      <label for="p-category">Provider category</label>
+      <select id="p-category" class="select" data-provider-category><option value="">All categories</option><option value="Drop-Off Homeschool Program">Drop-Off Homeschool Program</option><option value="Homeschool Microschool">Homeschool Microschool</option></select>
+      <div class="tier-filter" role="group" aria-label="Filter by Step Up payment option" data-filter-tier>
+  <span class="tier-label">Step Up payment:</span>
+  <div class="seg"><button type="button" class="seg-btn is-active" data-tier="all" aria-pressed="true">All (2)</button><button type="button" class="seg-btn" data-tier="direct" aria-pressed="false">Step Up Direct Pay / Approved (1)</button></div>
+  <p class="tier-help muted small">Reimbursement-ready listings are independent tutors or instructors who say they can provide the credentials and itemized receipts Step Up asks for. <a href="/step-up-guide/#reimbursement-ready">See the receipt &amp; credentials checklist</a>.</p>
+</div>
+    </div>
+  </details>
+  <div class="active-filters" data-active-filters hidden></div>
+  <div class="filter-status">
+    <p class="count" data-county-count aria-live="polite">Showing 2 of 2 listings</p>
+    <button type="button" class="clear-filters" data-clear-filters hidden>Clear filters</button>
+  </div>
+  <noscript><p class="muted small">All listings are shown below. Search and filters need JavaScript.</p></noscript>
   <nav class="county-tabs" aria-label="Jump to a section of this county page"><a class="county-tab" href="#providers">Providers <span class="tab-count">2</span></a><a class="county-tab" href="#coops">Co-ops &amp; Groups <span class="tab-count">3</span></a><a class="county-tab" href="#evaluators">Evaluators <span class="tab-count">7</span></a><a class="county-tab" href="#office">Home Ed Office</a></nav>
 </div></section>
 
 <section class="section section-alt county-sec" id="providers"><div class="wrap" data-listing-scope>
   <h2>Providers (2)</h2>
   <aside class="note note-warn" role="note"><strong>Before you buy:</strong> Scholarship approval can change. Before you buy, confirm the provider&#x27;s current direct-pay status and your eligibility inside your Step Up EMA portal.</aside>
-  <div class="filters" data-filter-root>
-  <label class="sr-only" for="p-search">Search listings</label>
-  <input type="search" id="p-search" class="search" data-filter-search placeholder="Filter Collier providers" autocomplete="off">
-  <label class="sr-only" for="p-category">Filter by category</label>
-  <select id="p-category" class="select" data-filter-category><option value="">All categories</option><option value="Drop-Off Homeschool Program">Drop-Off Homeschool Program</option><option value="Homeschool Microschool">Homeschool Microschool</option></select>
-  <label class="check"><input type="checkbox" id="p-stepup" data-filter-stepup> Only those that mention Step Up</label>
-  <p class="count" id="p-count" data-filter-count aria-live="polite"></p>
-</div>
-  <div class="tier-filter" role="group" aria-label="Filter by Step Up payment option" data-filter-tier>
-  <span class="tier-label">Step Up payment:</span>
-  <div class="seg"><button type="button" class="seg-btn is-active" data-tier="all" aria-pressed="true">All (2)</button><button type="button" class="seg-btn" data-tier="direct" aria-pressed="false">Step Up Direct Pay / Approved (1)</button><button type="button" class="seg-btn" data-tier="reimb" aria-pressed="false">Reimbursement-ready (0)</button></div>
-  <p class="tier-help muted small">Reimbursement-ready listings are independent tutors or instructors who say they can provide the credentials and itemized receipts Step Up asks for. <a href="/step-up-guide/#reimbursement-ready">See the receipt &amp; credentials checklist</a>.</p>
-</div>
-  <div class="grid grid-3 listings">
-  <article class="card listing" data-search="full steam ahead – naples homeschool program naples (2659 professional cir ste 1108, naples, fl 34119) drop-off homeschool program drop-off steam k-8 drop-off homeschool program for grades k–8 running tuesday, wednesday, and thursday from 10:30 am to 2:30 pm at the naples location. each day includes three one-hour steam classes, free explore time, and a lunch and recess break; families can enroll for one, two, or all three days per week. winter 2027 (q3) classes start january 19. naples collier county site states: “full steam ahead is a step up for students direct-pay provider for the pep and fes-ua scholarships.”" data-category="Drop-Off Homeschool Program" data-stepup="yes" data-su-tier="direct">
-  <div class="card-top"><span class="badge">Drop-Off Homeschool Program</span><span class="badge badge-su">Says it is a Step Up direct-pay provider</span></div>
+  <div class="grid grid-3 listings" data-provider-list>
+  <article class="card listing listing-compact" data-search="full steam ahead – naples homeschool program naples (2659 professional cir ste 1108, naples, fl 34119) drop-off homeschool program drop-off steam k-8 drop-off homeschool program for grades k–8 running tuesday, wednesday, and thursday from 10:30 am to 2:30 pm at the naples location. each day includes three one-hour steam classes, free explore time, and a lunch and recess break; families can enroll for one, two, or all three days per week. winter 2027 (q3) classes start january 19. naples collier county site states: “full steam ahead is a step up for students direct-pay provider for the pep and fes-ua scholarships.”" data-category="Drop-Off Homeschool Program" data-groups="coop stem" data-stepup="yes" data-su-tier="direct">
   <h3>Full STEAM Ahead – Naples Homeschool Program</h3>
-  <p class="meta">📍 Naples (2659 Professional Cir Ste 1108, Naples, FL 34119)</p>
-  <p>Drop-off homeschool program for grades K–8 running Tuesday, Wednesday, and Thursday from 10:30 AM to 2:30 PM at the Naples location. Each day includes three one-hour STEAM classes, Free Explore time, and a lunch and recess break; families can enroll for one, two, or all three days per week. Winter 2027 (Q3) classes start January 19.</p>
-  <p class="su-note">Site states: “Full STEAM Ahead is a Step Up for Students direct-pay provider for the PEP and FES-UA scholarships.”</p>
-  <div class="card-tags"><span class="chip">drop-off</span><span class="chip">STEAM</span><span class="chip">K-8</span></div>
-  <div class="card-actions"><a class="btn btn-outline" href="https://fullsteamaheadfl.com/homeschool-in-naples" target="_blank" rel="noopener noreferrer">Visit website <span aria-hidden="true">↗</span></a></div>
+  <p class="listing-meta">Naples · Drop-Off Homeschool Program</p>
+  <p class="listing-su">Says it is a Step Up direct-pay provider</p>
+  <p class="listing-preview">Drop-off homeschool program for grades K–8 running Tuesday, Wednesday, and Thursday from 10:30 AM to 2:30 PM at the Naples location. Each day includes three one-hour STEAM…</p>
+  <div class="card-tags"><span class="chip">drop-off</span><span class="chip">STEAM</span></div>
+  <details class="listing-more"><summary>More details</summary><p>Drop-off homeschool program for grades K–8 running Tuesday, Wednesday, and Thursday from 10:30 AM to 2:30 PM at the Naples location. Each day includes three one-hour STEAM classes, Free Explore time, and a lunch and recess break; families can enroll for one, two, or all three days per week. Winter 2027 (Q3) classes start January 19.</p><p class="meta">📍 Naples (2659 Professional Cir Ste 1108, Naples, FL 34119)</p><p class="su-note">Site states: “Full STEAM Ahead is a Step Up for Students direct-pay provider for the PEP and FES-UA scholarships.”</p><div class="card-tags"><span class="chip">K-8</span></div></details>
+  <div class="card-actions"><a class="btn btn-outline" href="https://fullsteamaheadfl.com/homeschool-in-naples" target="_blank" rel="noopener noreferrer">Visit website <span aria-hidden="true">↗</span></a><span class="source-note">Source: provider's website</span></div>
 </article>
-<article class="card listing" data-search="naples microschools naples (white blvd., naples fl 34117) homeschool microschool microschool k-8 nature-based parent-directed microschools for homeschool families offering programs including naturequest, corequest, and skillsquest, for school-aged children in grades k–8 (ages 5–13). describes itself as an approved home education instructional program that puts parents in the driver&#x27;s seat, with largely self-directed, experiential, social learning. now enrolling for 2026–27. naples site states: “we accept step up for students personalized education program (pep) scholarships and unique abilities (ua) scholarships.”" data-category="Homeschool Microschool" data-stepup="yes" data-su-tier="other">
-  <div class="card-top"><span class="badge">Homeschool Microschool</span><span class="badge badge-su">Says it accepts Step Up funds</span></div>
+<article class="card listing listing-compact" data-search="naples microschools naples (white blvd., naples fl 34117) homeschool microschool microschool k-8 nature-based parent-directed microschools for homeschool families offering programs including naturequest, corequest, and skillsquest, for school-aged children in grades k–8 (ages 5–13). describes itself as an approved home education instructional program that puts parents in the driver&#x27;s seat, with largely self-directed, experiential, social learning. now enrolling for 2026–27. naples site states: “we accept step up for students personalized education program (pep) scholarships and unique abilities (ua) scholarships.”" data-category="Homeschool Microschool" data-groups="coop" data-stepup="yes" data-su-tier="other">
   <h3>Naples MicroSchools</h3>
-  <p class="meta">📍 Naples (White Blvd., Naples FL 34117)</p>
-  <p>Microschools for homeschool families offering programs including NatureQuest, CoreQuest, and SkillsQuest, for school-aged children in grades K–8 (ages 5–13). Describes itself as an approved Home Education Instructional Program that puts parents in the driver&#x27;s seat, with largely self-directed, experiential, social learning. Now enrolling for 2026–27.</p>
-  <p class="su-note">Site states: “We accept Step Up for Students Personalized Education Program (PEP) Scholarships and Unique Abilities (UA) Scholarships.”</p>
-  <div class="card-tags"><span class="chip">microschool</span><span class="chip">K-8</span><span class="chip">nature-based</span><span class="chip">parent-directed</span></div>
-  <div class="card-actions"><a class="btn btn-outline" href="https://www.naplesmicroschools.com/" target="_blank" rel="noopener noreferrer">Visit website <span aria-hidden="true">↗</span></a></div>
+  <p class="listing-meta">Naples · Homeschool Microschool</p>
+  <p class="listing-su">Says it accepts Step Up funds</p>
+  <p class="listing-preview">Microschools for homeschool families offering programs including NatureQuest, CoreQuest, and SkillsQuest, for school-aged children in grades K–8 (ages 5–13). Describes itself as…</p>
+  <div class="card-tags"><span class="chip">microschool</span><span class="chip">K-8</span></div>
+  <details class="listing-more"><summary>More details</summary><p>Microschools for homeschool families offering programs including NatureQuest, CoreQuest, and SkillsQuest, for school-aged children in grades K–8 (ages 5–13). Describes itself as an approved Home Education Instructional Program that puts parents in the driver&#x27;s seat, with largely self-directed, experiential, social learning. Now enrolling for 2026–27.</p><p class="meta">📍 Naples (White Blvd., Naples FL 34117)</p><p class="su-note">Site states: “We accept Step Up for Students Personalized Education Program (PEP) Scholarships and Unique Abilities (UA) Scholarships.”</p><div class="card-tags"><span class="chip">nature-based</span><span class="chip">parent-directed</span></div></details>
+  <div class="card-actions"><a class="btn btn-outline" href="https://www.naplesmicroschools.com/" target="_blank" rel="noopener noreferrer">Visit website <span aria-hidden="true">↗</span></a><span class="source-note">Source: provider's website</span></div>
 </article>
   </div>
+  <p class="show-more-wrap"><button type="button" class="btn btn-outline" data-show-more hidden>Show more providers</button></p>
   <p class="empty" data-filter-empty hidden>No listings match. Try a different search.</p>
 </div></section>
 
 <section class="section county-sec" id="coops"><div class="wrap" data-listing-scope>
   <h2>Co-ops &amp; Groups (3)</h2>
-  <div class="filters" data-filter-root>
-  <label class="sr-only" for="c-search">Search listings</label>
-  <input type="search" id="c-search" class="search" data-filter-search placeholder="Filter Collier co-ops and groups" autocomplete="off">
-  <label class="sr-only" for="c-category">Filter by category</label>
-  <select id="c-category" class="select" data-filter-category><option value="">All categories</option><option value="Christian support association">Christian support association</option><option value="Homeschool co-op for grades 7–12">Homeschool co-op for grades 7–12</option><option value="Waldorf-inspired family co-op">Waldorf-inspired family co-op</option></select>
-  <label class="check"><input type="checkbox" id="c-stepup" data-filter-stepup> Only those that mention Step Up</label>
-  <p class="count" id="c-count" data-filter-count aria-live="polite"></p>
-</div>
-  <div class="tier-filter" role="group" aria-label="Filter by Step Up payment option" data-filter-tier>
-  <span class="tier-label">Step Up payment:</span>
-  <div class="seg"><button type="button" class="seg-btn is-active" data-tier="all" aria-pressed="true">All (3)</button><button type="button" class="seg-btn" data-tier="direct" aria-pressed="false">Step Up Direct Pay / Approved (0)</button><button type="button" class="seg-btn" data-tier="reimb" aria-pressed="false">Reimbursement-ready (0)</button></div>
-  <p class="tier-help muted small">Reimbursement-ready listings are independent tutors or instructors who say they can provide the credentials and itemized receipts Step Up asks for. <a href="/step-up-guide/#reimbursement-ready">See the receipt &amp; credentials checklist</a>.</p>
-</div>
   <div class="grid grid-3 listings">
-  <article class="card listing" data-search="cheacc inc. (christian home educators association of collier county) naples (po box 990285, naples, fl 34116) christian support association christian homeschool association providing support and encouragement to local christian homeschool families, with a diversified membership that includes curriculum planners, unit-study families, and families using online courses and local co-ops. holds monthly meetings on the 3rd monday of each month; annual membership fee is $45, and it hosts a yearly conference. naples collier county" data-category="Christian support association" data-stepup="no" data-su-tier="other">
-  <div class="card-top"><span class="badge">Christian support association</span><span class="badge badge-muted">No Step Up statement found on its site</span></div>
+  <article class="card listing listing-compact" data-search="cheacc inc. (christian home educators association of collier county) naples (po box 990285, naples, fl 34116) christian support association christian homeschool association providing support and encouragement to local christian homeschool families, with a diversified membership that includes curriculum planners, unit-study families, and families using online courses and local co-ops. holds monthly meetings on the 3rd monday of each month; annual membership fee is $45, and it hosts a yearly conference. naples collier county" data-category="Christian support association" data-groups="coop" data-stepup="no" data-su-tier="other">
   <h3>CHEACC Inc. (Christian Home Educators Association of Collier County)</h3>
-  <p class="meta">📍 Naples (PO Box 990285, Naples, FL 34116)</p>
-  <p>Christian homeschool association providing support and encouragement to local Christian homeschool families, with a diversified membership that includes curriculum planners, unit-study families, and families using online courses and local co-ops. Holds monthly meetings on the 3rd Monday of each month; annual membership fee is $45, and it hosts a yearly conference.</p>
-  <div class="card-actions"><a class="btn btn-outline" href="https://www.homeschool-life.com/fl/cheacc/" target="_blank" rel="noopener noreferrer">Visit website <span aria-hidden="true">↗</span></a></div>
+  <p class="listing-meta">Naples · Christian support association</p>
+  <p class="listing-su">No Step Up statement found on its site</p>
+  <p class="listing-preview">Christian homeschool association providing support and encouragement to local Christian homeschool families, with a diversified membership that includes curriculum planners…</p>
+  <details class="listing-more"><summary>More details</summary><p>Christian homeschool association providing support and encouragement to local Christian homeschool families, with a diversified membership that includes curriculum planners, unit-study families, and families using online courses and local co-ops. Holds monthly meetings on the 3rd Monday of each month; annual membership fee is $45, and it hosts a yearly conference.</p><p class="meta">📍 Naples (PO Box 990285, Naples, FL 34116)</p></details>
+  <div class="card-actions"><a class="btn btn-outline" href="https://www.homeschool-life.com/fl/cheacc/" target="_blank" rel="noopener noreferrer">Visit website <span aria-hidden="true">↗</span></a><span class="source-note">Source: provider's website</span></div>
 </article>
-<article class="card listing" data-search="coastal waldorf co-op naples (2.5-acre tropical setting) waldorf-inspired family co-op naples family co-op blending waldorf-inspired education with southwest florida&#x27;s coastal environment for children ages 5–10 (mixed-age, 4–10 optimal), with storytelling, watercolor, nature journaling, crafts, and outdoor exploration. meets tuesdays and thursdays, 9:00 am–1:00 pm, in 12-week semesters; parents participate alongside children. naples" data-category="Waldorf-inspired family co-op" data-stepup="no" data-su-tier="other">
-  <div class="card-top"><span class="badge">Waldorf-inspired family co-op</span><span class="badge badge-muted">No Step Up statement found on its site</span></div>
+<article class="card listing listing-compact" data-search="coastal waldorf co-op naples (2.5-acre tropical setting) waldorf-inspired family co-op naples family co-op blending waldorf-inspired education with southwest florida&#x27;s coastal environment for children ages 5–10 (mixed-age, 4–10 optimal), with storytelling, watercolor, nature journaling, crafts, and outdoor exploration. meets tuesdays and thursdays, 9:00 am–1:00 pm, in 12-week semesters; parents participate alongside children. naples" data-category="Waldorf-inspired family co-op" data-groups="coop" data-stepup="no" data-su-tier="other">
   <h3>Coastal Waldorf Co-op</h3>
-  <p class="meta">📍 Naples (2.5-acre tropical setting)</p>
-  <p>Naples family co-op blending Waldorf-inspired education with Southwest Florida&#x27;s coastal environment for children ages 5–10 (mixed-age, 4–10 optimal), with storytelling, watercolor, nature journaling, crafts, and outdoor exploration. Meets Tuesdays and Thursdays, 9:00 AM–1:00 PM, in 12-week semesters; parents participate alongside children.</p>
-  <div class="card-actions"><a class="btn btn-outline" href="https://coastalwaldorf.com/298-2/" target="_blank" rel="noopener noreferrer">Visit website <span aria-hidden="true">↗</span></a></div>
+  <p class="listing-meta">Naples · Waldorf-inspired family co-op</p>
+  <p class="listing-su">No Step Up statement found on its site</p>
+  <p class="listing-preview">Naples family co-op blending Waldorf-inspired education with Southwest Florida&#x27;s coastal environment for children ages 5–10 (mixed-age, 4–10 optimal), with storytelling…</p>
+  <details class="listing-more"><summary>More details</summary><p>Naples family co-op blending Waldorf-inspired education with Southwest Florida&#x27;s coastal environment for children ages 5–10 (mixed-age, 4–10 optimal), with storytelling, watercolor, nature journaling, crafts, and outdoor exploration. Meets Tuesdays and Thursdays, 9:00 AM–1:00 PM, in 12-week semesters; parents participate alongside children.</p><p class="meta">📍 Naples (2.5-acre tropical setting)</p></details>
+  <div class="card-actions"><a class="btn btn-outline" href="https://coastalwaldorf.com/298-2/" target="_blank" rel="noopener noreferrer">Visit website <span aria-hidden="true">↗</span></a><span class="source-note">Source: provider's website</span></div>
 </article>
-<article class="card listing" data-search="rise naples naples (fl 34105) homeschool co-op for grades 7–12 homeschool group that meets once a week to assist homeschool parents on their homeschool journey, serving 7th–12th graders. listed with fpea as a collier county co-op. naples" data-category="Homeschool co-op for grades 7–12" data-stepup="no" data-su-tier="other">
-  <div class="card-top"><span class="badge">Homeschool co-op for grades 7–12</span><span class="badge badge-muted">No Step Up statement found on its site</span></div>
+<article class="card listing listing-compact" data-search="rise naples naples (fl 34105) homeschool co-op for grades 7–12 homeschool group that meets once a week to assist homeschool parents on their homeschool journey, serving 7th–12th graders. listed with fpea as a collier county co-op. naples" data-category="Homeschool co-op for grades 7–12" data-groups="coop" data-stepup="no" data-su-tier="other">
   <h3>RISE Naples</h3>
-  <p class="meta">📍 Naples (FL 34105)</p>
-  <p>Homeschool group that meets once a week to assist homeschool parents on their homeschool journey, serving 7th–12th graders. Listed with FPEA as a Collier County co-op.</p>
-  <div class="card-actions"><a class="btn btn-outline" href="https://fpea.com/groups/rise-naples" target="_blank" rel="noopener noreferrer">Visit website <span aria-hidden="true">↗</span></a></div>
+  <p class="listing-meta">Naples · Homeschool co-op for grades 7–12</p>
+  <p class="listing-su">No Step Up statement found on its site</p>
+  <p class="listing-preview">Homeschool group that meets once a week to assist homeschool parents on their homeschool journey, serving 7th–12th graders. Listed with FPEA as a Collier County co-op.</p>
+  <details class="listing-more"><summary>More details</summary><p class="meta">📍 Naples (FL 34105)</p></details>
+  <div class="card-actions"><a class="btn btn-outline" href="https://fpea.com/groups/rise-naples" target="_blank" rel="noopener noreferrer">Visit website <span aria-hidden="true">↗</span></a><span class="source-note">Source: provider's website</span></div>
 </article>
   </div>
   <p class="empty" data-filter-empty hidden>No listings match. Try a different search.</p>
@@ -372,7 +373,7 @@
   <p class="meta">📍 Florida, online (no appointment required)</p>
   <p>Online portfolio evaluations. After upload, reviewers check the student&#x27;s work and email feedback plus a signed evaluation letter ready to submit to the school district.</p>
   <p class="fee"><strong>Fees listed on its site:</strong> $50 for 1 student; $80 for 2; $105 for 3; $120 for 4+; optional 30-minute live portfolio evaluation +$25</p>
-  
+
   <div class="card-actions"><a class="btn btn-outline" href="https://www.thehomeschoolwell.com/florida-portfolio-evaluations" target="_blank" rel="noopener noreferrer">Visit website <span aria-hidden="true">↗</span></a></div>
 </article>
 <article class="card listing" data-search="inspire studios – homeschool evaluations lutz / land o&#x27; lakes (tampa bay) portfolio review and/or oral or written evaluation florida homeschool evaluation options, from a quick portfolio review to an evaluation plus a 20-minute planning consultation with curriculum suggestions." data-category="Portfolio review and/or oral or written evaluation">
@@ -381,7 +382,7 @@
   <p class="meta">📍 Lutz / Land O&#x27; Lakes (Tampa Bay)</p>
   <p>Florida homeschool evaluation options, from a quick portfolio review to an evaluation plus a 20-minute planning consultation with curriculum suggestions.</p>
   <p class="fee"><strong>Fees listed on its site:</strong> Portfolio review $50; oral or written evaluation $50; portfolio + oral or written evaluation $75; evaluation + support (with planning session) $150</p>
-  
+
   <div class="card-actions"><a class="btn btn-outline" href="https://www.inspirestudiosfl.com/homeschool-evaluations.html" target="_blank" rel="noopener noreferrer">Visit website <span aria-hidden="true">↗</span></a></div>
 </article>
   </div>
@@ -398,7 +399,7 @@
   <div class="card-actions office-links"><a class="btn btn-outline" href="https://www.collierschools.com/students-families/home-education" target="_blank" rel="noopener noreferrer">Official Home Education page <span aria-hidden="true">↗</span></a></div>
 </article>
   <p><a href="/counties/">All counties</a> · <a href="mailto:hello@floridahomeschooldirectory.com">Suggest a listing or correction</a></p>
-  
+
 </div></section>
 
 </main>

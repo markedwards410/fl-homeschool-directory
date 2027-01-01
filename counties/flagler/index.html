@@ -219,78 +219,79 @@
 <p class="lead">Homeschool enrichment centers, Christian co-ops, and support groups in Flagler County, including Palm Coast, Bunnell, and Flagler Beach.</p>
 </div></section>
 <section class="county-tools" data-county-tools><div class="wrap">
-  <label class="county-search-label" for="county-search">Search Flagler County listings</label>
-  <input type="search" id="county-search" class="search search-lg" data-county-search placeholder="Search Flagler providers, co-ops &amp; evaluators (e.g. math, art, online)" autocomplete="off">
-  <p class="count" data-county-count aria-live="polite"></p>
+  <form class="combo-search" role="search" data-county-form>
+    <label class="county-search-label" for="county-search">Search Flagler County listings</label>
+    <div class="combo-row">
+      <input type="search" id="county-search" name="q" class="search search-lg" data-county-search placeholder="Search Flagler providers, co-ops &amp; evaluators (e.g. math, art, online)" autocomplete="off">
+      <button type="submit" class="btn btn-primary combo-submit">Search</button>
+    </div>
+  </form>
+  <div class="chip-row" data-group-chips role="group" aria-label="Filter providers"><button type="button" class="filter-chip is-active" data-group="" aria-pressed="true">All (1)</button><button type="button" class="filter-chip" data-group="coop" aria-pressed="false">Co-ops &amp; Hybrid (1)</button></div>
+  <details class="more-filters">
+    <summary>More filters</summary>
+    <div class="more-filters-body">
+      <label for="p-category">Provider category</label>
+      <select id="p-category" class="select" data-provider-category><option value="">All categories</option><option value="Project-Based Homeschool Enrichment Center (PreK–8)">Project-Based Homeschool Enrichment Center (PreK–8)</option></select>
+      <div class="tier-filter" role="group" aria-label="Filter by Step Up payment option" data-filter-tier>
+  <span class="tier-label">Step Up payment:</span>
+  <div class="seg"><button type="button" class="seg-btn is-active" data-tier="all" aria-pressed="true">All (1)</button><button type="button" class="seg-btn" data-tier="direct" aria-pressed="false">Step Up Direct Pay / Approved (0)</button></div>
+  <p class="tier-help muted small">Reimbursement-ready listings are independent tutors or instructors who say they can provide the credentials and itemized receipts Step Up asks for. <a href="/step-up-guide/#reimbursement-ready">See the receipt &amp; credentials checklist</a>.</p>
+</div>
+    </div>
+  </details>
+  <div class="active-filters" data-active-filters hidden></div>
+  <div class="filter-status">
+    <p class="count" data-county-count aria-live="polite">Showing 1 of 1 listings</p>
+    <button type="button" class="clear-filters" data-clear-filters hidden>Clear filters</button>
+  </div>
+  <noscript><p class="muted small">All listings are shown below. Search and filters need JavaScript.</p></noscript>
   <nav class="county-tabs" aria-label="Jump to a section of this county page"><a class="county-tab" href="#providers">Providers <span class="tab-count">1</span></a><a class="county-tab" href="#coops">Co-ops &amp; Groups <span class="tab-count">3</span></a><a class="county-tab" href="#evaluators">Evaluators <span class="tab-count">7</span></a><a class="county-tab" href="#office">Home Ed Office</a></nav>
 </div></section>
 
 <section class="section section-alt county-sec" id="providers"><div class="wrap" data-listing-scope>
   <h2>Providers (1)</h2>
   <aside class="note note-warn" role="note"><strong>Before you buy:</strong> Scholarship approval can change. Before you buy, confirm the provider&#x27;s current direct-pay status and your eligibility inside your Step Up EMA portal.</aside>
-  <div class="filters" data-filter-root>
-  <label class="sr-only" for="p-search">Search listings</label>
-  <input type="search" id="p-search" class="search" data-filter-search placeholder="Filter Flagler providers" autocomplete="off">
-  <label class="sr-only" for="p-category">Filter by category</label>
-  <select id="p-category" class="select" data-filter-category><option value="">All categories</option><option value="Project-Based Homeschool Enrichment Center (PreK–8)">Project-Based Homeschool Enrichment Center (PreK–8)</option></select>
-  <label class="check"><input type="checkbox" id="p-stepup" data-filter-stepup> Only those that mention Step Up</label>
-  <p class="count" id="p-count" data-filter-count aria-live="polite"></p>
-</div>
-  <div class="tier-filter" role="group" aria-label="Filter by Step Up payment option" data-filter-tier>
-  <span class="tier-label">Step Up payment:</span>
-  <div class="seg"><button type="button" class="seg-btn is-active" data-tier="all" aria-pressed="true">All (1)</button><button type="button" class="seg-btn" data-tier="direct" aria-pressed="false">Step Up Direct Pay / Approved (0)</button><button type="button" class="seg-btn" data-tier="reimb" aria-pressed="false">Reimbursement-ready (0)</button></div>
-  <p class="tier-help muted small">Reimbursement-ready listings are independent tutors or instructors who say they can provide the credentials and itemized receipts Step Up asks for. <a href="/step-up-guide/#reimbursement-ready">See the receipt &amp; credentials checklist</a>.</p>
-</div>
-  <div class="grid grid-3 listings">
-  <article class="card listing" data-search="the homeschool haven palm coast (94 whiteview parkway, palm coast, fl 32164) project-based homeschool enrichment center (prek–8) microschool enrichment drop-off electives project-based prek-8 project-based enrichment center and 1- or 2-day-a-week drop-off elective program in palm coast, fl, serving homeschool students from prek through 8th grade with hands-on classes and community for local homeschool families. listed by fpea as a microschool in flagler county. palm coast flagler no step up statement found on its fpea listing." data-category="Project-Based Homeschool Enrichment Center (PreK–8)" data-stepup="no" data-su-tier="other">
-  <div class="card-top"><span class="badge">Project-Based Homeschool Enrichment Center (PreK–8)</span><span class="badge badge-muted">No Step Up statement found on its site</span></div>
+  <div class="grid grid-3 listings" data-provider-list>
+  <article class="card listing listing-compact" data-search="the homeschool haven palm coast (94 whiteview parkway, palm coast, fl 32164) project-based homeschool enrichment center (prek–8) microschool enrichment drop-off electives project-based prek-8 project-based enrichment center and 1- or 2-day-a-week drop-off elective program in palm coast, fl, serving homeschool students from prek through 8th grade with hands-on classes and community for local homeschool families. listed by fpea as a microschool in flagler county. palm coast flagler no step up statement found on its fpea listing." data-category="Project-Based Homeschool Enrichment Center (PreK–8)" data-groups="coop" data-stepup="no" data-su-tier="other">
   <h3>The Homeschool Haven</h3>
-  <p class="meta">📍 Palm Coast (94 Whiteview Parkway, Palm Coast, FL 32164)</p>
-  <p>Project-based enrichment center and 1- or 2-day-a-week drop-off elective program in Palm Coast, FL, serving homeschool students from PreK through 8th grade with hands-on classes and community for local homeschool families. Listed by FPEA as a Microschool in Flagler County.</p>
-  <p class="su-note">No Step Up statement found on its FPEA listing.</p>
-  <div class="card-tags"><span class="chip">microschool</span><span class="chip">enrichment</span><span class="chip">drop-off electives</span><span class="chip">project-based</span><span class="chip">PreK-8</span></div>
-  <div class="card-actions"><a class="btn btn-outline" href="https://fpea.com/groups/homeschool-haven" target="_blank" rel="noopener noreferrer">Visit website <span aria-hidden="true">↗</span></a></div>
+  <p class="listing-meta">Palm Coast · Project-Based Homeschool Enrichment Center (PreK–8)</p>
+  <p class="listing-su">No Step Up statement found on its site</p>
+  <p class="listing-preview">Project-based enrichment center and 1- or 2-day-a-week drop-off elective program in Palm Coast, FL, serving homeschool students from PreK through 8th grade with hands-on classes…</p>
+  <div class="card-tags"><span class="chip">microschool</span><span class="chip">enrichment</span></div>
+  <details class="listing-more"><summary>More details</summary><p>Project-based enrichment center and 1- or 2-day-a-week drop-off elective program in Palm Coast, FL, serving homeschool students from PreK through 8th grade with hands-on classes and community for local homeschool families. Listed by FPEA as a Microschool in Flagler County.</p><p class="meta">📍 Palm Coast (94 Whiteview Parkway, Palm Coast, FL 32164)</p><p class="su-note">No Step Up statement found on its FPEA listing.</p><div class="card-tags"><span class="chip">drop-off electives</span><span class="chip">project-based</span><span class="chip">PreK-8</span></div></details>
+  <div class="card-actions"><a class="btn btn-outline" href="https://fpea.com/groups/homeschool-haven" target="_blank" rel="noopener noreferrer">Visit website <span aria-hidden="true">↗</span></a><span class="source-note">Source: provider's website</span></div>
 </article>
   </div>
+  <p class="show-more-wrap"><button type="button" class="btn btn-outline" data-show-more hidden>Show more providers</button></p>
   <p class="empty" data-filter-empty hidden>No listings match. Try a different search.</p>
 </div></section>
 
 <section class="section county-sec" id="coops"><div class="wrap" data-listing-scope>
   <h2>Co-ops &amp; Groups (3)</h2>
-  <div class="filters" data-filter-root>
-  <label class="sr-only" for="c-search">Search listings</label>
-  <input type="search" id="c-search" class="search" data-filter-search placeholder="Filter Flagler co-ops and groups" autocomplete="off">
-  <label class="sr-only" for="c-category">Filter by category</label>
-  <select id="c-category" class="select" data-filter-category><option value="">All categories</option><option value="Christian church homeschool co-op ministry">Christian church homeschool co-op ministry</option><option value="Faith-based homeschool co-op">Faith-based homeschool co-op</option><option value="Local homeschool group (directory listing)">Local homeschool group (directory listing)</option></select>
-  <label class="check"><input type="checkbox" id="c-stepup" data-filter-stepup> Only those that mention Step Up</label>
-  <p class="count" id="c-count" data-filter-count aria-live="polite"></p>
-</div>
-  <div class="tier-filter" role="group" aria-label="Filter by Step Up payment option" data-filter-tier>
-  <span class="tier-label">Step Up payment:</span>
-  <div class="seg"><button type="button" class="seg-btn is-active" data-tier="all" aria-pressed="true">All (3)</button><button type="button" class="seg-btn" data-tier="direct" aria-pressed="false">Step Up Direct Pay / Approved (0)</button><button type="button" class="seg-btn" data-tier="reimb" aria-pressed="false">Reimbursement-ready (0)</button></div>
-  <p class="tier-help muted small">Reimbursement-ready listings are independent tutors or instructors who say they can provide the credentials and itemized receipts Step Up asks for. <a href="/step-up-guide/#reimbursement-ready">See the receipt &amp; credentials checklist</a>.</p>
-</div>
   <div class="grid grid-3 listings">
-  <article class="card listing" data-search="salt &amp; light christian co-op bunnell (341 county road 330 e, bunnell, fl 32110) faith-based homeschool co-op faith-based community of homeschooling families committed to cultivating academic excellence, spiritual growth, and meaningful fellowship, integrating a biblical worldview into learning. listed by fpea as a co-op in flagler county. bunnell palm coast flagler" data-category="Faith-based homeschool co-op" data-stepup="no" data-su-tier="other">
-  <div class="card-top"><span class="badge">Faith-based homeschool co-op</span><span class="badge badge-muted">No Step Up statement found on its site</span></div>
+  <article class="card listing listing-compact" data-search="salt &amp; light christian co-op bunnell (341 county road 330 e, bunnell, fl 32110) faith-based homeschool co-op faith-based community of homeschooling families committed to cultivating academic excellence, spiritual growth, and meaningful fellowship, integrating a biblical worldview into learning. listed by fpea as a co-op in flagler county. bunnell palm coast flagler" data-category="Faith-based homeschool co-op" data-groups="coop" data-stepup="no" data-su-tier="other">
   <h3>Salt &amp; Light Christian Co-op</h3>
-  <p class="meta">📍 Bunnell (341 County Road 330 E, Bunnell, FL 32110)</p>
-  <p>Faith-based community of homeschooling families committed to cultivating academic excellence, spiritual growth, and meaningful fellowship, integrating a biblical worldview into learning. Listed by FPEA as a Co-op in Flagler County.</p>
-  <div class="card-actions"><a class="btn btn-outline" href="https://fpea.com/groups/salt-light-christian-co-op" target="_blank" rel="noopener noreferrer">Visit website <span aria-hidden="true">↗</span></a></div>
+  <p class="listing-meta">Bunnell · Faith-based homeschool co-op</p>
+  <p class="listing-su">No Step Up statement found on its site</p>
+  <p class="listing-preview">Faith-based community of homeschooling families committed to cultivating academic excellence, spiritual growth, and meaningful fellowship, integrating a biblical worldview into…</p>
+  <details class="listing-more"><summary>More details</summary><p>Faith-based community of homeschooling families committed to cultivating academic excellence, spiritual growth, and meaningful fellowship, integrating a biblical worldview into learning. Listed by FPEA as a Co-op in Flagler County.</p><p class="meta">📍 Bunnell (341 County Road 330 E, Bunnell, FL 32110)</p></details>
+  <div class="card-actions"><a class="btn btn-outline" href="https://fpea.com/groups/salt-light-christian-co-op" target="_blank" rel="noopener noreferrer">Visit website <span aria-hidden="true">↗</span></a><span class="source-note">Source: provider's website</span></div>
 </article>
-<article class="card listing" data-search="first baptist of bunnell homeschool ministry (fbbhm) bunnell, flagler county christian church homeschool co-op ministry bi-weekly cooperative ministry of first baptist of bunnell where homeschooling children, parents, and other adults learn together in a fun and safe environment, providing a christian educational experience with parents fulfilling many roles within the group. bunnell flagler" data-category="Christian church homeschool co-op ministry" data-stepup="no" data-su-tier="other">
-  <div class="card-top"><span class="badge">Christian church homeschool co-op ministry</span><span class="badge badge-muted">No Step Up statement found on its site</span></div>
+<article class="card listing listing-compact" data-search="first baptist of bunnell homeschool ministry (fbbhm) bunnell, flagler county christian church homeschool co-op ministry bi-weekly cooperative ministry of first baptist of bunnell where homeschooling children, parents, and other adults learn together in a fun and safe environment, providing a christian educational experience with parents fulfilling many roles within the group. bunnell flagler" data-category="Christian church homeschool co-op ministry" data-groups="coop" data-stepup="no" data-su-tier="other">
   <h3>First Baptist of Bunnell Homeschool Ministry (FBBHM)</h3>
-  <p class="meta">📍 Bunnell, Flagler County</p>
-  <p>Bi-weekly cooperative ministry of First Baptist of Bunnell where homeschooling children, parents, and other adults learn together in a fun and safe environment, providing a Christian educational experience with parents fulfilling many roles within the group.</p>
-  <div class="card-actions"><a class="btn btn-outline" href="https://fun4auggiekids.com/Programs-Classes/Homeschool-Enrichment/First-Baptist-of-Bunnell-Homeschool-Ministry-FBBHM/View-details.html" target="_blank" rel="noopener noreferrer">Visit website <span aria-hidden="true">↗</span></a></div>
+  <p class="listing-meta">Bunnell, Flagler County · Christian church homeschool co-op ministry</p>
+  <p class="listing-su">No Step Up statement found on its site</p>
+  <p class="listing-preview">Bi-weekly cooperative ministry of First Baptist of Bunnell where homeschooling children, parents, and other adults learn together in a fun and safe environment, providing a…</p>
+  <details class="listing-more"><summary>More details</summary><p>Bi-weekly cooperative ministry of First Baptist of Bunnell where homeschooling children, parents, and other adults learn together in a fun and safe environment, providing a Christian educational experience with parents fulfilling many roles within the group.</p></details>
+  <div class="card-actions"><a class="btn btn-outline" href="https://fun4auggiekids.com/Programs-Classes/Homeschool-Enrichment/First-Baptist-of-Bunnell-Homeschool-Ministry-FBBHM/View-details.html" target="_blank" rel="noopener noreferrer">Visit website <span aria-hidden="true">↗</span></a><span class="source-note">Source: provider's website</span></div>
 </article>
-<article class="card listing" data-search="flagler county homeschoolers flagler county (palm coast area) local homeschool group (directory listing) homeschool group listed for flagler county in the fun 4 auggie kids family directory, which covers the st. augustine and palm coast area. palm coast flagler" data-category="Local homeschool group (directory listing)" data-stepup="no" data-su-tier="other">
-  <div class="card-top"><span class="badge">Local homeschool group (directory listing)</span><span class="badge badge-muted">No Step Up statement found on its site</span></div>
+<article class="card listing listing-compact" data-search="flagler county homeschoolers flagler county (palm coast area) local homeschool group (directory listing) homeschool group listed for flagler county in the fun 4 auggie kids family directory, which covers the st. augustine and palm coast area. palm coast flagler" data-category="Local homeschool group (directory listing)" data-groups="coop" data-stepup="no" data-su-tier="other">
   <h3>Flagler County Homeschoolers</h3>
-  <p class="meta">📍 Flagler County (Palm Coast area)</p>
-  <p>Homeschool group listed for Flagler County in the Fun 4 Auggie Kids family directory, which covers the St. Augustine and Palm Coast area.</p>
-  <div class="card-actions"><a class="btn btn-outline" href="https://fun4auggiekids.com/Education-Childcare/Homeschool/Flagler-County-Homeschoolers/View-details.html" target="_blank" rel="noopener noreferrer">Visit website <span aria-hidden="true">↗</span></a></div>
+  <p class="listing-meta">Flagler County · Local homeschool group (directory listing)</p>
+  <p class="listing-su">No Step Up statement found on its site</p>
+  <p class="listing-preview">Homeschool group listed for Flagler County in the Fun 4 Auggie Kids family directory, which covers the St. Augustine and Palm Coast area.</p>
+  <details class="listing-more"><summary>More details</summary><p class="meta">📍 Flagler County (Palm Coast area)</p></details>
+  <div class="card-actions"><a class="btn btn-outline" href="https://fun4auggiekids.com/Education-Childcare/Homeschool/Flagler-County-Homeschoolers/View-details.html" target="_blank" rel="noopener noreferrer">Visit website <span aria-hidden="true">↗</span></a><span class="source-note">Source: provider's website</span></div>
 </article>
   </div>
   <p class="empty" data-filter-empty hidden>No listings match. Try a different search.</p>
@@ -352,7 +353,7 @@
   <p class="meta">📍 Florida, online (no appointment required)</p>
   <p>Online portfolio evaluations. After upload, reviewers check the student&#x27;s work and email feedback plus a signed evaluation letter ready to submit to the school district.</p>
   <p class="fee"><strong>Fees listed on its site:</strong> $50 for 1 student; $80 for 2; $105 for 3; $120 for 4+; optional 30-minute live portfolio evaluation +$25</p>
-  
+
   <div class="card-actions"><a class="btn btn-outline" href="https://www.thehomeschoolwell.com/florida-portfolio-evaluations" target="_blank" rel="noopener noreferrer">Visit website <span aria-hidden="true">↗</span></a></div>
 </article>
 <article class="card listing" data-search="inspire studios – homeschool evaluations lutz / land o&#x27; lakes (tampa bay) portfolio review and/or oral or written evaluation florida homeschool evaluation options, from a quick portfolio review to an evaluation plus a 20-minute planning consultation with curriculum suggestions." data-category="Portfolio review and/or oral or written evaluation">
@@ -361,7 +362,7 @@
   <p class="meta">📍 Lutz / Land O&#x27; Lakes (Tampa Bay)</p>
   <p>Florida homeschool evaluation options, from a quick portfolio review to an evaluation plus a 20-minute planning consultation with curriculum suggestions.</p>
   <p class="fee"><strong>Fees listed on its site:</strong> Portfolio review $50; oral or written evaluation $50; portfolio + oral or written evaluation $75; evaluation + support (with planning session) $150</p>
-  
+
   <div class="card-actions"><a class="btn btn-outline" href="https://www.inspirestudiosfl.com/homeschool-evaluations.html" target="_blank" rel="noopener noreferrer">Visit website <span aria-hidden="true">↗</span></a></div>
 </article>
   </div>
@@ -378,7 +379,7 @@
   <div class="card-actions office-links"><a class="btn btn-outline" href="https://www.flaglerschools.com/home-education" target="_blank" rel="noopener noreferrer">Official Home Education page <span aria-hidden="true">↗</span></a></div>
 </article>
   <p><a href="/counties/">All counties</a> · <a href="mailto:hello@floridahomeschooldirectory.com">Suggest a listing or correction</a></p>
-  
+
 </div></section>
 
 </main>

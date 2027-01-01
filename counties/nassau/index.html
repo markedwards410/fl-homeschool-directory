@@ -219,78 +219,79 @@
 <p class="lead">Homeschool classical programs, co-ops, and Christian support groups in Nassau County, including Fernandina Beach, Yulee, Callahan, and Hilliard.</p>
 </div></section>
 <section class="county-tools" data-county-tools><div class="wrap">
-  <label class="county-search-label" for="county-search">Search Nassau County listings</label>
-  <input type="search" id="county-search" class="search search-lg" data-county-search placeholder="Search Nassau providers, co-ops &amp; evaluators (e.g. math, art, online)" autocomplete="off">
-  <p class="count" data-county-count aria-live="polite"></p>
+  <form class="combo-search" role="search" data-county-form>
+    <label class="county-search-label" for="county-search">Search Nassau County listings</label>
+    <div class="combo-row">
+      <input type="search" id="county-search" name="q" class="search search-lg" data-county-search placeholder="Search Nassau providers, co-ops &amp; evaluators (e.g. math, art, online)" autocomplete="off">
+      <button type="submit" class="btn btn-primary combo-submit">Search</button>
+    </div>
+  </form>
+  <div class="chip-row" data-group-chips role="group" aria-label="Filter providers"><button type="button" class="filter-chip is-active" data-group="" aria-pressed="true">All (1)</button><button type="button" class="filter-chip" data-group="coop" aria-pressed="false">Co-ops &amp; Hybrid (1)</button></div>
+  <details class="more-filters">
+    <summary>More filters</summary>
+    <div class="more-filters-body">
+      <label for="p-category">Provider category</label>
+      <select id="p-category" class="select" data-provider-category><option value="">All categories</option><option value="Classical Christian Homeschool Extension Program (Teens)">Classical Christian Homeschool Extension Program (Teens)</option></select>
+      <div class="tier-filter" role="group" aria-label="Filter by Step Up payment option" data-filter-tier>
+  <span class="tier-label">Step Up payment:</span>
+  <div class="seg"><button type="button" class="seg-btn is-active" data-tier="all" aria-pressed="true">All (1)</button><button type="button" class="seg-btn" data-tier="direct" aria-pressed="false">Step Up Direct Pay / Approved (0)</button></div>
+  <p class="tier-help muted small">Reimbursement-ready listings are independent tutors or instructors who say they can provide the credentials and itemized receipts Step Up asks for. <a href="/step-up-guide/#reimbursement-ready">See the receipt &amp; credentials checklist</a>.</p>
+</div>
+    </div>
+  </details>
+  <div class="active-filters" data-active-filters hidden></div>
+  <div class="filter-status">
+    <p class="count" data-county-count aria-live="polite">Showing 1 of 1 listings</p>
+    <button type="button" class="clear-filters" data-clear-filters hidden>Clear filters</button>
+  </div>
+  <noscript><p class="muted small">All listings are shown below. Search and filters need JavaScript.</p></noscript>
   <nav class="county-tabs" aria-label="Jump to a section of this county page"><a class="county-tab" href="#providers">Providers <span class="tab-count">1</span></a><a class="county-tab" href="#coops">Co-ops &amp; Groups <span class="tab-count">3</span></a><a class="county-tab" href="#evaluators">Evaluators <span class="tab-count">7</span></a><a class="county-tab" href="#office">Home Ed Office</a></nav>
 </div></section>
 
 <section class="section section-alt county-sec" id="providers"><div class="wrap" data-listing-scope>
   <h2>Providers (1)</h2>
   <aside class="note note-warn" role="note"><strong>Before you buy:</strong> Scholarship approval can change. Before you buy, confirm the provider&#x27;s current direct-pay status and your eligibility inside your Step Up EMA portal.</aside>
-  <div class="filters" data-filter-root>
-  <label class="sr-only" for="p-search">Search listings</label>
-  <input type="search" id="p-search" class="search" data-filter-search placeholder="Filter Nassau providers" autocomplete="off">
-  <label class="sr-only" for="p-category">Filter by category</label>
-  <select id="p-category" class="select" data-filter-category><option value="">All categories</option><option value="Classical Christian Homeschool Extension Program (Teens)">Classical Christian Homeschool Extension Program (Teens)</option></select>
-  <label class="check"><input type="checkbox" id="p-stepup" data-filter-stepup> Only those that mention Step Up</label>
-  <p class="count" id="p-count" data-filter-count aria-live="polite"></p>
-</div>
-  <div class="tier-filter" role="group" aria-label="Filter by Step Up payment option" data-filter-tier>
-  <span class="tier-label">Step Up payment:</span>
-  <div class="seg"><button type="button" class="seg-btn is-active" data-tier="all" aria-pressed="true">All (1)</button><button type="button" class="seg-btn" data-tier="direct" aria-pressed="false">Step Up Direct Pay / Approved (0)</button><button type="button" class="seg-btn" data-tier="reimb" aria-pressed="false">Reimbursement-ready (0)</button></div>
-  <p class="tier-help muted small">Reimbursement-ready listings are independent tutors or instructors who say they can provide the credentials and itemized receipts Step Up asks for. <a href="/step-up-guide/#reimbursement-ready">See the receipt &amp; credentials checklist</a>.</p>
-</div>
-  <div class="grid grid-3 listings">
-  <article class="card listing" data-search="providence extension program (pep) – fernandina fernandina beach (meets at amelia baptist church) classical christian homeschool extension program (teens) classical christian teens hybrid tuesdays &amp; thursdays classical, christ-centered homeschool extension program that partners with parents during the teen years, meeting tuesdays and thursdays at amelia baptist church in fernandina beach, with a new pep prep program for 6th grade. fernandina beach yulee nassau no step up for students statement found on its fernandina page (the “pep” in its name refers to providence extension program, not the step up scholarship)." data-category="Classical Christian Homeschool Extension Program (Teens)" data-stepup="no" data-su-tier="other">
-  <div class="card-top"><span class="badge">Classical Christian Homeschool Extension Program (Teens)</span><span class="badge badge-muted">No Step Up statement found on its site</span></div>
+  <div class="grid grid-3 listings" data-provider-list>
+  <article class="card listing listing-compact" data-search="providence extension program (pep) – fernandina fernandina beach (meets at amelia baptist church) classical christian homeschool extension program (teens) classical christian teens hybrid tuesdays &amp; thursdays classical, christ-centered homeschool extension program that partners with parents during the teen years, meeting tuesdays and thursdays at amelia baptist church in fernandina beach, with a new pep prep program for 6th grade. fernandina beach yulee nassau no step up for students statement found on its fernandina page (the “pep” in its name refers to providence extension program, not the step up scholarship)." data-category="Classical Christian Homeschool Extension Program (Teens)" data-groups="coop" data-stepup="no" data-su-tier="other">
   <h3>Providence Extension Program (PEP) – Fernandina</h3>
-  <p class="meta">📍 Fernandina Beach (meets at Amelia Baptist Church)</p>
-  <p>Classical, Christ-centered homeschool extension program that partners with parents during the teen years, meeting Tuesdays and Thursdays at Amelia Baptist Church in Fernandina Beach, with a new PEP Prep program for 6th grade.</p>
-  <p class="su-note">No Step Up For Students statement found on its Fernandina page (the “PEP” in its name refers to Providence Extension Program, not the Step Up scholarship).</p>
-  <div class="card-tags"><span class="chip">classical</span><span class="chip">Christian</span><span class="chip">teens</span><span class="chip">hybrid</span><span class="chip">Tuesdays &amp; Thursdays</span></div>
-  <div class="card-actions"><a class="btn btn-outline" href="https://www.pep1.org/fernandina" target="_blank" rel="noopener noreferrer">Visit website <span aria-hidden="true">↗</span></a></div>
+  <p class="listing-meta">Fernandina Beach · Classical Christian Homeschool Extension Program (Teens)</p>
+  <p class="listing-su">No Step Up statement found on its site</p>
+  <p class="listing-preview">Classical, Christ-centered homeschool extension program that partners with parents during the teen years, meeting Tuesdays and Thursdays at Amelia Baptist Church in Fernandina…</p>
+  <div class="card-tags"><span class="chip">classical</span><span class="chip">Christian</span></div>
+  <details class="listing-more"><summary>More details</summary><p>Classical, Christ-centered homeschool extension program that partners with parents during the teen years, meeting Tuesdays and Thursdays at Amelia Baptist Church in Fernandina Beach, with a new PEP Prep program for 6th grade.</p><p class="meta">📍 Fernandina Beach (meets at Amelia Baptist Church)</p><p class="su-note">No Step Up For Students statement found on its Fernandina page (the “PEP” in its name refers to Providence Extension Program, not the Step Up scholarship).</p><div class="card-tags"><span class="chip">teens</span><span class="chip">hybrid</span><span class="chip">Tuesdays &amp; Thursdays</span></div></details>
+  <div class="card-actions"><a class="btn btn-outline" href="https://www.pep1.org/fernandina" target="_blank" rel="noopener noreferrer">Visit website <span aria-hidden="true">↗</span></a><span class="source-note">Source: provider's website</span></div>
 </article>
   </div>
+  <p class="show-more-wrap"><button type="button" class="btn btn-outline" data-show-more hidden>Show more providers</button></p>
   <p class="empty" data-filter-empty hidden>No listings match. Try a different search.</p>
 </div></section>
 
 <section class="section county-sec" id="coops"><div class="wrap" data-listing-scope>
   <h2>Co-ops &amp; Groups (3)</h2>
-  <div class="filters" data-filter-root>
-  <label class="sr-only" for="c-search">Search listings</label>
-  <input type="search" id="c-search" class="search" data-filter-search placeholder="Filter Nassau co-ops and groups" autocomplete="off">
-  <label class="sr-only" for="c-category">Filter by category</label>
-  <select id="c-category" class="select" data-filter-category><option value="">All categories</option><option value="Christian STEAM homeschool co-op">Christian STEAM homeschool co-op</option><option value="Christian homeschool support group">Christian homeschool support group</option><option value="FPEA county group directory">FPEA county group directory</option></select>
-  <label class="check"><input type="checkbox" id="c-stepup" data-filter-stepup> Only those that mention Step Up</label>
-  <p class="count" id="c-count" data-filter-count aria-live="polite"></p>
-</div>
-  <div class="tier-filter" role="group" aria-label="Filter by Step Up payment option" data-filter-tier>
-  <span class="tier-label">Step Up payment:</span>
-  <div class="seg"><button type="button" class="seg-btn is-active" data-tier="all" aria-pressed="true">All (3)</button><button type="button" class="seg-btn" data-tier="direct" aria-pressed="false">Step Up Direct Pay / Approved (0)</button><button type="button" class="seg-btn" data-tier="reimb" aria-pressed="false">Reimbursement-ready (0)</button></div>
-  <p class="tier-help muted small">Reimbursement-ready listings are independent tutors or instructors who say they can provide the credentials and itemized receipts Step Up asks for. <a href="/step-up-guide/#reimbursement-ready">See the receipt &amp; credentials checklist</a>.</p>
-</div>
   <div class="grid grid-3 listings">
-  <article class="card listing" data-search="nassau county home educators (nche) nassau county, fl christian homeschool support group christian homeschool support group representing several denominations. its purpose includes upholding christian values, providing educational opportunities for children, supporting new and veteran home educators, and sharing information and ideas about homeschooling. listed by fpea under nassau county and linked from the district&#x27;s home education page. fernandina beach yulee callahan nassau" data-category="Christian homeschool support group" data-stepup="no" data-su-tier="other">
-  <div class="card-top"><span class="badge">Christian homeschool support group</span><span class="badge badge-muted">No Step Up statement found on its site</span></div>
+  <article class="card listing listing-compact" data-search="nassau county home educators (nche) nassau county, fl christian homeschool support group christian homeschool support group representing several denominations. its purpose includes upholding christian values, providing educational opportunities for children, supporting new and veteran home educators, and sharing information and ideas about homeschooling. listed by fpea under nassau county and linked from the district&#x27;s home education page. fernandina beach yulee callahan nassau" data-category="Christian homeschool support group" data-groups="coop" data-stepup="no" data-su-tier="other">
   <h3>Nassau County Home Educators (NCHE)</h3>
-  <p class="meta">📍 Nassau County, FL</p>
-  <p>Christian homeschool support group representing several denominations. Its purpose includes upholding Christian values, providing educational opportunities for children, supporting new and veteran home educators, and sharing information and ideas about homeschooling. Listed by FPEA under Nassau County and linked from the district&#x27;s Home Education page.</p>
-  <div class="card-actions"><a class="btn btn-outline" href="https://www.homeschool-life.com/1045/" target="_blank" rel="noopener noreferrer">Visit website <span aria-hidden="true">↗</span></a></div>
+  <p class="listing-meta">Nassau County, FL · Christian homeschool support group</p>
+  <p class="listing-su">No Step Up statement found on its site</p>
+  <p class="listing-preview">Christian homeschool support group representing several denominations. Its purpose includes upholding Christian values, providing educational opportunities for children…</p>
+  <details class="listing-more"><summary>More details</summary><p>Christian homeschool support group representing several denominations. Its purpose includes upholding Christian values, providing educational opportunities for children, supporting new and veteran home educators, and sharing information and ideas about homeschooling. Listed by FPEA under Nassau County and linked from the district&#x27;s Home Education page.</p></details>
+  <div class="card-actions"><a class="btn btn-outline" href="https://www.homeschool-life.com/1045/" target="_blank" rel="noopener noreferrer">Visit website <span aria-hidden="true">↗</span></a><span class="source-note">Source: provider's website</span></div>
 </article>
-<article class="card listing" data-search="nassau steamschoolers nassau county, fl christian steam homeschool co-op christian homeschooling co-op in nassau county, florida, founded in 2017, operating under the nassau county home educators (nche) umbrella and offering weekly steam-based classes for ages 3–18. meets wednesdays at 9:30am for ten weeks each semester; parents stay on campus during co-op hours. nassau yulee fernandina beach" data-category="Christian STEAM homeschool co-op" data-stepup="no" data-su-tier="other">
-  <div class="card-top"><span class="badge">Christian STEAM homeschool co-op</span><span class="badge badge-muted">No Step Up statement found on its site</span></div>
+<article class="card listing listing-compact" data-search="nassau steamschoolers nassau county, fl christian steam homeschool co-op christian homeschooling co-op in nassau county, florida, founded in 2017, operating under the nassau county home educators (nche) umbrella and offering weekly steam-based classes for ages 3–18. meets wednesdays at 9:30am for ten weeks each semester; parents stay on campus during co-op hours. nassau yulee fernandina beach" data-category="Christian STEAM homeschool co-op" data-groups="coop stem" data-stepup="no" data-su-tier="other">
   <h3>Nassau STEAMschoolers</h3>
-  <p class="meta">📍 Nassau County, FL</p>
-  <p>Christian homeschooling co-op in Nassau County, Florida, founded in 2017, operating under the Nassau County Home Educators (NCHE) umbrella and offering weekly STEAM-based classes for ages 3–18. Meets Wednesdays at 9:30am for ten weeks each semester; parents stay on campus during co-op hours.</p>
-  <div class="card-actions"><a class="btn btn-outline" href="https://www.nassausteamschoolers.com/" target="_blank" rel="noopener noreferrer">Visit website <span aria-hidden="true">↗</span></a></div>
+  <p class="listing-meta">Nassau County, FL · Christian STEAM homeschool co-op</p>
+  <p class="listing-su">No Step Up statement found on its site</p>
+  <p class="listing-preview">Christian homeschooling co-op in Nassau County, Florida, founded in 2017, operating under the Nassau County Home Educators (NCHE) umbrella and offering weekly STEAM-based classes…</p>
+  <details class="listing-more"><summary>More details</summary><p>Christian homeschooling co-op in Nassau County, Florida, founded in 2017, operating under the Nassau County Home Educators (NCHE) umbrella and offering weekly STEAM-based classes for ages 3–18. Meets Wednesdays at 9:30am for ten weeks each semester; parents stay on campus during co-op hours.</p></details>
+  <div class="card-actions"><a class="btn btn-outline" href="https://www.nassausteamschoolers.com/" target="_blank" rel="noopener noreferrer">Visit website <span aria-hidden="true">↗</span></a><span class="source-note">Source: provider's website</span></div>
 </article>
-<article class="card listing" data-search="nassau county groups on fpea nassau county, fl fpea county group directory the florida parent-educators association (fpea) county page listing homeschool support groups and umbrella schools associated with nassau county, including nassau county home educators (nche) and home education resources and information (heri). nassau" data-category="FPEA county group directory" data-stepup="no" data-su-tier="other">
-  <div class="card-top"><span class="badge">FPEA county group directory</span><span class="badge badge-muted">No Step Up statement found on its site</span></div>
+<article class="card listing listing-compact" data-search="nassau county groups on fpea nassau county, fl fpea county group directory the florida parent-educators association (fpea) county page listing homeschool support groups and umbrella schools associated with nassau county, including nassau county home educators (nche) and home education resources and information (heri). nassau" data-category="FPEA county group directory" data-groups="coop" data-stepup="no" data-su-tier="other">
   <h3>Nassau County groups on FPEA</h3>
-  <p class="meta">📍 Nassau County, FL</p>
-  <p>The Florida Parent-Educators Association (FPEA) county page listing homeschool support groups and umbrella schools associated with Nassau County, including Nassau County Home Educators (NCHE) and Home Education Resources and Information (HERI).</p>
-  <div class="card-actions"><a class="btn btn-outline" href="https://fpea.com/group-county/nassau" target="_blank" rel="noopener noreferrer">Visit website <span aria-hidden="true">↗</span></a></div>
+  <p class="listing-meta">Nassau County, FL · FPEA county group directory</p>
+  <p class="listing-su">No Step Up statement found on its site</p>
+  <p class="listing-preview">The Florida Parent-Educators Association (FPEA) county page listing homeschool support groups and umbrella schools associated with Nassau County, including Nassau County Home…</p>
+  <details class="listing-more"><summary>More details</summary><p>The Florida Parent-Educators Association (FPEA) county page listing homeschool support groups and umbrella schools associated with Nassau County, including Nassau County Home Educators (NCHE) and Home Education Resources and Information (HERI).</p></details>
+  <div class="card-actions"><a class="btn btn-outline" href="https://fpea.com/group-county/nassau" target="_blank" rel="noopener noreferrer">Visit website <span aria-hidden="true">↗</span></a><span class="source-note">Source: provider's website</span></div>
 </article>
   </div>
   <p class="empty" data-filter-empty hidden>No listings match. Try a different search.</p>
@@ -352,7 +353,7 @@
   <p class="meta">📍 Florida, online (no appointment required)</p>
   <p>Online portfolio evaluations. After upload, reviewers check the student&#x27;s work and email feedback plus a signed evaluation letter ready to submit to the school district.</p>
   <p class="fee"><strong>Fees listed on its site:</strong> $50 for 1 student; $80 for 2; $105 for 3; $120 for 4+; optional 30-minute live portfolio evaluation +$25</p>
-  
+
   <div class="card-actions"><a class="btn btn-outline" href="https://www.thehomeschoolwell.com/florida-portfolio-evaluations" target="_blank" rel="noopener noreferrer">Visit website <span aria-hidden="true">↗</span></a></div>
 </article>
 <article class="card listing" data-search="inspire studios – homeschool evaluations lutz / land o&#x27; lakes (tampa bay) portfolio review and/or oral or written evaluation florida homeschool evaluation options, from a quick portfolio review to an evaluation plus a 20-minute planning consultation with curriculum suggestions." data-category="Portfolio review and/or oral or written evaluation">
@@ -361,7 +362,7 @@
   <p class="meta">📍 Lutz / Land O&#x27; Lakes (Tampa Bay)</p>
   <p>Florida homeschool evaluation options, from a quick portfolio review to an evaluation plus a 20-minute planning consultation with curriculum suggestions.</p>
   <p class="fee"><strong>Fees listed on its site:</strong> Portfolio review $50; oral or written evaluation $50; portfolio + oral or written evaluation $75; evaluation + support (with planning session) $150</p>
-  
+
   <div class="card-actions"><a class="btn btn-outline" href="https://www.inspirestudiosfl.com/homeschool-evaluations.html" target="_blank" rel="noopener noreferrer">Visit website <span aria-hidden="true">↗</span></a></div>
 </article>
   </div>
@@ -378,7 +379,7 @@
   <div class="card-actions office-links"><a class="btn btn-outline" href="https://www.nassau.k12.fl.us/page/home-education" target="_blank" rel="noopener noreferrer">Official Home Education page <span aria-hidden="true">↗</span></a></div>
 </article>
   <p><a href="/counties/">All counties</a> · <a href="mailto:hello@floridahomeschooldirectory.com">Suggest a listing or correction</a></p>
-  
+
 </div></section>
 
 </main>

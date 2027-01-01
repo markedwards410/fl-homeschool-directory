@@ -274,117 +274,121 @@
 <p class="lead">Homeschool co-ops, enrichment programs, tutoring, and support groups in Walton County, including Santa Rosa Beach, Miramar Beach, 30A, Freeport, and DeFuniak Springs.</p>
 </div></section>
 <section class="county-tools" data-county-tools><div class="wrap">
-  <label class="county-search-label" for="county-search">Search Walton County listings</label>
-  <input type="search" id="county-search" class="search search-lg" data-county-search placeholder="Search Walton providers, co-ops &amp; evaluators (e.g. math, art, online)" autocomplete="off">
-  <p class="count" data-county-count aria-live="polite"></p>
+  <form class="combo-search" role="search" data-county-form>
+    <label class="county-search-label" for="county-search">Search Walton County listings</label>
+    <div class="combo-row">
+      <input type="search" id="county-search" name="q" class="search search-lg" data-county-search placeholder="Search Walton providers, co-ops &amp; evaluators (e.g. math, art, online)" autocomplete="off">
+      <button type="submit" class="btn btn-primary combo-submit">Search</button>
+    </div>
+  </form>
+  <div class="chip-row" data-group-chips role="group" aria-label="Filter providers"><button type="button" class="filter-chip is-active" data-group="" aria-pressed="true">All (3)</button><button type="button" class="filter-chip" data-group="coop" aria-pressed="false">Co-ops &amp; Hybrid (2)</button><button type="button" class="filter-chip" data-group="tutoring" aria-pressed="false">Tutoring (1)</button><button type="button" class="filter-chip" data-stepup-chip aria-pressed="false">Mentions Step Up (1)</button></div>
+  <details class="more-filters">
+    <summary>More filters</summary>
+    <div class="more-filters-body">
+      <label for="p-category">Provider category</label>
+      <select id="p-category" class="select" data-provider-category><option value="">All categories</option><option value="Faith &amp; Outdoor Homeschool Classes and Seasonal Co-op">Faith &amp; Outdoor Homeschool Classes and Seasonal Co-op</option><option value="Faith-Based Outdoor Homeschool Enrichment (Ages 7–12)">Faith-Based Outdoor Homeschool Enrichment (Ages 7–12)</option><option value="Nonprofit Homeschool Tutoring Center &amp; Co-op (K–8)">Nonprofit Homeschool Tutoring Center &amp; Co-op (K–8)</option></select>
+      <div class="tier-filter" role="group" aria-label="Filter by Step Up payment option" data-filter-tier>
+  <span class="tier-label">Step Up payment:</span>
+  <div class="seg"><button type="button" class="seg-btn is-active" data-tier="all" aria-pressed="true">All (3)</button><button type="button" class="seg-btn" data-tier="direct" aria-pressed="false">Step Up Direct Pay / Approved (1)</button></div>
+  <p class="tier-help muted small">Reimbursement-ready listings are independent tutors or instructors who say they can provide the credentials and itemized receipts Step Up asks for. <a href="/step-up-guide/#reimbursement-ready">See the receipt &amp; credentials checklist</a>.</p>
+</div>
+    </div>
+  </details>
+  <div class="active-filters" data-active-filters hidden></div>
+  <div class="filter-status">
+    <p class="count" data-county-count aria-live="polite">Showing 3 of 3 listings</p>
+    <button type="button" class="clear-filters" data-clear-filters hidden>Clear filters</button>
+  </div>
+  <noscript><p class="muted small">All listings are shown below. Search and filters need JavaScript.</p></noscript>
   <nav class="county-tabs" aria-label="Jump to a section of this county page"><a class="county-tab" href="#providers">Providers <span class="tab-count">3</span></a><a class="county-tab" href="#coops">Co-ops &amp; Groups <span class="tab-count">6</span></a><a class="county-tab" href="#evaluators">Evaluators <span class="tab-count">7</span></a><a class="county-tab" href="#office">Home Ed Office</a></nav>
 </div></section>
 
 <section class="section section-alt county-sec" id="providers"><div class="wrap" data-listing-scope>
   <h2>Providers (3)</h2>
   <aside class="note note-warn" role="note"><strong>Before you buy:</strong> Scholarship approval can change. Before you buy, confirm the provider&#x27;s current direct-pay status and your eligibility inside your Step Up EMA portal.</aside>
-  <div class="filters" data-filter-root>
-  <label class="sr-only" for="p-search">Search listings</label>
-  <input type="search" id="p-search" class="search" data-filter-search placeholder="Filter Walton providers" autocomplete="off">
-  <label class="sr-only" for="p-category">Filter by category</label>
-  <select id="p-category" class="select" data-filter-category><option value="">All categories</option><option value="Faith &amp; Outdoor Homeschool Classes and Seasonal Co-op">Faith &amp; Outdoor Homeschool Classes and Seasonal Co-op</option><option value="Faith-Based Outdoor Homeschool Enrichment (Ages 7–12)">Faith-Based Outdoor Homeschool Enrichment (Ages 7–12)</option><option value="Nonprofit Homeschool Tutoring Center &amp; Co-op (K–8)">Nonprofit Homeschool Tutoring Center &amp; Co-op (K–8)</option></select>
-  <label class="check"><input type="checkbox" id="p-stepup" data-filter-stepup> Only those that mention Step Up</label>
-  <p class="count" id="p-count" data-filter-count aria-live="polite"></p>
-</div>
-  <div class="tier-filter" role="group" aria-label="Filter by Step Up payment option" data-filter-tier>
-  <span class="tier-label">Step Up payment:</span>
-  <div class="seg"><button type="button" class="seg-btn is-active" data-tier="all" aria-pressed="true">All (3)</button><button type="button" class="seg-btn" data-tier="direct" aria-pressed="false">Step Up Direct Pay / Approved (1)</button><button type="button" class="seg-btn" data-tier="reimb" aria-pressed="false">Reimbursement-ready (0)</button></div>
-  <p class="tier-help muted small">Reimbursement-ready listings are independent tutors or instructors who say they can provide the credentials and itemized receipts Step Up asks for. <a href="/step-up-guide/#reimbursement-ready">See the receipt &amp; credentials checklist</a>.</p>
-</div>
-  <div class="grid grid-3 listings">
-  <article class="card listing" data-search="wildlife 30a (30a nature school) santa rosa beach, fl faith-based outdoor homeschool enrichment (ages 7–12) nature outdoor enrichment faith-based ages 7-12 faith-based homeschool enrichment program in santa rosa beach, florida, focused on learning through curiosity, adventure, life skills, and outdoor games, including nature study, wilderness skills such as shelter building and tracking, nature arts and crafts, and outdoor games in local state parks. offers enrollment to kids ages 7–12. santa rosa beach 30a walton its site says “we are a step up for students scholarship vendor: you can pay directly through sufs portal!” confirm in ema before paying." data-category="Faith-Based Outdoor Homeschool Enrichment (Ages 7–12)" data-stepup="yes" data-su-tier="direct">
-  <div class="card-top"><span class="badge">Faith-Based Outdoor Homeschool Enrichment (Ages 7–12)</span><span class="badge badge-su">Says it is a Step Up direct-pay provider</span></div>
+  <div class="grid grid-3 listings" data-provider-list>
+  <article class="card listing listing-compact" data-search="wildlife 30a (30a nature school) santa rosa beach, fl faith-based outdoor homeschool enrichment (ages 7–12) nature outdoor enrichment faith-based ages 7-12 faith-based homeschool enrichment program in santa rosa beach, florida, focused on learning through curiosity, adventure, life skills, and outdoor games, including nature study, wilderness skills such as shelter building and tracking, nature arts and crafts, and outdoor games in local state parks. offers enrollment to kids ages 7–12. santa rosa beach 30a walton its site says “we are a step up for students scholarship vendor: you can pay directly through sufs portal!” confirm in ema before paying." data-category="Faith-Based Outdoor Homeschool Enrichment (Ages 7–12)" data-groups="" data-stepup="yes" data-su-tier="direct">
   <h3>Wildlife 30A (30A Nature School)</h3>
-  <p class="meta">📍 Santa Rosa Beach, FL</p>
-  <p>Faith-based homeschool enrichment program in Santa Rosa Beach, Florida, focused on learning through curiosity, adventure, life skills, and outdoor games, including nature study, wilderness skills such as shelter building and tracking, nature arts and crafts, and outdoor games in local state parks. Offers enrollment to kids ages 7–12.</p>
-  <p class="su-note">Its site says “We are a STEP UP FOR STUDENTS Scholarship Vendor: you can pay directly through SUFS Portal!” Confirm in EMA before paying.</p>
-  <div class="card-tags"><span class="chip">nature</span><span class="chip">outdoor</span><span class="chip">enrichment</span><span class="chip">faith-based</span><span class="chip">ages 7-12</span></div>
-  <div class="card-actions"><a class="btn btn-outline" href="https://www.wildlifenatureschool30a.com/" target="_blank" rel="noopener noreferrer">Visit website <span aria-hidden="true">↗</span></a></div>
+  <p class="listing-meta">Santa Rosa Beach, FL · Faith-Based Outdoor Homeschool Enrichment (Ages 7–12)</p>
+  <p class="listing-su">Says it is a Step Up direct-pay provider</p>
+  <p class="listing-preview">Faith-based homeschool enrichment program in Santa Rosa Beach, Florida, focused on learning through curiosity, adventure, life skills, and outdoor games, including nature study…</p>
+  <div class="card-tags"><span class="chip">nature</span><span class="chip">outdoor</span></div>
+  <details class="listing-more"><summary>More details</summary><p>Faith-based homeschool enrichment program in Santa Rosa Beach, Florida, focused on learning through curiosity, adventure, life skills, and outdoor games, including nature study, wilderness skills such as shelter building and tracking, nature arts and crafts, and outdoor games in local state parks. Offers enrollment to kids ages 7–12.</p><p class="su-note">Its site says “We are a STEP UP FOR STUDENTS Scholarship Vendor: you can pay directly through SUFS Portal!” Confirm in EMA before paying.</p><div class="card-tags"><span class="chip">enrichment</span><span class="chip">faith-based</span><span class="chip">ages 7-12</span></div></details>
+  <div class="card-actions"><a class="btn btn-outline" href="https://www.wildlifenatureschool30a.com/" target="_blank" rel="noopener noreferrer">Visit website <span aria-hidden="true">↗</span></a><span class="source-note">Source: provider's website</span></div>
 </article>
-<article class="card listing" data-search="30a adventure academy santa rosa beach / 30a area, fl faith &amp; outdoor homeschool classes and seasonal co-op outdoor adventure faith-based co-op surf hands-on, adventure-based education rooted in christ&#x27;s teachings, bringing students into nature through surfing, hiking, foraging, and outdoor exploration, with practical skills such as water purification, fire making, shelter building, navigation, and basic first aid. a local 30a guide describes its seasonal homeschool co-op in santa rosa beach with spring and fall semesters. santa rosa beach 30a walton its faq answers “can we use the pep scholarship?” with “tuition is eligible for 100% reimbursement through the pep scholarship, subject to the scholarship&#x27;s approval and requirements,” explaining that families pay tuition out of pocket first and then submit payment documentation for reimbursement." data-category="Faith &amp; Outdoor Homeschool Classes and Seasonal Co-op" data-stepup="no" data-su-tier="other">
-  <div class="card-top"><span class="badge">Faith &amp; Outdoor Homeschool Classes and Seasonal Co-op</span><span class="badge badge-muted">No Step Up statement found on its site</span></div>
+<article class="card listing listing-compact" data-search="30a adventure academy santa rosa beach / 30a area, fl faith &amp; outdoor homeschool classes and seasonal co-op outdoor adventure faith-based co-op surf hands-on, adventure-based education rooted in christ&#x27;s teachings, bringing students into nature through surfing, hiking, foraging, and outdoor exploration, with practical skills such as water purification, fire making, shelter building, navigation, and basic first aid. a local 30a guide describes its seasonal homeschool co-op in santa rosa beach with spring and fall semesters. santa rosa beach 30a walton its faq answers “can we use the pep scholarship?” with “tuition is eligible for 100% reimbursement through the pep scholarship, subject to the scholarship&#x27;s approval and requirements,” explaining that families pay tuition out of pocket first and then submit payment documentation for reimbursement." data-category="Faith &amp; Outdoor Homeschool Classes and Seasonal Co-op" data-groups="coop" data-stepup="no" data-su-tier="other">
   <h3>30A Adventure Academy</h3>
-  <p class="meta">📍 Santa Rosa Beach / 30A area, FL</p>
-  <p>Hands-on, adventure-based education rooted in Christ&#x27;s teachings, bringing students into nature through surfing, hiking, foraging, and outdoor exploration, with practical skills such as water purification, fire making, shelter building, navigation, and basic first aid. A local 30A guide describes its seasonal homeschool co-op in Santa Rosa Beach with spring and fall semesters.</p>
-  <p class="su-note">Its FAQ answers “Can we use the PEP scholarship?” with “Tuition is eligible for 100% reimbursement through the PEP scholarship, subject to the scholarship&#x27;s approval and requirements,” explaining that families pay tuition out of pocket first and then submit payment documentation for reimbursement.</p>
-  <div class="card-tags"><span class="chip">outdoor</span><span class="chip">adventure</span><span class="chip">faith-based</span><span class="chip">co-op</span><span class="chip">surf</span></div>
-  <div class="card-actions"><a class="btn btn-outline" href="https://www.30aadventureacademy.com/" target="_blank" rel="noopener noreferrer">Visit website <span aria-hidden="true">↗</span></a></div>
+  <p class="listing-meta">Santa Rosa Beach / 30A area, FL · Faith &amp; Outdoor Homeschool Classes and Seasonal Co-op</p>
+  <p class="listing-su">No Step Up statement found on its site</p>
+  <p class="listing-preview">Hands-on, adventure-based education rooted in Christ&#x27;s teachings, bringing students into nature through surfing, hiking, foraging, and outdoor exploration, with practical skills…</p>
+  <div class="card-tags"><span class="chip">outdoor</span><span class="chip">adventure</span></div>
+  <details class="listing-more"><summary>More details</summary><p>Hands-on, adventure-based education rooted in Christ&#x27;s teachings, bringing students into nature through surfing, hiking, foraging, and outdoor exploration, with practical skills such as water purification, fire making, shelter building, navigation, and basic first aid. A local 30A guide describes its seasonal homeschool co-op in Santa Rosa Beach with spring and fall semesters.</p><p class="su-note">Its FAQ answers “Can we use the PEP scholarship?” with “Tuition is eligible for 100% reimbursement through the PEP scholarship, subject to the scholarship&#x27;s approval and requirements,” explaining that families pay tuition out of pocket first and then submit payment documentation for reimbursement.</p><div class="card-tags"><span class="chip">faith-based</span><span class="chip">co-op</span><span class="chip">surf</span></div></details>
+  <div class="card-actions"><a class="btn btn-outline" href="https://www.30aadventureacademy.com/" target="_blank" rel="noopener noreferrer">Visit website <span aria-hidden="true">↗</span></a><span class="source-note">Source: provider's website</span></div>
 </article>
-<article class="card listing" data-search="abadie academy santa rosa beach, fl nonprofit homeschool tutoring center &amp; co-op (k–8) tutoring k-8 co-op nonprofit certified teachers nonprofit tutoring center in santa rosa beach, florida, serving homeschool students in all subjects monday–thursday, 8:30–1:30pm, with individual and small-group tutoring after 1:30pm and homeschool curriculum support in all subjects for grades k–8 by florida certified teachers. phone: 1-850-687-0643. santa rosa beach 30a walton no step up statement found on its site." data-category="Nonprofit Homeschool Tutoring Center &amp; Co-op (K–8)" data-stepup="no" data-su-tier="other">
-  <div class="card-top"><span class="badge">Nonprofit Homeschool Tutoring Center &amp; Co-op (K–8)</span><span class="badge badge-muted">No Step Up statement found on its site</span></div>
+<article class="card listing listing-compact" data-search="abadie academy santa rosa beach, fl nonprofit homeschool tutoring center &amp; co-op (k–8) tutoring k-8 co-op nonprofit certified teachers nonprofit tutoring center in santa rosa beach, florida, serving homeschool students in all subjects monday–thursday, 8:30–1:30pm, with individual and small-group tutoring after 1:30pm and homeschool curriculum support in all subjects for grades k–8 by florida certified teachers. phone: 1-850-687-0643. santa rosa beach 30a walton no step up statement found on its site." data-category="Nonprofit Homeschool Tutoring Center &amp; Co-op (K–8)" data-groups="coop tutoring" data-stepup="no" data-su-tier="other">
   <h3>Abadie Academy</h3>
-  <p class="meta">📍 Santa Rosa Beach, FL</p>
-  <p>Nonprofit tutoring center in Santa Rosa Beach, Florida, serving homeschool students in all subjects Monday–Thursday, 8:30–1:30pm, with individual and small-group tutoring after 1:30pm and homeschool curriculum support in all subjects for grades K–8 by Florida certified teachers. Phone: 1-850-687-0643.</p>
-  <p class="su-note">No Step Up statement found on its site.</p>
-  <div class="card-tags"><span class="chip">tutoring</span><span class="chip">K-8</span><span class="chip">co-op</span><span class="chip">nonprofit</span><span class="chip">certified teachers</span></div>
-  <div class="card-actions"><a class="btn btn-outline" href="https://www.abadieacademy.com/" target="_blank" rel="noopener noreferrer">Visit website <span aria-hidden="true">↗</span></a></div>
+  <p class="listing-meta">Santa Rosa Beach, FL · Nonprofit Homeschool Tutoring Center &amp; Co-op (K–8)</p>
+  <p class="listing-su">No Step Up statement found on its site</p>
+  <p class="listing-preview">Nonprofit tutoring center in Santa Rosa Beach, Florida, serving homeschool students in all subjects Monday–Thursday, 8:30–1:30pm, with individual and small-group tutoring after…</p>
+  <div class="card-tags"><span class="chip">tutoring</span><span class="chip">K-8</span></div>
+  <details class="listing-more"><summary>More details</summary><p>Nonprofit tutoring center in Santa Rosa Beach, Florida, serving homeschool students in all subjects Monday–Thursday, 8:30–1:30pm, with individual and small-group tutoring after 1:30pm and homeschool curriculum support in all subjects for grades K–8 by Florida certified teachers. Phone: 1-850-687-0643.</p><p class="su-note">No Step Up statement found on its site.</p><div class="card-tags"><span class="chip">co-op</span><span class="chip">nonprofit</span><span class="chip">certified teachers</span></div></details>
+  <div class="card-actions"><a class="btn btn-outline" href="https://www.abadieacademy.com/" target="_blank" rel="noopener noreferrer">Visit website <span aria-hidden="true">↗</span></a><span class="source-note">Source: provider's website</span></div>
 </article>
   </div>
+  <p class="show-more-wrap"><button type="button" class="btn btn-outline" data-show-more hidden>Show more providers</button></p>
   <p class="empty" data-filter-empty hidden>No listings match. Try a different search.</p>
 </div></section>
 
 <section class="section county-sec" id="coops"><div class="wrap" data-listing-scope>
   <h2>Co-ops &amp; Groups (6)</h2>
-  <div class="filters" data-filter-root>
-  <label class="sr-only" for="c-search">Search listings</label>
-  <input type="search" id="c-search" class="search" data-filter-search placeholder="Filter Walton co-ops and groups" autocomplete="off">
-  <label class="sr-only" for="c-category">Filter by category</label>
-  <select id="c-category" class="select" data-filter-category><option value="">All categories</option><option value="Catholic homeschool support group">Catholic homeschool support group</option><option value="Christian parent-led co-op">Christian parent-led co-op</option><option value="Faith-based homeschool co-op (Ages 9–12)">Faith-based homeschool co-op (Ages 9–12)</option><option value="Homeschool enrichment co-op (Pre-K–high school)">Homeschool enrichment co-op (Pre-K–high school)</option><option value="Private school umbrella program &amp; co-op">Private school umbrella program &amp; co-op</option><option value="Regional homeschool resource network">Regional homeschool resource network</option></select>
-  <label class="check"><input type="checkbox" id="c-stepup" data-filter-stepup> Only those that mention Step Up</label>
-  <p class="count" id="c-count" data-filter-count aria-live="polite"></p>
-</div>
-  <div class="tier-filter" role="group" aria-label="Filter by Step Up payment option" data-filter-tier>
-  <span class="tier-label">Step Up payment:</span>
-  <div class="seg"><button type="button" class="seg-btn is-active" data-tier="all" aria-pressed="true">All (6)</button><button type="button" class="seg-btn" data-tier="direct" aria-pressed="false">Step Up Direct Pay / Approved (0)</button><button type="button" class="seg-btn" data-tier="reimb" aria-pressed="false">Reimbursement-ready (0)</button></div>
-  <p class="tier-help muted small">Reimbursement-ready listings are independent tutors or instructors who say they can provide the credentials and itemized receipts Step Up asks for. <a href="/step-up-guide/#reimbursement-ready">See the receipt &amp; credentials checklist</a>.</p>
-</div>
   <div class="grid grid-3 listings">
-  <article class="card listing" data-search="sowal homeschoolers santa rosa beach, fl homeschool enrichment co-op (pre-k–high school) homeschool enrichment co-op in santa rosa beach, florida, for pre-k through high school students, with parents actively involved. every other tuesday it offers about 20 enrichment classes such as cooking, art, theater, science, and geography; every other wednesday is a christ-centered midweek meeting. also offers field trips, lego and robotics leagues, and graduations. santa rosa beach south walton walton" data-category="Homeschool enrichment co-op (Pre-K–high school)" data-stepup="no" data-su-tier="other">
-  <div class="card-top"><span class="badge">Homeschool enrichment co-op (Pre-K–high school)</span><span class="badge badge-muted">No Step Up statement found on its site</span></div>
+  <article class="card listing listing-compact" data-search="sowal homeschoolers santa rosa beach, fl homeschool enrichment co-op (pre-k–high school) homeschool enrichment co-op in santa rosa beach, florida, for pre-k through high school students, with parents actively involved. every other tuesday it offers about 20 enrichment classes such as cooking, art, theater, science, and geography; every other wednesday is a christ-centered midweek meeting. also offers field trips, lego and robotics leagues, and graduations. santa rosa beach south walton walton" data-category="Homeschool enrichment co-op (Pre-K–high school)" data-groups="coop" data-stepup="no" data-su-tier="other">
   <h3>SoWal Homeschoolers</h3>
-  <p class="meta">📍 Santa Rosa Beach, FL</p>
-  <p>Homeschool enrichment co-op in Santa Rosa Beach, Florida, for Pre-K through high school students, with parents actively involved. Every other Tuesday it offers about 20 enrichment classes such as cooking, art, theater, science, and geography; every other Wednesday is a Christ-centered midweek meeting. Also offers field trips, Lego and robotics leagues, and graduations.</p>
-  <div class="card-actions"><a class="btn btn-outline" href="https://www.sowalhomeschoolers.com/" target="_blank" rel="noopener noreferrer">Visit website <span aria-hidden="true">↗</span></a></div>
+  <p class="listing-meta">Santa Rosa Beach, FL · Homeschool enrichment co-op (Pre-K–high school)</p>
+  <p class="listing-su">No Step Up statement found on its site</p>
+  <p class="listing-preview">Homeschool enrichment co-op in Santa Rosa Beach, Florida, for Pre-K through high school students, with parents actively involved. Every other Tuesday it offers about 20 enrichment…</p>
+  <details class="listing-more"><summary>More details</summary><p>Homeschool enrichment co-op in Santa Rosa Beach, Florida, for Pre-K through high school students, with parents actively involved. Every other Tuesday it offers about 20 enrichment classes such as cooking, art, theater, science, and geography; every other Wednesday is a Christ-centered midweek meeting. Also offers field trips, Lego and robotics leagues, and graduations.</p></details>
+  <div class="card-actions"><a class="btn btn-outline" href="https://www.sowalhomeschoolers.com/" target="_blank" rel="noopener noreferrer">Visit website <span aria-hidden="true">↗</span></a><span class="source-note">Source: provider's website</span></div>
 </article>
-<article class="card listing" data-search="schoolhouse 30a santa rosa beach (the community church, 3524 us hwy 98, santa rosa beach) faith-based homeschool co-op (ages 9–12) small, faith-based homeschool co-op meeting one day a week (mondays, 9:00 a.m.–2:00 p.m.) where students ages 9–12 explore social studies, science, pe, and art with christ-centered values, using layers of learning curriculum. its site says tuition is eligible for reimbursement through step up for students (pep &amp; ua scholarship) and that fall 2026 is full with a waitlist. santa rosa beach 30a walton" data-category="Faith-based homeschool co-op (Ages 9–12)" data-stepup="no" data-su-tier="other">
-  <div class="card-top"><span class="badge">Faith-based homeschool co-op (Ages 9–12)</span><span class="badge badge-muted">No Step Up statement found on its site</span></div>
+<article class="card listing listing-compact" data-search="schoolhouse 30a santa rosa beach (the community church, 3524 us hwy 98, santa rosa beach) faith-based homeschool co-op (ages 9–12) small, faith-based homeschool co-op meeting one day a week (mondays, 9:00 a.m.–2:00 p.m.) where students ages 9–12 explore social studies, science, pe, and art with christ-centered values, using layers of learning curriculum. its site says tuition is eligible for reimbursement through step up for students (pep &amp; ua scholarship) and that fall 2026 is full with a waitlist. santa rosa beach 30a walton" data-category="Faith-based homeschool co-op (Ages 9–12)" data-groups="coop" data-stepup="no" data-su-tier="other">
   <h3>Schoolhouse 30A</h3>
-  <p class="meta">📍 Santa Rosa Beach (The Community Church, 3524 US Hwy 98, Santa Rosa Beach)</p>
-  <p>Small, faith-based homeschool co-op meeting one day a week (Mondays, 9:00 a.m.–2:00 p.m.) where students ages 9–12 explore social studies, science, PE, and art with Christ-centered values, using Layers of Learning curriculum. Its site says tuition is eligible for reimbursement through Step Up For Students (PEP &amp; UA Scholarship) and that fall 2026 is full with a waitlist.</p>
-  <div class="card-actions"><a class="btn btn-outline" href="https://schoolhouse30a.com/" target="_blank" rel="noopener noreferrer">Visit website <span aria-hidden="true">↗</span></a></div>
+  <p class="listing-meta">Santa Rosa Beach · Faith-based homeschool co-op (Ages 9–12)</p>
+  <p class="listing-su">No Step Up statement found on its site</p>
+  <p class="listing-preview">Small, faith-based homeschool co-op meeting one day a week (Mondays, 9:00 a.m.–2:00 p.m.) where students ages 9–12 explore social studies, science, PE, and art with…</p>
+  <details class="listing-more"><summary>More details</summary><p>Small, faith-based homeschool co-op meeting one day a week (Mondays, 9:00 a.m.–2:00 p.m.) where students ages 9–12 explore social studies, science, PE, and art with Christ-centered values, using Layers of Learning curriculum. Its site says tuition is eligible for reimbursement through Step Up For Students (PEP &amp; UA Scholarship) and that fall 2026 is full with a waitlist.</p><p class="meta">📍 Santa Rosa Beach (The Community Church, 3524 US Hwy 98, Santa Rosa Beach)</p></details>
+  <div class="card-actions"><a class="btn btn-outline" href="https://schoolhouse30a.com/" target="_blank" rel="noopener noreferrer">Visit website <span aria-hidden="true">↗</span></a><span class="source-note">Source: provider's website</span></div>
 </article>
-<article class="card listing" data-search="traditions of roman catholic homes (t.o.r.c.h.) walton county (freeport, santa rosa beach, defuniak springs) catholic homeschool support group association of lay faithful established to support catholic homeschooling families living in walton county, florida, with most events in the freeport, santa rosa beach, and defuniak springs areas. listed by fpea as a support group in walton county and by nwfl hub. freeport santa rosa beach defuniak springs walton" data-category="Catholic homeschool support group" data-stepup="no" data-su-tier="other">
-  <div class="card-top"><span class="badge">Catholic homeschool support group</span><span class="badge badge-muted">No Step Up statement found on its site</span></div>
+<article class="card listing listing-compact" data-search="traditions of roman catholic homes (t.o.r.c.h.) walton county (freeport, santa rosa beach, defuniak springs) catholic homeschool support group association of lay faithful established to support catholic homeschooling families living in walton county, florida, with most events in the freeport, santa rosa beach, and defuniak springs areas. listed by fpea as a support group in walton county and by nwfl hub. freeport santa rosa beach defuniak springs walton" data-category="Catholic homeschool support group" data-groups="coop" data-stepup="no" data-su-tier="other">
   <h3>Traditions of Roman Catholic Homes (T.O.R.C.H.)</h3>
-  <p class="meta">📍 Walton County (Freeport, Santa Rosa Beach, DeFuniak Springs)</p>
-  <p>Association of lay faithful established to support Catholic homeschooling families living in Walton County, Florida, with most events in the Freeport, Santa Rosa Beach, and DeFuniak Springs areas. Listed by FPEA as a Support group in Walton County and by NWFL HUB.</p>
-  <div class="card-actions"><a class="btn btn-outline" href="https://fpea.com/groups/traditions-roman-catholic-homes-torch" target="_blank" rel="noopener noreferrer">Visit website <span aria-hidden="true">↗</span></a></div>
+  <p class="listing-meta">Walton County · Catholic homeschool support group</p>
+  <p class="listing-su">No Step Up statement found on its site</p>
+  <p class="listing-preview">Association of lay faithful established to support Catholic homeschooling families living in Walton County, Florida, with most events in the Freeport, Santa Rosa Beach, and…</p>
+  <details class="listing-more"><summary>More details</summary><p>Association of lay faithful established to support Catholic homeschooling families living in Walton County, Florida, with most events in the Freeport, Santa Rosa Beach, and DeFuniak Springs areas. Listed by FPEA as a Support group in Walton County and by NWFL HUB.</p><p class="meta">📍 Walton County (Freeport, Santa Rosa Beach, DeFuniak Springs)</p></details>
+  <div class="card-actions"><a class="btn btn-outline" href="https://fpea.com/groups/traditions-roman-catholic-homes-torch" target="_blank" rel="noopener noreferrer">Visit website <span aria-hidden="true">↗</span></a><span class="source-note">Source: provider's website</span></div>
 </article>
-<article class="card listing" data-search="lifeworks academy defuniak springs (461 stewart dr., defuniak springs, fl 32433) private school umbrella program &amp; co-op registered with the fldoe as a private school; its umbrella program includes transcript services, graduation, field trips, testing, and a variety of co-op classes. listed by fpea as a co-op in walton county. defuniak springs walton" data-category="Private school umbrella program &amp; co-op" data-stepup="no" data-su-tier="other">
-  <div class="card-top"><span class="badge">Private school umbrella program &amp; co-op</span><span class="badge badge-muted">No Step Up statement found on its site</span></div>
+<article class="card listing listing-compact" data-search="lifeworks academy defuniak springs (461 stewart dr., defuniak springs, fl 32433) private school umbrella program &amp; co-op registered with the fldoe as a private school; its umbrella program includes transcript services, graduation, field trips, testing, and a variety of co-op classes. listed by fpea as a co-op in walton county. defuniak springs walton" data-category="Private school umbrella program &amp; co-op" data-groups="coop" data-stepup="no" data-su-tier="other">
   <h3>LifeWorks Academy</h3>
-  <p class="meta">📍 DeFuniak Springs (461 Stewart Dr., Defuniak Springs, FL 32433)</p>
-  <p>Registered with the FLDOE as a private school; its umbrella program includes transcript services, graduation, field trips, testing, and a variety of co-op classes. Listed by FPEA as a Co-op in Walton County.</p>
-  <div class="card-actions"><a class="btn btn-outline" href="https://fpea.com/groups/lifeworks-academy" target="_blank" rel="noopener noreferrer">Visit website <span aria-hidden="true">↗</span></a></div>
+  <p class="listing-meta">DeFuniak Springs · Private school umbrella program &amp; co-op</p>
+  <p class="listing-su">No Step Up statement found on its site</p>
+  <p class="listing-preview">Registered with the FLDOE as a private school; its umbrella program includes transcript services, graduation, field trips, testing, and a variety of co-op classes. Listed by FPEA…</p>
+  <details class="listing-more"><summary>More details</summary><p>Registered with the FLDOE as a private school; its umbrella program includes transcript services, graduation, field trips, testing, and a variety of co-op classes. Listed by FPEA as a Co-op in Walton County.</p><p class="meta">📍 DeFuniak Springs (461 Stewart Dr., Defuniak Springs, FL 32433)</p></details>
+  <div class="card-actions"><a class="btn btn-outline" href="https://fpea.com/groups/lifeworks-academy" target="_blank" rel="noopener noreferrer">Visit website <span aria-hidden="true">↗</span></a><span class="source-note">Source: provider's website</span></div>
 </article>
-<article class="card listing" data-search="emerald coast co-op emerald coast (includes santa rosa beach and miramar beach) christian parent-led co-op christian homeschool community serving families throughout destin, fort walton beach, niceville, navarre, crestview, santa rosa beach, miramar beach, and the surrounding emerald coast, meeting weekly on friday mornings with enrichment classes, field trips, and park days. santa rosa beach miramar beach walton okaloosa" data-category="Christian parent-led co-op" data-stepup="no" data-su-tier="other">
-  <div class="card-top"><span class="badge">Christian parent-led co-op</span><span class="badge badge-muted">No Step Up statement found on its site</span></div>
+<article class="card listing listing-compact" data-search="emerald coast co-op emerald coast (includes santa rosa beach and miramar beach) christian parent-led co-op christian homeschool community serving families throughout destin, fort walton beach, niceville, navarre, crestview, santa rosa beach, miramar beach, and the surrounding emerald coast, meeting weekly on friday mornings with enrichment classes, field trips, and park days. santa rosa beach miramar beach walton okaloosa" data-category="Christian parent-led co-op" data-groups="coop" data-stepup="no" data-su-tier="other">
   <h3>Emerald Coast Co-op</h3>
-  <p class="meta">📍 Emerald Coast (includes Santa Rosa Beach and Miramar Beach)</p>
-  <p>Christian homeschool community serving families throughout Destin, Fort Walton Beach, Niceville, Navarre, Crestview, Santa Rosa Beach, Miramar Beach, and the surrounding Emerald Coast, meeting weekly on Friday mornings with enrichment classes, field trips, and park days.</p>
-  <div class="card-actions"><a class="btn btn-outline" href="https://www.emeraldcoastcoop.com/" target="_blank" rel="noopener noreferrer">Visit website <span aria-hidden="true">↗</span></a></div>
+  <p class="listing-meta">Emerald Coast · Christian parent-led co-op</p>
+  <p class="listing-su">No Step Up statement found on its site</p>
+  <p class="listing-preview">Christian homeschool community serving families throughout Destin, Fort Walton Beach, Niceville, Navarre, Crestview, Santa Rosa Beach, Miramar Beach, and the surrounding Emerald…</p>
+  <details class="listing-more"><summary>More details</summary><p>Christian homeschool community serving families throughout Destin, Fort Walton Beach, Niceville, Navarre, Crestview, Santa Rosa Beach, Miramar Beach, and the surrounding Emerald Coast, meeting weekly on Friday mornings with enrichment classes, field trips, and park days.</p><p class="meta">📍 Emerald Coast (includes Santa Rosa Beach and Miramar Beach)</p></details>
+  <div class="card-actions"><a class="btn btn-outline" href="https://www.emeraldcoastcoop.com/" target="_blank" rel="noopener noreferrer">Visit website <span aria-hidden="true">↗</span></a><span class="source-note">Source: provider's website</span></div>
 </article>
-<article class="card listing" data-search="nwfl hub northwest florida (escambia, santa rosa, okaloosa, and walton counties) regional homeschool resource network volunteer-run, non-profit northwest florida resource network connecting home education families with co-ops, support groups, umbrella and hybrid schools, classes, tutors, evaluators, field trips, and step up for students scholarship information across escambia, santa rosa, okaloosa, and walton counties. walton okaloosa santa rosa escambia" data-category="Regional homeschool resource network" data-stepup="no" data-su-tier="other">
-  <div class="card-top"><span class="badge">Regional homeschool resource network</span><span class="badge badge-muted">No Step Up statement found on its site</span></div>
+<article class="card listing listing-compact" data-search="nwfl hub northwest florida (escambia, santa rosa, okaloosa, and walton counties) regional homeschool resource network volunteer-run, non-profit northwest florida resource network connecting home education families with co-ops, support groups, umbrella and hybrid schools, classes, tutors, evaluators, field trips, and step up for students scholarship information across escambia, santa rosa, okaloosa, and walton counties. walton okaloosa santa rosa escambia" data-category="Regional homeschool resource network" data-groups="coop" data-stepup="no" data-su-tier="other">
   <h3>NWFL HUB</h3>
-  <p class="meta">📍 Northwest Florida (Escambia, Santa Rosa, Okaloosa, and Walton counties)</p>
-  <p>Volunteer-run, non-profit Northwest Florida resource network connecting home education families with co-ops, support groups, umbrella and hybrid schools, classes, tutors, evaluators, field trips, and Step Up For Students scholarship information across Escambia, Santa Rosa, Okaloosa, and Walton counties.</p>
-  <div class="card-actions"><a class="btn btn-outline" href="https://www.nwflhub.com/" target="_blank" rel="noopener noreferrer">Visit website <span aria-hidden="true">↗</span></a></div>
+  <p class="listing-meta">Northwest Florida · Regional homeschool resource network</p>
+  <p class="listing-su">No Step Up statement found on its site</p>
+  <p class="listing-preview">Volunteer-run, non-profit Northwest Florida resource network connecting home education families with co-ops, support groups, umbrella and hybrid schools, classes, tutors…</p>
+  <details class="listing-more"><summary>More details</summary><p>Volunteer-run, non-profit Northwest Florida resource network connecting home education families with co-ops, support groups, umbrella and hybrid schools, classes, tutors, evaluators, field trips, and Step Up For Students scholarship information across Escambia, Santa Rosa, Okaloosa, and Walton counties.</p><p class="meta">📍 Northwest Florida (Escambia, Santa Rosa, Okaloosa, and Walton counties)</p></details>
+  <div class="card-actions"><a class="btn btn-outline" href="https://www.nwflhub.com/" target="_blank" rel="noopener noreferrer">Visit website <span aria-hidden="true">↗</span></a><span class="source-note">Source: provider's website</span></div>
 </article>
   </div>
   <p class="empty" data-filter-empty hidden>No listings match. Try a different search.</p>
@@ -446,7 +450,7 @@
   <p class="meta">📍 Florida, online (no appointment required)</p>
   <p>Online portfolio evaluations. After upload, reviewers check the student&#x27;s work and email feedback plus a signed evaluation letter ready to submit to the school district.</p>
   <p class="fee"><strong>Fees listed on its site:</strong> $50 for 1 student; $80 for 2; $105 for 3; $120 for 4+; optional 30-minute live portfolio evaluation +$25</p>
-  
+
   <div class="card-actions"><a class="btn btn-outline" href="https://www.thehomeschoolwell.com/florida-portfolio-evaluations" target="_blank" rel="noopener noreferrer">Visit website <span aria-hidden="true">↗</span></a></div>
 </article>
 <article class="card listing" data-search="inspire studios – homeschool evaluations lutz / land o&#x27; lakes (tampa bay) portfolio review and/or oral or written evaluation florida homeschool evaluation options, from a quick portfolio review to an evaluation plus a 20-minute planning consultation with curriculum suggestions." data-category="Portfolio review and/or oral or written evaluation">
@@ -455,7 +459,7 @@
   <p class="meta">📍 Lutz / Land O&#x27; Lakes (Tampa Bay)</p>
   <p>Florida homeschool evaluation options, from a quick portfolio review to an evaluation plus a 20-minute planning consultation with curriculum suggestions.</p>
   <p class="fee"><strong>Fees listed on its site:</strong> Portfolio review $50; oral or written evaluation $50; portfolio + oral or written evaluation $75; evaluation + support (with planning session) $150</p>
-  
+
   <div class="card-actions"><a class="btn btn-outline" href="https://www.inspirestudiosfl.com/homeschool-evaluations.html" target="_blank" rel="noopener noreferrer">Visit website <span aria-hidden="true">↗</span></a></div>
 </article>
   </div>
@@ -472,7 +476,7 @@
   <div class="card-actions office-links"><a class="btn btn-outline" href="https://www.walton.k12.fl.us/page/home-education" target="_blank" rel="noopener noreferrer">Official Home Education page <span aria-hidden="true">↗</span></a></div>
 </article>
   <p><a href="/counties/">All counties</a> · <a href="mailto:hello@floridahomeschooldirectory.com">Suggest a listing or correction</a></p>
-  
+
 </div></section>
 
 </main>

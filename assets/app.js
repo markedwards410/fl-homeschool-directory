@@ -113,28 +113,360 @@
   }
   var ftCounty=document.getElementById('ft-county');
   if(ftCounty){
+    var ftCat='';
+    var ftChipBtns=document.querySelectorAll('[data-ft-category]');
+    var ftClear=document.getElementById('ft-clear');
     var ftRegion=document.getElementById('ft-region'), ftSearch=document.getElementById('ft-search'), ftCards=document.querySelectorAll('#ft-list .ft-card'), ftCount=document.getElementById('ft-count'), ftEmpty=document.getElementById('ft-empty');
     try{
-      var qp=new URLSearchParams(window.location.search).get('county');
+      var params=new URLSearchParams(window.location.search);
+      var qp=params.get('county');
       if(qp){ftCounty.value=qp;}
+      var rp=params.get('region');
+      if(rp){ftRegion.value=rp;}
+      var sq=params.get('q');
+      if(sq){ftSearch.value=sq;}
+      var cq=params.get('category');
+      if(cq){
+        ftCat=cq;
+        ftChipBtns.forEach(function(x){
+          var on=(x.getAttribute('data-ft-category')||'')===ftCat;
+          x.classList.toggle('is-active', on);
+          x.setAttribute('aria-pressed', on?'true':'false');
+        });
+      }
     }catch(err){}
     function applyFT(){
       var c=ftCounty.value, reg=ftRegion.value, toks=tokens(ftSearch.value), n=0;
       ftCards.forEach(function(card){
-        var ok=(!c||card.getAttribute('data-county')===c||card.getAttribute('data-county')==='statewide'&&c==='statewide')
+        var county=card.getAttribute('data-county');
+        var ok=(!c||county===c||county==='statewide'&&c==='statewide')
           &&(!reg||card.getAttribute('data-region')===reg)
+          &&(!ftCat||card.getAttribute('data-category')===ftCat)
           &&matches(card,toks);
         card.hidden=!ok;
         if(ok)n++;
       });
       ftCount.textContent='Showing '+n+' of '+ftCards.length+' field trip programs';
       ftEmpty.hidden=n!==0;
+      if(ftClear) ftClear.hidden=!(c||reg||ftSearch.value.trim()||ftCat);
+      setQuery({county:c, region:reg, q:ftSearch.value.trim(), category:ftCat});
+    }
+    ftChipBtns.forEach(function(btn){
+      btn.addEventListener('click', function(){
+        ftCat=btn.getAttribute('data-ft-category')||'';
+        ftChipBtns.forEach(function(x){
+          var on=x===btn;
+          x.classList.toggle('is-active', on);
+          x.setAttribute('aria-pressed', on?'true':'false');
+        });
+        applyFT();
+      });
+    });
+    if(ftClear){
+      ftClear.addEventListener('click', function(){
+        ftCounty.value='';
+        ftRegion.value='';
+        ftSearch.value='';
+        ftCat='';
+        ftChipBtns.forEach(function(x){
+          var on=(x.getAttribute('data-ft-category')||'')==='';
+          x.classList.toggle('is-active', on);
+          x.setAttribute('aria-pressed', on?'true':'false');
+        });
+        applyFT();
+      });
     }
     ftCounty.addEventListener('change',applyFT);
     ftRegion.addEventListener('change',applyFT);
     ftSearch.addEventListener('input',applyFT);
     applyFT();
   }
+
+  function setQuery(params){
+    try {
+      var url = new URL(window.location.href);
+      Object.keys(params).forEach(function(k){
+        var v = params[k];
+        if(v) url.searchParams.set(k, v);
+        else url.searchParams.delete(k);
+      });
+      history.replaceState(null, '', url.pathname + url.search + url.hash);
+    } catch (err) {}
+  }
+  function readParam(name){
+    try { return new URLSearchParams(window.location.search).get(name) || ''; }
+    catch (err) { return ''; }
+  }
+
+  var homeCombo = document.getElementById('home-combo');
+  if(hs && homeCombo){
+    var homeCounty = document.getElementById('home-county');
+    var homeList = document.getElementById('home-results');
+    var homeItems = homeList.querySelectorAll('.result');
+    var homeCount = document.getElementById('home-count');
+    function homeCountyMatch(li){
+      var slug = homeCounty ? homeCounty.value : '';
+      if(!slug) return true;
+      var a = li.querySelector('a');
+      var href = a ? a.getAttribute('href') || '' : '';
+      return href.indexOf('/counties/' + slug + '/') !== -1;
+    }
+    function applyHome(){
+      var toks = tokens(hs.value), n = 0;
+      var slug = homeCounty ? homeCounty.value : '';
+      if(!toks.length){
+        homeList.hidden = true;
+        homeCount.textContent = '';
+        setQuery({q:'', county: slug});
+        return;
+      }
+      homeItems.forEach(function(li){
+        var ok = matches(li, toks) && homeCountyMatch(li);
+        li.hidden = !ok;
+        if(ok) n++;
+      });
+      homeList.hidden = false;
+      homeCount.textContent = n ? n + ' match' + (n === 1 ? '' : 'es') : 'No matches. Try another word.';
+      setQuery({q: hs.value.trim(), county: slug});
+    }
+    var initialQ = readParam('q');
+    var initialCounty = readParam('county');
+    if(initialQ) hs.value = initialQ;
+    if(initialCounty && homeCounty){
+      for(var i=0;i<homeCounty.options.length;i++){
+        if(homeCounty.options[i].value === initialCounty) homeCounty.value = initialCounty;
+      }
+    }
+    hs.addEventListener('input', applyHome);
+    if(homeCounty) homeCounty.addEventListener('change', applyHome);
+    homeCombo.addEventListener('submit', function(ev){
+      ev.preventDefault();
+      var slug = homeCounty ? homeCounty.value : '';
+      var q = hs.value.trim();
+      if(slug){
+        window.location.href = '/counties/' + encodeURIComponent(slug) + '/' + (q ? '?q=' + encodeURIComponent(q) : '');
+        return;
+      }
+      applyHome();
+    });
+    if(initialQ || initialCounty) applyHome();
+  }
+
+  var countyTools = document.querySelector('[data-county-tools]');
+  if(countyTools && countySearch){
+    var group = '';
+    var stepChip = false;
+    var tier = 'all';
+    var cat = '';
+    var expanded = false;
+    var providerScope = document.querySelector('#providers');
+    var providerCards = providerScope ? providerScope.querySelectorAll('.listing') : [];
+    var showMore = document.querySelector('[data-show-more]');
+    var catSelect = countyTools.querySelector('[data-provider-category]');
+    var tierBtns = countyTools.querySelectorAll('[data-tier]');
+    var activeBox = countyTools.querySelector('[data-active-filters]');
+    var clearBtn = countyTools.querySelector('[data-clear-filters]');
+    var groupButtons = countyTools.querySelectorAll('[data-group]');
+    var stepButton = countyTools.querySelector('[data-stepup-chip]');
+    var groupLabels = {coop:'Co-ops & Hybrid', tutoring:'Tutoring', stem:'STEM', arts:'Arts & Music', sports:'Sports & PE'};
+
+    function providerMatches(card){
+      var groups = (card.getAttribute('data-groups') || '').split(/\s+/);
+      var okGroup = !group || groups.indexOf(group) !== -1;
+      var okStep = !stepChip || card.getAttribute('data-stepup') === 'yes';
+      var okTier = tier === 'all' || card.getAttribute('data-su-tier') === tier;
+      var okCat = !cat || card.getAttribute('data-category') === cat;
+      return okGroup && okStep && okTier && okCat && countyOk(card);
+    }
+    function filtersActive(){
+      return !!(countySearch.value.trim() || group || stepChip || tier !== 'all' || cat);
+    }
+    function renderActive(){
+      if(!activeBox) return;
+      var bits = [];
+      if(countySearch.value.trim()) bits.push(['q', 'Search: ' + countySearch.value.trim()]);
+      if(group) bits.push(['group', groupLabels[group] || group]);
+      if(stepChip) bits.push(['stepup', 'Mentions Step Up']);
+      if(cat) bits.push(['cat', cat]);
+      if(tier === 'direct') bits.push(['tier', 'Step Up Direct Pay / Approved']);
+      if(tier === 'reimb') bits.push(['tier', 'Reimbursement-ready']);
+      activeBox.innerHTML = '';
+      bits.forEach(function(pair){
+        var b = document.createElement('button');
+        b.type = 'button';
+        b.className = 'active-chip';
+        b.setAttribute('data-remove', pair[0]);
+        b.textContent = pair[1] + ' ×';
+        activeBox.appendChild(b);
+      });
+      activeBox.hidden = bits.length === 0;
+      if(clearBtn) clearBtn.hidden = bits.length === 0;
+    }
+    function applyProviders(){
+      var n = 0, visible = 0;
+      var limit = !expanded && !filtersActive();
+      providerCards.forEach(function(card){
+        var ok = providerMatches(card);
+        card.hidden = !ok;
+        card.classList.remove('is-deferred');
+        if(ok){
+          n++;
+          visible++;
+          if(limit && visible > 18) card.classList.add('is-deferred');
+        }
+      });
+      if(showMore){
+        var deferred = providerScope ? providerScope.querySelectorAll('.listing.is-deferred').length : 0;
+        showMore.hidden = deferred === 0;
+      }
+      var cnt = countyTools.querySelector('[data-county-count]');
+      if(cnt) cnt.textContent = 'Showing ' + n + ' of ' + providerCards.length + ' listings';
+      renderActive();
+      setQuery({
+        q: countySearch.value.trim(),
+        group: group,
+        stepup: stepChip ? '1' : '',
+        tier: tier === 'all' ? '' : tier,
+        cat: cat
+      });
+    }
+    function refreshCounty(){
+      countyToks = tokens(countySearch.value);
+      applyProviders();
+      refreshers.forEach(function(f){ f(); });
+    }
+    groupButtons.forEach(function(btn){
+      btn.addEventListener('click', function(){
+        group = btn.getAttribute('data-group') || '';
+        groupButtons.forEach(function(x){
+          var on = x === btn;
+          x.classList.toggle('is-active', on);
+          x.setAttribute('aria-pressed', on ? 'true' : 'false');
+        });
+        expanded = false;
+        refreshCounty();
+      });
+    });
+    if(stepButton){
+      stepButton.addEventListener('click', function(){
+        stepChip = !stepChip;
+        stepButton.classList.toggle('is-active', stepChip);
+        stepButton.setAttribute('aria-pressed', stepChip ? 'true' : 'false');
+        refreshCounty();
+      });
+    }
+    tierBtns.forEach(function(b){
+      b.addEventListener('click', function(){
+        tier = b.getAttribute('data-tier') || 'all';
+        tierBtns.forEach(function(x){
+          var on = x === b;
+          x.classList.toggle('is-active', on);
+          x.setAttribute('aria-pressed', on ? 'true' : 'false');
+        });
+        refreshCounty();
+      });
+    });
+    if(catSelect){
+      catSelect.addEventListener('change', function(){
+        cat = catSelect.value;
+        refreshCounty();
+      });
+    }
+    countySearch.addEventListener('input', refreshCounty);
+    var countyForm = countyTools.querySelector('[data-county-form]');
+    if(countyForm) countyForm.addEventListener('submit', function(ev){ ev.preventDefault(); refreshCounty(); });
+    if(showMore){
+      showMore.addEventListener('click', function(){
+        expanded = true;
+        applyProviders();
+      });
+    }
+    if(activeBox){
+      activeBox.addEventListener('click', function(ev){
+        var btn = ev.target.closest('[data-remove]');
+        if(!btn) return;
+        var key = btn.getAttribute('data-remove');
+        if(key === 'q') countySearch.value = '';
+        if(key === 'group'){
+          group = '';
+          groupButtons.forEach(function(x){
+            var on = (x.getAttribute('data-group') || '') === '';
+            x.classList.toggle('is-active', on);
+            x.setAttribute('aria-pressed', on ? 'true' : 'false');
+          });
+        }
+        if(key === 'stepup'){
+          stepChip = false;
+          if(stepButton){ stepButton.classList.remove('is-active'); stepButton.setAttribute('aria-pressed','false'); }
+        }
+        if(key === 'cat'){ cat = ''; if(catSelect) catSelect.value = ''; }
+        if(key === 'tier'){
+          tier = 'all';
+          tierBtns.forEach(function(x){
+            var on = x.getAttribute('data-tier') === 'all';
+            x.classList.toggle('is-active', on);
+            x.setAttribute('aria-pressed', on ? 'true' : 'false');
+          });
+        }
+        refreshCounty();
+      });
+    }
+    if(clearBtn){
+      clearBtn.addEventListener('click', function(){
+        countySearch.value = '';
+        group = '';
+        stepChip = false;
+        tier = 'all';
+        cat = '';
+        expanded = false;
+        groupButtons.forEach(function(x){
+          var on = (x.getAttribute('data-group') || '') === '';
+          x.classList.toggle('is-active', on);
+          x.setAttribute('aria-pressed', on ? 'true' : 'false');
+        });
+        if(stepButton){ stepButton.classList.remove('is-active'); stepButton.setAttribute('aria-pressed','false'); }
+        if(catSelect) catSelect.value = '';
+        tierBtns.forEach(function(x){
+          var on = x.getAttribute('data-tier') === 'all';
+          x.classList.toggle('is-active', on);
+          x.setAttribute('aria-pressed', on ? 'true' : 'false');
+        });
+        refreshCounty();
+      });
+    }
+    var q0 = readParam('q');
+    var g0 = readParam('group');
+    var s0 = readParam('stepup');
+    var t0 = readParam('tier');
+    var c0 = readParam('cat');
+    if(q0) countySearch.value = q0;
+    if(g0 && groupLabels[g0]){
+      group = g0;
+      groupButtons.forEach(function(x){
+        var on = (x.getAttribute('data-group') || '') === group;
+        x.classList.toggle('is-active', on);
+        x.setAttribute('aria-pressed', on ? 'true' : 'false');
+      });
+    }
+    if(s0 === '1'){
+      stepChip = true;
+      if(stepButton){ stepButton.classList.add('is-active'); stepButton.setAttribute('aria-pressed','true'); }
+    }
+    if(t0 === 'direct' || t0 === 'reimb'){
+      tier = t0;
+      tierBtns.forEach(function(x){
+        var on = x.getAttribute('data-tier') === tier;
+        x.classList.toggle('is-active', on);
+        x.setAttribute('aria-pressed', on ? 'true' : 'false');
+      });
+    }
+    if(c0 && catSelect){
+      cat = c0;
+      catSelect.value = c0;
+    }
+    refreshCounty();
+  }
+
   // Mobile navigation: native details works without JavaScript.
   document.querySelectorAll('.mobile-menu').forEach(function(menu){
     var summary=menu.querySelector('summary');

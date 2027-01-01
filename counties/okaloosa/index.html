@@ -241,96 +241,97 @@
 <p class="lead">Homeschool providers, tutoring, hybrid and umbrella programs, co-ops, and support groups in Okaloosa County, including Niceville, Crestview, Fort Walton Beach, Destin, and Shalimar.</p>
 </div></section>
 <section class="county-tools" data-county-tools><div class="wrap">
-  <label class="county-search-label" for="county-search">Search Okaloosa County listings</label>
-  <input type="search" id="county-search" class="search search-lg" data-county-search placeholder="Search Okaloosa providers, co-ops &amp; evaluators (e.g. math, art, online)" autocomplete="off">
-  <p class="count" data-county-count aria-live="polite"></p>
+  <form class="combo-search" role="search" data-county-form>
+    <label class="county-search-label" for="county-search">Search Okaloosa County listings</label>
+    <div class="combo-row">
+      <input type="search" id="county-search" name="q" class="search search-lg" data-county-search placeholder="Search Okaloosa providers, co-ops &amp; evaluators (e.g. math, art, online)" autocomplete="off">
+      <button type="submit" class="btn btn-primary combo-submit">Search</button>
+    </div>
+  </form>
+  <div class="chip-row" data-group-chips role="group" aria-label="Filter providers"><button type="button" class="filter-chip is-active" data-group="" aria-pressed="true">All (3)</button><button type="button" class="filter-chip" data-group="coop" aria-pressed="false">Co-ops &amp; Hybrid (2)</button><button type="button" class="filter-chip" data-group="tutoring" aria-pressed="false">Tutoring (2)</button><button type="button" class="filter-chip" data-stepup-chip aria-pressed="false">Mentions Step Up (1)</button></div>
+  <details class="more-filters">
+    <summary>More filters</summary>
+    <div class="more-filters-body">
+      <label for="p-category">Provider category</label>
+      <select id="p-category" class="select" data-provider-category><option value="">All categories</option><option value="Christian Homeschool Umbrella &amp; Participation Programs">Christian Homeschool Umbrella &amp; Participation Programs</option><option value="Classical Christian Microschool / Hybrid Program">Classical Christian Microschool / Hybrid Program</option><option value="Homeschool Tutoring, Test Prep &amp; Orton-Gillingham (K–12)">Homeschool Tutoring, Test Prep &amp; Orton-Gillingham (K–12)</option></select>
+      <div class="tier-filter" role="group" aria-label="Filter by Step Up payment option" data-filter-tier>
+  <span class="tier-label">Step Up payment:</span>
+  <div class="seg"><button type="button" class="seg-btn is-active" data-tier="all" aria-pressed="true">All (3)</button><button type="button" class="seg-btn" data-tier="direct" aria-pressed="false">Step Up Direct Pay / Approved (1)</button></div>
+  <p class="tier-help muted small">Reimbursement-ready listings are independent tutors or instructors who say they can provide the credentials and itemized receipts Step Up asks for. <a href="/step-up-guide/#reimbursement-ready">See the receipt &amp; credentials checklist</a>.</p>
+</div>
+    </div>
+  </details>
+  <div class="active-filters" data-active-filters hidden></div>
+  <div class="filter-status">
+    <p class="count" data-county-count aria-live="polite">Showing 3 of 3 listings</p>
+    <button type="button" class="clear-filters" data-clear-filters hidden>Clear filters</button>
+  </div>
+  <noscript><p class="muted small">All listings are shown below. Search and filters need JavaScript.</p></noscript>
   <nav class="county-tabs" aria-label="Jump to a section of this county page"><a class="county-tab" href="#providers">Providers <span class="tab-count">3</span></a><a class="county-tab" href="#coops">Co-ops &amp; Groups <span class="tab-count">3</span></a><a class="county-tab" href="#evaluators">Evaluators <span class="tab-count">7</span></a><a class="county-tab" href="#office">Home Ed Office</a></nav>
 </div></section>
 
 <section class="section section-alt county-sec" id="providers"><div class="wrap" data-listing-scope>
   <h2>Providers (3)</h2>
   <aside class="note note-warn" role="note"><strong>Before you buy:</strong> Scholarship approval can change. Before you buy, confirm the provider&#x27;s current direct-pay status and your eligibility inside your Step Up EMA portal.</aside>
-  <div class="filters" data-filter-root>
-  <label class="sr-only" for="p-search">Search listings</label>
-  <input type="search" id="p-search" class="search" data-filter-search placeholder="Filter Okaloosa providers" autocomplete="off">
-  <label class="sr-only" for="p-category">Filter by category</label>
-  <select id="p-category" class="select" data-filter-category><option value="">All categories</option><option value="Christian Homeschool Umbrella &amp; Participation Programs">Christian Homeschool Umbrella &amp; Participation Programs</option><option value="Classical Christian Microschool / Hybrid Program">Classical Christian Microschool / Hybrid Program</option><option value="Homeschool Tutoring, Test Prep &amp; Orton-Gillingham (K–12)">Homeschool Tutoring, Test Prep &amp; Orton-Gillingham (K–12)</option></select>
-  <label class="check"><input type="checkbox" id="p-stepup" data-filter-stepup> Only those that mention Step Up</label>
-  <p class="count" id="p-count" data-filter-count aria-live="polite"></p>
-</div>
-  <div class="tier-filter" role="group" aria-label="Filter by Step Up payment option" data-filter-tier>
-  <span class="tier-label">Step Up payment:</span>
-  <div class="seg"><button type="button" class="seg-btn is-active" data-tier="all" aria-pressed="true">All (3)</button><button type="button" class="seg-btn" data-tier="direct" aria-pressed="false">Step Up Direct Pay / Approved (1)</button><button type="button" class="seg-btn" data-tier="reimb" aria-pressed="false">Reimbursement-ready (0)</button></div>
-  <p class="tier-help muted small">Reimbursement-ready listings are independent tutors or instructors who say they can provide the credentials and itemized receipts Step Up asks for. <a href="/step-up-guide/#reimbursement-ready">See the receipt &amp; credentials checklist</a>.</p>
-</div>
-  <div class="grid grid-3 listings">
-  <article class="card listing" data-search="niceville tutoring niceville (118 partin dr n, niceville, fl) homeschool tutoring, test prep &amp; orton-gillingham (k–12) tutoring one-on-one test prep orton-gillingham ese online &amp; in-person tutoring center serving homeschool families across the emerald coast with one-on-one tutoring in all core subjects (k–12), act/sat/clt/pert test preparation, ese support, orton-gillingham structured literacy instruction, foreign language, and summer learning support, with online and in-person options. niceville crestview fort walton beach destin okaloosa its homeschool page says “step up direct pay provider” and “as an approved step up provider, we accept direct payment for every subject and service we offer,” adding that families reserve funds for niceville tutoring and it pulls the funds after sessions occur." data-category="Homeschool Tutoring, Test Prep &amp; Orton-Gillingham (K–12)" data-stepup="yes" data-su-tier="direct">
-  <div class="card-top"><span class="badge">Homeschool Tutoring, Test Prep &amp; Orton-Gillingham (K–12)</span><span class="badge badge-su">Says it is a Step Up direct-pay provider</span></div>
+  <div class="grid grid-3 listings" data-provider-list>
+  <article class="card listing listing-compact" data-search="niceville tutoring niceville (118 partin dr n, niceville, fl) homeschool tutoring, test prep &amp; orton-gillingham (k–12) tutoring one-on-one test prep orton-gillingham ese online &amp; in-person tutoring center serving homeschool families across the emerald coast with one-on-one tutoring in all core subjects (k–12), act/sat/clt/pert test preparation, ese support, orton-gillingham structured literacy instruction, foreign language, and summer learning support, with online and in-person options. niceville crestview fort walton beach destin okaloosa its homeschool page says “step up direct pay provider” and “as an approved step up provider, we accept direct payment for every subject and service we offer,” adding that families reserve funds for niceville tutoring and it pulls the funds after sessions occur." data-category="Homeschool Tutoring, Test Prep &amp; Orton-Gillingham (K–12)" data-groups="tutoring" data-stepup="yes" data-su-tier="direct">
   <h3>Niceville Tutoring</h3>
-  <p class="meta">📍 Niceville (118 Partin Dr N, Niceville, FL)</p>
-  <p>Tutoring center serving homeschool families across the Emerald Coast with one-on-one tutoring in all core subjects (K–12), ACT/SAT/CLT/PERT test preparation, ESE support, Orton-Gillingham structured literacy instruction, foreign language, and summer learning support, with online and in-person options.</p>
-  <p class="su-note">Its homeschool page says “Step Up Direct Pay Provider” and “As an approved Step Up provider, we accept direct payment for every subject and service we offer,” adding that families reserve funds for Niceville Tutoring and it pulls the funds after sessions occur.</p>
-  <div class="card-tags"><span class="chip">tutoring</span><span class="chip">one-on-one</span><span class="chip">test prep</span><span class="chip">Orton-Gillingham</span><span class="chip">ESE</span><span class="chip">online &amp; in-person</span></div>
-  <div class="card-actions"><a class="btn btn-outline" href="https://www.nicevilletutoring.com/homeschool" target="_blank" rel="noopener noreferrer">Visit website <span aria-hidden="true">↗</span></a></div>
+  <p class="listing-meta">Niceville · Homeschool Tutoring, Test Prep &amp; Orton-Gillingham (K–12)</p>
+  <p class="listing-su">Says it is a Step Up direct-pay provider</p>
+  <p class="listing-preview">Tutoring center serving homeschool families across the Emerald Coast with one-on-one tutoring in all core subjects (K–12), ACT/SAT/CLT/PERT test preparation, ESE support…</p>
+  <div class="card-tags"><span class="chip">tutoring</span><span class="chip">one-on-one</span></div>
+  <details class="listing-more"><summary>More details</summary><p>Tutoring center serving homeschool families across the Emerald Coast with one-on-one tutoring in all core subjects (K–12), ACT/SAT/CLT/PERT test preparation, ESE support, Orton-Gillingham structured literacy instruction, foreign language, and summer learning support, with online and in-person options.</p><p class="meta">📍 Niceville (118 Partin Dr N, Niceville, FL)</p><p class="su-note">Its homeschool page says “Step Up Direct Pay Provider” and “As an approved Step Up provider, we accept direct payment for every subject and service we offer,” adding that families reserve funds for Niceville Tutoring and it pulls the funds after sessions occur.</p><div class="card-tags"><span class="chip">test prep</span><span class="chip">Orton-Gillingham</span><span class="chip">ESE</span><span class="chip">online &amp; in-person</span></div></details>
+  <div class="card-actions"><a class="btn btn-outline" href="https://www.nicevilletutoring.com/homeschool" target="_blank" rel="noopener noreferrer">Visit website <span aria-hidden="true">↗</span></a><span class="source-note">Source: provider's website</span></div>
 </article>
-<article class="card listing" data-search="rocky bayou christian school homeschool programs niceville (2101 n partin dr, niceville, fl 32578) christian homeschool umbrella &amp; participation programs christian umbrella hybrid testing transcripts 6-12 classes christian school offering homeschool programs that partner with parents who educate outside the traditional classroom, including an umbrella program in which students are legally considered rbcs private school students (with guidance, annual group testing, academic records, transcripts, a diploma, and the rbcs graduation ceremony) and a participation only program. homeschool program students in grades 6–12 may purchase on-campus classes, space available, plus rocky online academy options for grades 9–12 and student-life activities. niceville crestview okaloosa no step up direct-pay statement found on its homeschool programs page. the page notes its participation only program serves students in the pep scholarship as well as students registered with their county to homeschool." data-category="Christian Homeschool Umbrella &amp; Participation Programs" data-stepup="no" data-su-tier="other">
-  <div class="card-top"><span class="badge">Christian Homeschool Umbrella &amp; Participation Programs</span><span class="badge badge-muted">No Step Up statement found on its site</span></div>
+<article class="card listing listing-compact" data-search="rocky bayou christian school homeschool programs niceville (2101 n partin dr, niceville, fl 32578) christian homeschool umbrella &amp; participation programs christian umbrella hybrid testing transcripts 6-12 classes christian school offering homeschool programs that partner with parents who educate outside the traditional classroom, including an umbrella program in which students are legally considered rbcs private school students (with guidance, annual group testing, academic records, transcripts, a diploma, and the rbcs graduation ceremony) and a participation only program. homeschool program students in grades 6–12 may purchase on-campus classes, space available, plus rocky online academy options for grades 9–12 and student-life activities. niceville crestview okaloosa no step up direct-pay statement found on its homeschool programs page. the page notes its participation only program serves students in the pep scholarship as well as students registered with their county to homeschool." data-category="Christian Homeschool Umbrella &amp; Participation Programs" data-groups="coop" data-stepup="no" data-su-tier="other">
   <h3>Rocky Bayou Christian School Homeschool Programs</h3>
-  <p class="meta">📍 Niceville (2101 N Partin Dr, Niceville, FL 32578)</p>
-  <p>Christian school offering homeschool programs that partner with parents who educate outside the traditional classroom, including an Umbrella Program in which students are legally considered RBCS private school students (with guidance, annual group testing, academic records, transcripts, a diploma, and the RBCS graduation ceremony) and a Participation Only Program. Homeschool program students in grades 6–12 may purchase on-campus classes, space available, plus Rocky Online Academy options for grades 9–12 and student-life activities.</p>
-  <p class="su-note">No Step Up direct-pay statement found on its homeschool programs page. The page notes its Participation Only Program serves students in the PEP scholarship as well as students registered with their county to homeschool.</p>
-  <div class="card-tags"><span class="chip">Christian</span><span class="chip">umbrella</span><span class="chip">hybrid</span><span class="chip">testing</span><span class="chip">transcripts</span><span class="chip">6-12 classes</span></div>
-  <div class="card-actions"><a class="btn btn-outline" href="https://rbcs.org/about-rbcs/campuses/homeschool-programs-2/" target="_blank" rel="noopener noreferrer">Visit website <span aria-hidden="true">↗</span></a></div>
+  <p class="listing-meta">Niceville · Christian Homeschool Umbrella &amp; Participation Programs</p>
+  <p class="listing-su">No Step Up statement found on its site</p>
+  <p class="listing-preview">Christian school offering homeschool programs that partner with parents who educate outside the traditional classroom, including an Umbrella Program in which students are legally…</p>
+  <div class="card-tags"><span class="chip">Christian</span><span class="chip">umbrella</span></div>
+  <details class="listing-more"><summary>More details</summary><p>Christian school offering homeschool programs that partner with parents who educate outside the traditional classroom, including an Umbrella Program in which students are legally considered RBCS private school students (with guidance, annual group testing, academic records, transcripts, a diploma, and the RBCS graduation ceremony) and a Participation Only Program. Homeschool program students in grades 6–12 may purchase on-campus classes, space available, plus Rocky Online Academy options for grades 9–12 and student-life activities.</p><p class="meta">📍 Niceville (2101 N Partin Dr, Niceville, FL 32578)</p><p class="su-note">No Step Up direct-pay statement found on its homeschool programs page. The page notes its Participation Only Program serves students in the PEP scholarship as well as students registered with their county to homeschool.</p><div class="card-tags"><span class="chip">hybrid</span><span class="chip">testing</span><span class="chip">transcripts</span><span class="chip">6-12 classes</span></div></details>
+  <div class="card-actions"><a class="btn btn-outline" href="https://rbcs.org/about-rbcs/campuses/homeschool-programs-2/" target="_blank" rel="noopener noreferrer">Visit website <span aria-hidden="true">↗</span></a><span class="source-note">Source: provider's website</span></div>
 </article>
-<article class="card listing" data-search="epic prep academy crestview (crestview main street &amp; crestview north campuses); also navarre and pace classical christian microschool / hybrid program christian classical microschool hybrid tutoring online classical christian academy that blends the personal support of a co-op with the structure of a private school, with a 10:1 student-to-teacher ratio, certified educators, a 3.5-hour school day, monday electives, and fridays off. offers in-person learning, an online academy, academic mentoring, and tutoring; lists two locations serving crestview and navarre, plus a pace campus. crestview okaloosa navarre pace no step up statement found on its website." data-category="Classical Christian Microschool / Hybrid Program" data-stepup="no" data-su-tier="other">
-  <div class="card-top"><span class="badge">Classical Christian Microschool / Hybrid Program</span><span class="badge badge-muted">No Step Up statement found on its site</span></div>
+<article class="card listing listing-compact" data-search="epic prep academy crestview (crestview main street &amp; crestview north campuses); also navarre and pace classical christian microschool / hybrid program christian classical microschool hybrid tutoring online classical christian academy that blends the personal support of a co-op with the structure of a private school, with a 10:1 student-to-teacher ratio, certified educators, a 3.5-hour school day, monday electives, and fridays off. offers in-person learning, an online academy, academic mentoring, and tutoring; lists two locations serving crestview and navarre, plus a pace campus. crestview okaloosa navarre pace no step up statement found on its website." data-category="Classical Christian Microschool / Hybrid Program" data-groups="coop tutoring" data-stepup="no" data-su-tier="other">
   <h3>EPIC Prep Academy</h3>
-  <p class="meta">📍 Crestview (Crestview Main Street &amp; Crestview North campuses); also Navarre and Pace</p>
-  <p>Classical Christian academy that blends the personal support of a co-op with the structure of a private school, with a 10:1 student-to-teacher ratio, certified educators, a 3.5-hour school day, Monday electives, and Fridays off. Offers in-person learning, an online academy, academic mentoring, and tutoring; lists two locations serving Crestview and Navarre, plus a Pace campus.</p>
-  <p class="su-note">No Step Up statement found on its website.</p>
-  <div class="card-tags"><span class="chip">Christian</span><span class="chip">classical</span><span class="chip">microschool</span><span class="chip">hybrid</span><span class="chip">tutoring</span><span class="chip">online</span></div>
-  <div class="card-actions"><a class="btn btn-outline" href="https://epicprepacademy.com/" target="_blank" rel="noopener noreferrer">Visit website <span aria-hidden="true">↗</span></a></div>
+  <p class="listing-meta">Crestview · Classical Christian Microschool / Hybrid Program</p>
+  <p class="listing-su">No Step Up statement found on its site</p>
+  <p class="listing-preview">Classical Christian academy that blends the personal support of a co-op with the structure of a private school, with a 10:1 student-to-teacher ratio, certified educators, a…</p>
+  <div class="card-tags"><span class="chip">Christian</span><span class="chip">classical</span></div>
+  <details class="listing-more"><summary>More details</summary><p>Classical Christian academy that blends the personal support of a co-op with the structure of a private school, with a 10:1 student-to-teacher ratio, certified educators, a 3.5-hour school day, Monday electives, and Fridays off. Offers in-person learning, an online academy, academic mentoring, and tutoring; lists two locations serving Crestview and Navarre, plus a Pace campus.</p><p class="meta">📍 Crestview (Crestview Main Street &amp; Crestview North campuses); also Navarre and Pace</p><p class="su-note">No Step Up statement found on its website.</p><div class="card-tags"><span class="chip">microschool</span><span class="chip">hybrid</span><span class="chip">tutoring</span><span class="chip">online</span></div></details>
+  <div class="card-actions"><a class="btn btn-outline" href="https://epicprepacademy.com/" target="_blank" rel="noopener noreferrer">Visit website <span aria-hidden="true">↗</span></a><span class="source-note">Source: provider's website</span></div>
 </article>
   </div>
+  <p class="show-more-wrap"><button type="button" class="btn btn-outline" data-show-more hidden>Show more providers</button></p>
   <p class="empty" data-filter-empty hidden>No listings match. Try a different search.</p>
 </div></section>
 
 <section class="section county-sec" id="coops"><div class="wrap" data-listing-scope>
   <h2>Co-ops &amp; Groups (3)</h2>
-  <div class="filters" data-filter-root>
-  <label class="sr-only" for="c-search">Search listings</label>
-  <input type="search" id="c-search" class="search" data-filter-search placeholder="Filter Okaloosa co-ops and groups" autocomplete="off">
-  <label class="sr-only" for="c-category">Filter by category</label>
-  <select id="c-category" class="select" data-filter-category><option value="">All categories</option><option value="Christ-centered volunteer co-op">Christ-centered volunteer co-op</option><option value="Christian parent-led co-op">Christian parent-led co-op</option><option value="Faith-based support group">Faith-based support group</option></select>
-  <label class="check"><input type="checkbox" id="c-stepup" data-filter-stepup> Only those that mention Step Up</label>
-  <p class="count" id="c-count" data-filter-count aria-live="polite"></p>
-</div>
-  <div class="tier-filter" role="group" aria-label="Filter by Step Up payment option" data-filter-tier>
-  <span class="tier-label">Step Up payment:</span>
-  <div class="seg"><button type="button" class="seg-btn is-active" data-tier="all" aria-pressed="true">All (3)</button><button type="button" class="seg-btn" data-tier="direct" aria-pressed="false">Step Up Direct Pay / Approved (0)</button><button type="button" class="seg-btn" data-tier="reimb" aria-pressed="false">Reimbursement-ready (0)</button></div>
-  <p class="tier-help muted small">Reimbursement-ready listings are independent tutors or instructors who say they can provide the credentials and itemized receipts Step Up asks for. <a href="/step-up-guide/#reimbursement-ready">See the receipt &amp; credentials checklist</a>.</p>
-</div>
   <div class="grid grid-3 listings">
-  <article class="card listing" data-search="emerald coast co-op emerald coast (destin, fort walton beach, niceville, crestview) christian parent-led co-op christian homeschool community serving families throughout destin, fort walton beach, niceville, navarre, crestview, santa rosa beach, miramar beach, and the surrounding emerald coast. meets weekly on friday mornings for about 30 weeks a year, with weekly enrichment classes, field trips, park days, holiday parties, prom and graduation celebrations, and mom&#x27;s nights. registration is ongoing for new and returning members. destin fort walton beach niceville crestview okaloosa" data-category="Christian parent-led co-op" data-stepup="no" data-su-tier="other">
-  <div class="card-top"><span class="badge">Christian parent-led co-op</span><span class="badge badge-muted">No Step Up statement found on its site</span></div>
+  <article class="card listing listing-compact" data-search="emerald coast co-op emerald coast (destin, fort walton beach, niceville, crestview) christian parent-led co-op christian homeschool community serving families throughout destin, fort walton beach, niceville, navarre, crestview, santa rosa beach, miramar beach, and the surrounding emerald coast. meets weekly on friday mornings for about 30 weeks a year, with weekly enrichment classes, field trips, park days, holiday parties, prom and graduation celebrations, and mom&#x27;s nights. registration is ongoing for new and returning members. destin fort walton beach niceville crestview okaloosa" data-category="Christian parent-led co-op" data-groups="coop" data-stepup="no" data-su-tier="other">
   <h3>Emerald Coast Co-op</h3>
-  <p class="meta">📍 Emerald Coast (Destin, Fort Walton Beach, Niceville, Crestview)</p>
-  <p>Christian homeschool community serving families throughout Destin, Fort Walton Beach, Niceville, Navarre, Crestview, Santa Rosa Beach, Miramar Beach, and the surrounding Emerald Coast. Meets weekly on Friday mornings for about 30 weeks a year, with weekly enrichment classes, field trips, park days, holiday parties, prom and graduation celebrations, and Mom&#x27;s Nights. Registration is ongoing for new and returning members.</p>
-  <div class="card-actions"><a class="btn btn-outline" href="https://www.emeraldcoastcoop.com/" target="_blank" rel="noopener noreferrer">Visit website <span aria-hidden="true">↗</span></a></div>
+  <p class="listing-meta">Emerald Coast · Christian parent-led co-op</p>
+  <p class="listing-su">No Step Up statement found on its site</p>
+  <p class="listing-preview">Christian homeschool community serving families throughout Destin, Fort Walton Beach, Niceville, Navarre, Crestview, Santa Rosa Beach, Miramar Beach, and the surrounding Emerald…</p>
+  <details class="listing-more"><summary>More details</summary><p>Christian homeschool community serving families throughout Destin, Fort Walton Beach, Niceville, Navarre, Crestview, Santa Rosa Beach, Miramar Beach, and the surrounding Emerald Coast. Meets weekly on Friday mornings for about 30 weeks a year, with weekly enrichment classes, field trips, park days, holiday parties, prom and graduation celebrations, and Mom&#x27;s Nights. Registration is ongoing for new and returning members.</p><p class="meta">📍 Emerald Coast (Destin, Fort Walton Beach, Niceville, Crestview)</p></details>
+  <div class="card-actions"><a class="btn btn-outline" href="https://www.emeraldcoastcoop.com/" target="_blank" rel="noopener noreferrer">Visit website <span aria-hidden="true">↗</span></a><span class="source-note">Source: provider's website</span></div>
 </article>
-<article class="card listing" data-search="one family homeschool co-op niceville (one church, 108 hwy 85 n, niceville, fl 32578) christ-centered volunteer co-op volunteer, non-profit, christ-centered homeschool co-op serving niceville and surrounding gulf coast communities. meets fridays from 9:30 to 12:00 at one church in niceville and offers 2nd–12th grade elective classes in 10–11 week semesters; every mom serves for each hour her students are in class. niceville okaloosa" data-category="Christ-centered volunteer co-op" data-stepup="no" data-su-tier="other">
-  <div class="card-top"><span class="badge">Christ-centered volunteer co-op</span><span class="badge badge-muted">No Step Up statement found on its site</span></div>
+<article class="card listing listing-compact" data-search="one family homeschool co-op niceville (one church, 108 hwy 85 n, niceville, fl 32578) christ-centered volunteer co-op volunteer, non-profit, christ-centered homeschool co-op serving niceville and surrounding gulf coast communities. meets fridays from 9:30 to 12:00 at one church in niceville and offers 2nd–12th grade elective classes in 10–11 week semesters; every mom serves for each hour her students are in class. niceville okaloosa" data-category="Christ-centered volunteer co-op" data-groups="coop" data-stepup="no" data-su-tier="other">
   <h3>One Family Homeschool Co-op</h3>
-  <p class="meta">📍 Niceville (ONE Church, 108 Hwy 85 N, Niceville, FL 32578)</p>
-  <p>Volunteer, non-profit, Christ-centered homeschool co-op serving Niceville and surrounding Gulf Coast communities. Meets Fridays from 9:30 to 12:00 at ONE Church in Niceville and offers 2nd–12th grade elective classes in 10–11 week semesters; every mom serves for each hour her students are in class.</p>
-  <div class="card-actions"><a class="btn btn-outline" href="https://www.homeschool-life.com/3898/" target="_blank" rel="noopener noreferrer">Visit website <span aria-hidden="true">↗</span></a></div>
+  <p class="listing-meta">Niceville · Christ-centered volunteer co-op</p>
+  <p class="listing-su">No Step Up statement found on its site</p>
+  <p class="listing-preview">Volunteer, non-profit, Christ-centered homeschool co-op serving Niceville and surrounding Gulf Coast communities. Meets Fridays from 9:30 to 12:00 at ONE Church in Niceville and…</p>
+  <details class="listing-more"><summary>More details</summary><p>Volunteer, non-profit, Christ-centered homeschool co-op serving Niceville and surrounding Gulf Coast communities. Meets Fridays from 9:30 to 12:00 at ONE Church in Niceville and offers 2nd–12th grade elective classes in 10–11 week semesters; every mom serves for each hour her students are in class.</p><p class="meta">📍 Niceville (ONE Church, 108 Hwy 85 N, Niceville, FL 32578)</p></details>
+  <div class="card-actions"><a class="btn btn-outline" href="https://www.homeschool-life.com/3898/" target="_blank" rel="noopener noreferrer">Visit website <span aria-hidden="true">↗</span></a><span class="source-note">Source: provider's website</span></div>
 </article>
-<article class="card listing" data-search="panhandle christian home educators destin, fl 32541 faith-based support group faith-based support group whose vision is to provide an inclusive support group for fellowship, encouragement, and empowerment for families to independently home educate. listed by fpea under okaloosa county. destin okaloosa" data-category="Faith-based support group" data-stepup="no" data-su-tier="other">
-  <div class="card-top"><span class="badge">Faith-based support group</span><span class="badge badge-muted">No Step Up statement found on its site</span></div>
+<article class="card listing listing-compact" data-search="panhandle christian home educators destin, fl 32541 faith-based support group faith-based support group whose vision is to provide an inclusive support group for fellowship, encouragement, and empowerment for families to independently home educate. listed by fpea under okaloosa county. destin okaloosa" data-category="Faith-based support group" data-groups="coop" data-stepup="no" data-su-tier="other">
   <h3>Panhandle Christian Home Educators</h3>
-  <p class="meta">📍 Destin, FL 32541</p>
-  <p>Faith-based support group whose vision is to provide an inclusive support group for fellowship, encouragement, and empowerment for families to independently home educate. Listed by FPEA under Okaloosa County.</p>
-  <div class="card-actions"><a class="btn btn-outline" href="https://fpea.com/groups/panhandle-christian-home-educators" target="_blank" rel="noopener noreferrer">Visit website <span aria-hidden="true">↗</span></a></div>
+  <p class="listing-meta">Destin, FL 32541 · Faith-based support group</p>
+  <p class="listing-su">No Step Up statement found on its site</p>
+  <p class="listing-preview">Faith-based support group whose vision is to provide an inclusive support group for fellowship, encouragement, and empowerment for families to independently home educate. Listed…</p>
+  <details class="listing-more"><summary>More details</summary><p>Faith-based support group whose vision is to provide an inclusive support group for fellowship, encouragement, and empowerment for families to independently home educate. Listed by FPEA under Okaloosa County.</p></details>
+  <div class="card-actions"><a class="btn btn-outline" href="https://fpea.com/groups/panhandle-christian-home-educators" target="_blank" rel="noopener noreferrer">Visit website <span aria-hidden="true">↗</span></a><span class="source-note">Source: provider's website</span></div>
 </article>
   </div>
   <p class="empty" data-filter-empty hidden>No listings match. Try a different search.</p>
@@ -392,7 +393,7 @@
   <p class="meta">📍 Florida, online (no appointment required)</p>
   <p>Online portfolio evaluations. After upload, reviewers check the student&#x27;s work and email feedback plus a signed evaluation letter ready to submit to the school district.</p>
   <p class="fee"><strong>Fees listed on its site:</strong> $50 for 1 student; $80 for 2; $105 for 3; $120 for 4+; optional 30-minute live portfolio evaluation +$25</p>
-  
+
   <div class="card-actions"><a class="btn btn-outline" href="https://www.thehomeschoolwell.com/florida-portfolio-evaluations" target="_blank" rel="noopener noreferrer">Visit website <span aria-hidden="true">↗</span></a></div>
 </article>
 <article class="card listing" data-search="inspire studios – homeschool evaluations lutz / land o&#x27; lakes (tampa bay) portfolio review and/or oral or written evaluation florida homeschool evaluation options, from a quick portfolio review to an evaluation plus a 20-minute planning consultation with curriculum suggestions." data-category="Portfolio review and/or oral or written evaluation">
@@ -401,7 +402,7 @@
   <p class="meta">📍 Lutz / Land O&#x27; Lakes (Tampa Bay)</p>
   <p>Florida homeschool evaluation options, from a quick portfolio review to an evaluation plus a 20-minute planning consultation with curriculum suggestions.</p>
   <p class="fee"><strong>Fees listed on its site:</strong> Portfolio review $50; oral or written evaluation $50; portfolio + oral or written evaluation $75; evaluation + support (with planning session) $150</p>
-  
+
   <div class="card-actions"><a class="btn btn-outline" href="https://www.inspirestudiosfl.com/homeschool-evaluations.html" target="_blank" rel="noopener noreferrer">Visit website <span aria-hidden="true">↗</span></a></div>
 </article>
   </div>
@@ -418,7 +419,7 @@
   <div class="card-actions office-links"><a class="btn btn-outline" href="https://www.okaloosaschools.com/page/homeschool-home-education" target="_blank" rel="noopener noreferrer">Official Home Education page <span aria-hidden="true">↗</span></a></div>
 </article>
   <p><a href="/counties/">All counties</a> · <a href="mailto:hello@floridahomeschooldirectory.com">Suggest a listing or correction</a></p>
-  
+
 </div></section>
 
 </main>

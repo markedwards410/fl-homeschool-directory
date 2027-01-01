@@ -252,103 +252,105 @@
 <p class="lead">Homeschool providers, enrichment programs, co-ops, and support groups in Leon County, including Tallahassee.</p>
 </div></section>
 <section class="county-tools" data-county-tools><div class="wrap">
-  <label class="county-search-label" for="county-search">Search Leon County listings</label>
-  <input type="search" id="county-search" class="search search-lg" data-county-search placeholder="Search Leon providers, co-ops &amp; evaluators (e.g. math, art, online)" autocomplete="off">
-  <p class="count" data-county-count aria-live="polite"></p>
+  <form class="combo-search" role="search" data-county-form>
+    <label class="county-search-label" for="county-search">Search Leon County listings</label>
+    <div class="combo-row">
+      <input type="search" id="county-search" name="q" class="search search-lg" data-county-search placeholder="Search Leon providers, co-ops &amp; evaluators (e.g. math, art, online)" autocomplete="off">
+      <button type="submit" class="btn btn-primary combo-submit">Search</button>
+    </div>
+  </form>
+  <div class="chip-row" data-group-chips role="group" aria-label="Filter providers"><button type="button" class="filter-chip is-active" data-group="" aria-pressed="true">All (3)</button><button type="button" class="filter-chip" data-group="sports" aria-pressed="false">Sports &amp; PE (1)</button></div>
+  <details class="more-filters">
+    <summary>More filters</summary>
+    <div class="more-filters-body">
+      <label for="p-category">Provider category</label>
+      <select id="p-category" class="select" data-provider-category><option value="">All categories</option><option value="Christ-Centered Homeschool Enrichment &amp; Family Support">Christ-Centered Homeschool Enrichment &amp; Family Support</option><option value="Christ-Centered Homeschool Support &amp; Enrichment">Christ-Centered Homeschool Support &amp; Enrichment</option><option value="Homeschool PE &amp; Sports">Homeschool PE &amp; Sports</option></select>
+      <div class="tier-filter" role="group" aria-label="Filter by Step Up payment option" data-filter-tier>
+  <span class="tier-label">Step Up payment:</span>
+  <div class="seg"><button type="button" class="seg-btn is-active" data-tier="all" aria-pressed="true">All (3)</button><button type="button" class="seg-btn" data-tier="direct" aria-pressed="false">Step Up Direct Pay / Approved (0)</button></div>
+  <p class="tier-help muted small">Reimbursement-ready listings are independent tutors or instructors who say they can provide the credentials and itemized receipts Step Up asks for. <a href="/step-up-guide/#reimbursement-ready">See the receipt &amp; credentials checklist</a>.</p>
+</div>
+    </div>
+  </details>
+  <div class="active-filters" data-active-filters hidden></div>
+  <div class="filter-status">
+    <p class="count" data-county-count aria-live="polite">Showing 3 of 3 listings</p>
+    <button type="button" class="clear-filters" data-clear-filters hidden>Clear filters</button>
+  </div>
+  <noscript><p class="muted small">All listings are shown below. Search and filters need JavaScript.</p></noscript>
   <nav class="county-tabs" aria-label="Jump to a section of this county page"><a class="county-tab" href="#providers">Providers <span class="tab-count">3</span></a><a class="county-tab" href="#coops">Co-ops &amp; Groups <span class="tab-count">4</span></a><a class="county-tab" href="#evaluators">Evaluators <span class="tab-count">7</span></a><a class="county-tab" href="#office">Home Ed Office</a></nav>
 </div></section>
 
 <section class="section section-alt county-sec" id="providers"><div class="wrap" data-listing-scope>
   <h2>Providers (3)</h2>
   <aside class="note note-warn" role="note"><strong>Before you buy:</strong> Scholarship approval can change. Before you buy, confirm the provider&#x27;s current direct-pay status and your eligibility inside your Step Up EMA portal.</aside>
-  <div class="filters" data-filter-root>
-  <label class="sr-only" for="p-search">Search listings</label>
-  <input type="search" id="p-search" class="search" data-filter-search placeholder="Filter Leon providers" autocomplete="off">
-  <label class="sr-only" for="p-category">Filter by category</label>
-  <select id="p-category" class="select" data-filter-category><option value="">All categories</option><option value="Christ-Centered Homeschool Enrichment &amp; Family Support">Christ-Centered Homeschool Enrichment &amp; Family Support</option><option value="Christ-Centered Homeschool Support &amp; Enrichment">Christ-Centered Homeschool Support &amp; Enrichment</option><option value="Homeschool PE &amp; Sports">Homeschool PE &amp; Sports</option></select>
-  <label class="check"><input type="checkbox" id="p-stepup" data-filter-stepup> Only those that mention Step Up</label>
-  <p class="count" id="p-count" data-filter-count aria-live="polite"></p>
-</div>
-  <div class="tier-filter" role="group" aria-label="Filter by Step Up payment option" data-filter-tier>
-  <span class="tier-label">Step Up payment:</span>
-  <div class="seg"><button type="button" class="seg-btn is-active" data-tier="all" aria-pressed="true">All (3)</button><button type="button" class="seg-btn" data-tier="direct" aria-pressed="false">Step Up Direct Pay / Approved (0)</button><button type="button" class="seg-btn" data-tier="reimb" aria-pressed="false">Reimbursement-ready (0)</button></div>
-  <p class="tier-help muted small">Reimbursement-ready listings are independent tutors or instructors who say they can provide the credentials and itemized receipts Step Up asks for. <a href="/step-up-guide/#reimbursement-ready">See the receipt &amp; credentials checklist</a>.</p>
-</div>
-  <div class="grid grid-3 listings">
-  <article class="card listing" data-search="flourishing family academy tallahassee (1506 bannerman road, tallahassee, fl 32312) christ-centered homeschool enrichment &amp; family support enrichment small-group christian parent coaching tallahassee program that supports homeschool families through small-group enrichment classes, taking a christ-centered approach to family support and offering both in-person programs in tallahassee and online parent coaching. tallahassee leon its fun 4 tally kids directory listing says its programs are eligible for step up for students scholarship funding, including pep and fes-ua, but that was not confirmed on its own site. confirm in ema / directly." data-category="Christ-Centered Homeschool Enrichment &amp; Family Support" data-stepup="no" data-su-tier="other">
-  <div class="card-top"><span class="badge">Christ-Centered Homeschool Enrichment &amp; Family Support</span><span class="badge badge-muted">No Step Up statement found on its site</span></div>
+  <div class="grid grid-3 listings" data-provider-list>
+  <article class="card listing listing-compact" data-search="flourishing family academy tallahassee (1506 bannerman road, tallahassee, fl 32312) christ-centered homeschool enrichment &amp; family support enrichment small-group christian parent coaching tallahassee program that supports homeschool families through small-group enrichment classes, taking a christ-centered approach to family support and offering both in-person programs in tallahassee and online parent coaching. tallahassee leon its fun 4 tally kids directory listing says its programs are eligible for step up for students scholarship funding, including pep and fes-ua, but that was not confirmed on its own site. confirm in ema / directly." data-category="Christ-Centered Homeschool Enrichment &amp; Family Support" data-groups="" data-stepup="no" data-su-tier="other">
   <h3>Flourishing Family Academy</h3>
-  <p class="meta">📍 Tallahassee (1506 Bannerman Road, Tallahassee, FL 32312)</p>
-  <p>Tallahassee program that supports homeschool families through small-group enrichment classes, taking a Christ-centered approach to family support and offering both in-person programs in Tallahassee and online parent coaching.</p>
-  <p class="su-note">Its Fun 4 Tally Kids directory listing says its programs are eligible for Step Up For Students scholarship funding, including PEP and FES-UA, but that was not confirmed on its own site. Confirm in EMA / directly.</p>
-  <div class="card-tags"><span class="chip">enrichment</span><span class="chip">small-group</span><span class="chip">Christian</span><span class="chip">parent coaching</span></div>
-  <div class="card-actions"><a class="btn btn-outline" href="https://fun4tallykids.com/Education-Childcare/Homeschool/Flourishing-Family-Academy/View-details" target="_blank" rel="noopener noreferrer">Visit website <span aria-hidden="true">↗</span></a></div>
+  <p class="listing-meta">Tallahassee · Christ-Centered Homeschool Enrichment &amp; Family Support</p>
+  <p class="listing-su">No Step Up statement found on its site</p>
+  <p class="listing-preview">Tallahassee program that supports homeschool families through small-group enrichment classes, taking a Christ-centered approach to family support and offering both in-person…</p>
+  <div class="card-tags"><span class="chip">enrichment</span><span class="chip">small-group</span></div>
+  <details class="listing-more"><summary>More details</summary><p>Tallahassee program that supports homeschool families through small-group enrichment classes, taking a Christ-centered approach to family support and offering both in-person programs in Tallahassee and online parent coaching.</p><p class="meta">📍 Tallahassee (1506 Bannerman Road, Tallahassee, FL 32312)</p><p class="su-note">Its Fun 4 Tally Kids directory listing says its programs are eligible for Step Up For Students scholarship funding, including PEP and FES-UA, but that was not confirmed on its own site. Confirm in EMA / directly.</p><div class="card-tags"><span class="chip">Christian</span><span class="chip">parent coaching</span></div></details>
+  <div class="card-actions"><a class="btn btn-outline" href="https://fun4tallykids.com/Education-Childcare/Homeschool/Flourishing-Family-Academy/View-details" target="_blank" rel="noopener noreferrer">Visit website <span aria-hidden="true">↗</span></a><span class="source-note">Source: provider's website</span></div>
 </article>
-<article class="card listing" data-search="anchor collective tallahassee, leon county christ-centered homeschool support &amp; enrichment enrichment christian community field trips program designed to complement each family&#x27;s homeschool journey rather than replace it, providing additional academic support, enrichment, and community in a christ-centered environment, with parent involvement, life lab enrichment activities, and optional field trips. tallahassee leon no step up statement was found on its directory listing. confirm in ema / directly." data-category="Christ-Centered Homeschool Support &amp; Enrichment" data-stepup="no" data-su-tier="other">
-  <div class="card-top"><span class="badge">Christ-Centered Homeschool Support &amp; Enrichment</span><span class="badge badge-muted">No Step Up statement found on its site</span></div>
+<article class="card listing listing-compact" data-search="anchor collective tallahassee, leon county christ-centered homeschool support &amp; enrichment enrichment christian community field trips program designed to complement each family&#x27;s homeschool journey rather than replace it, providing additional academic support, enrichment, and community in a christ-centered environment, with parent involvement, life lab enrichment activities, and optional field trips. tallahassee leon no step up statement was found on its directory listing. confirm in ema / directly." data-category="Christ-Centered Homeschool Support &amp; Enrichment" data-groups="" data-stepup="no" data-su-tier="other">
   <h3>Anchor Collective</h3>
-  <p class="meta">📍 Tallahassee, Leon County</p>
-  <p>Program designed to complement each family&#x27;s homeschool journey rather than replace it, providing additional academic support, enrichment, and community in a Christ-centered environment, with parent involvement, Life Lab enrichment activities, and optional field trips.</p>
-  <p class="su-note">No Step Up statement was found on its directory listing. Confirm in EMA / directly.</p>
-  <div class="card-tags"><span class="chip">enrichment</span><span class="chip">Christian</span><span class="chip">community</span><span class="chip">field trips</span></div>
-  <div class="card-actions"><a class="btn btn-outline" href="https://fun4tallykids.com/Education-Childcare/Homeschool/Anchor-Collective/View-details" target="_blank" rel="noopener noreferrer">Visit website <span aria-hidden="true">↗</span></a></div>
+  <p class="listing-meta">Tallahassee, Leon County · Christ-Centered Homeschool Support &amp; Enrichment</p>
+  <p class="listing-su">No Step Up statement found on its site</p>
+  <p class="listing-preview">Program designed to complement each family&#x27;s homeschool journey rather than replace it, providing additional academic support, enrichment, and community in a Christ-centered…</p>
+  <div class="card-tags"><span class="chip">enrichment</span><span class="chip">Christian</span></div>
+  <details class="listing-more"><summary>More details</summary><p>Program designed to complement each family&#x27;s homeschool journey rather than replace it, providing additional academic support, enrichment, and community in a Christ-centered environment, with parent involvement, Life Lab enrichment activities, and optional field trips.</p><p class="su-note">No Step Up statement was found on its directory listing. Confirm in EMA / directly.</p><div class="card-tags"><span class="chip">community</span><span class="chip">field trips</span></div></details>
+  <div class="card-actions"><a class="btn btn-outline" href="https://fun4tallykids.com/Education-Childcare/Homeschool/Anchor-Collective/View-details" target="_blank" rel="noopener noreferrer">Visit website <span aria-hidden="true">↗</span></a><span class="source-note">Source: provider's website</span></div>
 </article>
-<article class="card listing" data-search="homeschool fit – sports based physical education classes tallahassee (608-3 railroad square, tallahassee, florida) homeschool pe &amp; sports pe sports fitness ages 5-18 sports-based physical education program for homeschool students in tallahassee, hosted by grappling house wrestling club. classes generally serve ages 5–18 and meet mondays 2–3 pm and wednesdays 11 am–12 pm, with monthly enrollment, drop-in attendance, and a free trial. tallahassee leon no step up statement was found on its directory listing. confirm in ema / directly." data-category="Homeschool PE &amp; Sports" data-stepup="no" data-su-tier="other">
-  <div class="card-top"><span class="badge">Homeschool PE &amp; Sports</span><span class="badge badge-muted">No Step Up statement found on its site</span></div>
+<article class="card listing listing-compact" data-search="homeschool fit – sports based physical education classes tallahassee (608-3 railroad square, tallahassee, florida) homeschool pe &amp; sports pe sports fitness ages 5-18 sports-based physical education program for homeschool students in tallahassee, hosted by grappling house wrestling club. classes generally serve ages 5–18 and meet mondays 2–3 pm and wednesdays 11 am–12 pm, with monthly enrollment, drop-in attendance, and a free trial. tallahassee leon no step up statement was found on its directory listing. confirm in ema / directly." data-category="Homeschool PE &amp; Sports" data-groups="sports" data-stepup="no" data-su-tier="other">
   <h3>Homeschool FIT – Sports Based Physical Education Classes</h3>
-  <p class="meta">📍 Tallahassee (608-3 Railroad Square, Tallahassee, Florida)</p>
-  <p>Sports-based physical education program for homeschool students in Tallahassee, hosted by Grappling House Wrestling Club. Classes generally serve ages 5–18 and meet Mondays 2–3 PM and Wednesdays 11 AM–12 PM, with monthly enrollment, drop-in attendance, and a free trial.</p>
-  <p class="su-note">No Step Up statement was found on its directory listing. Confirm in EMA / directly.</p>
-  <div class="card-tags"><span class="chip">PE</span><span class="chip">sports</span><span class="chip">fitness</span><span class="chip">ages 5-18</span></div>
-  <div class="card-actions"><a class="btn btn-outline" href="https://fun4tallykids.com/Education-Childcare/Homeschool/Homeschool-FIT-Sports-Based-Physical-Education-Classes/View-details" target="_blank" rel="noopener noreferrer">Visit website <span aria-hidden="true">↗</span></a></div>
+  <p class="listing-meta">Tallahassee · Homeschool PE &amp; Sports</p>
+  <p class="listing-su">No Step Up statement found on its site</p>
+  <p class="listing-preview">Sports-based physical education program for homeschool students in Tallahassee, hosted by Grappling House Wrestling Club. Classes generally serve ages 5–18 and meet Mondays 2–3 PM…</p>
+  <div class="card-tags"><span class="chip">PE</span><span class="chip">sports</span></div>
+  <details class="listing-more"><summary>More details</summary><p>Sports-based physical education program for homeschool students in Tallahassee, hosted by Grappling House Wrestling Club. Classes generally serve ages 5–18 and meet Mondays 2–3 PM and Wednesdays 11 AM–12 PM, with monthly enrollment, drop-in attendance, and a free trial.</p><p class="meta">📍 Tallahassee (608-3 Railroad Square, Tallahassee, Florida)</p><p class="su-note">No Step Up statement was found on its directory listing. Confirm in EMA / directly.</p><div class="card-tags"><span class="chip">fitness</span><span class="chip">ages 5-18</span></div></details>
+  <div class="card-actions"><a class="btn btn-outline" href="https://fun4tallykids.com/Education-Childcare/Homeschool/Homeschool-FIT-Sports-Based-Physical-Education-Classes/View-details" target="_blank" rel="noopener noreferrer">Visit website <span aria-hidden="true">↗</span></a><span class="source-note">Source: provider's website</span></div>
 </article>
   </div>
+  <p class="show-more-wrap"><button type="button" class="btn btn-outline" data-show-more hidden>Show more providers</button></p>
   <p class="empty" data-filter-empty hidden>No listings match. Try a different search.</p>
 </div></section>
 
 <section class="section county-sec" id="coops"><div class="wrap" data-listing-scope>
   <h2>Co-ops &amp; Groups (4)</h2>
-  <div class="filters" data-filter-root>
-  <label class="sr-only" for="c-search">Search listings</label>
-  <input type="search" id="c-search" class="search" data-filter-search placeholder="Filter Leon co-ops and groups" autocomplete="off">
-  <label class="sr-only" for="c-category">Filter by category</label>
-  <select id="c-category" class="select" data-filter-category><option value="">All categories</option><option value="Classical Christian academic collaborative (middle &amp; high school)">Classical Christian academic collaborative (middle &amp; high school)</option><option value="Elementary play-based co-op">Elementary play-based co-op</option><option value="Online Christian support forum">Online Christian support forum</option><option value="Support group">Support group</option></select>
-  <label class="check"><input type="checkbox" id="c-stepup" data-filter-stepup> Only those that mention Step Up</label>
-  <p class="count" id="c-count" data-filter-count aria-live="polite"></p>
-</div>
-  <div class="tier-filter" role="group" aria-label="Filter by Step Up payment option" data-filter-tier>
-  <span class="tier-label">Step Up payment:</span>
-  <div class="seg"><button type="button" class="seg-btn is-active" data-tier="all" aria-pressed="true">All (4)</button><button type="button" class="seg-btn" data-tier="direct" aria-pressed="false">Step Up Direct Pay / Approved (0)</button><button type="button" class="seg-btn" data-tier="reimb" aria-pressed="false">Reimbursement-ready (0)</button></div>
-  <p class="tier-help muted small">Reimbursement-ready listings are independent tutors or instructors who say they can provide the credentials and itemized receipts Step Up asks for. <a href="/step-up-guide/#reimbursement-ready">See the receipt &amp; credentials checklist</a>.</p>
-</div>
   <div class="grid grid-3 listings">
-  <article class="card listing" data-search="libertas academic collaborative tallahassee, leon county classical christian academic collaborative (middle &amp; high school) academic collaborative of families seeking to glorify god through classical christian education accessible to homeschooling families. parents, teachers, and students collaborate, offering classes for middle school through high school in all academic subjects; families can shadow classes by appointment. tallahassee leon" data-category="Classical Christian academic collaborative (middle &amp; high school)" data-stepup="no" data-su-tier="other">
-  <div class="card-top"><span class="badge">Classical Christian academic collaborative (middle &amp; high school)</span><span class="badge badge-muted">No Step Up statement found on its site</span></div>
+  <article class="card listing listing-compact" data-search="libertas academic collaborative tallahassee, leon county classical christian academic collaborative (middle &amp; high school) academic collaborative of families seeking to glorify god through classical christian education accessible to homeschooling families. parents, teachers, and students collaborate, offering classes for middle school through high school in all academic subjects; families can shadow classes by appointment. tallahassee leon" data-category="Classical Christian academic collaborative (middle &amp; high school)" data-groups="coop" data-stepup="no" data-su-tier="other">
   <h3>Libertas Academic Collaborative</h3>
-  <p class="meta">📍 Tallahassee, Leon County</p>
-  <p>Academic collaborative of families seeking to glorify God through classical Christian education accessible to homeschooling families. Parents, teachers, and students collaborate, offering classes for middle school through high school in all academic subjects; families can shadow classes by appointment.</p>
-  <div class="card-actions"><a class="btn btn-outline" href="https://www.libertas-tlh.org/" target="_blank" rel="noopener noreferrer">Visit website <span aria-hidden="true">↗</span></a></div>
+  <p class="listing-meta">Tallahassee, Leon County · Classical Christian academic collaborative (middle &amp; high school)</p>
+  <p class="listing-su">No Step Up statement found on its site</p>
+  <p class="listing-preview">Academic collaborative of families seeking to glorify God through classical Christian education accessible to homeschooling families. Parents, teachers, and students collaborate…</p>
+  <details class="listing-more"><summary>More details</summary><p>Academic collaborative of families seeking to glorify God through classical Christian education accessible to homeschooling families. Parents, teachers, and students collaborate, offering classes for middle school through high school in all academic subjects; families can shadow classes by appointment.</p></details>
+  <div class="card-actions"><a class="btn btn-outline" href="https://www.libertas-tlh.org/" target="_blank" rel="noopener noreferrer">Visit website <span aria-hidden="true">↗</span></a><span class="source-note">Source: provider's website</span></div>
 </article>
-<article class="card listing" data-search="ne tallahassee homeschool group tallahassee (32312), leon county support group group that meets up for mutual support, shares resources and advice, attends group field trips, and is starting the process of creating group education opportunities. tallahassee leon" data-category="Support group" data-stepup="no" data-su-tier="other">
-  <div class="card-top"><span class="badge">Support group</span><span class="badge badge-muted">No Step Up statement found on its site</span></div>
+<article class="card listing listing-compact" data-search="ne tallahassee homeschool group tallahassee (32312), leon county support group group that meets up for mutual support, shares resources and advice, attends group field trips, and is starting the process of creating group education opportunities. tallahassee leon" data-category="Support group" data-groups="coop" data-stepup="no" data-su-tier="other">
   <h3>NE Tallahassee Homeschool Group</h3>
-  <p class="meta">📍 Tallahassee (32312), Leon County</p>
-  <p>Group that meets up for mutual support, shares resources and advice, attends group field trips, and is starting the process of creating group education opportunities.</p>
-  <div class="card-actions"><a class="btn btn-outline" href="https://fpea.com/groups/ne-tallahassee-homeschool-group" target="_blank" rel="noopener noreferrer">Visit website <span aria-hidden="true">↗</span></a></div>
+  <p class="listing-meta">Tallahassee · Support group</p>
+  <p class="listing-su">No Step Up statement found on its site</p>
+  <p class="listing-preview">Group that meets up for mutual support, shares resources and advice, attends group field trips, and is starting the process of creating group education opportunities.</p>
+  <details class="listing-more"><summary>More details</summary><p class="meta">📍 Tallahassee (32312), Leon County</p></details>
+  <div class="card-actions"><a class="btn btn-outline" href="https://fpea.com/groups/ne-tallahassee-homeschool-group" target="_blank" rel="noopener noreferrer">Visit website <span aria-hidden="true">↗</span></a><span class="source-note">Source: provider's website</span></div>
 </article>
-<article class="card listing" data-search="tallahassee christian homeschool forum tallahassee, leon county online christian support forum private google group that accepts new subscribers through a referral system. a place for christian homeschool families of all age levels to post and find information, ask questions, and sell homeschool materials. tallahassee leon" data-category="Online Christian support forum" data-stepup="no" data-su-tier="other">
-  <div class="card-top"><span class="badge">Online Christian support forum</span><span class="badge badge-muted">No Step Up statement found on its site</span></div>
+<article class="card listing listing-compact" data-search="tallahassee christian homeschool forum tallahassee, leon county online christian support forum private google group that accepts new subscribers through a referral system. a place for christian homeschool families of all age levels to post and find information, ask questions, and sell homeschool materials. tallahassee leon" data-category="Online Christian support forum" data-groups="coop" data-stepup="no" data-su-tier="other">
   <h3>Tallahassee Christian Homeschool Forum</h3>
-  <p class="meta">📍 Tallahassee, Leon County</p>
-  <p>Private Google Group that accepts new subscribers through a referral system. A place for Christian homeschool families of all age levels to post and find information, ask questions, and sell homeschool materials.</p>
-  <div class="card-actions"><a class="btn btn-outline" href="https://fpea.com/groups/tallahassee-christian-homeschool-forum" target="_blank" rel="noopener noreferrer">Visit website <span aria-hidden="true">↗</span></a></div>
+  <p class="listing-meta">Tallahassee, Leon County · Online Christian support forum</p>
+  <p class="listing-su">No Step Up statement found on its site</p>
+  <p class="listing-preview">Private Google Group that accepts new subscribers through a referral system. A place for Christian homeschool families of all age levels to post and find information, ask…</p>
+  <details class="listing-more"><summary>More details</summary><p>Private Google Group that accepts new subscribers through a referral system. A place for Christian homeschool families of all age levels to post and find information, ask questions, and sell homeschool materials.</p></details>
+  <div class="card-actions"><a class="btn btn-outline" href="https://fpea.com/groups/tallahassee-christian-homeschool-forum" target="_blank" rel="noopener noreferrer">Visit website <span aria-hidden="true">↗</span></a><span class="source-note">Source: provider's website</span></div>
 </article>
-<article class="card listing" data-search="canopy roads homeschool co-op tallahassee (1583 pedrick rd, tallahassee, fl 32317) elementary play-based co-op elementary-age focused co-op where natural socialization, play, and imagination are central. it is not curriculum based; children do projects, crafts, and games to get chatting and make friendships. tallahassee leon" data-category="Elementary play-based co-op" data-stepup="no" data-su-tier="other">
-  <div class="card-top"><span class="badge">Elementary play-based co-op</span><span class="badge badge-muted">No Step Up statement found on its site</span></div>
+<article class="card listing listing-compact" data-search="canopy roads homeschool co-op tallahassee (1583 pedrick rd, tallahassee, fl 32317) elementary play-based co-op elementary-age focused co-op where natural socialization, play, and imagination are central. it is not curriculum based; children do projects, crafts, and games to get chatting and make friendships. tallahassee leon" data-category="Elementary play-based co-op" data-groups="coop" data-stepup="no" data-su-tier="other">
   <h3>Canopy Roads Homeschool Co-op</h3>
-  <p class="meta">📍 Tallahassee (1583 Pedrick Rd, Tallahassee, FL 32317)</p>
-  <p>Elementary-age focused co-op where natural socialization, play, and imagination are central. It is not curriculum based; children do projects, crafts, and games to get chatting and make friendships.</p>
-  <div class="card-actions"><a class="btn btn-outline" href="https://fun4tallykids.com/Education-Childcare/Homeschool/Canopy-Roads-Homeschool-Co-op/View-details" target="_blank" rel="noopener noreferrer">Visit website <span aria-hidden="true">↗</span></a></div>
+  <p class="listing-meta">Tallahassee · Elementary play-based co-op</p>
+  <p class="listing-su">No Step Up statement found on its site</p>
+  <p class="listing-preview">Elementary-age focused co-op where natural socialization, play, and imagination are central. It is not curriculum based; children do projects, crafts, and games to get chatting…</p>
+  <details class="listing-more"><summary>More details</summary><p>Elementary-age focused co-op where natural socialization, play, and imagination are central. It is not curriculum based; children do projects, crafts, and games to get chatting and make friendships.</p><p class="meta">📍 Tallahassee (1583 Pedrick Rd, Tallahassee, FL 32317)</p></details>
+  <div class="card-actions"><a class="btn btn-outline" href="https://fun4tallykids.com/Education-Childcare/Homeschool/Canopy-Roads-Homeschool-Co-op/View-details" target="_blank" rel="noopener noreferrer">Visit website <span aria-hidden="true">↗</span></a><span class="source-note">Source: provider's website</span></div>
 </article>
   </div>
   <p class="empty" data-filter-empty hidden>No listings match. Try a different search.</p>
@@ -410,7 +412,7 @@
   <p class="meta">📍 Florida, online (no appointment required)</p>
   <p>Online portfolio evaluations. After upload, reviewers check the student&#x27;s work and email feedback plus a signed evaluation letter ready to submit to the school district.</p>
   <p class="fee"><strong>Fees listed on its site:</strong> $50 for 1 student; $80 for 2; $105 for 3; $120 for 4+; optional 30-minute live portfolio evaluation +$25</p>
-  
+
   <div class="card-actions"><a class="btn btn-outline" href="https://www.thehomeschoolwell.com/florida-portfolio-evaluations" target="_blank" rel="noopener noreferrer">Visit website <span aria-hidden="true">↗</span></a></div>
 </article>
 <article class="card listing" data-search="inspire studios – homeschool evaluations lutz / land o&#x27; lakes (tampa bay) portfolio review and/or oral or written evaluation florida homeschool evaluation options, from a quick portfolio review to an evaluation plus a 20-minute planning consultation with curriculum suggestions." data-category="Portfolio review and/or oral or written evaluation">
@@ -419,7 +421,7 @@
   <p class="meta">📍 Lutz / Land O&#x27; Lakes (Tampa Bay)</p>
   <p>Florida homeschool evaluation options, from a quick portfolio review to an evaluation plus a 20-minute planning consultation with curriculum suggestions.</p>
   <p class="fee"><strong>Fees listed on its site:</strong> Portfolio review $50; oral or written evaluation $50; portfolio + oral or written evaluation $75; evaluation + support (with planning session) $150</p>
-  
+
   <div class="card-actions"><a class="btn btn-outline" href="https://www.inspirestudiosfl.com/homeschool-evaluations.html" target="_blank" rel="noopener noreferrer">Visit website <span aria-hidden="true">↗</span></a></div>
 </article>
   </div>
@@ -436,7 +438,7 @@
   <div class="card-actions office-links"><a class="btn btn-outline" href="https://www.leonschools.net/what-is-home-education" target="_blank" rel="noopener noreferrer">Official Home Education page <span aria-hidden="true">↗</span></a></div>
 </article>
   <p><a href="/counties/">All counties</a> · <a href="mailto:hello@floridahomeschooldirectory.com">Suggest a listing or correction</a></p>
-  
+
 </div></section>
 
 </main>

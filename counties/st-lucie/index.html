@@ -252,103 +252,105 @@
 <p class="lead">Homeschool providers, microschools, enrichment classes, co-ops, and support groups in St. Lucie County, including Port St. Lucie and Fort Pierce.</p>
 </div></section>
 <section class="county-tools" data-county-tools><div class="wrap">
-  <label class="county-search-label" for="county-search">Search St. Lucie County listings</label>
-  <input type="search" id="county-search" class="search search-lg" data-county-search placeholder="Search St. Lucie providers, co-ops &amp; evaluators (e.g. math, art, online)" autocomplete="off">
-  <p class="count" data-county-count aria-live="polite"></p>
+  <form class="combo-search" role="search" data-county-form>
+    <label class="county-search-label" for="county-search">Search St. Lucie County listings</label>
+    <div class="combo-row">
+      <input type="search" id="county-search" name="q" class="search search-lg" data-county-search placeholder="Search St. Lucie providers, co-ops &amp; evaluators (e.g. math, art, online)" autocomplete="off">
+      <button type="submit" class="btn btn-primary combo-submit">Search</button>
+    </div>
+  </form>
+  <div class="chip-row" data-group-chips role="group" aria-label="Filter providers"><button type="button" class="filter-chip is-active" data-group="" aria-pressed="true">All (3)</button><button type="button" class="filter-chip" data-group="coop" aria-pressed="false">Co-ops &amp; Hybrid (1)</button><button type="button" class="filter-chip" data-group="stem" aria-pressed="false">STEM (1)</button><button type="button" class="filter-chip" data-group="arts" aria-pressed="false">Arts &amp; Music (1)</button><button type="button" class="filter-chip" data-stepup-chip aria-pressed="false">Mentions Step Up (2)</button></div>
+  <details class="more-filters">
+    <summary>More filters</summary>
+    <div class="more-filters-body">
+      <label for="p-category">Provider category</label>
+      <select id="p-category" class="select" data-provider-category><option value="">All categories</option><option value="Learner-Driven Microschool">Learner-Driven Microschool</option><option value="Music Lessons">Music Lessons</option><option value="Robotics &amp; Coding Classes (K–8)">Robotics &amp; Coding Classes (K–8)</option></select>
+      <div class="tier-filter" role="group" aria-label="Filter by Step Up payment option" data-filter-tier>
+  <span class="tier-label">Step Up payment:</span>
+  <div class="seg"><button type="button" class="seg-btn is-active" data-tier="all" aria-pressed="true">All (3)</button><button type="button" class="seg-btn" data-tier="direct" aria-pressed="false">Step Up Direct Pay / Approved (1)</button></div>
+  <p class="tier-help muted small">Reimbursement-ready listings are independent tutors or instructors who say they can provide the credentials and itemized receipts Step Up asks for. <a href="/step-up-guide/#reimbursement-ready">See the receipt &amp; credentials checklist</a>.</p>
+</div>
+    </div>
+  </details>
+  <div class="active-filters" data-active-filters hidden></div>
+  <div class="filter-status">
+    <p class="count" data-county-count aria-live="polite">Showing 3 of 3 listings</p>
+    <button type="button" class="clear-filters" data-clear-filters hidden>Clear filters</button>
+  </div>
+  <noscript><p class="muted small">All listings are shown below. Search and filters need JavaScript.</p></noscript>
   <nav class="county-tabs" aria-label="Jump to a section of this county page"><a class="county-tab" href="#providers">Providers <span class="tab-count">3</span></a><a class="county-tab" href="#coops">Co-ops &amp; Groups <span class="tab-count">4</span></a><a class="county-tab" href="#evaluators">Evaluators <span class="tab-count">7</span></a><a class="county-tab" href="#office">Home Ed Office</a></nav>
 </div></section>
 
 <section class="section section-alt county-sec" id="providers"><div class="wrap" data-listing-scope>
   <h2>Providers (3)</h2>
   <aside class="note note-warn" role="note"><strong>Before you buy:</strong> Scholarship approval can change. Before you buy, confirm the provider&#x27;s current direct-pay status and your eligibility inside your Step Up EMA portal.</aside>
-  <div class="filters" data-filter-root>
-  <label class="sr-only" for="p-search">Search listings</label>
-  <input type="search" id="p-search" class="search" data-filter-search placeholder="Filter St. Lucie providers" autocomplete="off">
-  <label class="sr-only" for="p-category">Filter by category</label>
-  <select id="p-category" class="select" data-filter-category><option value="">All categories</option><option value="Learner-Driven Microschool">Learner-Driven Microschool</option><option value="Music Lessons">Music Lessons</option><option value="Robotics &amp; Coding Classes (K–8)">Robotics &amp; Coding Classes (K–8)</option></select>
-  <label class="check"><input type="checkbox" id="p-stepup" data-filter-stepup> Only those that mention Step Up</label>
-  <p class="count" id="p-count" data-filter-count aria-live="polite"></p>
-</div>
-  <div class="tier-filter" role="group" aria-label="Filter by Step Up payment option" data-filter-tier>
-  <span class="tier-label">Step Up payment:</span>
-  <div class="seg"><button type="button" class="seg-btn is-active" data-tier="all" aria-pressed="true">All (3)</button><button type="button" class="seg-btn" data-tier="direct" aria-pressed="false">Step Up Direct Pay / Approved (1)</button><button type="button" class="seg-btn" data-tier="reimb" aria-pressed="false">Reimbursement-ready (0)</button></div>
-  <p class="tier-help muted small">Reimbursement-ready listings are independent tutors or instructors who say they can provide the credentials and itemized receipts Step Up asks for. <a href="/step-up-guide/#reimbursement-ready">See the receipt &amp; credentials checklist</a>.</p>
-</div>
-  <div class="grid grid-3 listings">
-  <article class="card listing" data-search="acton academy port st. lucie port st. lucie (1151 sw del rio blvd, port st. lucie, fl 34953) learner-driven microschool microschool learner-driven project-based mixed-age learner-driven microschool on the treasure coast where learners use socratic discussions, goal setting, and real-world projects, with year-round admissions and tours available by request. port st. lucie st. lucie no step up statement was found on its site. confirm in ema / directly." data-category="Learner-Driven Microschool" data-stepup="no" data-su-tier="other">
-  <div class="card-top"><span class="badge">Learner-Driven Microschool</span><span class="badge badge-muted">No Step Up statement found on its site</span></div>
+  <div class="grid grid-3 listings" data-provider-list>
+  <article class="card listing listing-compact" data-search="acton academy port st. lucie port st. lucie (1151 sw del rio blvd, port st. lucie, fl 34953) learner-driven microschool microschool learner-driven project-based mixed-age learner-driven microschool on the treasure coast where learners use socratic discussions, goal setting, and real-world projects, with year-round admissions and tours available by request. port st. lucie st. lucie no step up statement was found on its site. confirm in ema / directly." data-category="Learner-Driven Microschool" data-groups="coop" data-stepup="no" data-su-tier="other">
   <h3>Acton Academy Port St. Lucie</h3>
-  <p class="meta">📍 Port St. Lucie (1151 SW Del Rio Blvd, Port St. Lucie, FL 34953)</p>
-  <p>Learner-driven microschool on the Treasure Coast where learners use Socratic discussions, goal setting, and real-world projects, with year-round admissions and tours available by request.</p>
-  <p class="su-note">No Step Up statement was found on its site. Confirm in EMA / directly.</p>
-  <div class="card-tags"><span class="chip">microschool</span><span class="chip">learner-driven</span><span class="chip">project-based</span><span class="chip">mixed-age</span></div>
-  <div class="card-actions"><a class="btn btn-outline" href="https://www.actonpsl.org/" target="_blank" rel="noopener noreferrer">Visit website <span aria-hidden="true">↗</span></a></div>
+  <p class="listing-meta">Port St. Lucie · Learner-Driven Microschool</p>
+  <p class="listing-su">No Step Up statement found on its site</p>
+  <p class="listing-preview">Learner-driven microschool on the Treasure Coast where learners use Socratic discussions, goal setting, and real-world projects, with year-round admissions and tours available by…</p>
+  <div class="card-tags"><span class="chip">microschool</span><span class="chip">learner-driven</span></div>
+  <details class="listing-more"><summary>More details</summary><p>Learner-driven microschool on the Treasure Coast where learners use Socratic discussions, goal setting, and real-world projects, with year-round admissions and tours available by request.</p><p class="meta">📍 Port St. Lucie (1151 SW Del Rio Blvd, Port St. Lucie, FL 34953)</p><p class="su-note">No Step Up statement was found on its site. Confirm in EMA / directly.</p><div class="card-tags"><span class="chip">project-based</span><span class="chip">mixed-age</span></div></details>
+  <div class="card-actions"><a class="btn btn-outline" href="https://www.actonpsl.org/" target="_blank" rel="noopener noreferrer">Visit website <span aria-hidden="true">↗</span></a><span class="source-note">Source: provider's website</span></div>
 </article>
-<article class="card listing" data-search="code n&#x27; create port st. lucie, st. lucie county robotics &amp; coding classes (k–8) robotics coding stem k-8 lego hands-on lego spike prime robotics, game design, and engineering programs for grades k–8 in port st. lucie, offered through in-school, after-school, and seasonal programs. port st. lucie st. lucie its homepage says “step up for students accepted, billed directly,” that it is “an active step up for students provider,” and that it invoices step up directly with no out-of-pocket payment." data-category="Robotics &amp; Coding Classes (K–8)" data-stepup="yes" data-su-tier="direct">
-  <div class="card-top"><span class="badge">Robotics &amp; Coding Classes (K–8)</span><span class="badge badge-su">Says it is a Step Up direct-pay provider</span></div>
+<article class="card listing listing-compact" data-search="code n&#x27; create port st. lucie, st. lucie county robotics &amp; coding classes (k–8) robotics coding stem k-8 lego hands-on lego spike prime robotics, game design, and engineering programs for grades k–8 in port st. lucie, offered through in-school, after-school, and seasonal programs. port st. lucie st. lucie its homepage says “step up for students accepted, billed directly,” that it is “an active step up for students provider,” and that it invoices step up directly with no out-of-pocket payment." data-category="Robotics &amp; Coding Classes (K–8)" data-groups="stem" data-stepup="yes" data-su-tier="direct">
   <h3>Code N&#x27; Create</h3>
-  <p class="meta">📍 Port St. Lucie, St. Lucie County</p>
-  <p>Hands-on LEGO SPIKE Prime robotics, game design, and engineering programs for grades K–8 in Port St. Lucie, offered through in-school, after-school, and seasonal programs.</p>
-  <p class="su-note">Its homepage says “Step Up For Students accepted, billed directly,” that it is “an active Step Up For Students provider,” and that it invoices Step Up directly with no out-of-pocket payment.</p>
-  <div class="card-tags"><span class="chip">robotics</span><span class="chip">coding</span><span class="chip">STEM</span><span class="chip">K-8</span><span class="chip">LEGO</span></div>
-  <div class="card-actions"><a class="btn btn-outline" href="https://codencreate.org/" target="_blank" rel="noopener noreferrer">Visit website <span aria-hidden="true">↗</span></a></div>
+  <p class="listing-meta">Port St. Lucie, St. Lucie County · Robotics &amp; Coding Classes (K–8)</p>
+  <p class="listing-su">Says it is a Step Up direct-pay provider</p>
+  <p class="listing-preview">Hands-on LEGO SPIKE Prime robotics, game design, and engineering programs for grades K–8 in Port St. Lucie, offered through in-school, after-school, and seasonal programs.</p>
+  <div class="card-tags"><span class="chip">robotics</span><span class="chip">coding</span></div>
+  <details class="listing-more"><summary>More details</summary><p class="su-note">Its homepage says “Step Up For Students accepted, billed directly,” that it is “an active Step Up For Students provider,” and that it invoices Step Up directly with no out-of-pocket payment.</p><div class="card-tags"><span class="chip">STEM</span><span class="chip">K-8</span><span class="chip">LEGO</span></div></details>
+  <div class="card-actions"><a class="btn btn-outline" href="https://codencreate.org/" target="_blank" rel="noopener noreferrer">Visit website <span aria-hidden="true">↗</span></a><span class="source-note">Source: provider's website</span></div>
 </article>
-<article class="card listing" data-search="key to music – step up program port st. lucie, st. lucie county music lessons music piano voice group lessons treasure coast music school offering private, group, and early childhood music lessons and summer music camps, with a dedicated step up program page for homeschool families. port st. lucie fort pierce st. lucie treasure coast its step up program page says key to music “is a trusted provider for the step up for students scholarship program in port st. lucie, florida,” and its homepage lists “step up program accepted (direct deposit available).”" data-category="Music Lessons" data-stepup="yes" data-su-tier="other">
-  <div class="card-top"><span class="badge">Music Lessons</span><span class="badge badge-su">Says it accepts Step Up funds</span></div>
+<article class="card listing listing-compact" data-search="key to music – step up program port st. lucie, st. lucie county music lessons music piano voice group lessons treasure coast music school offering private, group, and early childhood music lessons and summer music camps, with a dedicated step up program page for homeschool families. port st. lucie fort pierce st. lucie treasure coast its step up program page says key to music “is a trusted provider for the step up for students scholarship program in port st. lucie, florida,” and its homepage lists “step up program accepted (direct deposit available).”" data-category="Music Lessons" data-groups="arts" data-stepup="yes" data-su-tier="other">
   <h3>Key To Music – Step Up Program</h3>
-  <p class="meta">📍 Port St. Lucie, St. Lucie County</p>
-  <p>Treasure Coast music school offering private, group, and early childhood music lessons and summer music camps, with a dedicated Step Up program page for homeschool families.</p>
-  <p class="su-note">Its Step Up Program page says Key To Music “is a trusted provider for the Step Up For Students Scholarship Program in Port St. Lucie, Florida,” and its homepage lists “Step Up Program Accepted (Direct Deposit Available).”</p>
-  <div class="card-tags"><span class="chip">music</span><span class="chip">piano</span><span class="chip">voice</span><span class="chip">group lessons</span></div>
-  <div class="card-actions"><a class="btn btn-outline" href="https://www.keytomusic.org/step-up-program" target="_blank" rel="noopener noreferrer">Visit website <span aria-hidden="true">↗</span></a></div>
+  <p class="listing-meta">Port St. Lucie, St. Lucie County · Music Lessons</p>
+  <p class="listing-su">Says it accepts Step Up funds</p>
+  <p class="listing-preview">Treasure Coast music school offering private, group, and early childhood music lessons and summer music camps, with a dedicated Step Up program page for homeschool families.</p>
+  <div class="card-tags"><span class="chip">music</span><span class="chip">piano</span></div>
+  <details class="listing-more"><summary>More details</summary><p class="su-note">Its Step Up Program page says Key To Music “is a trusted provider for the Step Up For Students Scholarship Program in Port St. Lucie, Florida,” and its homepage lists “Step Up Program Accepted (Direct Deposit Available).”</p><div class="card-tags"><span class="chip">voice</span><span class="chip">group lessons</span></div></details>
+  <div class="card-actions"><a class="btn btn-outline" href="https://www.keytomusic.org/step-up-program" target="_blank" rel="noopener noreferrer">Visit website <span aria-hidden="true">↗</span></a><span class="source-note">Source: provider's website</span></div>
 </article>
   </div>
+  <p class="show-more-wrap"><button type="button" class="btn btn-outline" data-show-more hidden>Show more providers</button></p>
   <p class="empty" data-filter-empty hidden>No listings match. Try a different search.</p>
 </div></section>
 
 <section class="section county-sec" id="coops"><div class="wrap" data-listing-scope>
   <h2>Co-ops &amp; Groups (4)</h2>
-  <div class="filters" data-filter-root>
-  <label class="sr-only" for="c-search">Search listings</label>
-  <input type="search" id="c-search" class="search" data-filter-search placeholder="Filter St. Lucie co-ops and groups" autocomplete="off">
-  <label class="sr-only" for="c-category">Filter by category</label>
-  <select id="c-category" class="select" data-filter-category><option value="">All categories</option><option value="Nature-based co-op">Nature-based co-op</option><option value="Support and activity group with co-op classes">Support and activity group with co-op classes</option><option value="Teen support group">Teen support group</option><option value="Volunteer-led support group with co-op classes">Volunteer-led support group with co-op classes</option></select>
-  <label class="check"><input type="checkbox" id="c-stepup" data-filter-stepup> Only those that mention Step Up</label>
-  <p class="count" id="c-count" data-filter-count aria-live="polite"></p>
-</div>
-  <div class="tier-filter" role="group" aria-label="Filter by Step Up payment option" data-filter-tier>
-  <span class="tier-label">Step Up payment:</span>
-  <div class="seg"><button type="button" class="seg-btn is-active" data-tier="all" aria-pressed="true">All (4)</button><button type="button" class="seg-btn" data-tier="direct" aria-pressed="false">Step Up Direct Pay / Approved (0)</button><button type="button" class="seg-btn" data-tier="reimb" aria-pressed="false">Reimbursement-ready (0)</button></div>
-  <p class="tier-help muted small">Reimbursement-ready listings are independent tutors or instructors who say they can provide the credentials and itemized receipts Step Up asks for. <a href="/step-up-guide/#reimbursement-ready">See the receipt &amp; credentials checklist</a>.</p>
-</div>
   <div class="grid grid-3 listings">
-  <article class="card listing" data-search="parents educating on the treasure coast (parents etc) treasure coast (port st. lucie, fort pierce, stuart) volunteer-led support group with co-op classes non-partisan, non-sectarian, volunteer-led support group providing resources for educational activities, encouragement, fellowship, and information to homeschool families. it serves families from port st. lucie, fort pierce, stuart, palm city, and jensen beach, with co-op classes, clubs, and events. port st. lucie fort pierce st. lucie martin" data-category="Volunteer-led support group with co-op classes" data-stepup="no" data-su-tier="other">
-  <div class="card-top"><span class="badge">Volunteer-led support group with co-op classes</span><span class="badge badge-muted">No Step Up statement found on its site</span></div>
+  <article class="card listing listing-compact" data-search="parents educating on the treasure coast (parents etc) treasure coast (port st. lucie, fort pierce, stuart) volunteer-led support group with co-op classes non-partisan, non-sectarian, volunteer-led support group providing resources for educational activities, encouragement, fellowship, and information to homeschool families. it serves families from port st. lucie, fort pierce, stuart, palm city, and jensen beach, with co-op classes, clubs, and events. port st. lucie fort pierce st. lucie martin" data-category="Volunteer-led support group with co-op classes" data-groups="coop" data-stepup="no" data-su-tier="other">
   <h3>Parents Educating on the Treasure Coast (Parents ETC)</h3>
-  <p class="meta">📍 Treasure Coast (Port St. Lucie, Fort Pierce, Stuart)</p>
-  <p>Non-partisan, non-sectarian, volunteer-led support group providing resources for educational activities, encouragement, fellowship, and information to homeschool families. It serves families from Port St. Lucie, Fort Pierce, Stuart, Palm City, and Jensen Beach, with co-op classes, clubs, and events.</p>
-  <div class="card-actions"><a class="btn btn-outline" href="https://www.homeschool-life.com/116/" target="_blank" rel="noopener noreferrer">Visit website <span aria-hidden="true">↗</span></a></div>
+  <p class="listing-meta">Treasure Coast · Volunteer-led support group with co-op classes</p>
+  <p class="listing-su">No Step Up statement found on its site</p>
+  <p class="listing-preview">Non-partisan, non-sectarian, volunteer-led support group providing resources for educational activities, encouragement, fellowship, and information to homeschool families. It…</p>
+  <details class="listing-more"><summary>More details</summary><p>Non-partisan, non-sectarian, volunteer-led support group providing resources for educational activities, encouragement, fellowship, and information to homeschool families. It serves families from Port St. Lucie, Fort Pierce, Stuart, Palm City, and Jensen Beach, with co-op classes, clubs, and events.</p><p class="meta">📍 Treasure Coast (Port St. Lucie, Fort Pierce, Stuart)</p></details>
+  <div class="card-actions"><a class="btn btn-outline" href="https://www.homeschool-life.com/116/" target="_blank" rel="noopener noreferrer">Visit website <span aria-hidden="true">↗</span></a><span class="source-note">Source: provider's website</span></div>
 </article>
-<article class="card listing" data-search="st. lucie &amp; martin teen homeschoolers treasure coast, st. lucie county teen support group community-led group focused on helping teens have their best homeschooling year, make new friends, and support each other. members plan at least one event and attend at least one per year, and the group verifies proof of current homeschooling for safety. st. lucie martin treasure coast" data-category="Teen support group" data-stepup="no" data-su-tier="other">
-  <div class="card-top"><span class="badge">Teen support group</span><span class="badge badge-muted">No Step Up statement found on its site</span></div>
+<article class="card listing listing-compact" data-search="st. lucie &amp; martin teen homeschoolers treasure coast, st. lucie county teen support group community-led group focused on helping teens have their best homeschooling year, make new friends, and support each other. members plan at least one event and attend at least one per year, and the group verifies proof of current homeschooling for safety. st. lucie martin treasure coast" data-category="Teen support group" data-groups="coop" data-stepup="no" data-su-tier="other">
   <h3>St. Lucie &amp; Martin Teen Homeschoolers</h3>
-  <p class="meta">📍 Treasure Coast, St. Lucie County</p>
-  <p>Community-led group focused on helping teens have their best homeschooling year, make new friends, and support each other. Members plan at least one event and attend at least one per year, and the group verifies proof of current homeschooling for safety.</p>
-  <div class="card-actions"><a class="btn btn-outline" href="https://fpea.com/groups/st-lucie-martin-teen-homeschoolers" target="_blank" rel="noopener noreferrer">Visit website <span aria-hidden="true">↗</span></a></div>
+  <p class="listing-meta">Treasure Coast, St. Lucie County · Teen support group</p>
+  <p class="listing-su">No Step Up statement found on its site</p>
+  <p class="listing-preview">Community-led group focused on helping teens have their best homeschooling year, make new friends, and support each other. Members plan at least one event and attend at least one…</p>
+  <details class="listing-more"><summary>More details</summary><p>Community-led group focused on helping teens have their best homeschooling year, make new friends, and support each other. Members plan at least one event and attend at least one per year, and the group verifies proof of current homeschooling for safety.</p></details>
+  <div class="card-actions"><a class="btn btn-outline" href="https://fpea.com/groups/st-lucie-martin-teen-homeschoolers" target="_blank" rel="noopener noreferrer">Visit website <span aria-hidden="true">↗</span></a><span class="source-note">Source: provider's website</span></div>
 </article>
-<article class="card listing" data-search="discovery junction homeschool co-op port st. lucie (1270 southwest medina avenue, port saint lucie, fl 34953) nature-based co-op nature-based, montessori-inspired homeschool community fostering curiosity, creativity, and connection, with outdoor and hands-on environmental learning across the treasure coast. port st. lucie st. lucie treasure coast" data-category="Nature-based co-op" data-stepup="no" data-su-tier="other">
-  <div class="card-top"><span class="badge">Nature-based co-op</span><span class="badge badge-muted">No Step Up statement found on its site</span></div>
+<article class="card listing listing-compact" data-search="discovery junction homeschool co-op port st. lucie (1270 southwest medina avenue, port saint lucie, fl 34953) nature-based co-op nature-based, montessori-inspired homeschool community fostering curiosity, creativity, and connection, with outdoor and hands-on environmental learning across the treasure coast. port st. lucie st. lucie treasure coast" data-category="Nature-based co-op" data-groups="coop" data-stepup="no" data-su-tier="other">
   <h3>Discovery Junction Homeschool Co-op</h3>
-  <p class="meta">📍 Port St. Lucie (1270 Southwest Medina Avenue, Port Saint Lucie, FL 34953)</p>
-  <p>Nature-based, Montessori-inspired homeschool community fostering curiosity, creativity, and connection, with outdoor and hands-on environmental learning across the Treasure Coast.</p>
-  <div class="card-actions"><a class="btn btn-outline" href="https://fpea.com/groups/discovery-junction-homeschool-co-op" target="_blank" rel="noopener noreferrer">Visit website <span aria-hidden="true">↗</span></a></div>
+  <p class="listing-meta">Port St. Lucie · Nature-based co-op</p>
+  <p class="listing-su">No Step Up statement found on its site</p>
+  <p class="listing-preview">Nature-based, Montessori-inspired homeschool community fostering curiosity, creativity, and connection, with outdoor and hands-on environmental learning across the Treasure Coast.</p>
+  <details class="listing-more"><summary>More details</summary><p class="meta">📍 Port St. Lucie (1270 Southwest Medina Avenue, Port Saint Lucie, FL 34953)</p></details>
+  <div class="card-actions"><a class="btn btn-outline" href="https://fpea.com/groups/discovery-junction-homeschool-co-op" target="_blank" rel="noopener noreferrer">Visit website <span aria-hidden="true">↗</span></a><span class="source-note">Source: provider's website</span></div>
 </article>
-<article class="card listing" data-search="homeschool family connections – treasure coast treasure coast (martin &amp; st. lucie counties) support and activity group with co-op classes treasure coast homeschool co-operative support and activity group connecting families primarily in martin and st. lucie counties through online support, field trips, educational activities, co-operative classes and clubs, and social events. st. lucie martin treasure coast" data-category="Support and activity group with co-op classes" data-stepup="no" data-su-tier="other">
-  <div class="card-top"><span class="badge">Support and activity group with co-op classes</span><span class="badge badge-muted">No Step Up statement found on its site</span></div>
+<article class="card listing listing-compact" data-search="homeschool family connections – treasure coast treasure coast (martin &amp; st. lucie counties) support and activity group with co-op classes treasure coast homeschool co-operative support and activity group connecting families primarily in martin and st. lucie counties through online support, field trips, educational activities, co-operative classes and clubs, and social events. st. lucie martin treasure coast" data-category="Support and activity group with co-op classes" data-groups="coop" data-stepup="no" data-su-tier="other">
   <h3>Homeschool Family Connections – Treasure Coast</h3>
-  <p class="meta">📍 Treasure Coast (Martin &amp; St. Lucie Counties)</p>
-  <p>Treasure Coast homeschool co-operative support and activity group connecting families primarily in Martin and St. Lucie counties through online support, field trips, educational activities, co-operative classes and clubs, and social events.</p>
-  <div class="card-actions"><a class="btn btn-outline" href="https://sites.google.com/view/homeschoolfamilyconnections/" target="_blank" rel="noopener noreferrer">Visit website <span aria-hidden="true">↗</span></a></div>
+  <p class="listing-meta">Treasure Coast · Support and activity group with co-op classes</p>
+  <p class="listing-su">No Step Up statement found on its site</p>
+  <p class="listing-preview">Treasure Coast homeschool co-operative support and activity group connecting families primarily in Martin and St. Lucie counties through online support, field trips, educational…</p>
+  <details class="listing-more"><summary>More details</summary><p>Treasure Coast homeschool co-operative support and activity group connecting families primarily in Martin and St. Lucie counties through online support, field trips, educational activities, co-operative classes and clubs, and social events.</p><p class="meta">📍 Treasure Coast (Martin &amp; St. Lucie Counties)</p></details>
+  <div class="card-actions"><a class="btn btn-outline" href="https://sites.google.com/view/homeschoolfamilyconnections/" target="_blank" rel="noopener noreferrer">Visit website <span aria-hidden="true">↗</span></a><span class="source-note">Source: provider's website</span></div>
 </article>
   </div>
   <p class="empty" data-filter-empty hidden>No listings match. Try a different search.</p>
@@ -410,7 +412,7 @@
   <p class="meta">📍 Florida, online (no appointment required)</p>
   <p>Online portfolio evaluations. After upload, reviewers check the student&#x27;s work and email feedback plus a signed evaluation letter ready to submit to the school district.</p>
   <p class="fee"><strong>Fees listed on its site:</strong> $50 for 1 student; $80 for 2; $105 for 3; $120 for 4+; optional 30-minute live portfolio evaluation +$25</p>
-  
+
   <div class="card-actions"><a class="btn btn-outline" href="https://www.thehomeschoolwell.com/florida-portfolio-evaluations" target="_blank" rel="noopener noreferrer">Visit website <span aria-hidden="true">↗</span></a></div>
 </article>
 <article class="card listing" data-search="inspire studios – homeschool evaluations lutz / land o&#x27; lakes (tampa bay) portfolio review and/or oral or written evaluation florida homeschool evaluation options, from a quick portfolio review to an evaluation plus a 20-minute planning consultation with curriculum suggestions." data-category="Portfolio review and/or oral or written evaluation">
@@ -419,7 +421,7 @@
   <p class="meta">📍 Lutz / Land O&#x27; Lakes (Tampa Bay)</p>
   <p>Florida homeschool evaluation options, from a quick portfolio review to an evaluation plus a 20-minute planning consultation with curriculum suggestions.</p>
   <p class="fee"><strong>Fees listed on its site:</strong> Portfolio review $50; oral or written evaluation $50; portfolio + oral or written evaluation $75; evaluation + support (with planning session) $150</p>
-  
+
   <div class="card-actions"><a class="btn btn-outline" href="https://www.inspirestudiosfl.com/homeschool-evaluations.html" target="_blank" rel="noopener noreferrer">Visit website <span aria-hidden="true">↗</span></a></div>
 </article>
   </div>
@@ -436,7 +438,7 @@
   <div class="card-actions office-links"><a class="btn btn-outline" href="https://www.stlucie.k12.fl.us/departments/student-services/home-education/" target="_blank" rel="noopener noreferrer">Official Home Education page <span aria-hidden="true">↗</span></a></div>
 </article>
   <p><a href="/counties/">All counties</a> · <a href="mailto:hello@floridahomeschooldirectory.com">Suggest a listing or correction</a></p>
-  
+
 </div></section>
 
 </main>

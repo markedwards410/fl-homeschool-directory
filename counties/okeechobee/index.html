@@ -208,71 +208,71 @@
 <p class="lead">Homeschool co-ops, support groups, and home education resources in Okeechobee County, including the City of Okeechobee, Basinger, and Fort Drum.</p>
 </div></section>
 <section class="county-tools" data-county-tools><div class="wrap">
-  <label class="county-search-label" for="county-search">Search Okeechobee County listings</label>
-  <input type="search" id="county-search" class="search search-lg" data-county-search placeholder="Search Okeechobee providers, co-ops &amp; evaluators (e.g. math, art, online)" autocomplete="off">
-  <p class="count" data-county-count aria-live="polite"></p>
+  <form class="combo-search" role="search" data-county-form>
+    <label class="county-search-label" for="county-search">Search Okeechobee County listings</label>
+    <div class="combo-row">
+      <input type="search" id="county-search" name="q" class="search search-lg" data-county-search placeholder="Search Okeechobee providers, co-ops &amp; evaluators (e.g. math, art, online)" autocomplete="off">
+      <button type="submit" class="btn btn-primary combo-submit">Search</button>
+    </div>
+  </form>
+  <div class="chip-row" data-group-chips role="group" aria-label="Filter providers"><button type="button" class="filter-chip is-active" data-group="" aria-pressed="true">All (0)</button></div>
+  <details class="more-filters">
+    <summary>More filters</summary>
+    <div class="more-filters-body">
+      <label for="p-category">Provider category</label>
+      <select id="p-category" class="select" data-provider-category><option value="">All categories</option></select>
+      <div class="tier-filter" role="group" aria-label="Filter by Step Up payment option" data-filter-tier>
+  <span class="tier-label">Step Up payment:</span>
+  <div class="seg"><button type="button" class="seg-btn is-active" data-tier="all" aria-pressed="true">All (0)</button><button type="button" class="seg-btn" data-tier="direct" aria-pressed="false">Step Up Direct Pay / Approved (0)</button></div>
+  <p class="tier-help muted small">Reimbursement-ready listings are independent tutors or instructors who say they can provide the credentials and itemized receipts Step Up asks for. <a href="/step-up-guide/#reimbursement-ready">See the receipt &amp; credentials checklist</a>.</p>
+</div>
+    </div>
+  </details>
+  <div class="active-filters" data-active-filters hidden></div>
+  <div class="filter-status">
+    <p class="count" data-county-count aria-live="polite">Showing 0 of 0 listings</p>
+    <button type="button" class="clear-filters" data-clear-filters hidden>Clear filters</button>
+  </div>
+  <noscript><p class="muted small">All listings are shown below. Search and filters need JavaScript.</p></noscript>
   <nav class="county-tabs" aria-label="Jump to a section of this county page"><a class="county-tab" href="#providers">Providers <span class="tab-count">0</span></a><a class="county-tab" href="#coops">Co-ops &amp; Groups <span class="tab-count">3</span></a><a class="county-tab" href="#evaluators">Evaluators <span class="tab-count">7</span></a><a class="county-tab" href="#office">Home Ed Office</a></nav>
 </div></section>
 
 <section class="section section-alt county-sec" id="providers"><div class="wrap" data-listing-scope>
   <h2>Providers (0)</h2>
   <aside class="note note-warn" role="note"><strong>Before you buy:</strong> Scholarship approval can change. Before you buy, confirm the provider&#x27;s current direct-pay status and your eligibility inside your Step Up EMA portal.</aside>
-  <div class="filters" data-filter-root>
-  <label class="sr-only" for="p-search">Search listings</label>
-  <input type="search" id="p-search" class="search" data-filter-search placeholder="Filter Okeechobee providers" autocomplete="off">
-  <label class="sr-only" for="p-category">Filter by category</label>
-  <select id="p-category" class="select" data-filter-category><option value="">All categories</option></select>
-  <label class="check"><input type="checkbox" id="p-stepup" data-filter-stepup> Only those that mention Step Up</label>
-  <p class="count" id="p-count" data-filter-count aria-live="polite"></p>
-</div>
-  <div class="tier-filter" role="group" aria-label="Filter by Step Up payment option" data-filter-tier>
-  <span class="tier-label">Step Up payment:</span>
-  <div class="seg"><button type="button" class="seg-btn is-active" data-tier="all" aria-pressed="true">All (0)</button><button type="button" class="seg-btn" data-tier="direct" aria-pressed="false">Step Up Direct Pay / Approved (0)</button><button type="button" class="seg-btn" data-tier="reimb" aria-pressed="false">Reimbursement-ready (0)</button></div>
-  <p class="tier-help muted small">Reimbursement-ready listings are independent tutors or instructors who say they can provide the credentials and itemized receipts Step Up asks for. <a href="/step-up-guide/#reimbursement-ready">See the receipt &amp; credentials checklist</a>.</p>
-</div>
-  <div class="grid grid-3 listings">
+  <div class="grid grid-3 listings" data-provider-list>
   <p class="muted">No provider listings yet.</p>
   </div>
+  <p class="show-more-wrap"><button type="button" class="btn btn-outline" data-show-more hidden>Show more providers</button></p>
   <p class="empty" data-filter-empty hidden>No listings match. Try a different search.</p>
 </div></section>
 
 <section class="section county-sec" id="coops"><div class="wrap" data-listing-scope>
   <h2>Co-ops &amp; Groups (3)</h2>
-  <div class="filters" data-filter-root>
-  <label class="sr-only" for="c-search">Search listings</label>
-  <input type="search" id="c-search" class="search" data-filter-search placeholder="Filter Okeechobee co-ops and groups" autocomplete="off">
-  <label class="sr-only" for="c-category">Filter by category</label>
-  <select id="c-category" class="select" data-filter-category><option value="">All categories</option><option value="Christian homeschool support group">Christian homeschool support group</option><option value="FPEA county group directory">FPEA county group directory</option><option value="Farm-based homeschool co-op">Farm-based homeschool co-op</option></select>
-  <label class="check"><input type="checkbox" id="c-stepup" data-filter-stepup> Only those that mention Step Up</label>
-  <p class="count" id="c-count" data-filter-count aria-live="polite"></p>
-</div>
-  <div class="tier-filter" role="group" aria-label="Filter by Step Up payment option" data-filter-tier>
-  <span class="tier-label">Step Up payment:</span>
-  <div class="seg"><button type="button" class="seg-btn is-active" data-tier="all" aria-pressed="true">All (3)</button><button type="button" class="seg-btn" data-tier="direct" aria-pressed="false">Step Up Direct Pay / Approved (0)</button><button type="button" class="seg-btn" data-tier="reimb" aria-pressed="false">Reimbursement-ready (0)</button></div>
-  <p class="tier-help muted small">Reimbursement-ready listings are independent tutors or instructors who say they can provide the credentials and itemized receipts Step Up asks for. <a href="/step-up-guide/#reimbursement-ready">See the receipt &amp; credentials checklist</a>.</p>
-</div>
   <div class="grid grid-3 listings">
-  <article class="card listing" data-search="levi lane farms homeschool co-op okeechobee, fl 34974 farm-based homeschool co-op parent-founded, farm-based homeschool co-op in okeechobee focused on hands-on learning, where food comes from, and caring for animals, crops, and the land. co-op classes meet tuesday, wednesday, and thursday and include nature journaling, book club, farm chores, science, geography/history, gardening, beekeeping, art, and math games. its site says it is accepting students from kindergarten to 5th grade and lists 2-day and 3-day monthly class options, with registration open for fall 2026. phone: (772) 626-6170; email: levilanefarms@gmail.com. okeechobee its homepage says “we accept the step up scholarship, fes-ua &amp; fes-pep.” confirm payment options in ema or directly with the co-op before enrolling." data-category="Farm-based homeschool co-op" data-stepup="yes" data-su-tier="other">
-  <div class="card-top"><span class="badge">Farm-based homeschool co-op</span><span class="badge badge-su">Says it accepts Step Up funds</span></div>
+  <article class="card listing listing-compact" data-search="levi lane farms homeschool co-op okeechobee, fl 34974 farm-based homeschool co-op parent-founded, farm-based homeschool co-op in okeechobee focused on hands-on learning, where food comes from, and caring for animals, crops, and the land. co-op classes meet tuesday, wednesday, and thursday and include nature journaling, book club, farm chores, science, geography/history, gardening, beekeeping, art, and math games. its site says it is accepting students from kindergarten to 5th grade and lists 2-day and 3-day monthly class options, with registration open for fall 2026. phone: (772) 626-6170; email: levilanefarms@gmail.com. okeechobee its homepage says “we accept the step up scholarship, fes-ua &amp; fes-pep.” confirm payment options in ema or directly with the co-op before enrolling." data-category="Farm-based homeschool co-op" data-groups="coop" data-stepup="yes" data-su-tier="other">
   <h3>Levi Lane Farms Homeschool Co-Op</h3>
-  <p class="meta">📍 Okeechobee, FL 34974</p>
-  <p>Parent-founded, farm-based homeschool co-op in Okeechobee focused on hands-on learning, where food comes from, and caring for animals, crops, and the land. Co-op classes meet Tuesday, Wednesday, and Thursday and include nature journaling, book club, farm chores, science, geography/history, gardening, beekeeping, art, and math games. Its site says it is accepting students from kindergarten to 5th grade and lists 2-day and 3-day monthly class options, with registration open for Fall 2026. Phone: (772) 626-6170; email: levilanefarms@gmail.com.</p>
-  <p class="su-note">Its homepage says “We accept the Step Up Scholarship, FES-UA &amp; FES-PEP.” Confirm payment options in EMA or directly with the co-op before enrolling.</p>
-  <div class="card-actions"><a class="btn btn-outline" href="https://levilanefarms.com/" target="_blank" rel="noopener noreferrer">Visit website <span aria-hidden="true">↗</span></a></div>
+  <p class="listing-meta">Okeechobee, FL 34974 · Farm-based homeschool co-op</p>
+  <p class="listing-su">Says it accepts Step Up funds</p>
+  <p class="listing-preview">Parent-founded, farm-based homeschool co-op in Okeechobee focused on hands-on learning, where food comes from, and caring for animals, crops, and the land. Co-op classes meet…</p>
+  <details class="listing-more"><summary>More details</summary><p>Parent-founded, farm-based homeschool co-op in Okeechobee focused on hands-on learning, where food comes from, and caring for animals, crops, and the land. Co-op classes meet Tuesday, Wednesday, and Thursday and include nature journaling, book club, farm chores, science, geography/history, gardening, beekeeping, art, and math games. Its site says it is accepting students from kindergarten to 5th grade and lists 2-day and 3-day monthly class options, with registration open for Fall 2026. Phone: (772) 626-6170; email: levilanefarms@gmail.com.</p><p class="su-note">Its homepage says “We accept the Step Up Scholarship, FES-UA &amp; FES-PEP.” Confirm payment options in EMA or directly with the co-op before enrolling.</p></details>
+  <div class="card-actions"><a class="btn btn-outline" href="https://levilanefarms.com/" target="_blank" rel="noopener noreferrer">Visit website <span aria-hidden="true">↗</span></a><span class="source-note">Source: provider's website</span></div>
 </article>
-<article class="card listing" data-search="cornerstone christian home educators (cche) okeechobee (301 ne 4th avenue, okeechobee, fl 34972) christian homeschool support group faith-based, volunteer-driven support group for homeschooling families in okeechobee and surrounding areas, creating opportunities for group activities. listed by fpea as a support group in okeechobee county. okeechobee" data-category="Christian homeschool support group" data-stepup="no" data-su-tier="other">
-  <div class="card-top"><span class="badge">Christian homeschool support group</span><span class="badge badge-muted">No Step Up statement found on its site</span></div>
+<article class="card listing listing-compact" data-search="cornerstone christian home educators (cche) okeechobee (301 ne 4th avenue, okeechobee, fl 34972) christian homeschool support group faith-based, volunteer-driven support group for homeschooling families in okeechobee and surrounding areas, creating opportunities for group activities. listed by fpea as a support group in okeechobee county. okeechobee" data-category="Christian homeschool support group" data-groups="coop" data-stepup="no" data-su-tier="other">
   <h3>Cornerstone Christian Home Educators (CCHE)</h3>
-  <p class="meta">📍 Okeechobee (301 NE 4th Avenue, Okeechobee, FL 34972)</p>
-  <p>Faith-based, volunteer-driven support group for homeschooling families in Okeechobee and surrounding areas, creating opportunities for group activities. Listed by FPEA as a support group in Okeechobee County.</p>
-  <div class="card-actions"><a class="btn btn-outline" href="https://fpea.com/groups/cornerstone-christian-home-educators-cche" target="_blank" rel="noopener noreferrer">Visit website <span aria-hidden="true">↗</span></a></div>
+  <p class="listing-meta">Okeechobee · Christian homeschool support group</p>
+  <p class="listing-su">No Step Up statement found on its site</p>
+  <p class="listing-preview">Faith-based, volunteer-driven support group for homeschooling families in Okeechobee and surrounding areas, creating opportunities for group activities. Listed by FPEA as a…</p>
+  <details class="listing-more"><summary>More details</summary><p>Faith-based, volunteer-driven support group for homeschooling families in Okeechobee and surrounding areas, creating opportunities for group activities. Listed by FPEA as a support group in Okeechobee County.</p><p class="meta">📍 Okeechobee (301 NE 4th Avenue, Okeechobee, FL 34972)</p></details>
+  <div class="card-actions"><a class="btn btn-outline" href="https://fpea.com/groups/cornerstone-christian-home-educators-cche" target="_blank" rel="noopener noreferrer">Visit website <span aria-hidden="true">↗</span></a><span class="source-note">Source: provider's website</span></div>
 </article>
-<article class="card listing" data-search="okeechobee county groups on fpea okeechobee county, fl fpea county group directory the florida parent-educators association (fpea) county page listing homeschool support groups, co-ops, and umbrella schools associated with okeechobee county, including cornerstone christian home educators (cche), rivers 2 nations academia, and the olivet private school and citizen&#x27;s high school umbrella programs. okeechobee" data-category="FPEA county group directory" data-stepup="no" data-su-tier="other">
-  <div class="card-top"><span class="badge">FPEA county group directory</span><span class="badge badge-muted">No Step Up statement found on its site</span></div>
+<article class="card listing listing-compact" data-search="okeechobee county groups on fpea okeechobee county, fl fpea county group directory the florida parent-educators association (fpea) county page listing homeschool support groups, co-ops, and umbrella schools associated with okeechobee county, including cornerstone christian home educators (cche), rivers 2 nations academia, and the olivet private school and citizen&#x27;s high school umbrella programs. okeechobee" data-category="FPEA county group directory" data-groups="coop" data-stepup="no" data-su-tier="other">
   <h3>Okeechobee County groups on FPEA</h3>
-  <p class="meta">📍 Okeechobee County, FL</p>
-  <p>The Florida Parent-Educators Association (FPEA) county page listing homeschool support groups, co-ops, and umbrella schools associated with Okeechobee County, including Cornerstone Christian Home Educators (CCHE), Rivers 2 Nations Academia, and the Olivet Private School and Citizen&#x27;s High School umbrella programs.</p>
-  <div class="card-actions"><a class="btn btn-outline" href="https://fpea.com/group-county/okeechobee" target="_blank" rel="noopener noreferrer">Visit website <span aria-hidden="true">↗</span></a></div>
+  <p class="listing-meta">Okeechobee County, FL · FPEA county group directory</p>
+  <p class="listing-su">No Step Up statement found on its site</p>
+  <p class="listing-preview">The Florida Parent-Educators Association (FPEA) county page listing homeschool support groups, co-ops, and umbrella schools associated with Okeechobee County, including…</p>
+  <details class="listing-more"><summary>More details</summary><p>The Florida Parent-Educators Association (FPEA) county page listing homeschool support groups, co-ops, and umbrella schools associated with Okeechobee County, including Cornerstone Christian Home Educators (CCHE), Rivers 2 Nations Academia, and the Olivet Private School and Citizen&#x27;s High School umbrella programs.</p></details>
+  <div class="card-actions"><a class="btn btn-outline" href="https://fpea.com/group-county/okeechobee" target="_blank" rel="noopener noreferrer">Visit website <span aria-hidden="true">↗</span></a><span class="source-note">Source: provider's website</span></div>
 </article>
   </div>
   <p class="empty" data-filter-empty hidden>No listings match. Try a different search.</p>
@@ -334,7 +334,7 @@
   <p class="meta">📍 Florida, online (no appointment required)</p>
   <p>Online portfolio evaluations. After upload, reviewers check the student&#x27;s work and email feedback plus a signed evaluation letter ready to submit to the school district.</p>
   <p class="fee"><strong>Fees listed on its site:</strong> $50 for 1 student; $80 for 2; $105 for 3; $120 for 4+; optional 30-minute live portfolio evaluation +$25</p>
-  
+
   <div class="card-actions"><a class="btn btn-outline" href="https://www.thehomeschoolwell.com/florida-portfolio-evaluations" target="_blank" rel="noopener noreferrer">Visit website <span aria-hidden="true">↗</span></a></div>
 </article>
 <article class="card listing" data-search="inspire studios – homeschool evaluations lutz / land o&#x27; lakes (tampa bay) portfolio review and/or oral or written evaluation florida homeschool evaluation options, from a quick portfolio review to an evaluation plus a 20-minute planning consultation with curriculum suggestions." data-category="Portfolio review and/or oral or written evaluation">
@@ -343,7 +343,7 @@
   <p class="meta">📍 Lutz / Land O&#x27; Lakes (Tampa Bay)</p>
   <p>Florida homeschool evaluation options, from a quick portfolio review to an evaluation plus a 20-minute planning consultation with curriculum suggestions.</p>
   <p class="fee"><strong>Fees listed on its site:</strong> Portfolio review $50; oral or written evaluation $50; portfolio + oral or written evaluation $75; evaluation + support (with planning session) $150</p>
-  
+
   <div class="card-actions"><a class="btn btn-outline" href="https://www.inspirestudiosfl.com/homeschool-evaluations.html" target="_blank" rel="noopener noreferrer">Visit website <span aria-hidden="true">↗</span></a></div>
 </article>
   </div>
@@ -360,7 +360,7 @@
   <div class="card-actions office-links"><a class="btn btn-outline" href="https://www.fldoe.org/schools/school-choice/home-edu/district-home-edu-contacts.stml" target="_blank" rel="noopener noreferrer">Official Home Education page <span aria-hidden="true">↗</span></a><a class="btn btn-outline" href="https://www.okeeschools.org/page/home-education" target="_blank" rel="noopener noreferrer">Okeechobee County School Board Home Education <span aria-hidden="true">↗</span></a></div>
 </article>
   <p><a href="/counties/">All counties</a> · <a href="mailto:hello@floridahomeschooldirectory.com">Suggest a listing or correction</a></p>
-  
+
 </div></section>
 
 </main>

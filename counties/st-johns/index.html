@@ -208,73 +208,72 @@
 <p class="lead">Homeschool co-ops, enrichment programs, microschools, and support groups in St. Johns County, including St. Augustine.</p>
 </div></section>
 <section class="county-tools" data-county-tools><div class="wrap">
-  <label class="county-search-label" for="county-search">Search St. Johns County listings</label>
-  <input type="search" id="county-search" class="search search-lg" data-county-search placeholder="Search St. Johns providers, co-ops &amp; evaluators (e.g. math, art, online)" autocomplete="off">
-  <p class="count" data-county-count aria-live="polite"></p>
+  <form class="combo-search" role="search" data-county-form>
+    <label class="county-search-label" for="county-search">Search St. Johns County listings</label>
+    <div class="combo-row">
+      <input type="search" id="county-search" name="q" class="search search-lg" data-county-search placeholder="Search St. Johns providers, co-ops &amp; evaluators (e.g. math, art, online)" autocomplete="off">
+      <button type="submit" class="btn btn-primary combo-submit">Search</button>
+    </div>
+  </form>
+  <div class="chip-row" data-group-chips role="group" aria-label="Filter providers"><button type="button" class="filter-chip is-active" data-group="" aria-pressed="true">All (2)</button><button type="button" class="filter-chip" data-group="coop" aria-pressed="false">Co-ops &amp; Hybrid (2)</button><button type="button" class="filter-chip" data-stepup-chip aria-pressed="false">Mentions Step Up (1)</button></div>
+  <details class="more-filters">
+    <summary>More filters</summary>
+    <div class="more-filters-body">
+      <label for="p-category">Provider category</label>
+      <select id="p-category" class="select" data-provider-category><option value="">All categories</option><option value="Drop-Off Homeschool Enrichment (Grades 2–8)">Drop-Off Homeschool Enrichment (Grades 2–8)</option><option value="Grade 6–12 Hybrid Microschool">Grade 6–12 Hybrid Microschool</option></select>
+      <div class="tier-filter" role="group" aria-label="Filter by Step Up payment option" data-filter-tier>
+  <span class="tier-label">Step Up payment:</span>
+  <div class="seg"><button type="button" class="seg-btn is-active" data-tier="all" aria-pressed="true">All (2)</button><button type="button" class="seg-btn" data-tier="direct" aria-pressed="false">Step Up Direct Pay / Approved (1)</button></div>
+  <p class="tier-help muted small">Reimbursement-ready listings are independent tutors or instructors who say they can provide the credentials and itemized receipts Step Up asks for. <a href="/step-up-guide/#reimbursement-ready">See the receipt &amp; credentials checklist</a>.</p>
+</div>
+    </div>
+  </details>
+  <div class="active-filters" data-active-filters hidden></div>
+  <div class="filter-status">
+    <p class="count" data-county-count aria-live="polite">Showing 2 of 2 listings</p>
+    <button type="button" class="clear-filters" data-clear-filters hidden>Clear filters</button>
+  </div>
+  <noscript><p class="muted small">All listings are shown below. Search and filters need JavaScript.</p></noscript>
   <nav class="county-tabs" aria-label="Jump to a section of this county page"><a class="county-tab" href="#providers">Providers <span class="tab-count">2</span></a><a class="county-tab" href="#coops">Co-ops &amp; Groups <span class="tab-count">1</span></a><a class="county-tab" href="#evaluators">Evaluators <span class="tab-count">7</span></a><a class="county-tab" href="#office">Home Ed Office</a></nav>
 </div></section>
 
 <section class="section section-alt county-sec" id="providers"><div class="wrap" data-listing-scope>
   <h2>Providers (2)</h2>
   <aside class="note note-warn" role="note"><strong>Before you buy:</strong> Scholarship approval can change. Before you buy, confirm the provider&#x27;s current direct-pay status and your eligibility inside your Step Up EMA portal.</aside>
-  <div class="filters" data-filter-root>
-  <label class="sr-only" for="p-search">Search listings</label>
-  <input type="search" id="p-search" class="search" data-filter-search placeholder="Filter St. Johns providers" autocomplete="off">
-  <label class="sr-only" for="p-category">Filter by category</label>
-  <select id="p-category" class="select" data-filter-category><option value="">All categories</option><option value="Drop-Off Homeschool Enrichment (Grades 2–8)">Drop-Off Homeschool Enrichment (Grades 2–8)</option><option value="Grade 6–12 Hybrid Microschool">Grade 6–12 Hybrid Microschool</option></select>
-  <label class="check"><input type="checkbox" id="p-stepup" data-filter-stepup> Only those that mention Step Up</label>
-  <p class="count" id="p-count" data-filter-count aria-live="polite"></p>
-</div>
-  <div class="tier-filter" role="group" aria-label="Filter by Step Up payment option" data-filter-tier>
-  <span class="tier-label">Step Up payment:</span>
-  <div class="seg"><button type="button" class="seg-btn is-active" data-tier="all" aria-pressed="true">All (2)</button><button type="button" class="seg-btn" data-tier="direct" aria-pressed="false">Step Up Direct Pay / Approved (1)</button><button type="button" class="seg-btn" data-tier="reimb" aria-pressed="false">Reimbursement-ready (0)</button></div>
-  <p class="tier-help muted small">Reimbursement-ready listings are independent tutors or instructors who say they can provide the credentials and itemized receipts Step Up asks for. <a href="/step-up-guide/#reimbursement-ready">See the receipt &amp; credentials checklist</a>.</p>
-</div>
-  <div class="grid grid-3 listings">
-  <article class="card listing" data-search="st. augustine co-op st. augustine (near treaty park) drop-off homeschool enrichment (grades 2–8) enrichment drop-off grades 2-8 co-op drop-off enrichment co-op for learners ages 8 and up in grades 2–8, near treaty park in st. augustine, built with local homeschool families and experienced educators. st. augustine st. johns its programs page says “we&#x27;re a step up for students direct-pay provider for pep and ua scholarships,” and lists step up for students direct pay as an accepted payment method." data-category="Drop-Off Homeschool Enrichment (Grades 2–8)" data-stepup="yes" data-su-tier="direct">
-  <div class="card-top"><span class="badge">Drop-Off Homeschool Enrichment (Grades 2–8)</span><span class="badge badge-su">Says it is a Step Up direct-pay provider</span></div>
+  <div class="grid grid-3 listings" data-provider-list>
+  <article class="card listing listing-compact" data-search="st. augustine co-op st. augustine (near treaty park) drop-off homeschool enrichment (grades 2–8) enrichment drop-off grades 2-8 co-op drop-off enrichment co-op for learners ages 8 and up in grades 2–8, near treaty park in st. augustine, built with local homeschool families and experienced educators. st. augustine st. johns its programs page says “we&#x27;re a step up for students direct-pay provider for pep and ua scholarships,” and lists step up for students direct pay as an accepted payment method." data-category="Drop-Off Homeschool Enrichment (Grades 2–8)" data-groups="coop" data-stepup="yes" data-su-tier="direct">
   <h3>St. Augustine Co-op</h3>
-  <p class="meta">📍 St. Augustine (near Treaty Park)</p>
-  <p>Drop-off enrichment co-op for learners ages 8 and up in grades 2–8, near Treaty Park in St. Augustine, built with local homeschool families and experienced educators.</p>
-  <p class="su-note">Its programs page says “We&#x27;re a Step Up For Students direct-pay provider for PEP and UA scholarships,” and lists Step Up For Students direct pay as an accepted payment method.</p>
-  <div class="card-tags"><span class="chip">enrichment</span><span class="chip">drop-off</span><span class="chip">grades 2-8</span><span class="chip">co-op</span></div>
-  <div class="card-actions"><a class="btn btn-outline" href="https://staugustinecoop.org/" target="_blank" rel="noopener noreferrer">Visit website <span aria-hidden="true">↗</span></a></div>
+  <p class="listing-meta">St. Augustine · Drop-Off Homeschool Enrichment (Grades 2–8)</p>
+  <p class="listing-su">Says it is a Step Up direct-pay provider</p>
+  <p class="listing-preview">Drop-off enrichment co-op for learners ages 8 and up in grades 2–8, near Treaty Park in St. Augustine, built with local homeschool families and experienced educators.</p>
+  <div class="card-tags"><span class="chip">enrichment</span><span class="chip">drop-off</span></div>
+  <details class="listing-more"><summary>More details</summary><p class="meta">📍 St. Augustine (near Treaty Park)</p><p class="su-note">Its programs page says “We&#x27;re a Step Up For Students direct-pay provider for PEP and UA scholarships,” and lists Step Up For Students direct pay as an accepted payment method.</p><div class="card-tags"><span class="chip">grades 2-8</span><span class="chip">co-op</span></div></details>
+  <div class="card-actions"><a class="btn btn-outline" href="https://staugustinecoop.org/" target="_blank" rel="noopener noreferrer">Visit website <span aria-hidden="true">↗</span></a><span class="source-note">Source: provider's website</span></div>
 </article>
-<article class="card listing" data-search="alpha hybrid academy st. augustine (701 market street suite 111, st. augustine) grade 6–12 hybrid microschool microschool hybrid grades 6-12 athletes accredited accredited grade 6–12 hybrid microschool for athletes and student leaders on the first coast, with certified teachers and small learning teams of 4–6 students. phone: 904-452-4480. st. augustine st. johns first coast no step up statement was found on its site. confirm in ema / directly." data-category="Grade 6–12 Hybrid Microschool" data-stepup="no" data-su-tier="other">
-  <div class="card-top"><span class="badge">Grade 6–12 Hybrid Microschool</span><span class="badge badge-muted">No Step Up statement found on its site</span></div>
+<article class="card listing listing-compact" data-search="alpha hybrid academy st. augustine (701 market street suite 111, st. augustine) grade 6–12 hybrid microschool microschool hybrid grades 6-12 athletes accredited accredited grade 6–12 hybrid microschool for athletes and student leaders on the first coast, with certified teachers and small learning teams of 4–6 students. phone: 904-452-4480. st. augustine st. johns first coast no step up statement was found on its site. confirm in ema / directly." data-category="Grade 6–12 Hybrid Microschool" data-groups="coop" data-stepup="no" data-su-tier="other">
   <h3>Alpha Hybrid Academy</h3>
-  <p class="meta">📍 St. Augustine (701 Market Street Suite 111, St. Augustine)</p>
-  <p>Accredited grade 6–12 hybrid microschool for athletes and student leaders on the First Coast, with certified teachers and small learning teams of 4–6 students. Phone: 904-452-4480.</p>
-  <p class="su-note">No Step Up statement was found on its site. Confirm in EMA / directly.</p>
-  <div class="card-tags"><span class="chip">microschool</span><span class="chip">hybrid</span><span class="chip">grades 6-12</span><span class="chip">athletes</span><span class="chip">accredited</span></div>
-  <div class="card-actions"><a class="btn btn-outline" href="https://www.alphahybridacademy.com/" target="_blank" rel="noopener noreferrer">Visit website <span aria-hidden="true">↗</span></a></div>
+  <p class="listing-meta">St. Augustine · Grade 6–12 Hybrid Microschool</p>
+  <p class="listing-su">No Step Up statement found on its site</p>
+  <p class="listing-preview">Accredited grade 6–12 hybrid microschool for athletes and student leaders on the First Coast, with certified teachers and small learning teams of 4–6 students. Phone: 904-452-4480.</p>
+  <div class="card-tags"><span class="chip">microschool</span><span class="chip">hybrid</span></div>
+  <details class="listing-more"><summary>More details</summary><p class="meta">📍 St. Augustine (701 Market Street Suite 111, St. Augustine)</p><p class="su-note">No Step Up statement was found on its site. Confirm in EMA / directly.</p><div class="card-tags"><span class="chip">grades 6-12</span><span class="chip">athletes</span><span class="chip">accredited</span></div></details>
+  <div class="card-actions"><a class="btn btn-outline" href="https://www.alphahybridacademy.com/" target="_blank" rel="noopener noreferrer">Visit website <span aria-hidden="true">↗</span></a><span class="source-note">Source: provider's website</span></div>
 </article>
   </div>
+  <p class="show-more-wrap"><button type="button" class="btn btn-outline" data-show-more hidden>Show more providers</button></p>
   <p class="empty" data-filter-empty hidden>No listings match. Try a different search.</p>
 </div></section>
 
 <section class="section county-sec" id="coops"><div class="wrap" data-listing-scope>
   <h2>Co-ops &amp; Groups (1)</h2>
-  <div class="filters" data-filter-root>
-  <label class="sr-only" for="c-search">Search listings</label>
-  <input type="search" id="c-search" class="search" data-filter-search placeholder="Filter St. Johns co-ops and groups" autocomplete="off">
-  <label class="sr-only" for="c-category">Filter by category</label>
-  <select id="c-category" class="select" data-filter-category><option value="">All categories</option><option value="Christian support group &amp; co-op">Christian support group &amp; co-op</option></select>
-  <label class="check"><input type="checkbox" id="c-stepup" data-filter-stepup> Only those that mention Step Up</label>
-  <p class="count" id="c-count" data-filter-count aria-live="polite"></p>
-</div>
-  <div class="tier-filter" role="group" aria-label="Filter by Step Up payment option" data-filter-tier>
-  <span class="tier-label">Step Up payment:</span>
-  <div class="seg"><button type="button" class="seg-btn is-active" data-tier="all" aria-pressed="true">All (1)</button><button type="button" class="seg-btn" data-tier="direct" aria-pressed="false">Step Up Direct Pay / Approved (0)</button><button type="button" class="seg-btn" data-tier="reimb" aria-pressed="false">Reimbursement-ready (0)</button></div>
-  <p class="tier-help muted small">Reimbursement-ready listings are independent tutors or instructors who say they can provide the credentials and itemized receipts Step Up asks for. <a href="/step-up-guide/#reimbursement-ready">See the receipt &amp; credentials checklist</a>.</p>
-</div>
   <div class="grid grid-3 listings">
-  <article class="card listing" data-search="homeschoolers by the sea (hbts) st. johns county christian support group &amp; co-op founded in 1994 to support christian homeschool families in the st. johns area and open to all homeschoolers. offers co-op membership with weekly classes and general membership for a more relaxed social option. st. johns st. augustine" data-category="Christian support group &amp; co-op" data-stepup="no" data-su-tier="other">
-  <div class="card-top"><span class="badge">Christian support group &amp; co-op</span><span class="badge badge-muted">No Step Up statement found on its site</span></div>
+  <article class="card listing listing-compact" data-search="homeschoolers by the sea (hbts) st. johns county christian support group &amp; co-op founded in 1994 to support christian homeschool families in the st. johns area and open to all homeschoolers. offers co-op membership with weekly classes and general membership for a more relaxed social option. st. johns st. augustine" data-category="Christian support group &amp; co-op" data-groups="coop" data-stepup="no" data-su-tier="other">
   <h3>Homeschoolers By The Sea (HBTS)</h3>
-  <p class="meta">📍 St. Johns County</p>
-  <p>Founded in 1994 to support Christian homeschool families in the St. Johns area and open to all homeschoolers. Offers co-op membership with weekly classes and general membership for a more relaxed social option.</p>
-  <div class="card-actions"><a class="btn btn-outline" href="https://www.homeschool-life.com/1109/" target="_blank" rel="noopener noreferrer">Visit website <span aria-hidden="true">↗</span></a></div>
+  <p class="listing-meta">St. Johns County · Christian support group &amp; co-op</p>
+  <p class="listing-su">No Step Up statement found on its site</p>
+  <p class="listing-preview">Founded in 1994 to support Christian homeschool families in the St. Johns area and open to all homeschoolers. Offers co-op membership with weekly classes and general membership…</p>
+  <details class="listing-more"><summary>More details</summary><p>Founded in 1994 to support Christian homeschool families in the St. Johns area and open to all homeschoolers. Offers co-op membership with weekly classes and general membership for a more relaxed social option.</p></details>
+  <div class="card-actions"><a class="btn btn-outline" href="https://www.homeschool-life.com/1109/" target="_blank" rel="noopener noreferrer">Visit website <span aria-hidden="true">↗</span></a><span class="source-note">Source: provider's website</span></div>
 </article>
   </div>
   <p class="empty" data-filter-empty hidden>No listings match. Try a different search.</p>
@@ -336,7 +335,7 @@
   <p class="meta">📍 Florida, online (no appointment required)</p>
   <p>Online portfolio evaluations. After upload, reviewers check the student&#x27;s work and email feedback plus a signed evaluation letter ready to submit to the school district.</p>
   <p class="fee"><strong>Fees listed on its site:</strong> $50 for 1 student; $80 for 2; $105 for 3; $120 for 4+; optional 30-minute live portfolio evaluation +$25</p>
-  
+
   <div class="card-actions"><a class="btn btn-outline" href="https://www.thehomeschoolwell.com/florida-portfolio-evaluations" target="_blank" rel="noopener noreferrer">Visit website <span aria-hidden="true">↗</span></a></div>
 </article>
 <article class="card listing" data-search="inspire studios – homeschool evaluations lutz / land o&#x27; lakes (tampa bay) portfolio review and/or oral or written evaluation florida homeschool evaluation options, from a quick portfolio review to an evaluation plus a 20-minute planning consultation with curriculum suggestions." data-category="Portfolio review and/or oral or written evaluation">
@@ -345,7 +344,7 @@
   <p class="meta">📍 Lutz / Land O&#x27; Lakes (Tampa Bay)</p>
   <p>Florida homeschool evaluation options, from a quick portfolio review to an evaluation plus a 20-minute planning consultation with curriculum suggestions.</p>
   <p class="fee"><strong>Fees listed on its site:</strong> Portfolio review $50; oral or written evaluation $50; portfolio + oral or written evaluation $75; evaluation + support (with planning session) $150</p>
-  
+
   <div class="card-actions"><a class="btn btn-outline" href="https://www.inspirestudiosfl.com/homeschool-evaluations.html" target="_blank" rel="noopener noreferrer">Visit website <span aria-hidden="true">↗</span></a></div>
 </article>
   </div>
@@ -362,7 +361,7 @@
   <div class="card-actions office-links"><a class="btn btn-outline" href="https://www.stjohns.k12.fl.us/homeeducation/" target="_blank" rel="noopener noreferrer">Official Home Education page <span aria-hidden="true">↗</span></a></div>
 </article>
   <p><a href="/counties/">All counties</a> · <a href="mailto:hello@floridahomeschooldirectory.com">Suggest a listing or correction</a></p>
-  
+
 </div></section>
 
 </main>
