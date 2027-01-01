@@ -593,12 +593,12 @@ def filter_bar(categories, placeholder, stepup=False, prefix="f"):
 </div>"""
 
 
-def page_hero(kicker, title, lead):
+def page_hero(kicker, title, lead, show_verified=True):
     return f"""<section class="page-hero"><div class="wrap">
 <p class="kicker">{e(kicker)}</p>
 <h1>{e(title)}</h1>
 <p class="lead">{lead}</p>
-{verified_line()}
+{verified_line() if show_verified else ""}
 </div></section>"""
 
 
@@ -2001,7 +2001,7 @@ def build_this_week_page(tw):
         for s in st["sources"]
     )
 
-    body = f"""{page_hero("Weekly Florida Homeschool Roundup", "This Week in Florida Homeschooling", tw["week_label"] + " — " + tw["intro"])}
+    body = f"""{page_hero("Weekly Florida Homeschool Roundup", "This Week in Florida Homeschooling", tw["week_label"] + " — " + tw["intro"], show_verified=False)}
 <section class="section"><div class="wrap">
   {amazon_note()}
 
@@ -2080,7 +2080,7 @@ def build_step_up_dates_page(data):
   </div>
 </section>""")
 
-    body = f"""{page_hero("Step Up For Students · 2026–27 & 2027–28", "Step Up For Students Key Dates Calendar", "Funding distribution dates, reimbursement windows, and application deadlines compiled solely from official Step Up For Students pages.")}
+    body = f"""{page_hero("Step Up For Students · 2026–27 & 2027–28", "Step Up For Students Key Dates Calendar", "Funding distribution dates, reimbursement windows, and application deadlines compiled solely from official Step Up For Students pages.", show_verified=False)}
 <section class="section"><div class="wrap">
   <p class="verified">Last checked: {e(data["last_checked"])}</p>
   <aside class="note note-warn" role="note"><strong>Confirm in EMA:</strong> Scholarship schedules, capacity limits, and reimbursement rules can change without notice. Always confirm your family&rsquo;s exact deadlines inside your <a href="{e(data["ema_url"])}" target="_blank" rel="noopener noreferrer">Step Up EMA portal</a>. New to Step Up? Read our <a href="{url('step-up-guide/')}">plain-English Step Up PEP &amp; FES-UA Guide</a>.</aside>
@@ -2125,7 +2125,7 @@ def build_printables_page():
   <p class="card-actions"><a class="btn btn-primary btn-sm" href="{url('printables/' + fname)}" download>Download PDF ({size_kb} KB)</a> <a class="btn btn-outline btn-sm" href="{url('printables/' + fname)}" target="_blank" rel="noopener">Preview</a></p>
 </article>""")
 
-    body = f"""{page_hero("Free Downloads · Printer-Friendly PDFs", "Free Homeschool Printables", "Simple, clean US Letter PDFs designed for Florida homeschool families—no email wall, no signup required.")}
+    body = f"""{page_hero("Free Downloads · Printer-Friendly PDFs", "Free Homeschool Printables", "Simple, clean US Letter PDFs designed for Florida homeschool families—no email wall, no signup required.", show_verified=False)}
 <section class="section"><div class="wrap">
   <div class="grid grid-3">{"".join(cards)}</div>
   <aside class="tip-box" style="margin-top:28px">
@@ -2172,7 +2172,7 @@ def build_field_trips_page(data):
   <p class="card-actions"><a class="btn btn-outline btn-sm" href="{e(it["source_url"])}" target="_blank" rel="noopener noreferrer">Official program page</a></p>
 </article>""")
 
-    body = f"""{page_hero("Statewide Field Trips & Homeschool Days", "Florida Homeschool Field Trips & Events", f"{len(entries)} recurring museum homeschool days, zoos, aquariums, national monuments, and Florida State Parks programs across Florida. Filter by county, region, or keyword.")}
+    body = f"""{page_hero("Statewide Field Trips & Homeschool Days", "Florida Homeschool Field Trips & Events", f"{len(entries)} recurring museum homeschool days, zoos, aquariums, national monuments, and Florida State Parks programs across Florida. Filter by county, region, or keyword.", show_verified=False)}
 <section class="section"><div class="wrap">
   <p class="verified">Last checked: {e(data["last_checked"])}. Schedules and registration requirements can change—confirm current dates and rates on each venue&rsquo;s official page before visiting.</p>
   <div class="ft-controls" role="region" aria-label="Filter field trips">
