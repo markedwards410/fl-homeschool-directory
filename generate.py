@@ -2046,6 +2046,8 @@ table.qf-compare thead a{color:#ffd97a}
 .progress-note p{margin:0}
 .tutor-code{max-width:100%;overflow:auto;white-space:pre-wrap;overflow-wrap:anywhere;background:#f3f5f7;color:#1f2a33;border:1px solid var(--line);border-radius:8px;padding:10px 12px;margin:8px 0 12px;font-size:.82rem;line-height:1.45}
 .tutor-quote{overflow-wrap:anywhere}
+.ai-tool-note{background:#f4faf9;border:1px solid #d4e8e5;border-radius:10px;padding:12px 16px;margin:0 0 24px}
+.ai-tool-note p{margin:0;color:#1f2a33;font-size:.97rem}
 /* AI illustrations */
 .ai-banner-inner{display:grid;grid-template-columns:minmax(0,1fr) 280px;gap:8px 24px;align-items:center}
 .ai-banner-copy{display:flex;align-items:center;justify-content:space-between;gap:8px 18px;flex-wrap:wrap;min-width:0}
@@ -3410,6 +3412,7 @@ def build_ai_page():
 <figure class="ai-hero-illustration"><picture><source type="image/webp" srcset="{url('assets/ai/hero.webp')}"><img src="{url('assets/ai/hero.jpg')}" alt="Illustration: a parent and child move from worry about AI to learning with it together." width="1280" height="720" decoding="async"></picture><figcaption>Illustration created with AI.</figcaption></figure>
 </div></section>
 <section class="section"><div class="wrap prose">
+<aside class="ai-tool-note" aria-label="Which AI tools work with this guide"><p>Our family uses <a href="https://grok.com" rel="noopener">Grok Bot</a> for our tutors and helpers, but the ideas and prompts here work with most AI assistants.</p></aside>
 <h2>If you&rsquo;re worried about AI, you&rsquo;re not alone</h2>
 <p>Many parents feel uneasy about AI, and the worries are reasonable. Will it help a child cheat? Will it add more screen time? What happens to personal information? What if it gives a wrong answer with confidence? Those are good questions, and they are a reason to stay involved, not a reason to ignore AI.</p>
 
