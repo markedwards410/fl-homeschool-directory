@@ -1867,8 +1867,8 @@ table.qf-compare thead a{color:#ffd97a}
 }
 @media(max-width:760px){.weekly-teaser{padding:26px 0}}
 @media(max-width:600px){
- .issue-hero .issue-jump{display:grid;grid-template-columns:repeat(4,auto);justify-content:center;gap:0}
- .issue-jump a{padding:4px 3px;font-size:.82rem;white-space:nowrap}
+ .issue-hero .issue-jump{display:flex;flex-wrap:wrap;justify-content:space-between;column-gap:6px}
+ .issue-jump a{padding:4px 1px;font-size:.82rem;white-space:nowrap}
  .issue-jump a+a::before{display:none}
 }
 @media(min-width:961px) and (max-width:1100px){
