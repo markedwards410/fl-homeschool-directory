@@ -587,9 +587,7 @@ table.qf-compare thead a{color:#ffd97a}
 .morning-timeline>li{margin:0 0 12px;padding-left:14px}
 .subject-block{background:#fff;border:1px solid var(--line);border-radius:12px;padding:4px 14px 8px}
 .subject-block>summary{cursor:pointer;font-weight:700;color:#12324a;padding:10px 0;min-height:44px}
-.subject-time{display:inline-block;margin-right:8px;color:#0b5a54;font-weight:700;font-size:.92rem}
 .tutor-quote{margin:10px 0;padding:4px 0 4px 14px;border-left:3px solid #0f766e;background:transparent}
 .tutor-turn{margin:0 0 10px}
 .tutor-turn .who{font-weight:700;color:#12324a}
 .takeaway{background:#fffaf0;border-radius:8px;padding:8px 12px}
-.drawing-missing{font-size:.95rem;color:#3d4c57}

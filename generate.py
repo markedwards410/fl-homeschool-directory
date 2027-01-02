@@ -2025,12 +2025,10 @@ table.qf-compare thead a{color:#ffd97a}
 .morning-timeline>li{margin:0 0 12px;padding-left:14px}
 .subject-block{background:#fff;border:1px solid var(--line);border-radius:12px;padding:4px 14px 8px}
 .subject-block>summary{cursor:pointer;font-weight:700;color:#12324a;padding:10px 0;min-height:44px}
-.subject-time{display:inline-block;margin-right:8px;color:#0b5a54;font-weight:700;font-size:.92rem}
 .tutor-quote{margin:10px 0;padding:4px 0 4px 14px;border-left:3px solid #0f766e;background:transparent}
 .tutor-turn{margin:0 0 10px}
 .tutor-turn .who{font-weight:700;color:#12324a}
 .takeaway{background:#fffaf0;border-radius:8px;padding:8px 12px}
-.drawing-missing{font-size:.95rem;color:#3d4c57}
 """
 
 JS = r"""(function(){
@@ -3330,7 +3328,7 @@ def build_ai_page():
         turn(child, "Draw a new character!"),
         turn(tutor, "Yay, I can&rsquo;t wait to meet someone new! When you&rsquo;re done, send me the picture and tell me their name and superpower!"),
         turn(child, "[She sends her drawing.]"),
-        turn(tutor, "Oh, she&rsquo;s adorable! I love her rosy pink cheeks, the tiny star sparkles in her eyes, and the swirly curl on her forehead. The purple fish-scale pattern and the fireworks bursting on her tail are perfect for New Year&rsquo;s. What&rsquo;s her name, and what&rsquo;s her superpower?"),
+        turn(tutor, "Oh, she&rsquo;s adorable! I love her rosy pink cheeks, the tiny sparkles in her eyes, and the swirly curl on her forehead. The purple fish-scale pattern and the fireworks bursting on her tail are perfect for New Year&rsquo;s. What&rsquo;s her name, and what&rsquo;s her superpower?"),
         turn(child, "She has a name, and she&rsquo;s the little sister of another character I made. She loves science and fireworks. Her superpowers are to make fireworks using her bare hands, and to make stuff float."),
         turn(tutor, "A science-loving cat who makes fireworks with her bare hands is the perfect New Year&rsquo;s character. Here&rsquo;s some real science she would love: every color in a firework comes from a different metal. When it gets super hot, it glows its own special color. (In real life, fireworks are only for grown-ups and trained experts.)"),
     ])
@@ -3370,6 +3368,9 @@ def build_ai_page():
 <p class="kicker">From our family</p>
 <h1>Homeschooling with AI</h1>
 <p class="lead">A calm guide for parents who are unsure about AI: the worries that make sense, how our family uses it with a parent in the loop, and a real morning with our AI tutor.</p>
+<!-- Hero illustration slot: add the image at /assets/ai/hero.png or /assets/ai/hero.webp, choose the matching source, and uncomment.
+<figure class="ai-hero-illustration"><img src="/assets/ai/hero.webp" alt="A parent and child learning to use AI as a tool" style="display:block;width:100%;height:auto;border-radius:12px;margin-top:20px"></figure>
+-->
 </div></section>
 <section class="section"><div class="wrap prose">
 <h2>If you&rsquo;re worried about AI, you&rsquo;re not alone</h2>
@@ -3412,7 +3413,7 @@ def build_ai_page():
 <h2 id="real-morning">A real morning with our AI tutor</h2>
 <p class="example-note">Lightly edited from one morning, January 1, 2027. Names have been removed: our daughter is called &ldquo;our daughter,&rdquo; the tutor is &ldquo;our tutor agent,&rdquo; and the characters she invented are described instead of named.</p>
 <div class="morning-summary">
-<p><strong>The morning in brief.</strong> From about 8:17 to 9:36 a.m. ET, our daughter checked in with our tutor agent and chose what to do next each time. The morning covered:</p>
+<p><strong>The morning in brief.</strong> Our daughter checked in with our tutor agent and chose what to do next each time. The morning covered:</p>
 <ul>
 <li><strong>Word of the day and a riddle.</strong> She picked the right meaning of &ldquo;resolution&rdquo; and solved a clock riddle without a clue.</li>
 <li><strong>Drawing a new character.</strong> She drew a science-loving cat and described its name and superpowers.</li>
@@ -3425,7 +3426,7 @@ def build_ai_page():
 <ol class="morning-timeline">
 <li>
 <details class="subject-block">
-<summary><span class="subject-time">8:17 a.m.</span> Word of the day and a riddle</summary>
+<summary>Word of the day and a riddle</summary>
 <p>The tutor started with the word &ldquo;resolution&rdquo; in a short story, then gave a New Year&rsquo;s riddle.</p>
 <div class="tutor-quote">{word}</div>
 <p class="takeaway"><strong>What a parent could see:</strong> she chose the meaning herself and solved the riddle without asking for a clue.</p>
@@ -3433,16 +3434,15 @@ def build_ai_page():
 </li>
 <li>
 <details class="subject-block">
-<summary><span class="subject-time">8:21 a.m.</span> Drawing a new character</summary>
+<summary>Drawing a new character</summary>
 <p>She chose to draw a new character, sent the picture, and then told the tutor its name, family, and superpowers. The tutor answered with a bit of real science about firework colors, and a reminder that real fireworks are for grown-ups.</p>
 <div class="tutor-quote">{drawing}</div>
-<p class="drawing-missing">Her drawing was part of this conversation. The image file was not available when this preview was prepared, so it is not shown here.</p>
 <p class="takeaway"><strong>What a parent could see:</strong> the tutor responded to her own drawing and ideas, and tied them to a science fact and a safety note.</p>
 </details>
 </li>
 <li>
 <details class="subject-block">
-<summary><span class="subject-time">9:09 a.m.</span> Science: the blue firework mystery</summary>
+<summary>Science: the blue firework mystery</summary>
 <p>She chose a science mystery next: which metal makes a bright blue firework.</p>
 <div class="tutor-quote">{science}</div>
 <p class="takeaway"><strong>What a parent could see:</strong> she solved it on the first try, and the tutor followed up by explaining why blue is hard to make.</p>
@@ -3450,7 +3450,7 @@ def build_ai_page():
 </li>
 <li>
 <details class="subject-block">
-<summary><span class="subject-time">9:11 a.m.</span> Math: the firework fraction puzzle</summary>
+<summary>Math: the firework fraction puzzle</summary>
 <p>Next she chose a math puzzle about fractions of 48 fireworks. She started with a wrong answer, talked through how she got it, and worked her way to 18.</p>
 <div class="tutor-quote">{fractions}</div>
 <p class="takeaway"><strong>What a parent could see:</strong> the tutor asked how she got her answer and gave hints instead of the answer, and she caught and fixed her own mistakes.</p>
@@ -3458,7 +3458,7 @@ def build_ai_page():
 </li>
 <li>
 <details class="subject-block">
-<summary><span class="subject-time">9:34 a.m.</span> Math: one more fraction puzzle</summary>
+<summary>Math: one more fraction puzzle</summary>
 <p>She asked for one more fraction puzzle, solved it on the first try, and then said goodbye.</p>
 <div class="tutor-quote">{second}</div>
 <p class="takeaway"><strong>What a parent could see:</strong> after struggling with the first fraction puzzle, she used the same idea correctly on the next one, and a parent could review the whole conversation.</p>
