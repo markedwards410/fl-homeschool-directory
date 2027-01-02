@@ -591,3 +591,24 @@ table.qf-compare thead a{color:#ffd97a}
 .tutor-turn{margin:0 0 10px}
 .tutor-turn .who{font-weight:700;color:#12324a}
 .takeaway{background:#fffaf0;border-radius:8px;padding:8px 12px}
+/* AI illustrations */
+.ai-banner-inner{display:grid;grid-template-columns:minmax(0,1fr) 280px;gap:8px 24px;align-items:center}
+.ai-banner-copy{display:flex;align-items:center;justify-content:space-between;gap:8px 18px;flex-wrap:wrap;min-width:0}
+.ai-banner-image{margin:0;min-width:0}
+.ai-banner-image img{display:block;width:100%;height:auto;border-radius:8px}
+.ai-banner-image figcaption,.ai-hero-illustration figcaption,.ai-example-drawing figcaption{font-size:.78rem;line-height:1.3;color:#3d4c57;margin-top:4px}
+.ai-banner-image figcaption{text-align:center}
+.ai-hero-illustration{margin:20px auto 0;max-width:880px}
+.ai-hero-illustration img{display:block;width:100%;height:auto;border-radius:12px}
+.ai-example-drawing{margin:14px auto;max-width:320px}
+.ai-example-drawing img{display:block;width:100%;height:auto;border-radius:10px}
+@media(max-width:760px){
+ .ai-banner-inner{grid-template-columns:minmax(0,1fr) 104px;gap:10px}
+ .ai-banner-copy{display:block}
+ .ai-banner p{font-size:.9rem;line-height:1.35;margin-bottom:4px}
+ .ai-banner-link{white-space:normal;font-size:.9rem}
+ .ai-banner-image figcaption{font-size:.65rem}
+}
+@media(max-width:360px){
+ .ai-banner-inner{grid-template-columns:minmax(0,1fr) 88px;gap:8px}
+}

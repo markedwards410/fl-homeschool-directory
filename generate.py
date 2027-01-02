@@ -377,6 +377,8 @@ def add_jsonld(path, content):
         data = _printables_jsonld()
     elif path.endswith("/index.html") and path[: -len("index.html")] in SUBPAGES:
         data = _subpage_jsonld(path[: -len("index.html")], _meta_description(content))
+    if data is not None and path == "ai/index.html":
+        data["@graph"][0]["image"] = SITE["base_url"] + "assets/ai/hero.jpg"
     if data is None or 'application/ld+json' in content:
         return content
     return content.replace("</head>", jsonld_script(data) + "\n</head>", 1)
@@ -464,6 +466,15 @@ def layout(path, title, description, body):
         for title, items in groups
     )
     canonical = SITE["base_url"] + path
+    ai_og_image = ""
+    if path == "ai/":
+        ai_og_image = (
+            '\n<meta property="og:image" content="' + e(SITE["base_url"] + "assets/ai/hero.jpg") + '">'
+            '\n<meta property="og:image:type" content="image/jpeg">'
+            '\n<meta property="og:image:width" content="1280">'
+            '\n<meta property="og:image:height" content="720">'
+            '\n<meta property="og:image:alt" content="Illustration: a parent and child move from worry about AI to learning with it together.">'
+        )
     return f"""<!doctype html>
 <html lang="en">
 <head>
@@ -477,7 +488,7 @@ def layout(path, title, description, body):
 <link rel="stylesheet" href="{url('assets/style.css')}">
 <meta property="og:title" content="{e(title)}">
 <meta property="og:description" content="{e(description)}">
-<meta property="og:type" content="website">
+<meta property="og:type" content="website">{ai_og_image}
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -906,8 +917,11 @@ def build_index(providers, evaluators, coops, curricula, counties=None, advanced
 <a href="{url('counties/')}">Browse all counties</a></div></details>
 </div></div></section>"""
     ai_banner = f"""<aside class="ai-banner" aria-label="Using AI with your kids"><div class="wrap ai-banner-inner">
+<div class="ai-banner-copy">
 <p>Worried about AI? You&rsquo;re not alone. Here&rsquo;s how our family uses it, with a parent always in the loop.</p>
 <a class="ai-banner-link" href="{url('ai/')}">See how we use AI</a>
+</div>
+<figure class="ai-banner-image"><picture><source type="image/webp" srcset="{url('assets/ai/hero.webp')}"><img src="{url('assets/ai/hero.jpg')}" alt="Illustration: a parent and child move from worry about AI to learning with it together." width="1280" height="720" decoding="async"></picture><figcaption>Illustration created with AI.</figcaption></figure>
 </div></aside>"""
     body = ai_banner + home_memory + f"""
 <section class="hero home-hero"><div class="wrap home-hero-layout">
@@ -2029,6 +2043,27 @@ table.qf-compare thead a{color:#ffd97a}
 .tutor-turn{margin:0 0 10px}
 .tutor-turn .who{font-weight:700;color:#12324a}
 .takeaway{background:#fffaf0;border-radius:8px;padding:8px 12px}
+/* AI illustrations */
+.ai-banner-inner{display:grid;grid-template-columns:minmax(0,1fr) 280px;gap:8px 24px;align-items:center}
+.ai-banner-copy{display:flex;align-items:center;justify-content:space-between;gap:8px 18px;flex-wrap:wrap;min-width:0}
+.ai-banner-image{margin:0;min-width:0}
+.ai-banner-image img{display:block;width:100%;height:auto;border-radius:8px}
+.ai-banner-image figcaption,.ai-hero-illustration figcaption,.ai-example-drawing figcaption{font-size:.78rem;line-height:1.3;color:#3d4c57;margin-top:4px}
+.ai-banner-image figcaption{text-align:center}
+.ai-hero-illustration{margin:20px auto 0;max-width:880px}
+.ai-hero-illustration img{display:block;width:100%;height:auto;border-radius:12px}
+.ai-example-drawing{margin:14px auto;max-width:320px}
+.ai-example-drawing img{display:block;width:100%;height:auto;border-radius:10px}
+@media(max-width:760px){
+ .ai-banner-inner{grid-template-columns:minmax(0,1fr) 104px;gap:10px}
+ .ai-banner-copy{display:block}
+ .ai-banner p{font-size:.9rem;line-height:1.35;margin-bottom:4px}
+ .ai-banner-link{white-space:normal;font-size:.9rem}
+ .ai-banner-image figcaption{font-size:.65rem}
+}
+@media(max-width:360px){
+ .ai-banner-inner{grid-template-columns:minmax(0,1fr) 88px;gap:8px}
+}
 """
 
 JS = r"""(function(){
@@ -3368,9 +3403,7 @@ def build_ai_page():
 <p class="kicker">From our family</p>
 <h1>Homeschooling with AI</h1>
 <p class="lead">A calm guide for parents who are unsure about AI: the worries that make sense, how our family uses it with a parent in the loop, and a real morning with our AI tutor.</p>
-<!-- Hero illustration slot: add the image at /assets/ai/hero.png or /assets/ai/hero.webp, choose the matching source, and uncomment.
-<figure class="ai-hero-illustration"><img src="/assets/ai/hero.webp" alt="A parent and child learning to use AI as a tool" style="display:block;width:100%;height:auto;border-radius:12px;margin-top:20px"></figure>
--->
+<figure class="ai-hero-illustration"><picture><source type="image/webp" srcset="{url('assets/ai/hero.webp')}"><img src="{url('assets/ai/hero.jpg')}" alt="Illustration: a parent and child move from worry about AI to learning with it together." width="1280" height="720" decoding="async"></picture><figcaption>Illustration created with AI.</figcaption></figure>
 </div></section>
 <section class="section"><div class="wrap prose">
 <h2>If you&rsquo;re worried about AI, you&rsquo;re not alone</h2>
@@ -3436,6 +3469,7 @@ def build_ai_page():
 <details class="subject-block">
 <summary>Drawing a new character</summary>
 <p>She chose to draw a new character, sent the picture, and then told the tutor its name, family, and superpowers. The tutor answered with a bit of real science about firework colors, and a reminder that real fireworks are for grown-ups.</p>
+<figure class="ai-example-drawing"><picture><source type="image/webp" srcset="{url('assets/ai-example/drawing.webp')}"><img src="{url('assets/ai-example/drawing.png')}" alt="Our daughter&rsquo;s digital drawing of a starry cat character." width="587" height="846" loading="lazy" decoding="async"></picture><figcaption>Her original character drawing, shared with her tutor agent.</figcaption></figure>
 <div class="tutor-quote">{drawing}</div>
 <p class="takeaway"><strong>What a parent could see:</strong> the tutor responded to her own drawing and ideas, and tied them to a science fact and a safety note.</p>
 </details>
