@@ -216,7 +216,7 @@ def _county_jsonld(county, evaluators):
 SUBPAGES = {
     "counties/": ("Browse Florida Counties", [("Counties", "counties/")]),
     "hillsborough-step-up-providers/": ("Hillsborough County Step Up & Homeschool Providers", [("Hillsborough County Step Up & Homeschool Providers", "hillsborough-step-up-providers/")]),
-    "florida-homeschool-evaluators/": ("Florida Homeschool Evaluators", [("Florida Homeschool Evaluators", "florida-homeschool-evaluators/")]),
+    "florida-homeschool-evaluators/": ("Florida Homeschool Evaluations & Evaluators", [("Florida Homeschool Evaluations & Evaluators", "florida-homeschool-evaluators/")]),
     "hillsborough-homeschool-coops/": ("Hillsborough Homeschool Co-ops & Groups", [("Hillsborough Homeschool Co-ops & Groups", "hillsborough-homeschool-coops/")]),
     "step-up-guide/": ("Step Up PEP & FES-UA Parent Guide", [("Step Up PEP & FES-UA Parent Guide", "step-up-guide/")]),
     "curricula/": ("Homeschool Curricula Options", [("Homeschool Curricula Options", "curricula/")]),
@@ -380,6 +380,10 @@ def add_jsonld(path, content):
         data = _subpage_jsonld(path[: -len("index.html")], _meta_description(content))
     if data is not None and path == "ai/index.html":
         data["@graph"][0]["image"] = SITE["base_url"] + "assets/ai/hero.jpg"
+    if path == "florida-homeschool-evaluators/index.html" and data is not None:
+        faq = {"@context": "https://schema.org", "@type": "FAQPage", "@id": SITE["base_url"] + "florida-homeschool-evaluators/#faq",
+               "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in EVALUATOR_FAQ]}
+        return content.replace("</head>", jsonld_script(data) + "\n" + jsonld_script(faq) + "\n</head>", 1)
     if path == "step-up-handbooks/index.html" and data is not None:
         faq = {"@context": "https://schema.org", "@type": "FAQPage", "@id": SITE["base_url"] + "step-up-handbooks/#faq",
                "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in STEP_UP_HANDBOOK_FAQ]}
@@ -1115,44 +1119,113 @@ def build_providers(providers):
     return layout("hillsborough-step-up-providers/", "Hillsborough County Step Up & Homeschool Providers", "Verified Hillsborough County and Tampa Bay homeschool providers, tutoring, enrichment, hybrid programs and sports, with Step Up for Students notes.", body)
 
 
-def build_evaluators(evaluators):
+EVALUATOR_FAQ = [
+    ("What is the Florida homeschool annual evaluation?",
+     "Florida Statute 1002.41(1)(f) requires a parent who maintains a home education program to provide for an annual educational evaluation that documents the student's demonstration of educational progress at a level commensurate with the student's ability. The parent selects the method and files a copy of the evaluation annually with the district school superintendent's office in the county where the student resides."),
+    ("What are the five Florida homeschool evaluation options?",
+     "Under section 1002.41(1)(f), the annual evaluation is one of these: a portfolio review and discussion with the student by a teacher the parent selects who holds a valid regular Florida certificate to teach academic subjects at the elementary or secondary level; a nationally normed student achievement test administered by a certified teacher; a state student assessment test used by the school district and administered by a certified teacher at a location and under testing conditions approved by the school district; an evaluation by an individual holding a valid, active license under section 490.003(7) or (8); or any other valid measurement tool mutually agreed upon by the district school superintendent and the parent."),
+    ("Who can evaluate a Florida homeschool portfolio?",
+     "For the portfolio option, the statute says the teacher is selected by the parent and must hold a valid regular Florida certificate to teach academic subjects at the elementary or secondary level. The Florida Department of Education provides a way to look up an educator's certificate. The parent chooses the evaluator."),
+    ("What should I bring to a Florida homeschool evaluation?",
+     "For a portfolio evaluation, the statute describes the portfolio as a log of educational activities made contemporaneously with the instruction that designates by title any reading materials used, plus samples of writings, worksheets, workbooks, or creative materials used or developed by the student. Ask the evaluator you choose which materials they want to see and how to send them. For a test option, ask the certified teacher administering the test what the student needs."),
+    ("Where do I file the annual evaluation?",
+     "The statute says the parent files a copy of the evaluation annually with the district school superintendent's office in the county where the student resides. Your county's home education office is listed on that county's page on this site."),
+    ("What happens if the evaluation does not show progress?",
+     "Section 1002.41(2) says the district school superintendent shall accept the results of the annual evaluation. If the student does not demonstrate educational progress at a level commensurate with the student's ability, the superintendent notifies the parent in writing. The parent has 1 year from receipt of that notice to provide remedial instruction, and the student is reevaluated at the end of that 1-year probationary period."),
+]
+
+
+def build_evaluators(evaluators, counties=None):
     cards = "\n".join(evaluator_card(v) for v in evaluators["listings"])
     formats = sorted({v["format"] for v in evaluators["listings"]})
-    body = page_hero("Florida statewide", "Florida Homeschool Evaluators",
-                     f"{len(evaluators['listings'])} evaluation services for the annual home education evaluation required by Florida law, with fees as listed on each site.")
+    counties = list(counties or [])
+    if not any(c.get("slug") == "hillsborough" for c in counties):
+        counties.append({"slug": "hillsborough", "name": "Hillsborough"})
+    county_links = "\n".join(
+        f'<li><a href="{url("counties/" + c["slug"] + "/")}#evaluators">{e(c["name"])} County</a></li>'
+        for c in sorted(counties, key=lambda c: c["name"])
+    )
+    faq_html = "\n".join(
+        f'<details class="faq-item"><summary>{e(q)}</summary><p>{e(a)}</p></details>' for q, a in EVALUATOR_FAQ
+    )
+    statute = e(STATUTE_1002_41)
+    body = page_hero("Florida statewide", "Florida Homeschool Evaluations & Evaluators",
+                     "A guide to the annual Florida homeschool evaluation: the five options under Florida Statute 1002.41, how to choose an evaluator, what to bring, and evaluation services with fees as listed on each site.")
     body += f"""
 <section class="section"><div class="wrap prose">
+<p class="muted small">Last checked Jan 2, 2027. Sources: <a href="{statute}" target="_blank" rel="noopener noreferrer">Florida Statute 1002.41</a> and each evaluator's own website.</p>
+<nav class="county-tabs" aria-label="On this page"><a class="county-tab" href="#what-is">What it is</a><a class="county-tab" href="#options">Five options</a><a class="county-tab" href="#choose">Choosing an evaluator</a><a class="county-tab" href="#bring">What to bring</a><a class="county-tab" href="#evaluators">Evaluators</a><a class="county-tab" href="#by-county">By county</a><a class="county-tab" href="#faq">FAQ</a></nav>
+
+<h2 id="what-is">What is the annual Florida homeschool evaluation?</h2>
+<p>Under <a href="{statute}" target="_blank" rel="noopener noreferrer">Florida Statute 1002.41(1)(f)</a>, a parent who maintains a registered home education program must provide for an annual educational evaluation that documents the student's demonstration of educational progress at a level commensurate with the student's ability. The parent selects the method of evaluation and files a copy of the evaluation annually with the district school superintendent's office in the county where the student resides.</p>
+<p>The same section requires the parent to keep a portfolio of records and materials, preserve it for 2 years, and make it available for inspection, if requested, by the district school superintendent or the superintendent's agent, upon 15 days' written notice. The statute also says nothing in the section requires the superintendent to inspect the portfolio.</p>
+
+<h2 id="options">The five evaluation options under Florida Statute 1002.41</h2>
+<p>Section 1002.41(1)(f) says the annual educational evaluation shall consist of one of the following:</p>
+<ol class="checklist">
+  <li><strong>Portfolio review by a certified teacher.</strong> A teacher selected by the parent evaluates the student's educational progress upon review of the portfolio and discussion with the student. The teacher must hold a valid regular Florida certificate to teach academic subjects at the elementary or secondary level.</li>
+  <li><strong>Nationally normed achievement test.</strong> The student takes any nationally normed student achievement test administered by a certified teacher.</li>
+  <li><strong>State student assessment.</strong> The student takes a state student assessment test used by the school district and administered by a certified teacher, at a location and under testing conditions approved by the school district.</li>
+  <li><strong>Licensed psychologist.</strong> The student is evaluated by an individual holding a valid, active license pursuant to the provisions of s. 490.003(7) or (8).</li>
+  <li><strong>Another agreed measurement tool.</strong> The student is evaluated with any other valid measurement tool as mutually agreed upon by the district school superintendent of the district in which the student resides and the student's parent.</li>
+</ol>
+<p>Read the official text: <a href="{statute}" target="_blank" rel="noopener noreferrer">Florida Statute 1002.41 on the Florida Senate site &#8599;</a>.</p>
+
 <h2>Florida Statute 1002.41: annual evaluation checklist</h2>
-<p>Under <a href="https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&amp;URL=1000-1099/1002/Sections/1002.41.html" target="_blank" rel="noopener noreferrer">Florida Statute 1002.41</a>, parents who run a registered <strong>home education program</strong> must keep a portfolio and provide for an annual educational evaluation. Here is the practical checklist:</p>
+<p>Under <a href="{statute}" target="_blank" rel="noopener noreferrer">Florida Statute 1002.41</a>, parents who run a registered <strong>home education program</strong> must keep a portfolio and provide for an annual educational evaluation. Here is the practical checklist:</p>
 <ul class="checklist">
   <li><strong>File a notice of intent</strong> with your district school superintendent within 30 days of starting your home education program.</li>
   <li><strong>Keep a portfolio</strong> with (1) a log of educational activities made as you go, listing reading materials by title, and (2) samples of writings, worksheets, workbooks, or creative materials.</li>
   <li><strong>Keep the portfolio for 2 years.</strong> Make it available for inspection only if the superintendent asks in writing, with 15 days' notice.</li>
-  <li><strong>Get an annual evaluation</strong> documenting progress at a level commensurate with your child's ability. You choose one of five methods:
-    <ol>
-      <li>A teacher you select, holding a valid regular Florida certificate to teach academic subjects at the elementary or secondary level, reviews the portfolio and talks with your child.</li>
-      <li>A nationally normed achievement test administered by a certified teacher.</li>
-      <li>A state student assessment used by the district, given by a certified teacher at a location and under conditions the district approves.</li>
-      <li>An evaluation by a person holding a valid, active license under s. 490.003(7) or (8) (a psychologist).</li>
-      <li>Any other valid measurement tool you and your district superintendent agree on.</li>
-    </ol>
-  </li>
+  <li><strong>Get an annual evaluation</strong> documenting progress at a level commensurate with your child's ability. You choose one of the five methods listed above.</li>
   <li><strong>File a copy of the evaluation</strong> each year with the superintendent's office in the county where your child lives.</li>
   <li><strong>When you finish home education,</strong> file a written notice of termination with the annual evaluation within 30 days.</li>
 </ul>
 <div class="note"><strong>PEP is different:</strong> Step Up's PEP Family Handbook says FTC-PEP students must take a norm-referenced test annually and submit results to Step Up, while home education students are evaluated annually using one of the five methods above and submit results to their school district. Several evaluators below note that a portfolio review does not meet the PEP testing requirement. Check your program's current handbook.</div>
 <p class="muted small">This is a plain-language summary, not legal advice. Confirm details with your district's home education office.</p>
+
+<h2 id="choose">How to choose an evaluator</h2>
+<ul class="checklist">
+  <li><strong>Start with the method.</strong> The statute lets the parent select the evaluation method. Decide whether a portfolio review, a nationally normed test, a state assessment, a licensed psychologist, or another tool agreed with the superintendent fits your child.</li>
+  <li><strong>Check the credential the option requires.</strong> For a portfolio review, the teacher must hold a valid regular Florida certificate to teach academic subjects at the elementary or secondary level. You can look up a Florida educator certificate through the Florida Department of Education.</li>
+  <li><strong>Pick a format that works for your family.</strong> The services listed below offer formats such as online portfolio upload, email, phone, live video, and in-person meetings. Each listing shows the format and location stated on that service's own site.</li>
+  <li><strong>Compare what each service says it includes.</strong> Listings show the fees and services each organization lists on its own website. Ask the evaluator what the fee covers, how the signed evaluation is delivered, and how long it takes.</li>
+  <li><strong>Ask what they need from you.</strong> Before you book, ask which portfolio materials or test arrangements they require, so you can prepare.</li>
+</ul>
+
+<h2 id="bring">What to bring to a portfolio evaluation</h2>
+<p>Section 1002.41(1)(d) says the portfolio must consist of:</p>
+<ul class="checklist">
+  <li>A log of educational activities that is made contemporaneously with the instruction and that designates by title any reading materials used.</li>
+  <li>Samples of any writings, worksheets, workbooks, or creative materials used or developed by the student.</li>
+</ul>
+<p>The parent determines the content of the portfolio. Individual evaluators may ask for materials in a particular format, such as an upload or an email, so check the evaluator's instructions before the evaluation. If you choose a testing option instead, the certified teacher who administers the test can tell you what the student needs on test day.</p>
 </div></section>
-<section class="section section-alt"><div class="wrap">
-<h2>Evaluators</h2>
+<section class="section section-alt" id="evaluators"><div class="wrap">
+<h2>Florida homeschool evaluators</h2>
 {filter_bar(formats, "Search evaluators (e.g. Tampa, online, video)")}
 <div class="grid grid-3 listings" id="listings">
 {cards}
 </div>
 <p class="empty" id="f-empty" hidden>No listings match. Try a different search.</p>
-<p class="muted small">Tip: you can verify a teacher's Florida certificate through the Florida Department of Education before booking.</p>
+<p class="muted small">Tip: you can look up a teacher's Florida certificate through the Florida Department of Education before booking.</p>
+</div></section>
+<section class="section"><div class="wrap prose">
+<h2 id="by-county">Florida homeschool evaluators by county</h2>
+<p>Each county page has an evaluators section with the evaluation services listed on this site, including statewide and virtual options, plus that county's home education office for filing the evaluation. Choose a county:</p>
+<ul class="county-link-list">
+{county_links}
+</ul>
+
+<h2 id="faq">Florida homeschool evaluation FAQ</h2>
+<div class="faq-list">
+{faq_html}
+</div>
+<p class="muted small">Last checked Jan 2, 2027. Source: <a href="{statute}" target="_blank" rel="noopener noreferrer">Florida Statute 1002.41</a>.</p>
 </div></section>"""
-    return layout("florida-homeschool-evaluators/", "Florida Homeschool Evaluators", "Florida homeschool annual portfolio evaluators with listed fees, plus a Florida Statute 1002.41 evaluation checklist. Verify an evaluator's active FLDOE educator certification directly.", body)
+    html_out = layout("florida-homeschool-evaluators/", "Florida Homeschool Evaluations & Evaluators",
+                      "Florida homeschool evaluation guide: the annual evaluation, the five options under Florida Statute 1002.41, how to choose an evaluator, what to bring, and evaluators listed by county.", body)
+    return html_out
 
 
 def build_coops(coops):
@@ -2256,6 +2329,10 @@ table.qf-compare thead a{color:#ffd97a}
 .faq-item{border:1px solid var(--line);border-radius:12px;background:#fff;margin:.6rem 0;padding:.2rem .9rem}
 .faq-item summary{cursor:pointer;font-weight:700;color:var(--navy);padding:.7rem 0;min-height:44px}
 .faq-item p{margin:.2rem 0 .8rem}
+.county-link-list{columns:3;column-gap:1.5rem;padding-left:1.1rem}
+.county-link-list li{break-inside:avoid;margin:.15rem 0}
+@media (max-width:860px){.county-link-list{columns:2}}
+@media (max-width:420px){.county-link-list{columns:1}}
 """
 
 JS = r"""(function(){
@@ -4585,7 +4662,7 @@ def main():
     for county in counties:
         write(f"counties/{county['slug']}/index.html", build_county_page(county, evaluators))
     write("hillsborough-step-up-providers/index.html", build_providers(providers))
-    write("florida-homeschool-evaluators/index.html", build_evaluators(evaluators))
+    write("florida-homeschool-evaluators/index.html", build_evaluators(evaluators, counties))
     write("hillsborough-homeschool-coops/index.html", build_coops(coops))
     write("step-up-guide/index.html", build_guide(curricula))
     write("step-up-handbooks/index.html", build_step_up_handbooks_page())
