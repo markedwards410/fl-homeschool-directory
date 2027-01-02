@@ -2117,6 +2117,14 @@ table.qf-compare thead a{color:#ffd97a}
 .listing.is-map-target{outline:3px solid var(--sun);outline-offset:2px}
 .map-popup a{font-weight:700}
 @media (max-width:720px){.county-map-canvas{height:240px}}
+.home-ed-box{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);padding:18px 20px;margin:0 0 18px}
+.home-ed-box h2{margin-top:0}
+.home-ed-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:12px}
+.home-ed-part{background:var(--cream);border:1px solid var(--line);border-radius:12px;padding:12px 14px;min-width:0;overflow-wrap:anywhere}
+.home-ed-part h3{margin:0 0 8px;font-size:1.05rem;color:var(--navy)}
+.home-ed-part p{margin:.35em 0}
+.home-ed-checked{margin:12px 0 0}
+@media (max-width:860px){.home-ed-grid{grid-template-columns:1fr}}
 """
 
 JS = r"""(function(){
@@ -3106,6 +3114,80 @@ def county_map_block(name):
 """
 
 
+def load_district_home_ed():
+    path = DATA / "district-home-ed.json"
+    if not path.exists():
+        return {}
+    with open(path, encoding="utf-8") as f:
+        return json.load(f)
+
+
+DISTRICT_HOME_ED = load_district_home_ed()
+FLDOE_HOME_ED_CONTACTS = "https://www.fldoe.org/schools/school-choice/home-edu/district-home-edu-contacts.stml"
+
+
+def _checked_label(iso):
+    try:
+        d = _Date.fromisoformat(iso)
+        return f"{['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'][d.month-1]} {d.day}, {d.year}"
+    except Exception:
+        return iso
+
+
+def home_education_box(county):
+    """'Home education in [County] County' box: district office, notice of intent, annual evaluation."""
+    slug, name = county["slug"], county["name"]
+    info = (DISTRICT_HOME_ED.get("counties") or {}).get(slug)
+    if not info:
+        return ""
+    fldoe = DISTRICT_HOME_ED.get("fldoe_contacts_url", FLDOE_HOME_ED_CONTACTS)
+    rows = [f"<p><strong>Office:</strong> {e(info['office_name'])}</p>"]
+    if info.get("contact_found_on_district_site", True):
+        if info.get("phone"):
+            rows.append(f"<p><strong>Phone:</strong> {e(info['phone'])}</p>")
+        if info.get("email"):
+            rows.append(f'<p><strong>Email:</strong> <a href="mailto:{e(info["email"])}">{e(info["email"])}</a></p>')
+        if info.get("email_note"):
+            rows.append(f'<p class="su-note">{e(info["email_note"])}</p>')
+    else:
+        rows.append(
+            '<p>We could not find a home education phone number or email on the district\'s own website. '
+            f'Contact the district through its website, or use the <a href="{e(fldoe)}" target="_blank" rel="noopener noreferrer">Florida Department of Education list of district home education contacts</a>.</p>'
+        )
+    links = []
+    if info.get("office_url"):
+        links.append(ext_link(info["office_url"], info.get("office_url_label") or "District home education page"))
+    if not info.get("contact_found_on_district_site", True):
+        links.append(ext_link(fldoe, "FDOE district home education contacts"))
+    src = info.get("source_url", "")
+    src_label = info.get("source_label") or "district site"
+    src_html = f'<a href="{e(src)}" target="_blank" rel="noopener noreferrer">{e(src_label)}</a>' if src else e(src_label)
+    checked = _checked_label(info.get("last_checked") or DISTRICT_HOME_ED.get("last_checked", ""))
+    ocps = " Orange County Public Schools (OCPS) runs the county's home education office." if slug == "orange" else ""
+    return f"""<div class="home-ed-box" id="home-education">
+  <h2>Home education in {e(name)} County</h2>
+  <p>How {e(name)} County families register a home education program, reach the school district's home education office, and meet the annual evaluation requirement.{ocps}</p>
+  <div class="home-ed-grid">
+    <div class="home-ed-part">
+      <h3>School district home education office</h3>
+      {''.join(rows)}
+      <div class="card-actions office-links">{''.join(links)}</div>
+    </div>
+    <div class="home-ed-part">
+      <h3>How to file the notice of intent</h3>
+      <p>{e(info.get("notice", ""))}</p>
+      <p class="muted small">Read the rule in <a href="{e(STATUTE_1002_41)}" target="_blank" rel="noopener noreferrer">Florida Statute 1002.41(1)(a)</a>.</p>
+    </div>
+    <div class="home-ed-part">
+      <h3>Annual evaluation</h3>
+      <p>Each year, the parent provides an annual educational evaluation showing progress at a level commensurate with the student's ability, chooses one of the five methods in Florida Statute 1002.41(1)(f), and files a copy with the district school superintendent's office. The five options are a portfolio review by a Florida-certified teacher, a nationally normed achievement test, a state assessment used by the district, an evaluation by a licensed psychologist, or another valid measurement tool agreed on with the superintendent.</p>
+      <p><a href="{url('florida-homeschool-evaluators/')}">Florida homeschool evaluation guide and evaluators</a></p>
+    </div>
+  </div>
+  <p class="muted small home-ed-checked">Last checked {e(checked)} · Source: {src_html}</p>
+</div>"""
+
+
 def build_county_page(county, evaluators=None):
     global SAVE_COUNTY, MAP_ACTIVE, MAP_GEO
     SAVE_COUNTY = (county["slug"], county["name"])
@@ -3190,13 +3272,12 @@ def build_county_page(county, evaluators=None):
 </div></section>
 
 <section class="section county-sec" id="office"><div class="wrap">
-  <h2>Official Home Education Office</h2>
-  {office_card(county.get("office", {}))}
+  {home_education_box(county)}
   <p><a href="{url('counties/')}">All counties</a> · <a href="mailto:hello@floridahomeschooldirectory.com">Suggest a listing or correction</a></p>
   {legacy}
 </div></section>
 """
-    html_out = layout(path, f"{name} County Homeschool Providers, Co-ops & Evaluators", f"Homeschool providers, co-ops, Florida evaluators, and the official Home Education office for {name} County, Florida.", body)
+    html_out = layout(path, f"{name} County Homeschool Providers, Co-ops & Evaluators", f"Homeschool providers, co-ops, and evaluators in {name} County, Florida. Home education office, notice of intent, and evaluations for {name} County homeschoolers.", body)
     if MAP_ACTIVE:
         html_out = html_out.replace("</body>", f'<script src="{url("assets/county-map.js")}" defer></script>\n</body>', 1)
     MAP_ACTIVE = False
