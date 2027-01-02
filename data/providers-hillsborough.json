@@ -100,7 +100,11 @@
       ],
       "step_up": "direct-pay",
       "step_up_note": "Site states: “Class Source is a Direct Provider for Step Up for Students Unique Abilities (FES-UA) scholarship and the Personalized Education Program (FTC-PEP).”",
-      "summary": "Registered 501(c)(3) Home Education Instructional Program serving Tampa-area homeschool families since 2008. Offers lecture and interactive group classes, vocational training, tutoring, coursework pacing, dual enrollment, and community, from a Christian perspective."
+      "summary": "Registered 501(c)(3) Home Education Instructional Program serving Tampa-area homeschool families since 2008. Offers lecture and interactive group classes, vocational training, tutoring, coursework pacing, dual enrollment, and community, from a Christian perspective.",
+      "street_address": "19501 Holly Ln",
+      "address_city": "Lutz",
+      "address_zip": "33548",
+      "address_source_url": "https://www.class-source.com/contact"
     },
     {
       "name": "Teddy Dupay Basketball Academy (TDBA)",
@@ -156,7 +160,11 @@
       ],
       "step_up": "direct-pay",
       "step_up_note": "Site states: “Tampa Bay HEAT is a Step Up Direct Pay Provider, and eligible in-person classes may be paid using Direct Pay funds.” Step Up funds must be reserved within 48 hours of registration.",
-      "summary": "Faith-based homeschool community supporting families since 2010, preschool through high school. Offers core classes, electives, STEAM, sports (competitive, recreational, and FHSAA), clubs, field trips, and socials. Family membership required for most programs."
+      "summary": "Faith-based homeschool community supporting families since 2010, preschool through high school. Offers core classes, electives, STEAM, sports (competitive, recreational, and FHSAA), clubs, field trips, and socials. Family membership required for most programs.",
+      "street_address": "1720 S St Cloud Ave",
+      "address_city": "Valrico",
+      "address_zip": "33594",
+      "address_source_url": "https://www.tampabayheat.org/about/"
     },
     {
       "name": "RISE Learning Studio",
@@ -174,7 +182,11 @@
       ],
       "step_up": "direct-pay",
       "step_up_note": "Site states: “As a direct pay provider for the Step Up PEP/UA scholarships and the AAA UA scholarship, we collect payments directly from your scholarship provider.”",
-      "summary": "Flexible hybrid learning for kindergarten through 12th grade homeschool students. Hybrid programs meet 2 days per week in person with at-home assignments; a part-time Nature and Field Studies program meets 3 days per month. Also offers assessments and portfolio review, including the NWEA MAP assessment."
+      "summary": "Flexible hybrid learning for kindergarten through 12th grade homeschool students. Hybrid programs meet 2 days per week in person with at-home assignments; a part-time Nature and Field Studies program meets 3 days per month. Also offers assessments and portfolio review, including the NWEA MAP assessment.",
+      "street_address": "5708 Lithia Pinecrest Rd",
+      "address_city": "Lithia",
+      "address_zip": "33547",
+      "address_source_url": "http://www.riselearningfl.org/about.html"
     },
     {
       "name": "Tampa Bay Community Homeschool",
@@ -314,7 +326,11 @@
       "step_up": "not-stated",
       "step_up_label": "Confirm in EMA / directly",
       "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
-      "summary": "Hyde Park music school offering voice, piano, guitar, and harp lessons, a Stretch & Sing group class, and recital performance opportunities."
+      "summary": "Hyde Park music school offering voice, piano, guitar, and harp lessons, a Stretch & Sing group class, and recital performance opportunities.",
+      "street_address": "1611 W Platt Street",
+      "address_city": "Tampa",
+      "address_zip": "33606",
+      "address_source_url": "https://www.theleopoldschool.com/directions.html"
     },
     {
       "name": "Rockatar Music Academy",
@@ -356,7 +372,11 @@
       "step_up": "mentions",
       "step_up_label": "Mentions Step Up For Students on its website",
       "step_up_note": "Mentions Step Up For Students on its website. Families should confirm eligibility in EMA.",
-      "summary": "Citrus Park music school offering piano, guitar, voice, and other music lessons for all ages, with instrument rentals and camps."
+      "summary": "Citrus Park music school offering piano, guitar, voice, and other music lessons for all ages, with instrument rentals and camps.",
+      "street_address": "6563 Gunn Hwy",
+      "address_city": "Tampa",
+      "address_zip": "33625",
+      "address_source_url": "https://citrusparkmusicschool.com/contact-us/"
     },
     {
       "name": "Riverview Piano Studio",
@@ -395,7 +415,11 @@
       "step_up": "mentions",
       "step_up_label": "Mentions Step Up For Students on its website",
       "step_up_note": "Mentions Step Up For Students on its website. Families should confirm eligibility in EMA.",
-      "summary": "Music school with a Tampa (Carrollwood) location and a Dunedin location, offering private lessons on most instruments, homeschool classes, online lessons, and summer camps."
+      "summary": "Music school with a Tampa (Carrollwood) location and a Dunedin location, offering private lessons on most instruments, homeschool classes, online lessons, and summer camps.",
+      "street_address": "11014 N Dale Mabry Hwy #504",
+      "address_city": "Tampa",
+      "address_zip": "33618",
+      "address_source_url": "https://creativekeysmusicschool.com/contact/"
     },
     {
       "name": "Excel Music School",
@@ -416,7 +440,11 @@
       "step_up": "not-stated",
       "step_up_label": "Confirm in EMA / directly",
       "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
-      "summary": "Music school offering in-person and online private lessons, classes, and ensembles, including piano, guitar, and drums, in Tampa and Wesley Chapel."
+      "summary": "Music school offering in-person and online private lessons, classes, and ensembles, including piano, guitar, and drums, in Tampa and Wesley Chapel.",
+      "street_address": "10353 Cross Creek Blvd",
+      "address_city": "Tampa",
+      "address_zip": "33647",
+      "address_source_url": "https://excelmusic.org/"
     },
     {
       "name": "Jessica's Piano Studio",
@@ -453,7 +481,11 @@
       "step_up": "not-stated",
       "step_up_label": "Confirm in EMA / directly",
       "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
-      "summary": "Youth choral organization for singers in grades 2 through 12, with auditions and performances."
+      "summary": "Youth choral organization for singers in grades 2 through 12, with auditions and performances.",
+      "street_address": "500 W Platt St",
+      "address_city": "Tampa",
+      "address_zip": "33606",
+      "address_source_url": "https://www.luminayouthchoirs.com/contact"
     },
     {
       "name": "Rose Guitar Lessons",
@@ -493,7 +525,11 @@
       "step_up": "not-stated",
       "step_up_label": "Confirm in EMA / directly",
       "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
-      "summary": "South Tampa music school offering personalized lessons in singing, piano, guitar, ukulele, drums, violin, and saxophone, plus homeschool group piano, lessons for 3-year-olds, and music camps."
+      "summary": "South Tampa music school offering personalized lessons in singing, piano, guitar, ukulele, drums, violin, and saxophone, plus homeschool group piano, lessons for 3-year-olds, and music camps.",
+      "street_address": "3411 S Dale Mabry Hwy Suite C",
+      "address_city": "Tampa",
+      "address_zip": "33629",
+      "address_source_url": "https://www.standoutschoolofmusic.com/"
     },
     {
       "name": "String Ensemble Academy",
@@ -514,7 +550,11 @@
       "step_up": "not-stated",
       "step_up_label": "Confirm in EMA / directly",
       "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
-      "summary": "South Tampa music school offering violin, viola, cello, and piano lessons for children, teens, and adults, through private lessons and classes."
+      "summary": "South Tampa music school offering violin, viola, cello, and piano lessons for children, teens, and adults, through private lessons and classes.",
+      "street_address": "1001 S MacDill Ave",
+      "address_city": "Tampa",
+      "address_zip": "33629",
+      "address_source_url": "https://www.stringensembleacademy.com/"
     },
     {
       "name": "Tampa Bay Music Academy",
@@ -534,7 +574,11 @@
       "step_up": "mentions",
       "step_up_label": "Mentions Step Up For Students on its website",
       "step_up_note": "Mentions Step Up For Students on its website. Families should confirm eligibility in EMA.",
-      "summary": "Lutz music academy offering private lessons including cello, drum, guitar, piano, saxophone, viola, and violin. Says it offers daytime lesson options for homeschool families."
+      "summary": "Lutz music academy offering private lessons including cello, drum, guitar, piano, saxophone, viola, and violin. Says it offers daytime lesson options for homeschool families.",
+      "street_address": "4941 Van Dyke Rd",
+      "address_city": "Lutz",
+      "address_zip": "33558",
+      "address_source_url": "https://tampabaymusicacademy.com/contact-us/"
     },
     {
       "name": "TRIBE Seminole Heights",
@@ -554,7 +598,11 @@
       "step_up": "not-stated",
       "step_up_label": "Confirm in EMA / directly",
       "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
-      "summary": "Nonprofit community center in Seminole Heights offering children's programs and family activities, a community closet, and lists of local resources for families."
+      "summary": "Nonprofit community center in Seminole Heights offering children's programs and family activities, a community closet, and lists of local resources for families.",
+      "street_address": "6111 N Central Ave",
+      "address_city": "Tampa",
+      "address_zip": "33604",
+      "address_source_url": "https://www.tribeseminoleheights.com/location-1"
     },
     {
       "name": "Allegro Grove Music (formerly Hallie's Studio)",
@@ -574,7 +622,11 @@
       "step_up": "mentions",
       "step_up_label": "Mentions Step Up For Students on its website",
       "step_up_note": "Mentions Step Up For Students on its website. Families should confirm eligibility in EMA.",
-      "summary": "Carrollwood studio, formerly Hallie's Studio, offering Music Together classes and Suzuki flute lessons."
+      "summary": "Carrollwood studio, formerly Hallie's Studio, offering Music Together classes and Suzuki flute lessons.",
+      "street_address": "15821 Knollview Dr",
+      "address_city": "Tampa",
+      "address_zip": "33624",
+      "address_source_url": "https://www.allegrogrovemusic.com/contact"
     },
     {
       "name": "iCasting Kids",
@@ -610,7 +662,11 @@
       "step_up": "not-stated",
       "step_up_label": "Confirm in EMA / directly",
       "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
-      "summary": "Youth ensemble acting and improvisational drama program at Stageworks Theatre, where students work with a master teacher and professional actor."
+      "summary": "Youth ensemble acting and improvisational drama program at Stageworks Theatre, where students work with a master teacher and professional actor.",
+      "street_address": "1120 E Kennedy Blvd Suite 151",
+      "address_city": "Tampa",
+      "address_zip": "33602",
+      "address_source_url": "https://stageworkstheatre.org/education/youth-ensemble-acting/"
     },
     {
       "name": "DeArmon CAST",
@@ -629,7 +685,11 @@
       "step_up": "not-stated",
       "step_up_label": "Confirm in EMA / directly",
       "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
-      "summary": "Family-friendly arts and performance program where children can explore singing, dancing, and acting."
+      "summary": "Family-friendly arts and performance program where children can explore singing, dancing, and acting.",
+      "street_address": "15402 N Nebraska Ave Ste 200",
+      "address_city": "Lutz",
+      "address_zip": "33549",
+      "address_source_url": "https://dearmoncast.com/about"
     },
     {
       "name": "Mary Jo's Performing Arts Academy",
@@ -650,7 +710,11 @@
       "step_up": "not-stated",
       "step_up_label": "Confirm in EMA / directly",
       "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
-      "summary": "Tampa performing arts academy offering classes in dance, acting, voice, and music."
+      "summary": "Tampa performing arts academy offering classes in dance, acting, voice, and music.",
+      "street_address": "15906 Mapledale Blvd",
+      "address_city": "Tampa",
+      "address_zip": "33624",
+      "address_source_url": "https://mjpaa.com/contact"
     },
     {
       "name": "Stagelights Performing Arts Center",
@@ -672,7 +736,11 @@
       "step_up": "not-stated",
       "step_up_label": "Confirm in EMA / directly",
       "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
-      "summary": "Northdale performing arts center offering classes, private lessons, and summer camps in dance, voice, acting, piano, and theater, plus musical productions."
+      "summary": "Northdale performing arts center offering classes, private lessons, and summer camps in dance, voice, acting, piano, and theater, plus musical productions.",
+      "street_address": "4920 Newkirk Dr Suite 8",
+      "address_city": "Tampa",
+      "address_zip": "33624",
+      "address_source_url": "https://www.stagelightspac.com/"
     },
     {
       "name": "Entertainment Revue",
@@ -691,7 +759,11 @@
       "step_up": "not-stated",
       "step_up_label": "Confirm in EMA / directly",
       "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
-      "summary": "South Tampa performing group for girls, with auditions and shows."
+      "summary": "South Tampa performing group for girls, with auditions and shows.",
+      "street_address": "2102 W Platt St Suite 100",
+      "address_city": "Tampa",
+      "address_zip": "33606",
+      "address_source_url": "https://www.entertainmentrevue.com/"
     },
     {
       "name": "Hands In Motion Music School & Productions",
@@ -709,7 +781,11 @@
       "step_up": "not-stated",
       "step_up_label": "Confirm in EMA / directly",
       "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
-      "summary": "Brandon music school that also runs a music production studio, offering music lessons and production services."
+      "summary": "Brandon music school that also runs a music production studio, offering music lessons and production services.",
+      "street_address": "501 Eichenfeld Dr Ste 101",
+      "address_city": "Brandon",
+      "address_zip": "33511",
+      "address_source_url": "https://www.handsinmotionmusic.com/contact"
     },
     {
       "name": "New Tampa Piano and Pedagogy Academy",
@@ -728,7 +804,11 @@
       "step_up": "not-stated",
       "step_up_label": "Confirm in EMA / directly",
       "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
-      "summary": "Piano lessons for students of all ages, serving New Tampa, Wesley Chapel, Temple Terrace, and nearby areas."
+      "summary": "Piano lessons for students of all ages, serving New Tampa, Wesley Chapel, Temple Terrace, and nearby areas.",
+      "street_address": "10691 Cross Creek Blvd",
+      "address_city": "Tampa",
+      "address_zip": "33647",
+      "address_source_url": "https://newtampappa.com/"
     },
     {
       "name": "Yellow Bird Studio",
@@ -749,7 +829,11 @@
       "step_up": "not-stated",
       "step_up_label": "Confirm in EMA / directly",
       "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
-      "summary": "Art studio offering art classes, summer camps, and schools-out camps, with studios in Tampa."
+      "summary": "Art studio offering art classes, summer camps, and schools-out camps, with studios in Tampa.",
+      "street_address": "3347 S West Shore Blvd",
+      "address_city": "Tampa",
+      "address_zip": "33629",
+      "address_source_url": "https://www.yellowbirdstudiotampa.com/"
     },
     {
       "name": "Vanessa's Art Studio (Vanessa Montenegro)",
@@ -831,7 +915,11 @@
       "step_up": "not-stated",
       "step_up_label": "Confirm in EMA / directly",
       "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
-      "summary": "Brandon art studio offering a classical drawing program for teens and pre-teens."
+      "summary": "Brandon art studio offering a classical drawing program for teens and pre-teens.",
+      "street_address": "330 Pauls Dr Suite 205",
+      "address_city": "Brandon",
+      "address_zip": "33511",
+      "address_source_url": "https://www.vosleryoungartistsstudio.com/"
     },
     {
       "name": "Twinkle Art Studio",
@@ -871,7 +959,11 @@
       "step_up": "not-stated",
       "step_up_label": "Confirm in EMA / directly",
       "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
-      "summary": "Martial arts school in Valrico teaching karate, jiu jitsu, aikijujutsu, Japanese sword, and tai chi, with kids classes for ages 4 and up. Serves Brandon, Bloomingdale, and FishHawk."
+      "summary": "Martial arts school in Valrico teaching karate, jiu jitsu, aikijujutsu, Japanese sword, and tai chi, with kids classes for ages 4 and up. Serves Brandon, Bloomingdale, and FishHawk.",
+      "street_address": "3335 Lithia Pinecrest Rd",
+      "address_city": "Valrico",
+      "address_zip": "33596",
+      "address_source_url": "https://fhmaa.com/"
     },
     {
       "name": "Torin Martial Arts",
@@ -891,7 +983,11 @@
       "step_up": "not-stated",
       "step_up_label": "Confirm in EMA / directly",
       "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
-      "summary": "Valrico martial arts academy offering classes for kids, teens, and adults that blend freestyle karate, kickboxing, and combat submission wrestling."
+      "summary": "Valrico martial arts academy offering classes for kids, teens, and adults that blend freestyle karate, kickboxing, and combat submission wrestling.",
+      "street_address": "3646 Lithia Pinecrest Rd",
+      "address_city": "Valrico",
+      "address_zip": "33596",
+      "address_source_url": "https://torinmartialarts.com/"
     },
     {
       "name": "Watermelon Swim",
@@ -911,7 +1007,11 @@
       "step_up": "mentions",
       "step_up_label": "Mentions Step Up For Students on its website",
       "step_up_note": "Mentions Step Up For Students on its website. Families should confirm eligibility in EMA.",
-      "summary": "Swim school offering classes for children, including Water Babies, parent-tot classes, learn-to-swim, and stroke development, with Hillsborough locations including Riverview, South Tampa, and Lutz."
+      "summary": "Swim school offering classes for children, including Water Babies, parent-tot classes, learn-to-swim, and stroke development, with Hillsborough locations including Riverview, South Tampa, and Lutz.",
+      "street_address": "10459 Gibsonton Dr",
+      "address_city": "Riverview",
+      "address_zip": "33578",
+      "address_source_url": "https://watermelonswim.com/"
     },
     {
       "name": "Apollo Beach Swim (Apollo Beach Recreation Center)",
@@ -929,7 +1029,11 @@
       "step_up": "not-stated",
       "step_up_label": "Confirm in EMA / directly",
       "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
-      "summary": "Swimming lessons and aquatics programs in Apollo Beach, including a swim team and water safety."
+      "summary": "Swimming lessons and aquatics programs in Apollo Beach, including a swim team and water safety.",
+      "street_address": "6520 Richies Way",
+      "address_city": "Apollo Beach",
+      "address_zip": "33572",
+      "address_source_url": "https://www.apollobeachswim.com/"
     },
     {
       "name": "Bay Area Gymnastics (Tampa Gymnastics Academy)",
@@ -947,7 +1051,11 @@
       "step_up": "not-stated",
       "step_up_label": "Confirm in EMA / directly",
       "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
-      "summary": "Gymnastics academy in the Westchase area of Tampa offering gymnastics classes."
+      "summary": "Gymnastics academy in the Westchase area of Tampa offering gymnastics classes.",
+      "street_address": "13341 W Hillsborough Ave",
+      "address_city": "Tampa",
+      "address_zip": "33635",
+      "address_source_url": "https://www.bayareagymnasticsfl.com/contact-us"
     },
     {
       "name": "LaFleur's Gymnastics & Little Flipper Swim School",
@@ -966,7 +1074,11 @@
       "step_up": "not-stated",
       "step_up_label": "Confirm in EMA / directly",
       "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
-      "summary": "Carrollwood facility offering gymnastics programs and Little Flipper Swim School."
+      "summary": "Carrollwood facility offering gymnastics programs and Little Flipper Swim School.",
+      "street_address": "10205 Anderson Rd",
+      "address_city": "Tampa",
+      "address_zip": "33624",
+      "address_source_url": "https://www.lafleurstampa.com/"
     },
     {
       "name": "Dance Quest International",
@@ -986,7 +1098,11 @@
       "step_up": "not-stated",
       "step_up_label": "Confirm in EMA / directly",
       "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
-      "summary": "Brandon dance studio offering ballet, jazz, tap, hip hop, acro, and more for ages 2 to adult, in the studio and at partner sites."
+      "summary": "Brandon dance studio offering ballet, jazz, tap, hip hop, acro, and more for ages 2 to adult, in the studio and at partner sites.",
+      "street_address": "853 Lithia Pinecrest Rd",
+      "address_city": "Brandon",
+      "address_zip": "33511",
+      "address_source_url": "https://dancequestintl.com/"
     },
     {
       "name": "Electric Motion Dance Studio",
@@ -1022,7 +1138,11 @@
       "step_up": "not-stated",
       "step_up_label": "Confirm in EMA / directly",
       "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
-      "summary": "Valrico dance academy offering classes for all skill levels, with a competition program."
+      "summary": "Valrico dance academy offering classes for all skill levels, with a competition program.",
+      "street_address": "1709 FL-60",
+      "address_city": "Valrico",
+      "address_zip": "33594",
+      "address_source_url": "https://www.judysdanceacademy.com/contact-us"
     },
     {
       "name": "Armetta's Grand Jete Studio of Dance",
@@ -1042,7 +1162,11 @@
       "step_up": "not-stated",
       "step_up_label": "Confirm in EMA / directly",
       "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
-      "summary": "Dance studio serving Apollo Beach, Ruskin, Riverview, and Sun City Center, offering ballet, tap, jazz, lyrical, and hip hop for ages 2 and up, plus creative dance for toddlers."
+      "summary": "Dance studio serving Apollo Beach, Ruskin, Riverview, and Sun City Center, offering ballet, tap, jazz, lyrical, and hip hop for ages 2 and up, plus creative dance for toddlers.",
+      "street_address": "6122 N US Hwy 41",
+      "address_city": "Apollo Beach",
+      "address_zip": "33572",
+      "address_source_url": "https://www.danceatgrandjete.com/"
     },
     {
       "name": "Victory Martial Arts Academy",
@@ -1063,7 +1187,11 @@
       "step_up": "not-stated",
       "step_up_label": "Confirm in EMA / directly",
       "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
-      "summary": "Martial arts academy for kids, teens, and adults with Hillsborough locations in Apollo Beach, Riverview, FishHawk, and Ruskin."
+      "summary": "Martial arts academy for kids, teens, and adults with Hillsborough locations in Apollo Beach, Riverview, FishHawk, and Ruskin.",
+      "street_address": "205 Apollo Beach Blvd",
+      "address_city": "Apollo Beach",
+      "address_zip": "33572",
+      "address_source_url": "https://www.vmadojo.com/"
     },
     {
       "name": "Ingram's Karate",
@@ -1084,7 +1212,11 @@
       "step_up": "mentions",
       "step_up_label": "Mentions Step Up For Students on its website",
       "step_up_note": "Mentions Step Up For Students on its website. Families should confirm eligibility in EMA.",
-      "summary": "Carrollwood karate school offering kids' karate, teen and adult classes, a competition team, an afterschool program, and summer camp."
+      "summary": "Carrollwood karate school offering kids' karate, teen and adult classes, a competition team, an afterschool program, and summer camp.",
+      "street_address": "11727 N Dale Mabry Hwy",
+      "address_city": "Tampa",
+      "address_zip": "33618",
+      "address_source_url": "https://www.ingramskarate.com/contact"
     },
     {
       "name": "Karate Champions Club",
@@ -1105,7 +1237,11 @@
       "step_up": "not-stated",
       "step_up_label": "Confirm in EMA / directly",
       "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
-      "summary": "Karate classes in the Temple Terrace area of Tampa for kids ages 4 and up, teens, and adults, plus after-school care and summer camp."
+      "summary": "Karate classes in the Temple Terrace area of Tampa for kids ages 4 and up, teens, and adults, plus after-school care and summer camp.",
+      "street_address": "10630 N 56th St #206",
+      "address_city": "Tampa",
+      "address_zip": "33617",
+      "address_source_url": "https://karatechampionsclub.com/"
     },
     {
       "name": "Carrollwood Black Belt Academy",
@@ -1124,7 +1260,11 @@
       "step_up": "not-stated",
       "step_up_label": "Confirm in EMA / directly",
       "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
-      "summary": "Carrollwood martial arts academy offering Tae Kwon Do, including an after-school program, and classes such as Little Dragons and Young Warriors."
+      "summary": "Carrollwood martial arts academy offering Tae Kwon Do, including an after-school program, and classes such as Little Dragons and Young Warriors.",
+      "street_address": "4125 Gunn Hwy",
+      "address_city": "Tampa",
+      "address_zip": "33618",
+      "address_source_url": "https://martialartstampa.com/contact/"
     },
     {
       "name": "Gracie PAC MMA",
@@ -1144,7 +1284,11 @@
       "step_up": "not-stated",
       "step_up_label": "Confirm in EMA / directly",
       "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
-      "summary": "Carrollwood martial arts school offering kids' martial arts, teens' martial arts, Brazilian Jiu-Jitsu, and adult MMA."
+      "summary": "Carrollwood martial arts school offering kids' martial arts, teens' martial arts, Brazilian Jiu-Jitsu, and adult MMA.",
+      "street_address": "5040 W Linebaugh Ave",
+      "address_city": "Tampa",
+      "address_zip": "33624",
+      "address_source_url": "https://graciepac.com/"
     },
     {
       "name": "Gracie Tampa",
@@ -1165,7 +1309,11 @@
       "step_up": "not-stated",
       "step_up_label": "Confirm in EMA / directly",
       "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
-      "summary": "Brazilian Jiu-Jitsu school with locations including South Tampa, Brandon, and Lutz, offering kids' jiu jitsu for ages 5 to 12."
+      "summary": "Brazilian Jiu-Jitsu school with locations including South Tampa, Brandon, and Lutz, offering kids' jiu jitsu for ages 5 to 12.",
+      "street_address": "2007 W Swann Ave Suite B",
+      "address_city": "Tampa",
+      "address_zip": "33606",
+      "address_source_url": "https://gracietampa.com/"
     },
     {
       "name": "Koenig Martial Arts",
@@ -1183,7 +1331,11 @@
       "step_up": "not-stated",
       "step_up_label": "Confirm in EMA / directly",
       "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
-      "summary": "Carrollwood martial arts school offering karate instruction."
+      "summary": "Carrollwood martial arts school offering karate instruction.",
+      "street_address": "5330 Ehrlich Rd Suite 114",
+      "address_city": "Tampa",
+      "address_zip": "33624",
+      "address_source_url": "https://www.koenigmartialarts.com/"
     },
     {
       "name": "New Tampa Karate",
@@ -1221,7 +1373,11 @@
       "step_up": "not-stated",
       "step_up_label": "Confirm in EMA / directly",
       "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
-      "summary": "South Tampa jiu-jitsu and MMA gym offering kids Brazilian Jiu-Jitsu."
+      "summary": "South Tampa jiu-jitsu and MMA gym offering kids Brazilian Jiu-Jitsu.",
+      "street_address": "4916 S Lois Ave",
+      "address_city": "Tampa",
+      "address_zip": "33611",
+      "address_source_url": "https://southtampajiujitsu.com/contact-us/"
     },
     {
       "name": "Tae Kwon Do Tampa",
@@ -1241,7 +1397,11 @@
       "step_up": "not-stated",
       "step_up_label": "Confirm in EMA / directly",
       "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
-      "summary": "Taekwondo programs for children and adults, including Little Tigers, kids, and teen classes, plus day programs, after-school pickup, and summer camp."
+      "summary": "Taekwondo programs for children and adults, including Little Tigers, kids, and teen classes, plus day programs, after-school pickup, and summer camp.",
+      "street_address": "9250 N 56th St",
+      "address_city": "Tampa",
+      "address_zip": "33617",
+      "address_source_url": "https://www.taekwondotampa.net/"
     },
     {
       "name": "Tampa Bay Tang Soo Do Center",
@@ -1259,7 +1419,11 @@
       "step_up": "not-stated",
       "step_up_label": "Confirm in EMA / directly",
       "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
-      "summary": "Traditional family martial arts center in Tampa offering Tang Soo Do classes."
+      "summary": "Traditional family martial arts center in Tampa offering Tang Soo Do classes.",
+      "street_address": "3310 W Cypress St Suite 201",
+      "address_city": "Tampa",
+      "address_zip": "33607",
+      "address_source_url": "https://tbtsdc.com/contact/"
     },
     {
       "name": "Traditional Taekwondo Center of South Tampa",
@@ -1280,7 +1444,11 @@
       "step_up": "not-stated",
       "step_up_label": "Confirm in EMA / directly",
       "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
-      "summary": "South Tampa school offering traditional taekwondo for children, teens, and adults, plus boxing, after school, and summer camp."
+      "summary": "South Tampa school offering traditional taekwondo for children, teens, and adults, plus boxing, after school, and summer camp.",
+      "street_address": "3605 Henderson Blvd",
+      "address_city": "Tampa",
+      "address_zip": "33609",
+      "address_source_url": "https://www.southtampataekwondo.com/"
     },
     {
       "name": "Westchase Impact Martial Arts",
@@ -1301,7 +1469,11 @@
       "step_up": "not-stated",
       "step_up_label": "Confirm in EMA / directly",
       "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
-      "summary": "Westchase martial arts school offering kids' taekwondo, after-school programs, and camps."
+      "summary": "Westchase martial arts school offering kids' taekwondo, after-school programs, and camps.",
+      "street_address": "13038 Race Track Rd",
+      "address_city": "Tampa",
+      "address_zip": "33626",
+      "address_source_url": "https://www.westchaseima.com/Contact-Us"
     },
     {
       "name": "Eric Dobsha Tennis",
@@ -1320,7 +1492,11 @@
       "step_up": "not-stated",
       "step_up_label": "Confirm in EMA / directly",
       "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
-      "summary": "Junior and adult tennis lessons in Tampa, Brandon, and Odessa, including beginner programs, private lessons, and high-performance training."
+      "summary": "Junior and adult tennis lessons in Tampa, Brandon, and Odessa, including beginner programs, private lessons, and high-performance training.",
+      "street_address": "405 Beverly Blvd",
+      "address_city": "Brandon",
+      "address_zip": "33511",
+      "address_source_url": "https://www.dobshatennis.com/"
     },
     {
       "name": "Supreme Fencing Academy",
@@ -1337,7 +1513,11 @@
       "step_up": "not-stated",
       "step_up_label": "Confirm in EMA / directly",
       "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
-      "summary": "Fencing academy in Tampa offering fencing classes and private lessons."
+      "summary": "Fencing academy in Tampa offering fencing classes and private lessons.",
+      "street_address": "11325 N Nebraska Ave",
+      "address_city": "Tampa",
+      "address_zip": "33612",
+      "address_source_url": "https://www.supremefencingacademy.com/"
     },
     {
       "name": "ARES BJJ Plant City",
@@ -1356,7 +1536,11 @@
       "step_up": "not-stated",
       "step_up_label": "Confirm in EMA / directly",
       "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
-      "summary": "Plant City martial arts school offering Brazilian Jiu-Jitsu, karate, kickboxing, and an afterschool program."
+      "summary": "Plant City martial arts school offering Brazilian Jiu-Jitsu, karate, kickboxing, and an afterschool program.",
+      "street_address": "601 Hitchcock St Suite 105",
+      "address_city": "Plant City",
+      "address_zip": "33563",
+      "address_source_url": "https://www.aresbjjplantcity.com/"
     },
     {
       "name": "Plant City Krav Maga",
@@ -1374,7 +1558,11 @@
       "step_up": "not-stated",
       "step_up_label": "Confirm in EMA / directly",
       "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
-      "summary": "Plant City self-defense and fitness school offering Krav Maga, including a Krav Maga for Kids program."
+      "summary": "Plant City self-defense and fitness school offering Krav Maga, including a Krav Maga for Kids program.",
+      "street_address": "1112 N Wheeler St",
+      "address_city": "Plant City",
+      "address_zip": "33563",
+      "address_source_url": "https://plantcitymaga.com/"
     },
     {
       "name": "Oliver Martial Arts Academy",
@@ -1392,7 +1580,11 @@
       "step_up": "not-stated",
       "step_up_label": "Confirm in EMA / directly",
       "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
-      "summary": "Riverview martial arts academy offering structured martial arts training for kids and adults."
+      "summary": "Riverview martial arts academy offering structured martial arts training for kids and adults.",
+      "street_address": "10835 Bloomingdale Ave",
+      "address_city": "Riverview",
+      "address_zip": "33578",
+      "address_source_url": "https://omakarate.com/"
     },
     {
       "name": "Ms. Emma's Swim and Survival Academy",
@@ -1410,7 +1602,10 @@
       "step_up": "not-stated",
       "step_up_label": "Confirm in EMA / directly",
       "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
-      "summary": "Swim school offering individualized swimming lessons for children 6 months and up, focused on water safety and survival skills."
+      "summary": "Swim school offering individualized swimming lessons for children 6 months and up, focused on water safety and survival skills.",
+      "street_address": "18050 Hunters Oak Ct",
+      "address_city": "Tampa",
+      "address_source_url": "https://msemmasswimacademy.com/"
     },
     {
       "name": "Blue Shark Swim School",
@@ -1427,7 +1622,11 @@
       "step_up": "not-stated",
       "step_up_label": "Confirm in EMA / directly",
       "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
-      "summary": "Tampa swim school offering swimming lessons for kids from age 4 through adults."
+      "summary": "Tampa swim school offering swimming lessons for kids from age 4 through adults.",
+      "street_address": "401 E Bearss Ave",
+      "address_city": "Tampa",
+      "address_zip": "33613",
+      "address_source_url": "https://www.bluesharkswimschool.com/"
     },
     {
       "name": "Macie's School of Dance and Yoga",
@@ -1444,7 +1643,11 @@
       "step_up": "not-stated",
       "step_up_label": "Confirm in EMA / directly",
       "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
-      "summary": "Plant City studio offering dance and yoga classes."
+      "summary": "Plant City studio offering dance and yoga classes.",
+      "street_address": "605 E Alexander St",
+      "address_city": "Plant City",
+      "address_zip": "33563",
+      "address_source_url": "https://www.maciesschoolofdance.com/"
     },
     {
       "name": "In The Breeze Ranch",
@@ -1462,7 +1665,11 @@
       "step_up": "not-stated",
       "step_up_label": "Confirm in EMA / directly",
       "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
-      "summary": "Citrus Park ranch offering horseback riding lessons and horse camp."
+      "summary": "Citrus Park ranch offering horseback riding lessons and horse camp.",
+      "street_address": "7539 Gardner Rd",
+      "address_city": "Tampa",
+      "address_zip": "33625",
+      "address_source_url": "https://inthebreezeranch.com/contact-us.html"
     },
     {
       "name": "Dream Athletics",
@@ -1480,7 +1687,11 @@
       "step_up": "mentions",
       "step_up_label": "Mentions Step Up For Students on its website",
       "step_up_note": "Mentions Step Up For Students on its website. Families should confirm eligibility in EMA.",
-      "summary": "Wimauma gym offering cheer, tumbling, and stunt classes, serving Apollo Beach, Riverview, Brandon, Ruskin, and surrounding communities."
+      "summary": "Wimauma gym offering cheer, tumbling, and stunt classes, serving Apollo Beach, Riverview, Brandon, Ruskin, and surrounding communities.",
+      "street_address": "707 W Lake Dr",
+      "address_city": "Wimauma",
+      "address_zip": "33598",
+      "address_source_url": "https://dream-athletics.com/"
     },
     {
       "name": "New Tampa Dance Theatre",
@@ -1498,7 +1709,11 @@
       "step_up": "not-stated",
       "step_up_label": "Confirm in EMA / directly",
       "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
-      "summary": "New Tampa dance studio offering professional dance training, established in 1995."
+      "summary": "New Tampa dance studio offering professional dance training, established in 1995.",
+      "street_address": "10701 Cross Creek Blvd",
+      "address_city": "Tampa",
+      "address_zip": "33647",
+      "address_source_url": "https://newtampadancetheatre.com/contact-us/"
     },
     {
       "name": "BSDA Dance Studio",
@@ -1520,7 +1735,11 @@
       "step_up": "not-stated",
       "step_up_label": "Confirm in EMA / directly",
       "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
-      "summary": "Dance studios in Tampa and Brandon offering ballet, tap, jazz, contemporary, hip hop, and more for children ages 18 months and older."
+      "summary": "Dance studios in Tampa and Brandon offering ballet, tap, jazz, contemporary, hip hop, and more for children ages 18 months and older.",
+      "street_address": "2011 Parsons Ave",
+      "address_city": "Seffner",
+      "address_zip": "33584",
+      "address_source_url": "https://www.bsdadancestudio.com/contactus"
     },
     {
       "name": "Ms. Lisa's Dance",
@@ -1540,7 +1759,11 @@
       "step_up": "not-stated",
       "step_up_label": "Confirm in EMA / directly",
       "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
-      "summary": "South Tampa studios offering dance, acro, and tumbling classes for ages 10 months to adult, including baby, toddler, preschool, and youth classes."
+      "summary": "South Tampa studios offering dance, acro, and tumbling classes for ages 10 months to adult, including baby, toddler, preschool, and youth classes.",
+      "street_address": "4535 S Dale Mabry Hwy",
+      "address_city": "Tampa",
+      "address_zip": "33611",
+      "address_source_url": "https://mslisasdancestudio.com/"
     },
     {
       "name": "Brucie Klay's Dance Center",
@@ -1558,7 +1781,11 @@
       "step_up": "not-stated",
       "step_up_label": "Confirm in EMA / directly",
       "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
-      "summary": "South Tampa dance center offering dance classes and summer camps."
+      "summary": "South Tampa dance center offering dance classes and summer camps.",
+      "street_address": "3601 S Manhattan Ave",
+      "address_city": "Tampa",
+      "address_zip": "33629",
+      "address_source_url": "https://brucieklays.com/"
     },
     {
       "name": "The Reading Coach",
@@ -1577,7 +1804,11 @@
       "step_up": "mentions",
       "step_up_label": "Mentions Step Up For Students on its website",
       "step_up_note": "Mentions Step Up For Students on its website. Families should confirm eligibility in EMA.",
-      "summary": "South Tampa reading tutoring practice focused on reading support, including for dyslexia and learning differences."
+      "summary": "South Tampa reading tutoring practice focused on reading support, including for dyslexia and learning differences.",
+      "street_address": "4230 S MacDill Ave Suite 226",
+      "address_city": "Tampa",
+      "address_zip": "33611",
+      "address_source_url": "https://www.theproreadingcoach.com/"
     },
     {
       "name": "Foxtail Learning",
@@ -1617,7 +1848,11 @@
       "step_up": "not-stated",
       "step_up_label": "Confirm in EMA / directly",
       "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
-      "summary": "Hands-on camp in Brandon for ages 5 to 12, with stations including LEGO engineering, STEM projects, robotics builds, and an optional Junior Bakers Lab."
+      "summary": "Hands-on camp in Brandon for ages 5 to 12, with stations including LEGO engineering, STEM projects, robotics builds, and an optional Junior Bakers Lab.",
+      "street_address": "3315 S Bryan Rd",
+      "address_city": "Brandon",
+      "address_zip": "33511",
+      "address_source_url": "https://brightbuilderscamp.com/"
     },
     {
       "name": "CodeFu Tampa",
@@ -1653,7 +1888,10 @@
       "step_up": "not-stated",
       "step_up_label": "Confirm in EMA / directly",
       "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
-      "summary": "Apollo Beach program offering robotics and science programs and camps for kids."
+      "summary": "Apollo Beach program offering robotics and science programs and camps for kids.",
+      "street_address": "232 Apollo Beach Blvd",
+      "address_city": "Apollo Beach",
+      "address_source_url": "http://funwithbots.com/"
     },
     {
       "name": "STEMSmarts Inc.",
@@ -1672,7 +1910,11 @@
       "step_up": "mentions",
       "step_up_label": "Mentions Step Up For Students on its website",
       "step_up_note": "Mentions Step Up For Students on its website. Families should confirm eligibility in EMA.",
-      "summary": "After-school STEAM robotics learning center in Lutz for children ages 6 to 16, offering robotics lessons, clubs, teams, camps, and workshops."
+      "summary": "After-school STEAM robotics learning center in Lutz for children ages 6 to 16, offering robotics lessons, clubs, teams, camps, and workshops.",
+      "street_address": "2705 Cordoba Ranch Blvd",
+      "address_city": "Lutz",
+      "address_zip": "33559",
+      "address_source_url": "https://www.stemsmartsinc.com/"
     },
     {
       "name": "Tampa Bay Tutors",
@@ -1709,7 +1951,10 @@
       "step_up": "not-stated",
       "step_up_label": "Confirm in EMA / directly",
       "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
-      "summary": "ABA therapy provider with a center in Valrico. Programs are developed by Board Certified Behavior Analysts."
+      "summary": "ABA therapy provider with a center in Valrico. Programs are developed by Board Certified Behavior Analysts.",
+      "street_address": "1590 Bloomingdale Ave",
+      "address_city": "Valrico",
+      "address_source_url": "https://treasuredheartsaba.com/florida-location/"
     },
     {
       "name": "Tampa Bay Institute for Music Therapy",
@@ -1744,7 +1989,11 @@
       "step_up": "not-stated",
       "step_up_label": "Confirm in EMA / directly",
       "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
-      "summary": "Pediatric therapy practice in Lutz offering speech therapy, feeding therapy, parent coaching, and caregiver classes."
+      "summary": "Pediatric therapy practice in Lutz offering speech therapy, feeding therapy, parent coaching, and caregiver classes.",
+      "street_address": "18926 N Dale Mabry Hwy Suite 102",
+      "address_city": "Lutz",
+      "address_zip": "33548",
+      "address_source_url": "https://www.thrivingjoy.com/"
     },
     {
       "name": "Family First Therapy, Inc.",
@@ -1762,7 +2011,11 @@
       "step_up": "mentions",
       "step_up_label": "Mentions Step Up For Students on its website",
       "step_up_note": "Mentions Step Up For Students on its website. Families should confirm eligibility in EMA.",
-      "summary": "Lutz practice offering pediatric speech and occupational therapy."
+      "summary": "Lutz practice offering pediatric speech and occupational therapy.",
+      "street_address": "207 Crystal Grove Blvd",
+      "address_city": "Lutz",
+      "address_zip": "33548",
+      "address_source_url": "https://www.familyfirsttherapyinc.com/contact/"
     },
     {
       "name": "Amazing Kidz Therapy, PLLC",
@@ -1780,7 +2033,11 @@
       "step_up": "not-stated",
       "step_up_label": "Confirm in EMA / directly",
       "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
-      "summary": "Brandon practice offering pediatric therapy, including occupational and speech therapy."
+      "summary": "Brandon practice offering pediatric therapy, including occupational and speech therapy.",
+      "street_address": "687 W Lumsden Rd",
+      "address_city": "Brandon",
+      "address_zip": "33511",
+      "address_source_url": "https://amazingkidztherapy.com/"
     },
     {
       "name": "Talk The Talk Pediatric Therapy",
@@ -1798,7 +2055,11 @@
       "step_up": "mentions",
       "step_up_label": "Mentions Step Up For Students on its website",
       "step_up_note": "Mentions Step Up For Students on its website. Families should confirm eligibility in EMA.",
-      "summary": "Apollo Beach practice offering pediatric speech and occupational therapy."
+      "summary": "Apollo Beach practice offering pediatric speech and occupational therapy.",
+      "street_address": "1312 Apollo Beach Blvd Suite M",
+      "address_city": "Apollo Beach",
+      "address_zip": "33572",
+      "address_source_url": "https://www.tttpediatrictherapy.com/"
     },
     {
       "name": "Chatterbug Pediatric Therapy",
@@ -1816,7 +2077,11 @@
       "step_up": "mentions",
       "step_up_label": "Mentions Step Up For Students on its website",
       "step_up_note": "Mentions Step Up For Students on its website. Families should confirm eligibility in EMA.",
-      "summary": "Pediatric speech therapy practice serving Riverview, Apollo Beach, and Ruskin, offering evaluations, speech and language therapy, and reading intervention."
+      "summary": "Pediatric speech therapy practice serving Riverview, Apollo Beach, and Ruskin, offering evaluations, speech and language therapy, and reading intervention.",
+      "street_address": "10028 Water Works Ln",
+      "address_city": "Riverview",
+      "address_zip": "33578",
+      "address_source_url": "https://www.chatbugtherapy.com/"
     },
     {
       "name": "Apollo Beach Therapy Center",
@@ -1834,7 +2099,11 @@
       "step_up": "not-stated",
       "step_up_label": "Confirm in EMA / directly",
       "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
-      "summary": "Apollo Beach center offering pediatric occupational and speech therapy, including indoor, outdoor, and aquatic therapy."
+      "summary": "Apollo Beach center offering pediatric occupational and speech therapy, including indoor, outdoor, and aquatic therapy.",
+      "street_address": "6520 Richies Way",
+      "address_city": "Apollo Beach",
+      "address_zip": "33572",
+      "address_source_url": "https://www.apollobeachtherapycenter.com/contact-us"
     },
     {
       "name": "Awesome Kids Therapy",

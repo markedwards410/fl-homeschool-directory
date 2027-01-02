@@ -137,7 +137,11 @@ def main():
     for kind, item in rows:
         key = f"{kind}:{slugify(item['name'])}"
         location = item.get("location") or ""
-        street, why = street_from(location)
+        published = (item.get("street_address") or "").strip()
+        if published:
+            street, why = published, None
+        else:
+            street, why = street_from(location)
         if not street:
             reason = why or "no-street-address"
             results[key] = {
@@ -151,7 +155,7 @@ def main():
             reasons[reason] = reasons.get(reason, 0) + 1
             continue
 
-        city = city_from(location, street)
+        city = (item.get("address_city") or "").strip() or city_from(location, street)
         query = f"{street}, {city}, FL"
         prev = cache.get(key)
         if prev and prev.get("query") == query and prev.get("status") == "geocoded":

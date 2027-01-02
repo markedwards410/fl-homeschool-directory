@@ -78,7 +78,11 @@
         "Lithia"
       ],
       "type": "Faith-based homeschool community",
-      "summary": "Faith-based homeschool community since 2010 with classes, sports, clubs, field trips, socials, and dances, preschool through high school. States it is a Step Up Direct Pay Provider for eligible in-person classes."
+      "summary": "Faith-based homeschool community since 2010 with classes, sports, clubs, field trips, socials, and dances, preschool through high school. States it is a Step Up Direct Pay Provider for eligible in-person classes.",
+      "street_address": "1720 S St Cloud Ave",
+      "address_city": "Valrico",
+      "address_zip": "33594",
+      "address_source_url": "https://www.tampabayheat.org/about/"
     },
     {
       "name": "Class Source of Tampa, Inc.",
@@ -89,7 +93,11 @@
         "Tampa"
       ],
       "type": "Home Education Instructional Program",
-      "summary": "501(c)(3) Home Education Instructional Program serving homeschooling families in Tampa since 2008, with group classes, vocational training, tutoring, dual enrollment, and community. States it is a Direct Provider for FES-UA and FTC-PEP."
+      "summary": "501(c)(3) Home Education Instructional Program serving homeschooling families in Tampa since 2008, with group classes, vocational training, tutoring, dual enrollment, and community. States it is a Direct Provider for FES-UA and FTC-PEP.",
+      "street_address": "19501 Holly Ln",
+      "address_city": "Lutz",
+      "address_zip": "33548",
+      "address_source_url": "https://www.class-source.com/contact"
     }
   ]
 }

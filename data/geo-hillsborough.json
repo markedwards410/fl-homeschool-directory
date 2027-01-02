@@ -3,14 +3,15 @@
   "note": "Build-time geocodes for listings with a public street address. City-only, county-only, and PO box listings are not pinned.",
   "counts": {
     "total": 106,
-    "geocoded": 10,
-    "no_street": 96,
+    "geocoded": 76,
+    "no_street": 28,
     "po_box": 0,
-    "dropped": 0,
-    "cached": 10
+    "dropped": 2,
+    "cached": 8
   },
   "reasons": {
-    "no-street-address": 96
+    "no-street-address": 28,
+    "no-match": 2
   },
   "listings": {
     "provider:wave-of-tampa-bay": {
@@ -55,7 +56,7 @@
       "name": "Class Source of Tampa, Inc.",
       "kind": "provider",
       "location": "Lutz (19501 Holly Lane)",
-      "query": "19501 Holly Lane, Lutz, FL",
+      "query": "19501 Holly Ln, Lutz, FL",
       "lat": 28.164937,
       "lng": -82.476104,
       "source": "census",
@@ -91,7 +92,7 @@
       "name": "Tampa Bay HEAT",
       "kind": "provider",
       "location": "Valrico (Homeschool Resource Center at Centerpoint Church, 1720 S. St. Cloud Ave)",
-      "query": "1720 S. St. Cloud Ave, Valrico, FL",
+      "query": "1720 S St Cloud Ave, Valrico, FL",
       "lat": 27.915074,
       "lng": -82.236211,
       "source": "census",
@@ -103,8 +104,13 @@
       "name": "RISE Learning Studio",
       "kind": "provider",
       "location": "Eastern Hillsborough County",
-      "status": "not-geocoded",
-      "reason": "no-street-address"
+      "query": "5708 Lithia Pinecrest Rd, Lithia, FL",
+      "lat": 27.859753,
+      "lng": -82.196763,
+      "source": "census",
+      "match_quality": "exact",
+      "matched_address": "5708 LITHIA PINECREST RD, LITHIA, FL, 33547",
+      "status": "geocoded"
     },
     "provider:tampa-bay-community-homeschool": {
       "name": "Tampa Bay Community Homeschool",
@@ -167,8 +173,13 @@
       "name": "The Leopold School of Music",
       "kind": "provider",
       "location": "Tampa (Hyde Park)",
-      "status": "not-geocoded",
-      "reason": "no-street-address"
+      "query": "1611 W Platt Street, Tampa, FL",
+      "lat": 27.941865,
+      "lng": -82.47595,
+      "source": "census",
+      "match_quality": "exact",
+      "matched_address": "1611 W PLATT ST, TAMPA, FL, 33606",
+      "status": "geocoded"
     },
     "provider:rockatar-music-academy": {
       "name": "Rockatar Music Academy",
@@ -181,8 +192,13 @@
       "name": "Citrus Park Music School",
       "kind": "provider",
       "location": "Tampa (Citrus Park)",
-      "status": "not-geocoded",
-      "reason": "no-street-address"
+      "query": "6563 Gunn Hwy, Tampa, FL",
+      "lat": 28.065519,
+      "lng": -82.560943,
+      "source": "census",
+      "match_quality": "exact",
+      "matched_address": "6563 GUNN HWY, TAMPA, FL, 33625",
+      "status": "geocoded"
     },
     "provider:riverview-piano-studio": {
       "name": "Riverview Piano Studio",
@@ -195,15 +211,25 @@
       "name": "Creative Keys Music School",
       "kind": "provider",
       "location": "Tampa (Carrollwood)",
-      "status": "not-geocoded",
-      "reason": "no-street-address"
+      "query": "11014 N Dale Mabry Hwy #504, Tampa, FL",
+      "lat": 28.050088,
+      "lng": -82.504441,
+      "source": "census",
+      "match_quality": "exact",
+      "matched_address": "11014 N DALE MABRY HWY, TAMPA, FL, 33618",
+      "status": "geocoded"
     },
     "provider:excel-music-school": {
       "name": "Excel Music School",
       "kind": "provider",
       "location": "Tampa (New Tampa)",
-      "status": "not-geocoded",
-      "reason": "no-street-address"
+      "query": "10353 Cross Creek Blvd, Tampa, FL",
+      "lat": 28.144737,
+      "lng": -82.313054,
+      "source": "census",
+      "match_quality": "exact",
+      "matched_address": "10353 CROSS CREEK BLVD, TAMPA, FL, 33647",
+      "status": "geocoded"
     },
     "provider:jessica-s-piano-studio": {
       "name": "Jessica's Piano Studio",
@@ -216,8 +242,13 @@
       "name": "Lumina Youth Choirs",
       "kind": "provider",
       "location": "Tampa (Hyde Park)",
-      "status": "not-geocoded",
-      "reason": "no-street-address"
+      "query": "500 W Platt St, Tampa, FL",
+      "lat": 27.941634,
+      "lng": -82.464944,
+      "source": "census",
+      "match_quality": "exact",
+      "matched_address": "500 W PLATT ST, TAMPA, FL, 33606",
+      "status": "geocoded"
     },
     "provider:rose-guitar-lessons": {
       "name": "Rose Guitar Lessons",
@@ -230,36 +261,61 @@
       "name": "Stand Out School of Music",
       "kind": "provider",
       "location": "Tampa (South Tampa)",
-      "status": "not-geocoded",
-      "reason": "no-street-address"
+      "query": "3411 S Dale Mabry Hwy Suite C, Tampa, FL",
+      "lat": 27.912372,
+      "lng": -82.506146,
+      "source": "census",
+      "match_quality": "exact",
+      "matched_address": "3411 S DALE MABRY HWY, TAMPA, FL, 33629",
+      "status": "geocoded"
     },
     "provider:string-ensemble-academy": {
       "name": "String Ensemble Academy",
       "kind": "provider",
       "location": "Tampa (South Tampa)",
-      "status": "not-geocoded",
-      "reason": "no-street-address"
+      "query": "1001 S MacDill Ave, Tampa, FL",
+      "lat": 27.933765,
+      "lng": -82.493406,
+      "source": "census",
+      "match_quality": "exact",
+      "matched_address": "1001 S MACDILL AVE, TAMPA, FL, 33629",
+      "status": "geocoded"
     },
     "provider:tampa-bay-music-academy": {
       "name": "Tampa Bay Music Academy",
       "kind": "provider",
       "location": "Lutz",
-      "status": "not-geocoded",
-      "reason": "no-street-address"
+      "query": "4941 Van Dyke Rd, Lutz, FL",
+      "lat": 28.127891,
+      "lng": -82.521821,
+      "source": "census",
+      "match_quality": "exact",
+      "matched_address": "4941 VAN DYKE RD, LUTZ, FL, 33558",
+      "status": "geocoded"
     },
     "provider:tribe-seminole-heights": {
       "name": "TRIBE Seminole Heights",
       "kind": "provider",
       "location": "Tampa (Seminole Heights)",
-      "status": "not-geocoded",
-      "reason": "no-street-address"
+      "query": "6111 N Central Ave, Tampa, FL",
+      "lat": 28.002594,
+      "lng": -82.455311,
+      "source": "census",
+      "match_quality": "exact",
+      "matched_address": "6111 N CENTRAL AVE, TAMPA, FL, 33604",
+      "status": "geocoded"
     },
     "provider:allegro-grove-music-formerly-hallie-s-studio": {
       "name": "Allegro Grove Music (formerly Hallie's Studio)",
       "kind": "provider",
       "location": "Tampa (Carrollwood)",
-      "status": "not-geocoded",
-      "reason": "no-street-address"
+      "query": "15821 Knollview Dr, Tampa, FL",
+      "lat": 28.09375,
+      "lng": -82.509574,
+      "source": "census",
+      "match_quality": "exact",
+      "matched_address": "15821 KNOLLVIEW DR, TAMPA, FL, 33624",
+      "status": "geocoded"
     },
     "provider:icasting-kids": {
       "name": "iCasting Kids",
@@ -272,57 +328,97 @@
       "name": "Stageworks Theatre (Youth Ensemble Acting)",
       "kind": "provider",
       "location": "Tampa",
-      "status": "not-geocoded",
-      "reason": "no-street-address"
+      "query": "1120 E Kennedy Blvd Suite 151, Tampa, FL",
+      "lat": 27.950619,
+      "lng": -82.447613,
+      "source": "census",
+      "match_quality": "exact",
+      "matched_address": "1120 E KENNEDY BLVD, TAMPA, FL, 33602",
+      "status": "geocoded"
     },
     "provider:dearmon-cast": {
       "name": "DeArmon CAST",
       "kind": "provider",
       "location": "Lutz",
-      "status": "not-geocoded",
-      "reason": "no-street-address"
+      "query": "15402 N Nebraska Ave Ste 200, Lutz, FL",
+      "lat": 28.091394,
+      "lng": -82.451506,
+      "source": "census",
+      "match_quality": "exact",
+      "matched_address": "15402 N NEBRASKA AVE, LUTZ, FL, 33549",
+      "status": "geocoded"
     },
     "provider:mary-jo-s-performing-arts-academy": {
       "name": "Mary Jo's Performing Arts Academy",
       "kind": "provider",
       "location": "Tampa (Northdale/Carrollwood)",
-      "status": "not-geocoded",
-      "reason": "no-street-address"
+      "query": "15906 Mapledale Blvd, Tampa, FL",
+      "lat": 28.09849,
+      "lng": -82.50532,
+      "source": "census",
+      "match_quality": "exact",
+      "matched_address": "15906 MAPLEDALE BLVD, TAMPA, FL, 33624",
+      "status": "geocoded"
     },
     "provider:stagelights-performing-arts-center": {
       "name": "Stagelights Performing Arts Center",
       "kind": "provider",
       "location": "Tampa (Northdale)",
-      "status": "not-geocoded",
-      "reason": "no-street-address"
+      "query": "4920 Newkirk Dr Suite 8, Tampa, FL",
+      "lat": 28.105821,
+      "lng": -82.531184,
+      "source": "census",
+      "match_quality": "exact",
+      "matched_address": "4920 NEWKIRK DR, TAMPA, FL, 33624",
+      "status": "geocoded"
     },
     "provider:entertainment-revue": {
       "name": "Entertainment Revue",
       "kind": "provider",
       "location": "Tampa (South Tampa)",
-      "status": "not-geocoded",
-      "reason": "no-street-address"
+      "query": "2102 W Platt St Suite 100, Tampa, FL",
+      "lat": 27.941828,
+      "lng": -82.481007,
+      "source": "census",
+      "match_quality": "exact",
+      "matched_address": "2102 W PLATT ST, TAMPA, FL, 33606",
+      "status": "geocoded"
     },
     "provider:hands-in-motion-music-school-productions": {
       "name": "Hands In Motion Music School & Productions",
       "kind": "provider",
       "location": "Brandon",
-      "status": "not-geocoded",
-      "reason": "no-street-address"
+      "query": "501 Eichenfeld Dr Ste 101, Brandon, FL",
+      "lat": 27.9326,
+      "lng": -82.291777,
+      "source": "census",
+      "match_quality": "exact",
+      "matched_address": "501 EICHENFELD DR, BRANDON, FL, 33511",
+      "status": "geocoded"
     },
     "provider:new-tampa-piano-and-pedagogy-academy": {
       "name": "New Tampa Piano and Pedagogy Academy",
       "kind": "provider",
       "location": "Tampa (New Tampa)",
-      "status": "not-geocoded",
-      "reason": "no-street-address"
+      "query": "10691 Cross Creek Blvd, Tampa, FL",
+      "lat": 28.145052,
+      "lng": -82.303877,
+      "source": "census",
+      "match_quality": "exact",
+      "matched_address": "10691 CROSS CREEK BLVD, TAMPA, FL, 33647",
+      "status": "geocoded"
     },
     "provider:yellow-bird-studio": {
       "name": "Yellow Bird Studio",
       "kind": "provider",
       "location": "Tampa (South Tampa / Seminole Heights)",
-      "status": "not-geocoded",
-      "reason": "no-street-address"
+      "query": "3347 S West Shore Blvd, Tampa, FL",
+      "lat": 27.914373,
+      "lng": -82.526762,
+      "source": "census",
+      "match_quality": "exact",
+      "matched_address": "3347 S WEST SHORE BLVD, TAMPA, FL, 33629",
+      "status": "geocoded"
     },
     "provider:vanessa-s-art-studio-vanessa-montenegro": {
       "name": "Vanessa's Art Studio (Vanessa Montenegro)",
@@ -349,8 +445,13 @@
       "name": "Vosler Young Artists' Studio",
       "kind": "provider",
       "location": "Brandon",
-      "status": "not-geocoded",
-      "reason": "no-street-address"
+      "query": "330 Pauls Dr Suite 205, Brandon, FL",
+      "lat": 27.932374,
+      "lng": -82.302149,
+      "source": "census",
+      "match_quality": "exact",
+      "matched_address": "330 PAULS DR, BRANDON, FL, 33511",
+      "status": "geocoded"
     },
     "provider:twinkle-art-studio": {
       "name": "Twinkle Art Studio",
@@ -363,50 +464,85 @@
       "name": "FishHawk Martial Arts Academy",
       "kind": "provider",
       "location": "Valrico / Lithia (FishHawk)",
-      "status": "not-geocoded",
-      "reason": "no-street-address"
+      "query": "3335 Lithia Pinecrest Rd, Valrico, FL",
+      "lat": 27.894817,
+      "lng": -82.244748,
+      "source": "census",
+      "match_quality": "exact",
+      "matched_address": "3335 LITHIA PINECREST RD, VALRICO, FL, 33596",
+      "status": "geocoded"
     },
     "provider:torin-martial-arts": {
       "name": "Torin Martial Arts",
       "kind": "provider",
       "location": "Valrico",
-      "status": "not-geocoded",
-      "reason": "no-street-address"
+      "query": "3646 Lithia Pinecrest Rd, Valrico, FL",
+      "lat": 27.887715,
+      "lng": -82.23747,
+      "source": "census",
+      "match_quality": "exact",
+      "matched_address": "3646 LITHIA PINECREST RD, VALRICO, FL, 33596",
+      "status": "geocoded"
     },
     "provider:watermelon-swim": {
       "name": "Watermelon Swim",
       "kind": "provider",
       "location": "Riverview / Tampa / Lutz",
-      "status": "not-geocoded",
-      "reason": "no-street-address"
+      "query": "10459 Gibsonton Dr, Riverview, FL",
+      "lat": 27.856951,
+      "lng": -82.328521,
+      "source": "census",
+      "match_quality": "exact",
+      "matched_address": "10459 GIBSONTON DR, RIVERVIEW, FL, 33578",
+      "status": "geocoded"
     },
     "provider:apollo-beach-swim-apollo-beach-recreation-center": {
       "name": "Apollo Beach Swim (Apollo Beach Recreation Center)",
       "kind": "provider",
       "location": "Apollo Beach",
-      "status": "not-geocoded",
-      "reason": "no-street-address"
+      "query": "6520 Richies Way, Apollo Beach, FL",
+      "lat": 27.775931,
+      "lng": -82.403296,
+      "source": "census",
+      "match_quality": "exact",
+      "matched_address": "6520 RICHIES WAY, APOLLO BEACH, FL, 33572",
+      "status": "geocoded"
     },
     "provider:bay-area-gymnastics-tampa-gymnastics-academy": {
       "name": "Bay Area Gymnastics (Tampa Gymnastics Academy)",
       "kind": "provider",
       "location": "Tampa (Westchase)",
-      "status": "not-geocoded",
-      "reason": "no-street-address"
+      "query": "13341 W Hillsborough Ave, Tampa, FL",
+      "lat": 28.03037,
+      "lng": -82.639623,
+      "source": "census",
+      "match_quality": "exact",
+      "matched_address": "13341 W HILLSBOROUGH AVE, TAMPA, FL, 33635",
+      "status": "geocoded"
     },
     "provider:lafleur-s-gymnastics-little-flipper-swim-school": {
       "name": "LaFleur's Gymnastics & Little Flipper Swim School",
       "kind": "provider",
       "location": "Tampa (Carrollwood)",
-      "status": "not-geocoded",
-      "reason": "no-street-address"
+      "query": "10205 Anderson Rd, Tampa, FL",
+      "lat": 28.040493,
+      "lng": -82.541888,
+      "source": "census",
+      "match_quality": "exact",
+      "matched_address": "10205 ANDERSON RD, TAMPA, FL, 33624",
+      "status": "geocoded"
     },
     "provider:dance-quest-international": {
       "name": "Dance Quest International",
       "kind": "provider",
       "location": "Brandon",
-      "status": "not-geocoded",
-      "reason": "no-street-address"
+      "query": "853 Lithia Pinecrest Rd, Brandon, FL",
+      "lat": 27.925123,
+      "lng": -82.27206,
+      "source": "census",
+      "match_quality": "exact",
+      "matched_address": "853 LITHIA PINECREST RD, BRANDON, FL, 33511",
+      "status": "geocoded"
     },
     "provider:electric-motion-dance-studio": {
       "name": "Electric Motion Dance Studio",
@@ -419,64 +555,109 @@
       "name": "Judy's Dance Academy",
       "kind": "provider",
       "location": "Valrico",
-      "status": "not-geocoded",
-      "reason": "no-street-address"
+      "query": "1709 FL-60, Valrico, FL",
+      "lat": 27.9378,
+      "lng": -82.259419,
+      "source": "census",
+      "match_quality": "exact",
+      "matched_address": "1709 STATE HWY 60, VALRICO, FL, 33594",
+      "status": "geocoded"
     },
     "provider:armetta-s-grand-jete-studio-of-dance": {
       "name": "Armetta's Grand Jete Studio of Dance",
       "kind": "provider",
       "location": "Apollo Beach",
-      "status": "not-geocoded",
-      "reason": "no-street-address"
+      "query": "6122 N US Hwy 41, Apollo Beach, FL",
+      "lat": 27.766129,
+      "lng": -82.393717,
+      "source": "census",
+      "match_quality": "exact",
+      "matched_address": "6122 N US HWY 41, APOLLO BEACH, FL, 33572",
+      "status": "geocoded"
     },
     "provider:victory-martial-arts-academy": {
       "name": "Victory Martial Arts Academy",
       "kind": "provider",
       "location": "Apollo Beach / Riverview / Lithia / Ruskin",
-      "status": "not-geocoded",
-      "reason": "no-street-address"
+      "query": "205 Apollo Beach Blvd, Apollo Beach, FL",
+      "lat": 27.770613,
+      "lng": -82.394033,
+      "source": "census",
+      "match_quality": "exact",
+      "matched_address": "205 APOLLO BEACH BLVD, APOLLO BEACH, FL, 33572",
+      "status": "geocoded"
     },
     "provider:ingram-s-karate": {
       "name": "Ingram's Karate",
       "kind": "provider",
       "location": "Tampa (Carrollwood)",
-      "status": "not-geocoded",
-      "reason": "no-street-address"
+      "query": "11727 N Dale Mabry Hwy, Tampa, FL",
+      "lat": 28.057203,
+      "lng": -82.503816,
+      "source": "census",
+      "match_quality": "exact",
+      "matched_address": "11727 N DALE MABRY HWY, TAMPA, FL, 33618",
+      "status": "geocoded"
     },
     "provider:karate-champions-club": {
       "name": "Karate Champions Club",
       "kind": "provider",
       "location": "Tampa (Temple Terrace area)",
-      "status": "not-geocoded",
-      "reason": "no-street-address"
+      "query": "10630 N 56th St #206, Tampa, FL",
+      "lat": 28.045177,
+      "lng": -82.393681,
+      "source": "census",
+      "match_quality": "exact",
+      "matched_address": "10630 N 56TH ST, TAMPA, FL, 33617",
+      "status": "geocoded"
     },
     "provider:carrollwood-black-belt-academy": {
       "name": "Carrollwood Black Belt Academy",
       "kind": "provider",
       "location": "Tampa (Carrollwood)",
-      "status": "not-geocoded",
-      "reason": "no-street-address"
+      "query": "4125 Gunn Hwy, Tampa, FL",
+      "lat": 28.040659,
+      "lng": -82.509167,
+      "source": "census",
+      "match_quality": "exact",
+      "matched_address": "4125 GUNN HWY, TAMPA, FL, 33618",
+      "status": "geocoded"
     },
     "provider:gracie-pac-mma": {
       "name": "Gracie PAC MMA",
       "kind": "provider",
       "location": "Tampa (Carrollwood)",
-      "status": "not-geocoded",
-      "reason": "no-street-address"
+      "query": "5040 W Linebaugh Ave, Tampa, FL",
+      "lat": 28.040169,
+      "lng": -82.529684,
+      "source": "census",
+      "match_quality": "exact",
+      "matched_address": "5040 W LINEBAUGH AVE, TAMPA, FL, 33624",
+      "status": "geocoded"
     },
     "provider:gracie-tampa": {
       "name": "Gracie Tampa",
       "kind": "provider",
       "location": "Tampa / Brandon / Lutz",
-      "status": "not-geocoded",
-      "reason": "no-street-address"
+      "query": "2007 W Swann Ave Suite B, Tampa, FL",
+      "lat": 27.937413,
+      "lng": -82.480042,
+      "source": "census",
+      "match_quality": "exact",
+      "matched_address": "2007 W SWANN AVE, TAMPA, FL, 33606",
+      "status": "geocoded"
     },
     "provider:koenig-martial-arts": {
       "name": "Koenig Martial Arts",
       "kind": "provider",
       "location": "Tampa (Carrollwood)",
-      "status": "not-geocoded",
-      "reason": "no-street-address"
+      "query": "5330 Ehrlich Rd Suite 114, Tampa, FL",
+      "lat": 28.083815,
+      "lng": -82.540715,
+      "source": "census",
+      "match_quality": "exact",
+      "matched_address": "5330 EHRLICH RD, TAMPA, FL, 33624",
+      "status": "geocoded"
     },
     "provider:new-tampa-karate": {
       "name": "New Tampa Karate",
@@ -489,141 +670,241 @@
       "name": "South Tampa Jiu-Jitsu & MMA",
       "kind": "provider",
       "location": "Tampa (South Tampa)",
-      "status": "not-geocoded",
-      "reason": "no-street-address"
+      "query": "4916 S Lois Ave, Tampa, FL",
+      "lat": 27.893375,
+      "lng": -82.515371,
+      "source": "census",
+      "match_quality": "exact",
+      "matched_address": "4916 S LOIS AVE, TAMPA, FL, 33611",
+      "status": "geocoded"
     },
     "provider:tae-kwon-do-tampa": {
       "name": "Tae Kwon Do Tampa",
       "kind": "provider",
       "location": "Tampa",
-      "status": "not-geocoded",
-      "reason": "no-street-address"
+      "query": "9250 N 56th St, Tampa, FL",
+      "lat": 28.033912,
+      "lng": -82.393539,
+      "source": "census",
+      "match_quality": "exact",
+      "matched_address": "9250 N 56TH ST, TAMPA, FL, 33617",
+      "status": "geocoded"
     },
     "provider:tampa-bay-tang-soo-do-center": {
       "name": "Tampa Bay Tang Soo Do Center",
       "kind": "provider",
       "location": "Tampa",
-      "status": "not-geocoded",
-      "reason": "no-street-address"
+      "query": "3310 W Cypress St Suite 201, Tampa, FL",
+      "lat": 27.952025,
+      "lng": -82.497663,
+      "source": "census",
+      "match_quality": "exact",
+      "matched_address": "3310 W CYPRESS ST, TAMPA, FL, 33607",
+      "status": "geocoded"
     },
     "provider:traditional-taekwondo-center-of-south-tampa": {
       "name": "Traditional Taekwondo Center of South Tampa",
       "kind": "provider",
       "location": "Tampa (South Tampa)",
-      "status": "not-geocoded",
-      "reason": "no-street-address"
+      "query": "3605 Henderson Blvd, Tampa, FL",
+      "lat": 27.937457,
+      "lng": -82.501805,
+      "source": "census",
+      "match_quality": "exact",
+      "matched_address": "3605 HENDERSON BLVD, TAMPA, FL, 33609",
+      "status": "geocoded"
     },
     "provider:westchase-impact-martial-arts": {
       "name": "Westchase Impact Martial Arts",
       "kind": "provider",
       "location": "Tampa (Westchase)",
-      "status": "not-geocoded",
-      "reason": "no-street-address"
+      "query": "13038 Race Track Rd, Tampa, FL",
+      "lat": 28.070071,
+      "lng": -82.631723,
+      "source": "census",
+      "match_quality": "exact",
+      "matched_address": "13038 RACE TRACK RD, TAMPA, FL, 33626",
+      "status": "geocoded"
     },
     "provider:eric-dobsha-tennis": {
       "name": "Eric Dobsha Tennis",
       "kind": "provider",
       "location": "Brandon / Tampa / Odessa",
-      "status": "not-geocoded",
-      "reason": "no-street-address"
+      "query": "405 Beverly Blvd, Brandon, FL",
+      "lat": 27.933019,
+      "lng": -82.268799,
+      "source": "census",
+      "match_quality": "exact",
+      "matched_address": "405 BEVERLY BLVD, BRANDON, FL, 33511",
+      "status": "geocoded"
     },
     "provider:supreme-fencing-academy": {
       "name": "Supreme Fencing Academy",
       "kind": "provider",
       "location": "Tampa",
-      "status": "not-geocoded",
-      "reason": "no-street-address"
+      "query": "11325 N Nebraska Ave, Tampa, FL",
+      "lat": 28.052181,
+      "lng": -82.451114,
+      "source": "census",
+      "match_quality": "exact",
+      "matched_address": "11325 N NEBRASKA AVE, TAMPA, FL, 33612",
+      "status": "geocoded"
     },
     "provider:ares-bjj-plant-city": {
       "name": "ARES BJJ Plant City",
       "kind": "provider",
       "location": "Plant City",
-      "status": "not-geocoded",
-      "reason": "no-street-address"
+      "query": "601 Hitchcock St Suite 105, Plant City, FL",
+      "lat": 28.011005,
+      "lng": -82.119663,
+      "source": "census",
+      "match_quality": "exact",
+      "matched_address": "601 HITCHCOCK ST, PLANT CITY, FL, 33563",
+      "status": "geocoded"
     },
     "provider:plant-city-krav-maga": {
       "name": "Plant City Krav Maga",
       "kind": "provider",
       "location": "Plant City",
-      "status": "not-geocoded",
-      "reason": "no-street-address"
+      "query": "1112 N Wheeler St, Plant City, FL",
+      "lat": 28.024525,
+      "lng": -82.125561,
+      "source": "census",
+      "match_quality": "exact",
+      "matched_address": "1112 N WHEELER ST, PLANT CITY, FL, 33563",
+      "status": "geocoded"
     },
     "provider:oliver-martial-arts-academy": {
       "name": "Oliver Martial Arts Academy",
       "kind": "provider",
       "location": "Riverview",
-      "status": "not-geocoded",
-      "reason": "no-street-address"
+      "query": "10835 Bloomingdale Ave, Riverview, FL",
+      "lat": 27.89356,
+      "lng": -82.323005,
+      "source": "census",
+      "match_quality": "exact",
+      "matched_address": "10835 BLOOMINGDALE AVE, RIVERVIEW, FL, 33578",
+      "status": "geocoded"
     },
     "provider:ms-emma-s-swim-and-survival-academy": {
       "name": "Ms. Emma's Swim and Survival Academy",
       "kind": "provider",
       "location": "Tampa (New Tampa)",
-      "status": "not-geocoded",
-      "reason": "no-street-address"
+      "query": "18050 Hunters Oak Ct, Tampa, FL",
+      "lat": 28.138494,
+      "lng": -82.355069,
+      "source": "census",
+      "match_quality": "exact",
+      "matched_address": "18050 HUNTERS OAK CT, TAMPA, FL, 33647",
+      "status": "geocoded"
     },
     "provider:blue-shark-swim-school": {
       "name": "Blue Shark Swim School",
       "kind": "provider",
       "location": "Tampa",
-      "status": "not-geocoded",
-      "reason": "no-street-address"
+      "query": "401 E Bearss Ave, Tampa, FL",
+      "lat": 28.087963,
+      "lng": -82.456268,
+      "source": "census",
+      "match_quality": "exact",
+      "matched_address": "401 E BEARSS AVE, TAMPA, FL, 33613",
+      "status": "geocoded"
     },
     "provider:macie-s-school-of-dance-and-yoga": {
       "name": "Macie's School of Dance and Yoga",
       "kind": "provider",
       "location": "Plant City",
-      "status": "not-geocoded",
-      "reason": "no-street-address"
+      "query": "605 E Alexander St, Plant City, FL",
+      "lat": 27.988996,
+      "lng": -82.118106,
+      "source": "census",
+      "match_quality": "exact",
+      "matched_address": "605 E ALEXANDER ST, PLANT CITY, FL, 33563",
+      "status": "geocoded"
     },
     "provider:in-the-breeze-ranch": {
       "name": "In The Breeze Ranch",
       "kind": "provider",
       "location": "Tampa (Citrus Park)",
-      "status": "not-geocoded",
-      "reason": "no-street-address"
+      "query": "7539 Gardner Rd, Tampa, FL",
+      "lat": 28.051514,
+      "lng": -82.564473,
+      "source": "census",
+      "match_quality": "exact",
+      "matched_address": "7539 GARDNER RD, TAMPA, FL, 33625",
+      "status": "geocoded"
     },
     "provider:dream-athletics": {
       "name": "Dream Athletics",
       "kind": "provider",
       "location": "Wimauma",
-      "status": "not-geocoded",
-      "reason": "no-street-address"
+      "query": "707 W Lake Dr, Wimauma, FL",
+      "lat": 27.71345,
+      "lng": -82.319071,
+      "source": "census",
+      "match_quality": "exact",
+      "matched_address": "707 W LAKE DR, WIMAUMA, FL, 33598",
+      "status": "geocoded"
     },
     "provider:new-tampa-dance-theatre": {
       "name": "New Tampa Dance Theatre",
       "kind": "provider",
       "location": "Tampa (New Tampa)",
-      "status": "not-geocoded",
-      "reason": "no-street-address"
+      "query": "10701 Cross Creek Blvd, Tampa, FL",
+      "lat": 28.144839,
+      "lng": -82.303446,
+      "source": "census",
+      "match_quality": "exact",
+      "matched_address": "10701 CROSS CREEK BLVD, TAMPA, FL, 33647",
+      "status": "geocoded"
     },
     "provider:bsda-dance-studio": {
       "name": "BSDA Dance Studio",
       "kind": "provider",
       "location": "Seffner/Brandon & Tampa",
-      "status": "not-geocoded",
-      "reason": "no-street-address"
+      "query": "2011 Parsons Ave, Seffner, FL",
+      "lat": 27.978497,
+      "lng": -82.285985,
+      "source": "census",
+      "match_quality": "exact",
+      "matched_address": "2011 S PARSONS AVE, SEFFNER, FL, 33584",
+      "status": "geocoded"
     },
     "provider:ms-lisa-s-dance": {
       "name": "Ms. Lisa's Dance",
       "kind": "provider",
       "location": "Tampa (South Tampa)",
-      "status": "not-geocoded",
-      "reason": "no-street-address"
+      "query": "4535 S Dale Mabry Hwy, Tampa, FL",
+      "lat": 27.900878,
+      "lng": -82.506255,
+      "source": "census",
+      "match_quality": "exact",
+      "matched_address": "4535 S DALE MABRY HWY, TAMPA, FL, 33611",
+      "status": "geocoded"
     },
     "provider:brucie-klay-s-dance-center": {
       "name": "Brucie Klay's Dance Center",
       "kind": "provider",
       "location": "Tampa (South Tampa)",
-      "status": "not-geocoded",
-      "reason": "no-street-address"
+      "query": "3601 S Manhattan Ave, Tampa, FL",
+      "lat": 27.910711,
+      "lng": -82.51803,
+      "source": "census",
+      "match_quality": "exact",
+      "matched_address": "3601 S MANHATTAN AVE, TAMPA, FL, 33629",
+      "status": "geocoded"
     },
     "provider:the-reading-coach": {
       "name": "The Reading Coach",
       "kind": "provider",
       "location": "Tampa (South Tampa)",
-      "status": "not-geocoded",
-      "reason": "no-street-address"
+      "query": "4230 S MacDill Ave Suite 226, Tampa, FL",
+      "lat": 27.903803,
+      "lng": -82.493752,
+      "source": "census",
+      "match_quality": "exact",
+      "matched_address": "4230 S MACDILL AVE, TAMPA, FL, 33611",
+      "status": "geocoded"
     },
     "provider:foxtail-learning": {
       "name": "Foxtail Learning",
@@ -636,8 +917,13 @@
       "name": "Bright Builders Camp",
       "kind": "provider",
       "location": "Brandon",
-      "status": "not-geocoded",
-      "reason": "no-street-address"
+      "query": "3315 S Bryan Rd, Brandon, FL",
+      "lat": 27.894596,
+      "lng": -82.277411,
+      "source": "census",
+      "match_quality": "exact",
+      "matched_address": "3315 S BRYAN RD, BRANDON, FL, 33511",
+      "status": "geocoded"
     },
     "provider:codefu-tampa": {
       "name": "CodeFu Tampa",
@@ -650,15 +936,25 @@
       "name": "Fun With Bots",
       "kind": "provider",
       "location": "Apollo Beach",
-      "status": "not-geocoded",
-      "reason": "no-street-address"
+      "query": "232 Apollo Beach Blvd, Apollo Beach, FL",
+      "lat": 27.771091,
+      "lng": -82.39435,
+      "source": "census",
+      "match_quality": "exact",
+      "matched_address": "232 APOLLO BEACH BLVD, APOLLO BEACH, FL, 33572",
+      "status": "geocoded"
     },
     "provider:stemsmarts-inc": {
       "name": "STEMSmarts Inc.",
       "kind": "provider",
       "location": "Lutz",
-      "status": "not-geocoded",
-      "reason": "no-street-address"
+      "query": "2705 Cordoba Ranch Blvd, Lutz, FL",
+      "lat": 28.132034,
+      "lng": -82.423865,
+      "source": "census",
+      "match_quality": "exact",
+      "matched_address": "2705 CORDOBA RANCH BLVD, LUTZ, FL, 33559",
+      "status": "geocoded"
     },
     "provider:tampa-bay-tutors": {
       "name": "Tampa Bay Tutors",
@@ -671,8 +967,13 @@
       "name": "Treasured Hearts ABA",
       "kind": "provider",
       "location": "Valrico",
-      "status": "not-geocoded",
-      "reason": "no-street-address"
+      "query": "1590 Bloomingdale Ave, Valrico, FL",
+      "lat": 27.893711,
+      "lng": -82.256575,
+      "source": "census",
+      "match_quality": "exact",
+      "matched_address": "1590 BLOOMINGDALE AVE, VALRICO, FL, 33596",
+      "status": "geocoded"
     },
     "provider:tampa-bay-institute-for-music-therapy": {
       "name": "Tampa Bay Institute for Music Therapy",
@@ -685,43 +986,65 @@
       "name": "Thriving Joy Pediatric Therapy",
       "kind": "provider",
       "location": "Lutz",
-      "status": "not-geocoded",
-      "reason": "no-street-address"
+      "query": "18926 N Dale Mabry Hwy Suite 102, Lutz, FL",
+      "status": "dropped",
+      "reason": "no-match"
     },
     "provider:family-first-therapy-inc": {
       "name": "Family First Therapy, Inc.",
       "kind": "provider",
       "location": "Lutz",
-      "status": "not-geocoded",
-      "reason": "no-street-address"
+      "query": "207 Crystal Grove Blvd, Lutz, FL",
+      "lat": 28.142318,
+      "lng": -82.465228,
+      "source": "census",
+      "match_quality": "exact",
+      "matched_address": "207 CRYSTAL GROVE BLVD, LUTZ, FL, 33548",
+      "status": "geocoded"
     },
     "provider:amazing-kidz-therapy-pllc": {
       "name": "Amazing Kidz Therapy, PLLC",
       "kind": "provider",
       "location": "Brandon",
-      "status": "not-geocoded",
-      "reason": "no-street-address"
+      "query": "687 W Lumsden Rd, Brandon, FL",
+      "lat": 27.92309,
+      "lng": -82.293704,
+      "source": "census",
+      "match_quality": "exact",
+      "matched_address": "687 W LUMSDEN RD, BRANDON, FL, 33511",
+      "status": "geocoded"
     },
     "provider:talk-the-talk-pediatric-therapy": {
       "name": "Talk The Talk Pediatric Therapy",
       "kind": "provider",
       "location": "Apollo Beach",
-      "status": "not-geocoded",
-      "reason": "no-street-address"
+      "query": "1312 Apollo Beach Blvd Suite M, Apollo Beach, FL",
+      "status": "dropped",
+      "reason": "no-match"
     },
     "provider:chatterbug-pediatric-therapy": {
       "name": "Chatterbug Pediatric Therapy",
       "kind": "provider",
       "location": "Riverview",
-      "status": "not-geocoded",
-      "reason": "no-street-address"
+      "query": "10028 Water Works Ln, Riverview, FL",
+      "lat": 27.855358,
+      "lng": -82.338363,
+      "source": "census",
+      "match_quality": "exact",
+      "matched_address": "10028 WATER WORKS LN, RIVERVIEW, FL, 33578",
+      "status": "geocoded"
     },
     "provider:apollo-beach-therapy-center": {
       "name": "Apollo Beach Therapy Center",
       "kind": "provider",
       "location": "Apollo Beach",
-      "status": "not-geocoded",
-      "reason": "no-street-address"
+      "query": "6520 Richies Way, Apollo Beach, FL",
+      "lat": 27.775931,
+      "lng": -82.403296,
+      "source": "census",
+      "match_quality": "exact",
+      "matched_address": "6520 RICHIES WAY, APOLLO BEACH, FL, 33572",
+      "status": "geocoded"
     },
     "provider:awesome-kids-therapy": {
       "name": "Awesome Kids Therapy",
@@ -795,15 +1118,25 @@
       "name": "Tampa Bay HEAT",
       "kind": "coop",
       "location": "Valrico (Homeschool Resource Center at Centerpoint Church)",
-      "status": "not-geocoded",
-      "reason": "no-street-address"
+      "query": "1720 S St Cloud Ave, Valrico, FL",
+      "lat": 27.915074,
+      "lng": -82.236211,
+      "source": "census",
+      "match_quality": "exact",
+      "matched_address": "1720 S SAINT CLOUD AVE, VALRICO, FL, 33594",
+      "status": "geocoded"
     },
     "coop:class-source-of-tampa-inc": {
       "name": "Class Source of Tampa, Inc.",
       "kind": "coop",
       "location": "Lutz",
-      "status": "not-geocoded",
-      "reason": "no-street-address"
+      "query": "19501 Holly Ln, Lutz, FL",
+      "lat": 28.164937,
+      "lng": -82.476104,
+      "source": "census",
+      "match_quality": "exact",
+      "matched_address": "19501 HOLLY LN, LUTZ, FL, 33548",
+      "status": "geocoded"
     }
   }
 }
