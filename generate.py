@@ -3466,7 +3466,7 @@ def build_ai_page():
 
 <h2 id="tutor-progress-notes">How the tutors keep track behind the scenes</h2>
 <p>As lessons go along, each tutor agent keeps short notes on how the child is doing: what clicked right away, what needed a hint, and which mix-ups keep coming back. Rather than simply moving on, the tutor can bring those topics back in a later session with a different puzzle or story, and keep revisiting them until the misunderstanding clears up. We can read these notes ourselves, along with the conversations.</p>
-<p>In the morning shown in our younger learner&rsquo;s example, our daughter got stuck finding 3/8 of 48 fireworks. With hints, she worked out that the answer was 18. Soon afterward, she asked for another fraction puzzle and found 2/5 of 35 on her first try.</p>
+<p>In our younger learner&rsquo;s example, our daughter got stuck finding 3/8 of 48 fireworks. With hints, she worked out that the answer was 18. Soon afterward, she asked for another fraction puzzle and found 2/5 of 35 on her first try.</p>
 <p class="small"><strong>Examples based on the tutor&rsquo;s notes</strong> (paraphrased and anonymized):</p>
 <blockquote class="progress-note"><p><strong>Fractions to revisit:</strong> Found which fraction of the fireworks was left without much trouble. Finding a fraction of a whole number took several tries, helped by the hint that one-eighth of 48 is 6. Worth more practice with dividing by the bottom number and multiplying by the top.</p></blockquote>
 <blockquote class="progress-note"><p><strong>Follow-up:</strong> On the next fraction problem, 2/5 of 35, gave the correct answer, 14, on the first try without a hint. A good sign after struggling with the same kind of problem earlier in the morning.</p></blockquote>
@@ -3530,109 +3530,98 @@ def build_ai_page():
 </ol>
 
 <h2 id="teen-day">A day with our teen&rsquo;s tutor</h2>
-<p class="example-note">Lightly edited from one day, January 1, 2027. Identifying details have been removed.</p>
+<p class="example-note">Lightly edited from one day, December 30, 2026. Identifying details have been removed.</p>
 <div class="morning-summary">
 <p><strong>The day in brief.</strong> Our son started with a word and a critical-thinking question, then chose his next activities. Much of the day centered on robotics, one of his interests.</p>
-<ul><li><strong>Vocabulary:</strong> using context to find the meaning of &ldquo;inaugural.&rdquo;</li>
-<li><strong>Critical thinking:</strong> recognizing survivorship bias.</li>
-<li><strong>Python:</strong> writing conditions for a robot sensor and motor.</li>
-<li><strong>Math and engineering:</strong> shifting a graph and finding a pattern in a bouncing ball.</li></ul>
+<ul><li><strong>Vocabulary:</strong> learning how engineers use the word &ldquo;redundant.&rdquo;</li>
+<li><strong>Critical thinking:</strong> using inversion to prevent a robot from failing.</li>
+<li><strong>Python:</strong> writing a motor safety check with booleans and comparisons.</li>
+<li><strong>Inverse functions:</strong> turning a sensor&rsquo;s voltage back into distance.</li>
+<li><strong>Domain and range:</strong> finding the sensor&rsquo;s valid readings.</li></ul>
 <p>Open a subject below to read a few of the exchanges.</p></div>
 <ol class="morning-timeline">
 <li>
 <details class="subject-block">
 <summary>Vocabulary: word of the day</summary>
-<p>Our son started by working out the meaning of “inaugural” from a sentence.</p>
+<p>Our son started with the word “redundant,” which can mean different things in everyday speech and in engineering.</p>
 <div class="tutor-quote">
-<p class="tutor-turn"><span class="who">Our tutor agent:</span> Today's word is all about firsts. Word of the Day: inaugural. “The robotics team's inaugural season ended with a trip to the state finals.” What does inaugural most likely mean here? A: Final, B: First, C: Most expensive, or D: Championship-winning.</p>
-<p class="tutor-turn"><span class="who">Our son:</span> D: Championship-winning</p>
-<p class="tutor-turn"><span class="who">Our tutor agent:</span> Not quite! Take another shot. You can ask for a hint if you want a nudge.</p>
-<p class="tutor-turn"><span class="who">Our son:</span> B: First</p>
-<p class="tutor-turn"><span class="who">Our tutor agent:</span> Yes, B! Inaugural means the first of something, like the inaugural flight of a new plane. The team's very first season took them to state finals, but the sentence never says they won, so D reads more into it than the words say.</p>
+<p class="tutor-turn"><span class="who">Our tutor agent:</span> Word of the Day: redundant. In everyday speech it means “extra and unnecessary,” like saying “free gift.” Engineers, though, sometimes use it as a compliment. When an aerospace engineer says a drone's flight controller is “redundant,” what is she most likely praising? A: It has a backup system that takes over if the main one fails. B: It's useless and should be removed. C: It repeats the same instructions too many times. D: It's an older model that's been replaced.</p>
+<p class="tutor-turn"><span class="who">Our son:</span> Is it A?</p>
+<p class="tutor-turn"><span class="who">Our tutor agent:</span> Yes, it's A! In engineering, “redundant” means there's a backup ready to take over, which is why airplanes have multiple engines and hydraulic systems. Same word, opposite vibe.</p>
 </div>
-<p class="takeaway"><strong>What a parent could see:</strong> The tutor invited a second attempt and then explained the difference between the two choices.</p>
+<p class="takeaway"><strong>What a parent could see:</strong> The tutor connected a vocabulary question to engineering, an interest our son enjoys.</p>
 </details>
 </li>
 <li>
 <details class="subject-block">
-<summary>Critical thinking: survivorship bias</summary>
-<p>Next came a recall question about an idea from an earlier lesson.</p>
+<summary>Critical thinking: inversion</summary>
+<p>Next, he used a thinking technique called inversion to plan how to prevent a robot from failing.</p>
 <div class="tutor-quote">
-<p class="tutor-turn"><span class="who">Our tutor agent:</span> A YouTube video says, “Every famous inventor dropped out of school, so dropping out makes you a great inventor!” Which idea from earlier this week exposes the flaw? A: Survivorship bias, B: Perverse incentives, C: Inversion, or D: Redundancy.</p>
-<p class="tutor-turn"><span class="who">Our son:</span> A: Survivorship bias</p>
-<p class="tutor-turn"><span class="who">Our tutor agent:</span> Survivorship bias, exactly! We only hear about the dropouts who became famous inventors, not the thousands who dropped out and didn't, or all the great inventors who stayed in school.</p>
+<p class="tutor-turn"><span class="who">Our tutor agent:</span> Today's thinking tool is inversion. Instead of asking how to succeed, ask how you'd guarantee failure, and then avoid those things. So try it: if you wanted to make absolutely sure your robot breaks down in the middle of a competition, what's one thing you'd do?</p>
+<p class="tutor-turn"><span class="who">Our son:</span> Put things where they shouldn’t be, like a pipe that keeps an important gear from moving.</p>
+<p class="tutor-turn"><span class="who">Our tutor agent:</span> That's a great failure plan! Engineers call it interference: two parts trying to occupy the same space. Now flip it around, and your “how to fail” turns into a real pre-competition checklist item: spin every gear and move every joint through its full range before the match to make sure nothing collides. Real CAD software has an “interference check” button for exactly this reason.</p>
 </div>
-<p class="takeaway"><strong>What a parent could see:</strong> The tutor brought back an earlier topic to see whether he remembered it in a new context.</p>
+<p class="takeaway"><strong>What a parent could see:</strong> The tutor turned his own idea into a practical engineering checklist.</p>
 </details>
 </li>
 <li>
 <details class="subject-block">
-<summary>Python: conditions with elif, and, and or</summary>
-<p>Our son chose a Python lesson that used a robot sensor to explain how code makes decisions.</p>
+<summary>Python: booleans and comparisons</summary>
+<p>He chose a Python lesson on yes-or-no questions, first predicting what a program would print and then writing his own.</p>
 <div class="tutor-quote">
-<p class="tutor-turn"><span class="who">Our tutor agent:</span> In Python, elif (short for “else if”) adds more choices between if and else. Python checks them top to bottom and runs only the first one that's True. or is True if either side is true, and and is True only if both sides are.</p>
-<pre class="tutor-code"><code class="language-python">voltage = 20
-
-if voltage &lt; 3 or voltage &gt; 16:
-    print("Sensor error!")
-elif voltage &lt; 5:
-    print("Object very close. Stop!")
-else:
-    print("All clear. Keep driving.")</code></pre>
-<p class="tutor-turn"><span class="who">Our tutor agent:</span> Predict it: what does this print when voltage = 20?</p>
-<p class="tutor-turn"><span class="who">Our son:</span> “Sensor error!”</p>
-<p class="tutor-turn"><span class="who">Our tutor agent:</span> Correct! 20 &gt; 16, so the or is True and Python prints Sensor error! It never even checks the elif, because it stops at the first True.</p>
-<p class="tutor-turn">Mini-challenge: now use and. Store battery = 50 and motor_temp = 70. If the battery is above 20 and the motor temp is below 80, print Motor ON. Otherwise, print Motor OFF.</p>
-<p class="tutor-turn"><span class="who">Our son:</span> Here's what I did:</p>
-<pre class="tutor-code"><code class="language-python">battery = 50
-motor_temp = 70
-
-if battery &gt; 20 and motor_temp &lt; 80:
-    print("on")
-else:
-    print("off")</code></pre>
-<p class="tutor-turn"><span class="who">Our tutor agent:</span> That's perfect! Both conditions are True, so it prints on. Your colons, indents, and and are all spot on, and you got there with no hints. Try setting motor_temp = 90: just one unsafe condition is enough to flip it to off.</p>
+<p class="tutor-turn"><span class="who">Our tutor agent:</span> Every smart machine constantly asks itself yes-or-no questions. Is the battery too low? Is the motor overheating? In Python, those answers are booleans: True or False. You get them by comparing things with &lt;, &gt;, &lt;=, &gt;=, != (not equal), and == (equal). A single = stores a value, while a double == asks “are these equal?”</p>
+<pre class="tutor-code"><code class="language-python">battery = 15
+low_battery = battery &lt; 20
+print(low_battery)
+print(battery == 15)
+print(battery &gt;= 50)</code></pre>
+<p class="tutor-turn"><span class="who">Our tutor agent:</span> Predict it: before running it, what do you think the three print lines will show?</p>
+<p class="tutor-turn"><span class="who">Our son:</span> So it’s true the battery level is below, it’s also true that it’s 15, but it’s not true that it’s above 50.</p>
+<p class="tutor-turn"><span class="who">Our tutor agent:</span> Perfect, all three! Python prints True, True, False.</p>
+<p class="tutor-turn">Mini-challenge: write 3 lines for a motor safety check. Store a motor temperature of 85 in a variable called motor_temp. Make a boolean called overheating that's True when the temperature is above 80. Print it with an f-string, so it shows something like Overheating: True.</p>
+<p class="tutor-turn"><span class="who">Our son:</span> This is what I did:</p>
+<pre class="tutor-code"><code class="language-python">motor_temperature = 85
+overheating = motor_temperature &gt; 80
+print(overheating)</code></pre>
+<p class="tutor-turn"><span class="who">Our son:</span> Is this right?</p>
+<p class="tutor-turn"><span class="who">Our tutor agent:</span> Lines 1 and 2 are spot on. Your comparison is exactly right, and motor_temperature works fine as a name. Right now line 3 prints only True, though, and a mechanic reading the screen wouldn't know what's true. How would you rewrite line 3 so it prints Overheating: True?</p>
+<p class="tutor-turn"><span class="who">Our son:</span> Here’s what I did:</p>
+<pre class="tutor-code"><code class="language-python">print("it's",(overheating),"the motor is too warm")</code></pre>
+<p class="tutor-turn"><span class="who">Our tutor agent:</span> That works! Separating items with commas inside print() is a real Python technique, and it'll print it's True the motor is too warm. You found a second way to do it on your own. Here's the f-string version, so you can compare the two:</p>
+<pre class="tutor-code"><code class="language-python">motor_temperature = 85
+overheating = motor_temperature &gt; 80
+print(f"It's {{overheating}} the motor is too warm")</code></pre>
+<p class="tutor-turn"><span class="who">Our tutor agent:</span> Try both, then change 85 to 70 and watch it flip to False.</p>
 </div>
-<p class="takeaway"><strong>What a parent could see:</strong> He first read and predicted a program, then wrote his own, and the lesson connected coding to a practical safety check.</p>
+<p class="takeaway"><strong>What a parent could see:</strong> When he chose his own way to solve the challenge, the tutor recognized it and showed another approach for comparison.</p>
 </details>
 </li>
 <li>
 <details class="subject-block">
-<summary>Math and engineering: shifting a graph</summary>
-<p>He then chose an engineering math problem about where to place a robot's distance sensor.</p>
+<summary>Math and engineering: inverse functions</summary>
+<p>He then chose an engineering math problem about how a robot converts a sensor's voltage reading into distance.</p>
 <div class="tutor-quote">
-<p class="tutor-turn"><span class="who">Our tutor agent:</span> Let's tackle graph transformations with your distance sensor, V(d) = 0.5d + 1. You mount the sensor 3 cm behind the robot's front bumper. Now, when an object is d cm from the bumper, it's actually d + 3 cm from the sensor. Write a new function B(d) that gives the sensor's voltage when an object is d cm from the bumper.</p>
-<p class="tutor-turn"><span class="who">Our son:</span> Would it be B(d) = 0.5d + 3cm?</p>
-<p class="tutor-turn"><span class="who">Our tutor agent:</span> Not quite. Notice your version adds the 3 on at the very end, after the 0.5d, so it gets added to the voltage. But the extra 3 cm is distance the signal has to travel. Take another shot, or ask for a hint.</p>
-<p class="tutor-turn"><span class="who">Our son:</span> Is 3cm supposed to be in the beginning?</p>
-<p class="tutor-turn"><span class="who">Our tutor agent:</span> Close! The 3 does need to go in earlier, before the 0.5 multiplies anything. The original formula V(d) = 0.5d + 1 expects the distance to the sensor wherever it says d. That distance is now d + 3. So what do you get if you swap d + 3 in for d?</p>
-<p class="tutor-turn"><span class="who">Our son:</span> Does d = -3?</p>
-<p class="tutor-turn"><span class="who">Our tutor agent:</span> Interesting thought: d = -3 is exactly where the sensor sits, 3 cm behind the bumper. But we don't need to solve for d here. Let's work this step through together. Everywhere the old formula had d, we drop in (d + 3): B(d) = 0.5(d + 3) + 1. On a graph, this slides the whole line 3 units to the left. Now try it: an object is touching the bumper, so d = 0. What's B(0)?</p>
-<p class="tutor-turn"><span class="who">Our son:</span> Would it be B(d) = 0.5d + 2.5?</p>
-<p class="tutor-turn"><span class="who">Our tutor agent:</span> Yes! You distributed the 0.5 to get 0.5d + 1.5 + 1, which simplifies to B(d) = 0.5d + 2.5. That makes B(0) = 2.5 V when an object touches the bumper. Now here's the engineering twist: remember the working range was 3 V to 16 V. What would it print when a wall is touching the bumper, and what does that tell you about where you mounted the sensor?</p>
-<p class="tutor-turn"><span class="who">Our son:</span> There is an error.</p>
-<p class="tutor-turn"><span class="who">Our tutor agent:</span> Right, 2.5 V is below 3 V, so your code would print Sensor error! even though the sensor is fine. You just used a graph shift to find a design flaw before building anything.</p>
+<p class="tutor-turn"><span class="who">Our tutor agent:</span> Let's tackle inverse functions with a robot sensor. Your robot has a distance sensor that turns distance into voltage, following V(d) = 0.5d + 1. Here d is the distance in centimeters and V(d) is the voltage. The robot's computer only ever sees the voltage, never the distance. The sensor reads 6 V. How far away is the object?</p>
+<p class="tutor-turn"><span class="who">Our son:</span> Is d = to 10?</p>
+<p class="tutor-turn"><span class="who">Our tutor agent:</span> Yes, 10 cm! You subtracted 1 to get 5, then divided by 0.5 to get 10. But the robot gets thousands of readings a second, so it needs a formula that takes any voltage and gives the distance directly. That's the inverse function, written d(V).</p>
+<p class="tutor-turn">Hint: you just did it with numbers. Do the exact same two “undo” steps, but with the letter V instead of 6. What formula do you get for d?</p>
+<p class="tutor-turn"><span class="who">Our son:</span> (V - 1)/ 0.5</p>
+<p class="tutor-turn"><span class="who">Our tutor agent:</span> Nailed it! The inverse function is d(V) = (V − 1) / 0.5. Since dividing by 0.5 is the same as multiplying by 2, it simplifies to d(V) = 2V − 2. Check it with your earlier answer: 2(6) − 2 = 10. This is exactly how real robots read sensors.</p>
 </div>
-<p class="takeaway"><strong>What a parent could see:</strong> We could see exactly where he got confused, how the tutor adjusted from hints to a worked step, and how the math connected back to his Python lesson.</p>
+<p class="takeaway"><strong>What a parent could see:</strong> The tutor started with a numerical example, then used a hint to help him write the general formula himself.</p>
 </details>
 </li>
 <li>
 <details class="subject-block">
-<summary>Logic: a geometric sequence</summary>
-<p>When the tutor offered to wrap up, our son asked for one more engineering puzzle.</p>
+<summary>Math and engineering: domain and range</summary>
+<p>When the tutor offered to wrap up, our son asked for one more puzzle using the same sensor.</p>
 <div class="tutor-quote">
 <p class="tutor-turn"><span class="who">Our son:</span> One more quick engineering puzzle.</p>
-<p class="tutor-turn"><span class="who">Our tutor agent:</span> You drop a rubber test ball for a robot's bumper from a shelf and record how high each bounce gets, in centimeters: 64, 48, 36, 27, ? How high is the next bounce?</p>
-<p class="tutor-turn"><span class="who">Our son:</span> So 27 = 3 × 9 and 36 = 4 × 9, but 48 doesn't equal 5 × 9, so that's not the pattern. 8 squared = 64, but none of the others have a perfect square root besides 36. 64 − 16 = 48 and 48 − 12 = 36, but 36 − 8 doesn't equal 27. Is the answer 21?</p>
-<p class="tutor-turn"><span class="who">Our tutor agent:</span> Not quite, but I love how you attacked it. You tested multiples, squares, and subtraction, and you threw out each idea the moment it broke. That's exactly how engineers test a hypothesis. Take another shot, or ask for a hint.</p>
-<p class="tutor-turn"><span class="who">Our son:</span> Hint please.</p>
-<p class="tutor-turn"><span class="who">Our tutor agent:</span> A bouncing ball doesn't lose the same number of centimeters each bounce. It keeps the same fraction of its last height. Try dividing 48 by 64, then 36 by 48. What do you notice?</p>
-<p class="tutor-turn"><span class="who">Our son:</span> So each step is 3 quarters of the last?</p>
-<p class="tutor-turn"><span class="who">Our tutor agent:</span> Exactly, each bounce keeps 3/4 of the last height! So what's 3/4 of 27?</p>
-<p class="tutor-turn"><span class="who">Our son:</span> 20.25</p>
-<p class="tutor-turn"><span class="who">Our tutor agent:</span> 20.25 cm, nailed it! That's a geometric sequence: instead of adding or subtracting the same amount, you multiply by the same number each time.</p>
+<p class="tutor-turn"><span class="who">Our tutor agent:</span> Same sensor, new snag. Real sensors have limits: this one only gives accurate readings for objects between 4 cm and 30 cm away. Engineers call that allowed set of inputs the domain. Using V(d) = 0.5d + 1, what's the lowest and highest voltage the sensor should ever output when it's working properly? (That set of outputs is called the range.)</p>
+<p class="tutor-turn"><span class="who">Our son:</span> The range is (4/2 + 1 =) 3V to (30/2 + 1 =) 16V</p>
+<p class="tutor-turn"><span class="who">Our tutor agent:</span> Exactly right: 3 V to 16 V. And smart move treating 0.5d as d/2. If the robot ever reads 1 V or 20 V, that's outside the range, so something's broken, like a loose wire or a dirty sensor. In a Python lesson, you could write exactly that check: if the voltage is below 3 or above 16, flag a sensor error.</p>
 </div>
-<p class="takeaway"><strong>What a parent could see:</strong> He wrote out his reasoning, tried his own ideas first, and asked for a hint only when he needed one.</p>
+<p class="takeaway"><strong>What a parent could see:</strong> We could see his written steps and how the tutor connected the math back to Python.</p>
 </details>
 </li>
 </ol>
