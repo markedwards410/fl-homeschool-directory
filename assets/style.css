@@ -591,6 +591,10 @@ table.qf-compare thead a{color:#ffd97a}
 .tutor-turn{margin:0 0 10px}
 .tutor-turn .who{font-weight:700;color:#12324a}
 .takeaway{background:#fffaf0;border-radius:8px;padding:8px 12px}
+.progress-note{margin:12px 0;padding:10px 14px;border-left:3px solid #0f766e;background:#f4faf9;border-radius:0 8px 8px 0}
+.progress-note p{margin:0}
+.tutor-code{max-width:100%;overflow:auto;white-space:pre-wrap;overflow-wrap:anywhere;background:#f3f5f7;color:#1f2a33;border:1px solid var(--line);border-radius:8px;padding:10px 12px;margin:8px 0 12px;font-size:.82rem;line-height:1.45}
+.tutor-quote{overflow-wrap:anywhere}
 /* AI illustrations */
 .ai-banner-inner{display:grid;grid-template-columns:minmax(0,1fr) 280px;gap:8px 24px;align-items:center}
 .ai-banner-copy{display:flex;align-items:center;justify-content:space-between;gap:8px 18px;flex-wrap:wrap;min-width:0}
