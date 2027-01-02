@@ -2029,7 +2029,6 @@ table.qf-compare thead a{color:#ffd97a}
 }
 .saying{border-left:4px solid #f6b93b;background:#fffaf0;padding:12px 16px;margin:16px 0}
 .saying p{margin:0;font-family:Georgia,"Times New Roman",serif;font-size:1.15rem;color:#12324a}
-.saying footer{margin-top:6px;font-size:.9rem;color:#5b6b76}
 .ladder{padding-left:1.3rem}
 .ladder li{margin-bottom:8px}
 .example-note{font-size:.95rem;color:#3d4c57}
@@ -3416,7 +3415,7 @@ def build_ai_page():
 
 <h2>Our kids will grow up with AI</h2>
 <p>We don&rsquo;t know exactly what the future holds, but our kids will grow up with AI. We have a responsibility to equip them as best we can.</p>
-<blockquote class="saying"><p>AI won&rsquo;t replace people, but people who use AI will replace people who don&rsquo;t.</p><footer>A well-known saying</footer></blockquote>
+<blockquote class="saying"><p>AI won&rsquo;t replace people, but people who use AI will replace people who don&rsquo;t.</p></blockquote>
 <p>For our family, that means learning to use AI as a helper for thinking and learning, with a parent close by, rather than handing the work over to it.</p>
 
 <h2>Start here</h2>
@@ -3530,6 +3529,7 @@ def build_ai_page():
 </ol>
 
 <h2 id="teen-day">A day with our teen&rsquo;s tutor</h2>
+<p>Our son is interested in engineering and robotics, so his tutor shapes questions and examples around those interests, such as graph problems about a robot sensor and Python lessons aimed at robotics.</p>
 <p class="example-note">Lightly edited from one day, December 30, 2026. Identifying details have been removed.</p>
 <div class="morning-summary">
 <p><strong>The day in brief.</strong> Our son started with a word and a critical-thinking question, then chose his next activities. Much of the day centered on robotics, one of his interests.</p>
