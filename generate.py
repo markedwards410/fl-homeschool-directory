@@ -3324,8 +3324,6 @@ def build_books_page(data):
 
 
 AI_PROMPTS = [
-    ("Story time", "Tell a gentle bedtime story for a young child about a little owl who learns to share. Keep it under five minutes to read aloud, use simple words, and end with the owl feeling proud and sleepy."),
-    ("Story time", "Make up a funny read-aloud adventure starring our child's favorite characters, with a theme of being kind and thankful. Pause at three points and ask the listener what should happen next."),
     ("Tutoring", "Act as a patient tutor. Ask my child one question at a time about fractions, starting with halves and quarters. If the answer is wrong, give a hint instead of the answer, and use pizza or chocolate bar examples."),
     ("Tutoring", "My child is stuck on a math word problem. Don't solve it. Ask guiding questions that help them figure out what the problem is asking and which operation to use."),
     ("Tutoring", "Help my child revise this paragraph. Point out one thing that works well and two things to improve, and explain why. Don't rewrite it for them. [paste paragraph]"),
@@ -3334,8 +3332,11 @@ AI_PROMPTS = [
     ("Lesson planning", "Turn this list of topics into a simple weekly checklist I can print: [paste topics]. Group them by day and leave room for notes."),
     ("Reading together", "Give me five discussion questions about [book title] for a read-aloud with kids, from simple recall questions to questions about why characters made their choices."),
     ("Study help", "Quiz me on [topic] with ten questions, one at a time. After each answer, tell me if it's right and explain the idea briefly before moving on."),
+    ("Story time", "Make up a funny read-aloud adventure starring our child's favorite characters, with a theme of being kind and thankful. Pause at three points and ask the listener what should happen next."),
 ]
 
+
+AI_DAILY_PROMPT = "Please lead a friendly daily check-in for my child, who is working on [current math topic] and enjoys [current interests]. Give one age-appropriate math problem. Then share a word of the day with a kid-friendly definition and an example sentence. Next, give one logic or pattern puzzle. Finally, ask a question about my child's current interests and connect their answer to a real career that uses those interests. Deliver one activity at a time and wait for my child's response before moving on. Offer hints instead of answers, and keep everything appropriate for a child."
 
 def build_ai_page():
     prompts = []
@@ -3442,6 +3443,23 @@ def build_ai_page():
 <li><strong>Check the answers.</strong> AI can be wrong. We check facts against a book or another reliable source.</li>
 <li><strong>Follow each tool&rsquo;s age rules.</strong> Check the minimum age and parental settings for any AI tool before a child uses it.</li>
 </ul>
+
+<h2 id="daily-ai-routine">Our daily AI routine</h2>
+<p>Each morning, our kids check in with their own tutor agents. The check-in gives us a starting point for the day, and we can adjust it to fit what each child is working on. A typical check-in includes:</p>
+<ul>
+<li><strong>Age-appropriate math practice.</strong> The tutor gives practice based on the math that child is learning.</li>
+<li><strong>A word of the day.</strong> We use a new word to talk about meaning and how the word is used.</li>
+<li><strong>Logic and pattern-recognition puzzles.</strong> These give our kids a chance to explain their thinking and try different approaches.</li>
+<li><strong>Following each child&rsquo;s interests.</strong> The tutor builds on what the child likes. Together, we use those interests to explore possible career paths.</li>
+<li><strong>Python coding lessons for our older kids.</strong> Our older kids also get Python lessons alongside these activities.</li>
+</ul>
+<p>A parent sets the guardrails for each tutor and reviews the sessions. Throughout the check-in, the tutor gives hints instead of answers, so the child does the thinking. The example below shows how one morning went.</p>
+<div class="prompt-card">
+<p class="small muted"><strong>Sample daily check-in prompt</strong></p>
+<p>Adapt the details in brackets for your child and your family&rsquo;s rules.</p>
+<pre class="prompt" id="daily-checkin-prompt">{e(AI_DAILY_PROMPT)}</pre>
+<button type="button" class="copy-btn" data-copy="daily-checkin-prompt">Copy prompt</button>
+</div>
 
 <h2 id="real-morning">A real morning with our AI tutor</h2>
 <p class="example-note">Lightly edited from one morning, January 1, 2027. Names have been removed: our daughter is called &ldquo;our daughter,&rdquo; the tutor is &ldquo;our tutor agent,&rdquo; and the characters she invented are described instead of named.</p>
