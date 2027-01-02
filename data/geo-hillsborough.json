@@ -1,0 +1,809 @@
+{
+  "county": "hillsborough",
+  "note": "Build-time geocodes for listings with a public street address. City-only, county-only, and PO box listings are not pinned.",
+  "counts": {
+    "total": 106,
+    "geocoded": 10,
+    "no_street": 96,
+    "po_box": 0,
+    "dropped": 0,
+    "cached": 10
+  },
+  "reasons": {
+    "no-street-address": 96
+  },
+  "listings": {
+    "provider:wave-of-tampa-bay": {
+      "name": "WAVE of Tampa Bay",
+      "kind": "provider",
+      "location": "Brandon & Valrico (meets at Grace Church, 114 Kingsway Rd, Brandon)",
+      "query": "114 Kingsway Rd, Brandon, FL",
+      "lat": 27.938105,
+      "lng": -82.277651,
+      "source": "census",
+      "match_quality": "exact",
+      "matched_address": "114 KINGSWAY RD, BRANDON, FL, 33510",
+      "status": "geocoded"
+    },
+    "provider:tampa-tower-home-education": {
+      "name": "Tampa Tower Home Education",
+      "kind": "provider",
+      "location": "Tampa",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "provider:stem-seeds-academy": {
+      "name": "STEM Seeds Academy",
+      "kind": "provider",
+      "location": "Carrollwood area, Tampa (11730 N Dale Mabry Hwy, Suite A)",
+      "query": "11730 N Dale Mabry Hwy, Tampa, FL",
+      "lat": 28.055342,
+      "lng": -82.504075,
+      "source": "census",
+      "match_quality": "exact",
+      "matched_address": "11730 N DALE MABRY HWY, TAMPA, FL, 33618",
+      "status": "geocoded"
+    },
+    "provider:tampa-ymca-homeschool-program": {
+      "name": "Tampa YMCA Homeschool Program",
+      "kind": "provider",
+      "location": "Select YMCA Family Centers across Tampa, Brandon/Seffner, Riverview, Plant City, Carrollwood, New Tampa & Wesley Chapel",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "provider:class-source-of-tampa-inc": {
+      "name": "Class Source of Tampa, Inc.",
+      "kind": "provider",
+      "location": "Lutz (19501 Holly Lane)",
+      "query": "19501 Holly Lane, Lutz, FL",
+      "lat": 28.164937,
+      "lng": -82.476104,
+      "source": "census",
+      "match_quality": "exact",
+      "matched_address": "19501 HOLLY LN, LUTZ, FL, 33548",
+      "status": "geocoded"
+    },
+    "provider:teddy-dupay-basketball-academy-tdba": {
+      "name": "Teddy Dupay Basketball Academy (TDBA)",
+      "kind": "provider",
+      "location": "Tampa (302 W. Kennedy Blvd)",
+      "query": "302 W. Kennedy Blvd, Tampa, FL",
+      "lat": 27.945704,
+      "lng": -82.463293,
+      "source": "census",
+      "match_quality": "exact",
+      "matched_address": "302 W KENNEDY BLVD, TAMPA, FL, 33606",
+      "status": "geocoded"
+    },
+    "provider:tampa-premier-sports-institute-tpsi": {
+      "name": "Tampa Premier Sports Institute (TPSI)",
+      "kind": "provider",
+      "location": "Tampa (2526 W Sligh Ave)",
+      "query": "2526 W Sligh Ave, Tampa, FL",
+      "lat": 28.010701,
+      "lng": -82.485699,
+      "source": "census",
+      "match_quality": "exact",
+      "matched_address": "2526 W SLIGH AVE, TAMPA, FL, 33614",
+      "status": "geocoded"
+    },
+    "provider:tampa-bay-heat": {
+      "name": "Tampa Bay HEAT",
+      "kind": "provider",
+      "location": "Valrico (Homeschool Resource Center at Centerpoint Church, 1720 S. St. Cloud Ave)",
+      "query": "1720 S. St. Cloud Ave, Valrico, FL",
+      "lat": 27.915074,
+      "lng": -82.236211,
+      "source": "census",
+      "match_quality": "exact",
+      "matched_address": "1720 S SAINT CLOUD AVE, VALRICO, FL, 33594",
+      "status": "geocoded"
+    },
+    "provider:rise-learning-studio": {
+      "name": "RISE Learning Studio",
+      "kind": "provider",
+      "location": "Eastern Hillsborough County",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "provider:tampa-bay-community-homeschool": {
+      "name": "Tampa Bay Community Homeschool",
+      "kind": "provider",
+      "location": "Tampa (2905 Smitter Rd)",
+      "query": "2905 Smitter Rd, Tampa, FL",
+      "lat": 28.084583,
+      "lng": -82.492495,
+      "source": "census",
+      "match_quality": "exact",
+      "matched_address": "2905 SMITTER RD, TAMPA, FL, 33618",
+      "status": "geocoded"
+    },
+    "provider:american-education-international-aei": {
+      "name": "American Education International (AEI)",
+      "kind": "provider",
+      "location": "Hillsborough in-person locations listed include Lutz, Brandon, Riverview, Carrollwood, Valrico & Westshore (also Pinellas)",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "provider:painted-leaf-studio": {
+      "name": "Painted Leaf Studio",
+      "kind": "provider",
+      "location": "Lutz (15929 N Florida Ave)",
+      "query": "15929 N Florida Ave, Lutz, FL",
+      "lat": 28.096637,
+      "lng": -82.461385,
+      "source": "census",
+      "match_quality": "exact",
+      "matched_address": "15929 N FLORIDA AVE, LUTZ, FL, 33549",
+      "status": "geocoded"
+    },
+    "provider:32-8-learning": {
+      "name": "32:8 Learning",
+      "kind": "provider",
+      "location": "Brandon (913 S Parsons Ave, Suite D)",
+      "query": "913 S Parsons Ave, Brandon, FL",
+      "lat": 27.925188,
+      "lng": -82.285664,
+      "source": "census",
+      "match_quality": "exact",
+      "matched_address": "913 S PARSONS AVE, BRANDON, FL, 33511",
+      "status": "geocoded"
+    },
+    "provider:inspire-studios": {
+      "name": "Inspire Studios",
+      "kind": "provider",
+      "location": "Lutz / Land O' Lakes (serves north Hillsborough, Pasco and nearby areas)",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "provider:barrett-school-of-music": {
+      "name": "Barrett School of Music",
+      "kind": "provider",
+      "location": "Tampa (South Tampa)",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "provider:the-leopold-school-of-music": {
+      "name": "The Leopold School of Music",
+      "kind": "provider",
+      "location": "Tampa (Hyde Park)",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "provider:rockatar-music-academy": {
+      "name": "Rockatar Music Academy",
+      "kind": "provider",
+      "location": "Tampa (Westchase & South Tampa)",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "provider:citrus-park-music-school": {
+      "name": "Citrus Park Music School",
+      "kind": "provider",
+      "location": "Tampa (Citrus Park)",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "provider:riverview-piano-studio": {
+      "name": "Riverview Piano Studio",
+      "kind": "provider",
+      "location": "Riverview",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "provider:creative-keys-music-school": {
+      "name": "Creative Keys Music School",
+      "kind": "provider",
+      "location": "Tampa (Carrollwood)",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "provider:excel-music-school": {
+      "name": "Excel Music School",
+      "kind": "provider",
+      "location": "Tampa (New Tampa)",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "provider:jessica-s-piano-studio": {
+      "name": "Jessica's Piano Studio",
+      "kind": "provider",
+      "location": "Tampa / Lutz",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "provider:lumina-youth-choirs": {
+      "name": "Lumina Youth Choirs",
+      "kind": "provider",
+      "location": "Tampa (Hyde Park)",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "provider:rose-guitar-lessons": {
+      "name": "Rose Guitar Lessons",
+      "kind": "provider",
+      "location": "Brandon",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "provider:stand-out-school-of-music": {
+      "name": "Stand Out School of Music",
+      "kind": "provider",
+      "location": "Tampa (South Tampa)",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "provider:string-ensemble-academy": {
+      "name": "String Ensemble Academy",
+      "kind": "provider",
+      "location": "Tampa (South Tampa)",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "provider:tampa-bay-music-academy": {
+      "name": "Tampa Bay Music Academy",
+      "kind": "provider",
+      "location": "Lutz",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "provider:tribe-seminole-heights": {
+      "name": "TRIBE Seminole Heights",
+      "kind": "provider",
+      "location": "Tampa (Seminole Heights)",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "provider:allegro-grove-music-formerly-hallie-s-studio": {
+      "name": "Allegro Grove Music (formerly Hallie's Studio)",
+      "kind": "provider",
+      "location": "Tampa (Carrollwood)",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "provider:icasting-kids": {
+      "name": "iCasting Kids",
+      "kind": "provider",
+      "location": "Ruskin",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "provider:stageworks-theatre-youth-ensemble-acting": {
+      "name": "Stageworks Theatre (Youth Ensemble Acting)",
+      "kind": "provider",
+      "location": "Tampa",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "provider:dearmon-cast": {
+      "name": "DeArmon CAST",
+      "kind": "provider",
+      "location": "Lutz",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "provider:mary-jo-s-performing-arts-academy": {
+      "name": "Mary Jo's Performing Arts Academy",
+      "kind": "provider",
+      "location": "Tampa (Northdale/Carrollwood)",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "provider:stagelights-performing-arts-center": {
+      "name": "Stagelights Performing Arts Center",
+      "kind": "provider",
+      "location": "Tampa (Northdale)",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "provider:entertainment-revue": {
+      "name": "Entertainment Revue",
+      "kind": "provider",
+      "location": "Tampa (South Tampa)",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "provider:hands-in-motion-music-school-productions": {
+      "name": "Hands In Motion Music School & Productions",
+      "kind": "provider",
+      "location": "Brandon",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "provider:new-tampa-piano-and-pedagogy-academy": {
+      "name": "New Tampa Piano and Pedagogy Academy",
+      "kind": "provider",
+      "location": "Tampa (New Tampa)",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "provider:yellow-bird-studio": {
+      "name": "Yellow Bird Studio",
+      "kind": "provider",
+      "location": "Tampa (South Tampa / Seminole Heights)",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "provider:vanessa-s-art-studio-vanessa-montenegro": {
+      "name": "Vanessa's Art Studio (Vanessa Montenegro)",
+      "kind": "provider",
+      "location": "Tampa (Citrus Park/Westchase)",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "provider:allison-milliron-art-studio": {
+      "name": "Allison Milliron Art Studio",
+      "kind": "provider",
+      "location": "Brandon",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "provider:happy-industries-art-studio": {
+      "name": "Happy Industries Art Studio",
+      "kind": "provider",
+      "location": "Tampa (Westshore)",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "provider:vosler-young-artists-studio": {
+      "name": "Vosler Young Artists' Studio",
+      "kind": "provider",
+      "location": "Brandon",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "provider:twinkle-art-studio": {
+      "name": "Twinkle Art Studio",
+      "kind": "provider",
+      "location": "Valrico",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "provider:fishhawk-martial-arts-academy": {
+      "name": "FishHawk Martial Arts Academy",
+      "kind": "provider",
+      "location": "Valrico / Lithia (FishHawk)",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "provider:torin-martial-arts": {
+      "name": "Torin Martial Arts",
+      "kind": "provider",
+      "location": "Valrico",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "provider:watermelon-swim": {
+      "name": "Watermelon Swim",
+      "kind": "provider",
+      "location": "Riverview / Tampa / Lutz",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "provider:apollo-beach-swim-apollo-beach-recreation-center": {
+      "name": "Apollo Beach Swim (Apollo Beach Recreation Center)",
+      "kind": "provider",
+      "location": "Apollo Beach",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "provider:bay-area-gymnastics-tampa-gymnastics-academy": {
+      "name": "Bay Area Gymnastics (Tampa Gymnastics Academy)",
+      "kind": "provider",
+      "location": "Tampa (Westchase)",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "provider:lafleur-s-gymnastics-little-flipper-swim-school": {
+      "name": "LaFleur's Gymnastics & Little Flipper Swim School",
+      "kind": "provider",
+      "location": "Tampa (Carrollwood)",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "provider:dance-quest-international": {
+      "name": "Dance Quest International",
+      "kind": "provider",
+      "location": "Brandon",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "provider:electric-motion-dance-studio": {
+      "name": "Electric Motion Dance Studio",
+      "kind": "provider",
+      "location": "Valrico",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "provider:judy-s-dance-academy": {
+      "name": "Judy's Dance Academy",
+      "kind": "provider",
+      "location": "Valrico",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "provider:armetta-s-grand-jete-studio-of-dance": {
+      "name": "Armetta's Grand Jete Studio of Dance",
+      "kind": "provider",
+      "location": "Apollo Beach",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "provider:victory-martial-arts-academy": {
+      "name": "Victory Martial Arts Academy",
+      "kind": "provider",
+      "location": "Apollo Beach / Riverview / Lithia / Ruskin",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "provider:ingram-s-karate": {
+      "name": "Ingram's Karate",
+      "kind": "provider",
+      "location": "Tampa (Carrollwood)",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "provider:karate-champions-club": {
+      "name": "Karate Champions Club",
+      "kind": "provider",
+      "location": "Tampa (Temple Terrace area)",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "provider:carrollwood-black-belt-academy": {
+      "name": "Carrollwood Black Belt Academy",
+      "kind": "provider",
+      "location": "Tampa (Carrollwood)",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "provider:gracie-pac-mma": {
+      "name": "Gracie PAC MMA",
+      "kind": "provider",
+      "location": "Tampa (Carrollwood)",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "provider:gracie-tampa": {
+      "name": "Gracie Tampa",
+      "kind": "provider",
+      "location": "Tampa / Brandon / Lutz",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "provider:koenig-martial-arts": {
+      "name": "Koenig Martial Arts",
+      "kind": "provider",
+      "location": "Tampa (Carrollwood)",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "provider:new-tampa-karate": {
+      "name": "New Tampa Karate",
+      "kind": "provider",
+      "location": "Tampa (New Tampa)",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "provider:south-tampa-jiu-jitsu-mma": {
+      "name": "South Tampa Jiu-Jitsu & MMA",
+      "kind": "provider",
+      "location": "Tampa (South Tampa)",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "provider:tae-kwon-do-tampa": {
+      "name": "Tae Kwon Do Tampa",
+      "kind": "provider",
+      "location": "Tampa",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "provider:tampa-bay-tang-soo-do-center": {
+      "name": "Tampa Bay Tang Soo Do Center",
+      "kind": "provider",
+      "location": "Tampa",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "provider:traditional-taekwondo-center-of-south-tampa": {
+      "name": "Traditional Taekwondo Center of South Tampa",
+      "kind": "provider",
+      "location": "Tampa (South Tampa)",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "provider:westchase-impact-martial-arts": {
+      "name": "Westchase Impact Martial Arts",
+      "kind": "provider",
+      "location": "Tampa (Westchase)",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "provider:eric-dobsha-tennis": {
+      "name": "Eric Dobsha Tennis",
+      "kind": "provider",
+      "location": "Brandon / Tampa / Odessa",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "provider:supreme-fencing-academy": {
+      "name": "Supreme Fencing Academy",
+      "kind": "provider",
+      "location": "Tampa",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "provider:ares-bjj-plant-city": {
+      "name": "ARES BJJ Plant City",
+      "kind": "provider",
+      "location": "Plant City",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "provider:plant-city-krav-maga": {
+      "name": "Plant City Krav Maga",
+      "kind": "provider",
+      "location": "Plant City",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "provider:oliver-martial-arts-academy": {
+      "name": "Oliver Martial Arts Academy",
+      "kind": "provider",
+      "location": "Riverview",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "provider:ms-emma-s-swim-and-survival-academy": {
+      "name": "Ms. Emma's Swim and Survival Academy",
+      "kind": "provider",
+      "location": "Tampa (New Tampa)",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "provider:blue-shark-swim-school": {
+      "name": "Blue Shark Swim School",
+      "kind": "provider",
+      "location": "Tampa",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "provider:macie-s-school-of-dance-and-yoga": {
+      "name": "Macie's School of Dance and Yoga",
+      "kind": "provider",
+      "location": "Plant City",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "provider:in-the-breeze-ranch": {
+      "name": "In The Breeze Ranch",
+      "kind": "provider",
+      "location": "Tampa (Citrus Park)",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "provider:dream-athletics": {
+      "name": "Dream Athletics",
+      "kind": "provider",
+      "location": "Wimauma",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "provider:new-tampa-dance-theatre": {
+      "name": "New Tampa Dance Theatre",
+      "kind": "provider",
+      "location": "Tampa (New Tampa)",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "provider:bsda-dance-studio": {
+      "name": "BSDA Dance Studio",
+      "kind": "provider",
+      "location": "Seffner/Brandon & Tampa",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "provider:ms-lisa-s-dance": {
+      "name": "Ms. Lisa's Dance",
+      "kind": "provider",
+      "location": "Tampa (South Tampa)",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "provider:brucie-klay-s-dance-center": {
+      "name": "Brucie Klay's Dance Center",
+      "kind": "provider",
+      "location": "Tampa (South Tampa)",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "provider:the-reading-coach": {
+      "name": "The Reading Coach",
+      "kind": "provider",
+      "location": "Tampa (South Tampa)",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "provider:foxtail-learning": {
+      "name": "Foxtail Learning",
+      "kind": "provider",
+      "location": "Temple Terrace",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "provider:bright-builders-camp": {
+      "name": "Bright Builders Camp",
+      "kind": "provider",
+      "location": "Brandon",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "provider:codefu-tampa": {
+      "name": "CodeFu Tampa",
+      "kind": "provider",
+      "location": "Tampa / Brandon",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "provider:fun-with-bots": {
+      "name": "Fun With Bots",
+      "kind": "provider",
+      "location": "Apollo Beach",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "provider:stemsmarts-inc": {
+      "name": "STEMSmarts Inc.",
+      "kind": "provider",
+      "location": "Lutz",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "provider:tampa-bay-tutors": {
+      "name": "Tampa Bay Tutors",
+      "kind": "provider",
+      "location": "Tampa (Town 'n' Country)",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "provider:treasured-hearts-aba": {
+      "name": "Treasured Hearts ABA",
+      "kind": "provider",
+      "location": "Valrico",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "provider:tampa-bay-institute-for-music-therapy": {
+      "name": "Tampa Bay Institute for Music Therapy",
+      "kind": "provider",
+      "location": "Temple Terrace",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "provider:thriving-joy-pediatric-therapy": {
+      "name": "Thriving Joy Pediatric Therapy",
+      "kind": "provider",
+      "location": "Lutz",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "provider:family-first-therapy-inc": {
+      "name": "Family First Therapy, Inc.",
+      "kind": "provider",
+      "location": "Lutz",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "provider:amazing-kidz-therapy-pllc": {
+      "name": "Amazing Kidz Therapy, PLLC",
+      "kind": "provider",
+      "location": "Brandon",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "provider:talk-the-talk-pediatric-therapy": {
+      "name": "Talk The Talk Pediatric Therapy",
+      "kind": "provider",
+      "location": "Apollo Beach",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "provider:chatterbug-pediatric-therapy": {
+      "name": "Chatterbug Pediatric Therapy",
+      "kind": "provider",
+      "location": "Riverview",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "provider:apollo-beach-therapy-center": {
+      "name": "Apollo Beach Therapy Center",
+      "kind": "provider",
+      "location": "Apollo Beach",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "provider:awesome-kids-therapy": {
+      "name": "Awesome Kids Therapy",
+      "kind": "provider",
+      "location": "Tampa (Carrollwood/Northdale)",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "provider:alyssa-campbell-therapies-p-a": {
+      "name": "Alyssa Campbell Therapies, P.A.",
+      "kind": "provider",
+      "location": "Tampa",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "provider:chatterbox-pediatric-speech-therapy": {
+      "name": "Chatterbox Pediatric Speech Therapy",
+      "kind": "provider",
+      "location": "Lutz / Carrollwood (mobile)",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "coop:shark-secular-learning-cooperative": {
+      "name": "SHARK Secular Learning Cooperative",
+      "kind": "coop",
+      "location": "Eastern Hillsborough (lists Brandon, FL)",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "coop:plant-city-homeschool-collective": {
+      "name": "Plant City Homeschool Collective",
+      "kind": "coop",
+      "location": "Plant City",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "coop:refuge-academy-homeschool-co-op": {
+      "name": "Refuge Academy Homeschool Co-Op",
+      "kind": "coop",
+      "location": "Ruskin (83 7th Ave NE); serves Riverview, Ruskin & Apollo Beach",
+      "query": "83 7th Ave NE, Ruskin, FL",
+      "lat": 27.724228,
+      "lng": -82.433032,
+      "source": "census",
+      "match_quality": "exact",
+      "matched_address": "83 7TH AVE NE, RUSKIN, FL, 33570",
+      "status": "geocoded"
+    },
+    "coop:academy-at-the-creek": {
+      "name": "Academy At The Creek",
+      "kind": "coop",
+      "location": "North Lutz (Creekside Church); serves Lutz, North Tampa, Land O' Lakes",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "coop:catholic-schoolhouse-tampa-bay-chapter": {
+      "name": "Catholic Schoolhouse – Tampa Bay Chapter",
+      "kind": "coop",
+      "location": "Tampa Bay",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "coop:melanated-homeschool-cooperative-inc": {
+      "name": "Melanated Homeschool Cooperative, Inc.",
+      "kind": "coop",
+      "location": "Hillsborough County (per TBHC Group listing)",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "coop:tampa-bay-heat": {
+      "name": "Tampa Bay HEAT",
+      "kind": "coop",
+      "location": "Valrico (Homeschool Resource Center at Centerpoint Church)",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "coop:class-source-of-tampa-inc": {
+      "name": "Class Source of Tampa, Inc.",
+      "kind": "coop",
+      "location": "Lutz",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    }
+  }
+}

@@ -618,3 +618,18 @@ table.qf-compare thead a{color:#ffd97a}
 @media(max-width:360px){
  .ai-banner-inner{grid-template-columns:minmax(0,1fr) 88px;gap:8px}
 }
+
+.county-map{padding:14px 0 6px}
+.county-map[hidden]{display:none}
+.county-map-bar{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}
+.county-map-bar h2{margin:0;font-size:1.15rem}
+.county-map-canvas{height:320px;width:100%;border:1px solid var(--line);border-radius:12px;margin-top:10px;background:#e8eef2}
+.distance-form{margin-top:10px}
+.distance-form label{display:block;font-weight:700;margin-bottom:4px}
+.distance-row{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.distance-row input{width:8.5rem;max-width:100%;padding:8px 10px;border:1px solid var(--line);border-radius:10px;font:inherit}
+.listing-distance{margin:.15rem 0 .35rem;font-weight:700;color:var(--teal-d)}
+.listing-distance.is-unknown{font-weight:600;color:var(--muted)}
+.listing.is-map-target{outline:3px solid var(--sun);outline-offset:2px}
+.map-popup a{font-weight:700}
+@media (max-width:720px){.county-map-canvas{height:240px}}

@@ -634,6 +634,33 @@ def resource_save(it, book=False):
     return save_button("resource:" + it["asin"].lower(), name, "Book" if book or _is_resource_book(it) else "Resource",
                        detail or "", "resources/books/" if book else "resources/", amazon_url(it["asin"]), True)
 
+# County provider map. Add a county slug here to turn the map on for that county.
+MAP_COUNTIES = {"hillsborough"}
+MAP_ACTIVE = False
+MAP_GEO = {}
+
+
+def load_map_geo(slug):
+    path = ROOT / "data" / f"geo-{slug}.json"
+    if not path.exists():
+        return {}
+    return json.loads(path.read_text()).get("listings", {})
+
+
+def map_card_bits(item, kind):
+    """Return (article attributes, distance label) for a map-enabled county page."""
+    if not MAP_ACTIVE:
+        return "", ""
+    item_slug = slugify(item["name"])
+    lid = f"listing-{kind}-{item_slug}"
+    town = short_location(item.get("location") or "")
+    attrs = f' id="{e(lid)}" data-listing-id="{e(lid)}" data-town="{e(town)}"'
+    rec = MAP_GEO.get(f"{kind}:{item_slug}") or {}
+    if rec.get("status") == "geocoded":
+        attrs += f' data-lat="{rec["lat"]}" data-lng="{rec["lng"]}"'
+    return attrs, '<p class="listing-distance" data-distance hidden></p>'
+
+
 def provider_card(p):
     su = p.get("step_up", "not-stated")
     label = p.get("step_up_label") or STEP_UP_LABELS.get(su, "Confirm in EMA / directly")
@@ -653,10 +680,12 @@ def provider_card(p):
     meta_bits = [b for b in (short, cat) if b]
     groups = " ".join(listing_groups(p, "provider"))
     tag_html = f'<div class="card-tags">{chips(shown_tags)}</div>' if shown_tags else ""
-    return f"""<article class="card listing listing-compact" data-search="{search_text(p['name'], p['location'], p.get('category'), p.get('tags'), p['summary'], p.get('areas'), p.get('step_up_note'))}" data-category="{e(cat)}" data-groups="{e(groups)}" data-stepup="{'yes' if mentions else 'no'}" data-su-tier="{su_tier(su)}" data-saveable="listing">
+    map_attrs, map_dist = map_card_bits(p, "provider")
+    return f"""<article class="card listing listing-compact"{map_attrs} data-search="{search_text(p['name'], p['location'], p.get('category'), p.get('tags'), p['summary'], p.get('areas'), p.get('step_up_note'))}" data-category="{e(cat)}" data-groups="{e(groups)}" data-stepup="{'yes' if mentions else 'no'}" data-su-tier="{su_tier(su)}" data-saveable="listing">
   {listing_save(p, "provider")}
   <h3>{e(p['name'])}</h3>
   <p class="listing-meta">{e(" · ".join(meta_bits))}</p>
+  {map_dist}
   <p class="listing-su">{e(label)}</p>
   <p class="listing-preview">{e(preview)}</p>
   {tag_html}
@@ -697,10 +726,12 @@ def coop_card(c, show_step_up=False):
     meta_bits = [b for b in (short, kind) if b]
     groups = " ".join(listing_groups(c, "coop"))
     su_html = f'<p class="listing-su">{e(label)}</p>' if label else ""
-    return f"""<article class="card listing listing-compact" data-search="{search_text(c['name'], c['location'], c['type'], c['summary'], c.get('areas'), c.get('step_up_note'))}" data-category="{e(kind)}" data-groups="{e(groups)}"{su_attr} data-saveable="listing">
+    map_attrs, map_dist = map_card_bits(c, "coop")
+    return f"""<article class="card listing listing-compact"{map_attrs} data-search="{search_text(c['name'], c['location'], c['type'], c['summary'], c.get('areas'), c.get('step_up_note'))}" data-category="{e(kind)}" data-groups="{e(groups)}"{su_attr} data-saveable="listing">
   {listing_save(c, "coop")}
   <h3>{e(c['name'])}</h3>
   <p class="listing-meta">{e(" · ".join(meta_bits))}</p>
+  {map_dist}
   {su_html}
   <p class="listing-preview">{e(preview)}</p>
   {more}
@@ -1358,6 +1389,7 @@ def build_privacy_page():
 
 <h2 id="browser-storage">Saved county and favorites in your browser</h2>
 <p>If you choose to remember a county or save a listing, field trip, book, or resource, this website stores only the county's short identifier and the saved items' identifiers in your browser's local storage. These choices stay in this browser; this feature does not send them to us or to anyone else, and it does not use cookies or analytics. Saved items are not synchronized to other browsers or devices.</p>
+<p>On a county page with a map, if you enter a ZIP code to see approximate distances, this website may store that ZIP code in this browser's local storage so the page can show it again. The ZIP code and any location you share with the "Use my location" button are used only in your browser to calculate straight-line distances. They are not sent to us. Map tiles, when you open the map, are loaded from OpenStreetMap, which receives the usual information a browser sends when it requests an image, such as your IP address.</p>
 <p>You can remove a saved item on the <a href="{url('saved/')}">Saved page</a>, use &ldquo;Clear all&rdquo; there, or remove your remembered county from that county's page or the homepage. Clearing this website's browsing data in your browser settings also removes these choices. If JavaScript or local storage is unavailable, you can still browse the directory.</p>
 
 <h2>Corrections and deletion</h2>
@@ -2070,6 +2102,21 @@ table.qf-compare thead a{color:#ffd97a}
 @media(max-width:360px){
  .ai-banner-inner{grid-template-columns:minmax(0,1fr) 88px;gap:8px}
 }
+
+.county-map{padding:14px 0 6px}
+.county-map[hidden]{display:none}
+.county-map-bar{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}
+.county-map-bar h2{margin:0;font-size:1.15rem}
+.county-map-canvas{height:320px;width:100%;border:1px solid var(--line);border-radius:12px;margin-top:10px;background:#e8eef2}
+.distance-form{margin-top:10px}
+.distance-form label{display:block;font-weight:700;margin-bottom:4px}
+.distance-row{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.distance-row input{width:8.5rem;max-width:100%;padding:8px 10px;border:1px solid var(--line);border-radius:10px;font:inherit}
+.listing-distance{margin:.15rem 0 .35rem;font-weight:700;color:var(--teal-d)}
+.listing-distance.is-unknown{font-weight:600;color:var(--muted)}
+.listing.is-map-target{outline:3px solid var(--sun);outline-offset:2px}
+.map-popup a{font-weight:700}
+@media (max-width:720px){.county-map-canvas{height:240px}}
 """
 
 JS = r"""(function(){
@@ -3034,9 +3081,36 @@ def provider_group_chips(providers):
     return '<div class="chip-row" data-group-chips role="group" aria-label="Filter providers">' + "".join(chips_html) + "</div>"
 
 
+def county_map_block(name):
+    return f"""
+<section class="county-map" data-county-map data-asset-base="{url()}" hidden><div class="wrap">
+  <div class="county-map-bar">
+    <h2>Map and distance</h2>
+    <button type="button" class="btn btn-outline" data-map-toggle aria-expanded="false" aria-controls="county-map-panel">Show map</button>
+  </div>
+  <div id="county-map-panel" data-map-panel hidden>
+    <div class="county-map-canvas" data-map-canvas role="region" aria-label="Map of {e(name)} County listings with a public street address"></div>
+    <p class="muted small"><span data-pin-count></span> · Pins show listings with a public street address. Some providers, like in-home tutors, don't have one.</p>
+  </div>
+  <form class="distance-form" data-zip-form>
+    <label for="home-zip">Distance from home</label>
+    <div class="distance-row">
+      <input id="home-zip" data-zip-input inputmode="numeric" autocomplete="postal-code" maxlength="5" pattern="[0-9]{{5}}" placeholder="ZIP code" aria-describedby="distance-status">
+      <button type="submit" class="btn btn-primary">Show distance</button>
+      <button type="button" class="btn btn-outline" data-use-location>Use my location</button>
+      <button type="button" class="btn btn-outline" data-sort-distance aria-pressed="false" hidden>Sort by distance</button>
+    </div>
+  </form>
+  <p class="muted small" id="distance-status" data-distance-status>Distances are approximate straight-line miles. Your ZIP or location stays in this browser.</p>
+</div></section>
+"""
+
+
 def build_county_page(county, evaluators=None):
-    global SAVE_COUNTY
+    global SAVE_COUNTY, MAP_ACTIVE, MAP_GEO
     SAVE_COUNTY = (county["slug"], county["name"])
+    MAP_ACTIVE = county["slug"] in MAP_COUNTIES
+    MAP_GEO = load_map_geo(county["slug"]) if MAP_ACTIVE else {}
     evaluators = evaluators or {"listings": []}
     evals = evaluators["listings"]
     slug = county["slug"]
@@ -3085,7 +3159,7 @@ def build_county_page(county, evaluators=None):
   <noscript><p class="muted small">All listings are shown below. Search and filters need JavaScript.</p></noscript>
   {county_tabs(len(providers), len(coops), len(evals))}
 </div></section>
-
+{county_map_block(name) if MAP_ACTIVE else ""}
 <section class="section section-alt county-sec" id="providers"><div class="wrap" data-listing-scope>
   <h2>Providers ({len(providers)})</h2>
   {ema_note()}
@@ -3122,7 +3196,12 @@ def build_county_page(county, evaluators=None):
   {legacy}
 </div></section>
 """
-    return layout(path, f"{name} County Homeschool Providers, Co-ops & Evaluators", f"Homeschool providers, co-ops, Florida evaluators, and the official Home Education office for {name} County, Florida.", body)
+    html_out = layout(path, f"{name} County Homeschool Providers, Co-ops & Evaluators", f"Homeschool providers, co-ops, Florida evaluators, and the official Home Education office for {name} County, Florida.", body)
+    if MAP_ACTIVE:
+        html_out = html_out.replace("</body>", f'<script src="{url("assets/county-map.js")}" defer></script>\n</body>', 1)
+    MAP_ACTIVE = False
+    MAP_GEO = {}
+    return html_out
 
 
 def write(path, content):
