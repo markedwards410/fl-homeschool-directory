@@ -2048,6 +2048,7 @@ table.qf-compare thead a{color:#ffd97a}
 .tutor-quote{overflow-wrap:anywhere}
 .ai-tool-note{background:#f4faf9;border:1px solid #d4e8e5;border-radius:10px;padding:12px 16px;margin:0 0 24px}
 .ai-tool-note p{margin:0;color:#1f2a33;font-size:.97rem}
+.prompt mark.prompt-placeholder{background:#fff1cc;color:#704b00;font-weight:700;border-radius:3px;padding:0 2px;overflow-wrap:anywhere;-webkit-box-decoration-break:clone;box-decoration-break:clone}
 /* AI illustrations */
 .ai-banner-inner{display:grid;grid-template-columns:minmax(0,1fr) 280px;gap:8px 24px;align-items:center}
 .ai-banner-copy{display:flex;align-items:center;justify-content:space-between;gap:8px 18px;flex-wrap:wrap;min-width:0}
@@ -3329,26 +3330,31 @@ def build_books_page(data):
 
 
 AI_PROMPTS = [
-    ("Tutoring", "Act as a patient tutor. Ask my child one question at a time about fractions, starting with halves and quarters. If the answer is wrong, give a hint instead of the answer, and use pizza or chocolate bar examples."),
-    ("Tutoring", "My child is stuck on a math word problem. Don't solve it. Ask guiding questions that help them figure out what the problem is asking and which operation to use."),
-    ("Tutoring", "Help my child revise this paragraph. Point out one thing that works well and two things to improve, and explain why. Don't rewrite it for them. [paste paragraph]"),
-    ("Lesson planning", "Help me plan a one-week homeschool unit on the water cycle for a mixed-age group. Include a short daily lesson, one hands-on activity, a read-aloud idea, and a simple way to check understanding."),
-    ("Lesson planning", "Suggest five hands-on history activities that go with a chapter about ancient Egypt, using supplies we probably have at home."),
-    ("Lesson planning", "Turn this list of topics into a simple weekly checklist I can print: [paste topics]. Group them by day and leave room for notes."),
-    ("Reading together", "Give me five discussion questions about [book title] for a read-aloud with kids, from simple recall questions to questions about why characters made their choices."),
-    ("Study help", "Quiz me on [topic] with ten questions, one at a time. After each answer, tell me if it's right and explain the idea briefly before moving on."),
-    ("Story time", "Make up a funny read-aloud adventure starring our child's favorite characters, with a theme of being kind and thankful. Pause at three points and ask the listener what should happen next."),
+    ("Tutoring", "Act as a patient math tutor for my [age]-year-old who is learning fractions. Start with halves and quarters using pizza or chocolate bar examples. Ask one question at a time and wait for the answer. If it's wrong, say what was right about their thinking and give one small hint, not the answer. Get a little harder after two correct answers in a row."),
+    ("Tutoring", "My [age]-year-old is stuck on this word problem: [paste problem]. Don't solve it or give the answer. Ask one guiding question at a time to help them figure out what the problem is asking, what information matters, and which operation to use. Wait for their reply each time."),
+    ("Tutoring", "My [grade]-grade child wrote this paragraph: [paste paragraph]. Point out one specific thing that works well and two things to improve, and explain why in words a [grade]-grader understands. Don't rewrite it. Instead, ask one question that helps them make the first improvement themselves."),
+    ("Lesson planning", "Plan a one-week (5-day) homeschool unit on the water cycle for kids ages [ages]. For each day, include a 10-minute lesson, one hands-on activity using common household supplies, and a quick way to check understanding. Suggest one read-aloud book, and give an easier and a harder version of each activity. Format it as a simple table."),
+    ("Lesson planning", "Suggest five hands-on activities about ancient Egypt for kids ages [ages], using supplies most homes already have. For each one, list the materials, the steps, about how long it takes, and one question to ask afterward."),
+    ("Lesson planning", "Turn this list of topics into a printable weekly checklist for [number] kids: [paste topics]. Spread them across Monday to Friday, keep each day to about [hours] hours, add a checkbox for each item, and leave a blank notes line for each day. Format it as a table."),
+    ("Reading together", "We're reading [book title] aloud with kids ages [ages] and just finished [chapter]. Give me five discussion questions that go from simple recall to why the characters made their choices. Don't include spoilers past [chapter]."),
+    ("Study help", "I'm in [grade] grade. Quiz me on [topic] with 10 questions, one at a time. Wait for my answer before the next question. After each answer, tell me if I'm right and explain the idea in one or two sentences. At the end, tell me my score and which idea to practice more."),
+    ("Story time", "Write a funny read-aloud adventure for kids ages [ages] starring [favorite characters], with a theme of being kind and thankful. Keep it about 10 minutes long when read aloud and completely age-appropriate. Stop at three exciting moments and ask the listeners what should happen next. Wait for their choice, then continue the story using it."),
 ]
 
 
-AI_DAILY_PROMPT = "Please lead a friendly daily check-in for my child, who is working on [current math topic] and enjoys [current interests]. Give one age-appropriate math problem. Then share a word of the day with a kid-friendly definition and an example sentence. Next, give one logic or pattern puzzle. Finally, ask a question about my child's current interests and connect their answer to a real career that uses those interests. Deliver one activity at a time and wait for my child's response before moving on. Offer hints instead of answers, and keep everything appropriate for a child."
+AI_DAILY_PROMPT = "You're a friendly tutor leading a short morning check-in with my [age]-year-old, who is working on [current math topic] and loves [interests]. Do these one at a time, and wait for my child's reply before moving on: (1) one math problem at the right level for [current math topic]; (2) a word of the day with a kid-friendly meaning and an example sentence, then ask my child to use it in their own sentence; (3) one logic or pattern puzzle, and ask how they figured it out; (4) a question about [interests], connecting their answer to a real job that uses it. Don't give answers or hints unless my child asks for a hint. Then give one small hint at a time. Keep it upbeat, age-appropriate, and under 15 minutes."
+
+def ai_prompt_html(text):
+    """Escape prompt text and highlight bracketed placeholders without changing its text."""
+    return re.sub('\\[[^\\[\\]\\n]+\\]', lambda m: '<mark class="prompt-placeholder">' + m.group(0) + '</mark>', e(text))
+
 
 def build_ai_page():
     prompts = []
     for i, (kind, text) in enumerate(AI_PROMPTS, 1):
         prompts.append(f"""<div class="prompt-card">
 <p class="small muted"><strong>{e(kind)}</strong></p>
-<pre class="prompt" id="prompt-{i}">{e(text)}</pre>
+<pre class="prompt" id="prompt-{i}">{ai_prompt_html(text)}</pre>
 <button type="button" class="copy-btn" data-copy="prompt-{i}">Copy prompt</button>
 </div>""")
 
@@ -3462,7 +3468,8 @@ def build_ai_page():
 <div class="prompt-card">
 <p class="small muted"><strong>Sample daily check-in prompt</strong></p>
 <p>Adapt the details in brackets for your child and your family&rsquo;s rules.</p>
-<pre class="prompt" id="daily-checkin-prompt">{e(AI_DAILY_PROMPT)}</pre>
+<p class="prompt-instructions">Replace anything in [brackets] before you paste. Don't include your child's name.</p>
+<pre class="prompt" id="daily-checkin-prompt">{ai_prompt_html(AI_DAILY_PROMPT)}</pre>
 <button type="button" class="copy-btn" data-copy="daily-checkin-prompt">Copy prompt</button>
 </div>
 
@@ -3631,6 +3638,7 @@ print(f"It's {{overheating}} the motor is too warm")</code></pre>
 
 <h2>Starter prompts for parents</h2>
 <p>Copy a prompt, change the details in brackets, and adjust it for your child.</p>
+<p class="prompt-instructions">Replace anything in [brackets] before you paste. Don't include your child's name.</p>
 {''.join(prompts)}
 
 <h2>Tools we use</h2>

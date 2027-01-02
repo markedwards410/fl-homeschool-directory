@@ -137,7 +137,8 @@
 <div class="prompt-card">
 <p class="small muted"><strong>Sample daily check-in prompt</strong></p>
 <p>Adapt the details in brackets for your child and your family&rsquo;s rules.</p>
-<pre class="prompt" id="daily-checkin-prompt">Please lead a friendly daily check-in for my child, who is working on [current math topic] and enjoys [current interests]. Give one age-appropriate math problem. Then share a word of the day with a kid-friendly definition and an example sentence. Next, give one logic or pattern puzzle. Finally, ask a question about my child&#x27;s current interests and connect their answer to a real career that uses those interests. Deliver one activity at a time and wait for my child&#x27;s response before moving on. Offer hints instead of answers, and keep everything appropriate for a child.</pre>
+<p class="prompt-instructions">Replace anything in [brackets] before you paste. Don't include your child's name.</p>
+<pre class="prompt" id="daily-checkin-prompt">You&#x27;re a friendly tutor leading a short morning check-in with my <mark class="prompt-placeholder">[age]</mark>-year-old, who is working on <mark class="prompt-placeholder">[current math topic]</mark> and loves <mark class="prompt-placeholder">[interests]</mark>. Do these one at a time, and wait for my child&#x27;s reply before moving on: (1) one math problem at the right level for <mark class="prompt-placeholder">[current math topic]</mark>; (2) a word of the day with a kid-friendly meaning and an example sentence, then ask my child to use it in their own sentence; (3) one logic or pattern puzzle, and ask how they figured it out; (4) a question about <mark class="prompt-placeholder">[interests]</mark>, connecting their answer to a real job that uses it. Don&#x27;t give answers or hints unless my child asks for a hint. Then give one small hint at a time. Keep it upbeat, age-appropriate, and under 15 minutes.</pre>
 <button type="button" class="copy-btn" data-copy="daily-checkin-prompt">Copy prompt</button>
 </div>
 
@@ -306,41 +307,42 @@ print(f"It's {overheating} the motor is too warm")</code></pre>
 
 <h2>Starter prompts for parents</h2>
 <p>Copy a prompt, change the details in brackets, and adjust it for your child.</p>
+<p class="prompt-instructions">Replace anything in [brackets] before you paste. Don't include your child's name.</p>
 <div class="prompt-card">
 <p class="small muted"><strong>Tutoring</strong></p>
-<pre class="prompt" id="prompt-1">Act as a patient tutor. Ask my child one question at a time about fractions, starting with halves and quarters. If the answer is wrong, give a hint instead of the answer, and use pizza or chocolate bar examples.</pre>
+<pre class="prompt" id="prompt-1">Act as a patient math tutor for my <mark class="prompt-placeholder">[age]</mark>-year-old who is learning fractions. Start with halves and quarters using pizza or chocolate bar examples. Ask one question at a time and wait for the answer. If it&#x27;s wrong, say what was right about their thinking and give one small hint, not the answer. Get a little harder after two correct answers in a row.</pre>
 <button type="button" class="copy-btn" data-copy="prompt-1">Copy prompt</button>
 </div><div class="prompt-card">
 <p class="small muted"><strong>Tutoring</strong></p>
-<pre class="prompt" id="prompt-2">My child is stuck on a math word problem. Don&#x27;t solve it. Ask guiding questions that help them figure out what the problem is asking and which operation to use.</pre>
+<pre class="prompt" id="prompt-2">My <mark class="prompt-placeholder">[age]</mark>-year-old is stuck on this word problem: <mark class="prompt-placeholder">[paste problem]</mark>. Don&#x27;t solve it or give the answer. Ask one guiding question at a time to help them figure out what the problem is asking, what information matters, and which operation to use. Wait for their reply each time.</pre>
 <button type="button" class="copy-btn" data-copy="prompt-2">Copy prompt</button>
 </div><div class="prompt-card">
 <p class="small muted"><strong>Tutoring</strong></p>
-<pre class="prompt" id="prompt-3">Help my child revise this paragraph. Point out one thing that works well and two things to improve, and explain why. Don&#x27;t rewrite it for them. [paste paragraph]</pre>
+<pre class="prompt" id="prompt-3">My <mark class="prompt-placeholder">[grade]</mark>-grade child wrote this paragraph: <mark class="prompt-placeholder">[paste paragraph]</mark>. Point out one specific thing that works well and two things to improve, and explain why in words a <mark class="prompt-placeholder">[grade]</mark>-grader understands. Don&#x27;t rewrite it. Instead, ask one question that helps them make the first improvement themselves.</pre>
 <button type="button" class="copy-btn" data-copy="prompt-3">Copy prompt</button>
 </div><div class="prompt-card">
 <p class="small muted"><strong>Lesson planning</strong></p>
-<pre class="prompt" id="prompt-4">Help me plan a one-week homeschool unit on the water cycle for a mixed-age group. Include a short daily lesson, one hands-on activity, a read-aloud idea, and a simple way to check understanding.</pre>
+<pre class="prompt" id="prompt-4">Plan a one-week (5-day) homeschool unit on the water cycle for kids ages <mark class="prompt-placeholder">[ages]</mark>. For each day, include a 10-minute lesson, one hands-on activity using common household supplies, and a quick way to check understanding. Suggest one read-aloud book, and give an easier and a harder version of each activity. Format it as a simple table.</pre>
 <button type="button" class="copy-btn" data-copy="prompt-4">Copy prompt</button>
 </div><div class="prompt-card">
 <p class="small muted"><strong>Lesson planning</strong></p>
-<pre class="prompt" id="prompt-5">Suggest five hands-on history activities that go with a chapter about ancient Egypt, using supplies we probably have at home.</pre>
+<pre class="prompt" id="prompt-5">Suggest five hands-on activities about ancient Egypt for kids ages <mark class="prompt-placeholder">[ages]</mark>, using supplies most homes already have. For each one, list the materials, the steps, about how long it takes, and one question to ask afterward.</pre>
 <button type="button" class="copy-btn" data-copy="prompt-5">Copy prompt</button>
 </div><div class="prompt-card">
 <p class="small muted"><strong>Lesson planning</strong></p>
-<pre class="prompt" id="prompt-6">Turn this list of topics into a simple weekly checklist I can print: [paste topics]. Group them by day and leave room for notes.</pre>
+<pre class="prompt" id="prompt-6">Turn this list of topics into a printable weekly checklist for <mark class="prompt-placeholder">[number]</mark> kids: <mark class="prompt-placeholder">[paste topics]</mark>. Spread them across Monday to Friday, keep each day to about <mark class="prompt-placeholder">[hours]</mark> hours, add a checkbox for each item, and leave a blank notes line for each day. Format it as a table.</pre>
 <button type="button" class="copy-btn" data-copy="prompt-6">Copy prompt</button>
 </div><div class="prompt-card">
 <p class="small muted"><strong>Reading together</strong></p>
-<pre class="prompt" id="prompt-7">Give me five discussion questions about [book title] for a read-aloud with kids, from simple recall questions to questions about why characters made their choices.</pre>
+<pre class="prompt" id="prompt-7">We&#x27;re reading <mark class="prompt-placeholder">[book title]</mark> aloud with kids ages <mark class="prompt-placeholder">[ages]</mark> and just finished <mark class="prompt-placeholder">[chapter]</mark>. Give me five discussion questions that go from simple recall to why the characters made their choices. Don&#x27;t include spoilers past <mark class="prompt-placeholder">[chapter]</mark>.</pre>
 <button type="button" class="copy-btn" data-copy="prompt-7">Copy prompt</button>
 </div><div class="prompt-card">
 <p class="small muted"><strong>Study help</strong></p>
-<pre class="prompt" id="prompt-8">Quiz me on [topic] with ten questions, one at a time. After each answer, tell me if it&#x27;s right and explain the idea briefly before moving on.</pre>
+<pre class="prompt" id="prompt-8">I&#x27;m in <mark class="prompt-placeholder">[grade]</mark> grade. Quiz me on <mark class="prompt-placeholder">[topic]</mark> with 10 questions, one at a time. Wait for my answer before the next question. After each answer, tell me if I&#x27;m right and explain the idea in one or two sentences. At the end, tell me my score and which idea to practice more.</pre>
 <button type="button" class="copy-btn" data-copy="prompt-8">Copy prompt</button>
 </div><div class="prompt-card">
 <p class="small muted"><strong>Story time</strong></p>
-<pre class="prompt" id="prompt-9">Make up a funny read-aloud adventure starring our child&#x27;s favorite characters, with a theme of being kind and thankful. Pause at three points and ask the listener what should happen next.</pre>
+<pre class="prompt" id="prompt-9">Write a funny read-aloud adventure for kids ages <mark class="prompt-placeholder">[ages]</mark> starring <mark class="prompt-placeholder">[favorite characters]</mark>, with a theme of being kind and thankful. Keep it about 10 minutes long when read aloud and completely age-appropriate. Stop at three exciting moments and ask the listeners what should happen next. Wait for their choice, then continue the story using it.</pre>
 <button type="button" class="copy-btn" data-copy="prompt-9">Copy prompt</button>
 </div>
 
