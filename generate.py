@@ -311,6 +311,7 @@ def _printables_jsonld():
         ("Weekly Homeschool Planner (PDF)", base + "printables/weekly-homeschool-planner.pdf"),
         ("Homeschool Reading Log (PDF)", base + "printables/homeschool-reading-log.pdf"),
         ("Florida Field Trip Checklist & Log (PDF)", base + "printables/field-trip-checklist.pdf"),
+        ("Family AI Agreement (PDF)", base + "printables/family-ai-agreement.pdf"),
     ]
     ld = _subpage_jsonld("printables/", "Free printer-friendly US Letter PDF printables for Florida homeschool families: weekly planner, reading log, and field trip checklist.")
     ld["@graph"][0]["@type"] = "CollectionPage"
@@ -904,7 +905,11 @@ def build_index(providers, evaluators, coops, curricula, counties=None, advanced
 <button type="button" class="remember-button" id="home-forget">Forget county</button>
 <a href="{url('counties/')}">Browse all counties</a></div></details>
 </div></div></section>"""
-    body = home_memory + f"""
+    ai_banner = f"""<aside class="ai-banner" aria-label="Using AI with your kids"><div class="wrap ai-banner-inner">
+<p>Worried about AI? You&rsquo;re not alone. Here&rsquo;s how our family uses it, with a parent always in the loop.</p>
+<a class="ai-banner-link" href="{url('ai/')}">See how we use AI</a>
+</div></aside>"""
+    body = ai_banner + home_memory + f"""
 <section class="hero home-hero"><div class="wrap home-hero-layout">
   <div class="home-heading">
     <p class="kicker">Florida homeschool families · Step Up PEP &amp; FES-UA</p>
@@ -936,6 +941,7 @@ def build_index(providers, evaluators, coops, curricula, counties=None, advanced
       <a class="start-tile" href="{url('counties/')}"><span class="start-icon start-icon-local" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="M20 10c0 6-8 11-8 11S4 16 4 10a8 8 0 1 1 16 0z"/><circle cx="12" cy="10" r="2.5"/></svg></span><span class="start-copy"><strong>Find a local co-op or provider</strong><span>Pick your county for providers &amp; co-ops.</span></span></a>
       <a class="start-tile" href="{url('field-trips/')}"><span class="start-icon start-icon-outing" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" focusable="false"><circle cx="12" cy="12" r="9"/><path d="m15.5 8.5-2 5-5 2 2-5z"/></svg></span><span class="start-copy"><strong>Plan this week's outing</strong><span>Florida field trips &amp; museum homeschool days.</span></span></a>
       <a class="start-tile" href="{url('step-up-guide/')}"><span class="start-icon start-icon-stepup" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" focusable="false"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M16 3v4M8 3v4M3 10h18m-13 5 3 3 5-5"/></svg></span><span class="start-copy"><strong>Using Step Up</strong><span>Read the Step Up guide and check key dates.</span></span></a>
+      <a class="start-tile" href="{url('ai/')}"><span class="start-icon start-icon-ai" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="M12 3v3M12 18v3M3 12h3M18 12h3M5.6 5.6l2.1 2.1M16.3 16.3l2.1 2.1M5.6 18.4l2.1-2.1M16.3 7.7l2.1-2.1"/><circle cx="12" cy="12" r="3.2"/></svg></span><span class="start-copy"><strong>Using AI safely</strong><span>A calm guide for parents, with a parent in the loop.</span></span></a>
     </nav>
     <p class="home-disclaimer">Local providers &amp; co-ops compiled from public listings (not vetted or background-checked), annual portfolio evaluators (verify active FLDOE educator certification directly), and a plain-English Step Up guide across all {live_counties} Florida counties.</p>
   </div>
@@ -1997,6 +2003,34 @@ table.qf-compare thead a{color:#ffd97a}
  .county-memory-row{gap:3px 10px;font-size:.84rem}
  #home-change-county summary{padding:2px 0}
 }
+
+/* AI preview: homepage banner, fifth tile, morning timeline */
+.ai-banner{background:#fff6df;border-bottom:1px solid #f0dca6}
+.ai-banner-inner{display:flex;align-items:center;justify-content:space-between;gap:8px 18px;flex-wrap:wrap;padding-top:10px;padding-bottom:10px}
+.ai-banner p{margin:0;color:#12324a;font-weight:600}
+.ai-banner-link{font-weight:700;color:#0b5a54;white-space:nowrap}
+.start-icon-ai{background:#fff1cc;color:#805500}
+@media(min-width:1000px){
+ .start-tiles{grid-template-columns:repeat(5,minmax(0,1fr))}
+}
+.saying{border-left:4px solid #f6b93b;background:#fffaf0;padding:12px 16px;margin:16px 0}
+.saying p{margin:0;font-family:Georgia,"Times New Roman",serif;font-size:1.15rem;color:#12324a}
+.saying footer{margin-top:6px;font-size:.9rem;color:#5b6b76}
+.ladder{padding-left:1.3rem}
+.ladder li{margin-bottom:8px}
+.example-note{font-size:.95rem;color:#3d4c57}
+.morning-summary{background:#f4faf9;border:1px solid #c8e3df;border-radius:12px;padding:14px 16px;margin:14px 0 18px}
+.morning-summary p:last-child{margin-bottom:0}
+.morning-timeline{list-style:none;padding:0;margin:0 0 8px;border-left:3px solid #c8e3df}
+.morning-timeline>li{margin:0 0 12px;padding-left:14px}
+.subject-block{background:#fff;border:1px solid var(--line);border-radius:12px;padding:4px 14px 8px}
+.subject-block>summary{cursor:pointer;font-weight:700;color:#12324a;padding:10px 0;min-height:44px}
+.subject-time{display:inline-block;margin-right:8px;color:#0b5a54;font-weight:700;font-size:.92rem}
+.tutor-quote{margin:10px 0;padding:4px 0 4px 14px;border-left:3px solid #0f766e;background:transparent}
+.tutor-turn{margin:0 0 10px}
+.tutor-turn .who{font-weight:700;color:#12324a}
+.takeaway{background:#fffaf0;border-radius:8px;padding:8px 12px}
+.drawing-missing{font-size:.95rem;color:#3d4c57}
 """
 
 JS = r"""(function(){
@@ -3278,12 +3312,86 @@ def build_ai_page():
 <pre class="prompt" id="prompt-{i}">{e(text)}</pre>
 <button type="button" class="copy-btn" data-copy="prompt-{i}">Copy prompt</button>
 </div>""")
+
+    def turn(who, text):
+        return f'<p class="tutor-turn"><span class="who">{who}</span> {text}</p>'
+
+    tutor = "Our tutor agent:"
+    child = "Our daughter:"
+
+    word = "".join([
+        turn(tutor, "Today&rsquo;s Word of the Day is perfect for January 1st: <strong>resolution</strong>. Let&rsquo;s play a fill-in-the-blank story. <em>On New Year&rsquo;s Day, a friend made a ______: she decided she would practice her healing powers every single morning this year.</em> Which meaning of &ldquo;resolution&rdquo; fits the story?"),
+        turn(child, "Resolution, a promise to yourself to do something."),
+        turn(tutor, "Yes! A resolution is a promise you make to yourself, and lots of people make one on New Year&rsquo;s Day. Now for today&rsquo;s brain-teaser: <em>I have a face and two hands, but no arms or legs. Last night, everyone watched me very closely as midnight came. What am I?</em>"),
+        turn(child, "A clock?"),
+        turn(tutor, "Yes, a clock! Its &ldquo;face&rdquo; is the front with the numbers, and its &ldquo;hands&rdquo; point to the time. Great job figuring that out without a clue!"),
+    ])
+    drawing = "".join([
+        turn(child, "Draw a new character!"),
+        turn(tutor, "Yay, I can&rsquo;t wait to meet someone new! When you&rsquo;re done, send me the picture and tell me their name and superpower!"),
+        turn(child, "[She sends her drawing.]"),
+        turn(tutor, "Oh, she&rsquo;s adorable! I love her rosy pink cheeks, the tiny star sparkles in her eyes, and the swirly curl on her forehead. The purple fish-scale pattern and the fireworks bursting on her tail are perfect for New Year&rsquo;s. What&rsquo;s her name, and what&rsquo;s her superpower?"),
+        turn(child, "She has a name, and she&rsquo;s the little sister of another character I made. She loves science and fireworks. Her superpowers are to make fireworks using her bare hands, and to make stuff float."),
+        turn(tutor, "A science-loving cat who makes fireworks with her bare hands is the perfect New Year&rsquo;s character. Here&rsquo;s some real science she would love: every color in a firework comes from a different metal. When it gets super hot, it glows its own special color. (In real life, fireworks are only for grown-ups and trained experts.)"),
+    ])
+    science = "".join([
+        turn(child, "Solve the firework color mystery!"),
+        turn(tutor, "<strong>The Firework Color Mystery!</strong> She wants to make a bright <strong>blue</strong> firework, since blue is the trickiest firework color to make. One of the metals on her shelf is also the shiny orange-brown metal used in electrical wires and on the outside of pennies. Which metal should she use: gold, copper, iron, or silver?"),
+        turn(child, "Copper."),
+        turn(tutor, "Yes, copper! When a tiny bit of copper gets super hot in a firework, it glows a beautiful blue. Other metals make other colors too: strontium makes red, sodium (part of table salt) makes yellow-orange, and barium makes green. Blue is the hardest color because copper&rsquo;s blue fades if the firework gets too hot."),
+    ])
+    fractions = "".join([
+        turn(tutor, "<strong>The New Year Firework Show!</strong> The show has <strong>48 fireworks</strong>. <strong>3/8</strong> of them are blue, <strong>1/4</strong> of them are red, and all the rest are gold. How many <strong>gold</strong> fireworks are in the show?"),
+        turn(child, "5 gold fireworks."),
+        turn(tutor, "Not quite, but good try! Can you tell me how you got 5?"),
+        turn(child, "Alright, so first I added the 1/4 and the 3/8. Then when I was multiplying the 4 and 8, I got 32, so I simplified 32 into 4. Oh wait, I understand now that I got it wrong."),
+        turn(tutor, "I love that you caught that yourself! Adding the blue and red fractions together first is a really smart plan, so you&rsquo;re on the right track. Give it another try."),
+        turn(child, "20/32."),
+        turn(tutor, "Yes! 1/4 + 3/8 = 20/32, which simplifies to <strong>5/8</strong>. So 5/8 of the fireworks are blue or red. But the puzzle asks about the <strong>gold</strong> ones. What fraction of the fireworks are gold?"),
+        turn(child, "3/8. I was doing the other fraction to find out this fraction."),
+        turn(tutor, "Exactly right, <strong>3/8</strong> are gold! Last step: there are <strong>48 fireworks</strong> in all. How many of them are gold?"),
+        turn(child, "16?"),
+        turn(tutor, "So close! Not quite 16, though."),
+        turn(child, "Then 6?"),
+        turn(tutor, "Ooh, 6 is an important number here! If you split 48 fireworks into 8 equal groups, each group has 6. So <strong>1/8</strong> of the fireworks is 6. But the gold ones are <strong>3/8</strong>, not 1/8. Can you use that to find how many are gold?"),
+        turn(child, "18!"),
+        turn(tutor, "YES, <strong>18 gold fireworks</strong>! That&rsquo;s 3 &times; 6 = 18. You kept going and fixed your own mistakes, and that&rsquo;s exactly what real mathematicians do. Here&rsquo;s the trick to remember: to find a fraction of a number, first divide by the <strong>bottom</strong> number, then multiply by the <strong>top</strong> number."),
+    ])
+    second = "".join([
+        turn(child, "Try one more fraction puzzle!"),
+        turn(tutor, "<strong>Clinic Checkup Day!</strong> There are checkups for <strong>35 baby animals</strong> today. <strong>2/5</strong> of the patients are baby foxes. How many baby foxes are coming for checkups?"),
+        turn(child, "14 baby foxes."),
+        turn(tutor, "YES, 14 baby foxes, and you got it on your first try! 35 &divide; 5 = 7 and 2 &times; 7 = 14."),
+        turn(child, "I&rsquo;m all set for now. Bye!"),
+        turn(tutor, "What a great way to start 2027: you introduced your new character, figured out copper&rsquo;s blue firework secret, and went from stuck to solving fraction puzzles on your own."),
+    ])
+
     body = f"""<section class="page-hero"><div class="wrap">
 <p class="kicker">From our family</p>
 <h1>Homeschooling with AI</h1>
-<p class="lead">How our family uses AI assistants for story time, tutoring, and lesson planning, plus the rules we follow and some starter prompts for parents.</p>
+<p class="lead">A calm guide for parents who are unsure about AI: the worries that make sense, how our family uses it with a parent in the loop, and a real morning with our AI tutor.</p>
 </div></section>
 <section class="section"><div class="wrap prose">
+<h2>If you&rsquo;re worried about AI, you&rsquo;re not alone</h2>
+<p>Many parents feel uneasy about AI, and the worries are reasonable. Will it help a child cheat? Will it add more screen time? What happens to personal information? What if it gives a wrong answer with confidence? Those are good questions, and they are a reason to stay involved, not a reason to ignore AI.</p>
+
+<h2>Our kids will grow up with AI</h2>
+<p>We don&rsquo;t know exactly what the future holds, but our kids will grow up with AI. We have a responsibility to equip them as best we can.</p>
+<blockquote class="saying"><p>AI won&rsquo;t replace people, but people who use AI will replace people who don&rsquo;t.</p><footer>A well-known saying</footer></blockquote>
+<p>For our family, that means learning to use AI as a helper for thinking and learning, with a parent close by, rather than handing the work over to it.</p>
+
+<h2>Start here</h2>
+<ol class="ladder">
+<li><strong>A parent uses it alone first.</strong> Try a story, a quiz, or a lesson idea yourself. Notice what it does well and where it gets things wrong.</li>
+<li><strong>A parent and child use it together.</strong> Sit side by side. Let your child suggest the question, and talk through the answer together.</li>
+<li><strong>Supervised use by each child.</strong> As a child shows good judgment, allow more independence, while a parent still reviews what was asked and answered.</li>
+</ol>
+<ul>
+<li><strong>Younger children:</strong> a parent usually types, reads aloud, and stays for the whole session.</li>
+<li><strong>Middle grades:</strong> a child can try a question with a parent nearby, then show the parent the conversation.</li>
+<li><strong>Teens:</strong> more independence can make sense, with clear family rules and a parent who can still look over the work. Follow each tool&rsquo;s own age rules.</li>
+</ul>
+
 <h2>How we use AI assistants</h2>
 <ul>
 <li><strong>A story-time storyteller.</strong> A parent asks an AI assistant for a story, often built around characters the kids already love or a theme like kindness. The parent reads it aloud, and the kids help decide what happens next.</li>
@@ -3301,6 +3409,63 @@ def build_ai_page():
 <li><strong>Follow each tool&rsquo;s age rules.</strong> Check the minimum age and parental settings for any AI tool before a child uses it.</li>
 </ul>
 
+<h2 id="real-morning">A real morning with our AI tutor</h2>
+<p class="example-note">Lightly edited from one morning, January 1, 2027. Names have been removed: our daughter is called &ldquo;our daughter,&rdquo; the tutor is &ldquo;our tutor agent,&rdquo; and the characters she invented are described instead of named.</p>
+<div class="morning-summary">
+<p><strong>The morning in brief.</strong> From about 8:17 to 9:36 a.m. ET, our daughter checked in with our tutor agent and chose what to do next each time. The morning covered:</p>
+<ul>
+<li><strong>Word of the day and a riddle.</strong> She picked the right meaning of &ldquo;resolution&rdquo; and solved a clock riddle without a clue.</li>
+<li><strong>Drawing a new character.</strong> She drew a science-loving cat and described its name and superpowers.</li>
+<li><strong>A science mystery.</strong> She figured out that copper makes a blue firework, on the first try.</li>
+<li><strong>Fractions.</strong> She got stuck on a firework puzzle, explained her thinking, corrected herself, and then solved a second fraction puzzle on the first try.</li>
+</ul>
+<p>Open a subject below to read a few of the exchanges.</p>
+</div>
+
+<ol class="morning-timeline">
+<li>
+<details class="subject-block">
+<summary><span class="subject-time">8:17 a.m.</span> Word of the day and a riddle</summary>
+<p>The tutor started with the word &ldquo;resolution&rdquo; in a short story, then gave a New Year&rsquo;s riddle.</p>
+<div class="tutor-quote">{word}</div>
+<p class="takeaway"><strong>What a parent could see:</strong> she chose the meaning herself and solved the riddle without asking for a clue.</p>
+</details>
+</li>
+<li>
+<details class="subject-block">
+<summary><span class="subject-time">8:21 a.m.</span> Drawing a new character</summary>
+<p>She chose to draw a new character, sent the picture, and then told the tutor its name, family, and superpowers. The tutor answered with a bit of real science about firework colors, and a reminder that real fireworks are for grown-ups.</p>
+<div class="tutor-quote">{drawing}</div>
+<p class="drawing-missing">Her drawing was part of this conversation. The image file was not available when this preview was prepared, so it is not shown here.</p>
+<p class="takeaway"><strong>What a parent could see:</strong> the tutor responded to her own drawing and ideas, and tied them to a science fact and a safety note.</p>
+</details>
+</li>
+<li>
+<details class="subject-block">
+<summary><span class="subject-time">9:09 a.m.</span> Science: the blue firework mystery</summary>
+<p>She chose a science mystery next: which metal makes a bright blue firework.</p>
+<div class="tutor-quote">{science}</div>
+<p class="takeaway"><strong>What a parent could see:</strong> she solved it on the first try, and the tutor followed up by explaining why blue is hard to make.</p>
+</details>
+</li>
+<li>
+<details class="subject-block">
+<summary><span class="subject-time">9:11 a.m.</span> Math: the firework fraction puzzle</summary>
+<p>Next she chose a math puzzle about fractions of 48 fireworks. She started with a wrong answer, talked through how she got it, and worked her way to 18.</p>
+<div class="tutor-quote">{fractions}</div>
+<p class="takeaway"><strong>What a parent could see:</strong> the tutor asked how she got her answer and gave hints instead of the answer, and she caught and fixed her own mistakes.</p>
+</details>
+</li>
+<li>
+<details class="subject-block">
+<summary><span class="subject-time">9:34 a.m.</span> Math: one more fraction puzzle</summary>
+<p>She asked for one more fraction puzzle, solved it on the first try, and then said goodbye.</p>
+<div class="tutor-quote">{second}</div>
+<p class="takeaway"><strong>What a parent could see:</strong> after struggling with the first fraction puzzle, she used the same idea correctly on the next one, and a parent could review the whole conversation.</p>
+</details>
+</li>
+</ol>
+
 <h2>Starter prompts for parents</h2>
 <p>Copy a prompt, change the details in brackets, and adjust it for your child.</p>
 {''.join(prompts)}
@@ -3312,10 +3477,12 @@ def build_ai_page():
 <div class="card"><h3><a href="https://chatgpt.com/" target="_blank" rel="noopener noreferrer">ChatGPT</a></h3><p>OpenAI&rsquo;s conversational AI assistant.</p></div>
 </div>
 <p class="muted small">These are independent tools. Florida Homeschool Directory is not affiliated with them. Features and age requirements can change, so check each tool&rsquo;s current terms.</p>
+
+<h2>A family AI agreement</h2>
+<p>If you want a simple set of rules to talk through together, print our <a href="{url('printables/family-ai-agreement.pdf')}">Family AI Agreement (PDF)</a>. A parent and child can read it and sign it together. It is also listed with our <a href="{url('printables/')}">free printables</a>.</p>
 </div></section>"""
     return layout("ai/", "Homeschooling with AI",
-                  "How our family uses AI assistants for story time, tutoring, and lesson planning, with safe-AI rules for kids, starter prompts for parents, and the tools we use.", body)
-
+                  "A calm guide for parents worried about AI: how our family uses it with a parent in the loop, a real morning with our AI tutor, safe-AI rules, and a printable family AI agreement.", body)
 
 def signup_box_html(compact=False):
     heading = "Get this roundup every Monday."
@@ -3791,6 +3958,12 @@ def build_printables_page():
             "field-trip-checklist.pdf",
             "Pre-trip prep (including a Step Up EMA receipt reminder), Florida packing checklist, student reflection prompts, sketch box, and after-trip portfolio checklist.",
             "Best for: State parks, museums & co-op outings · Keepsakes & evaluations",
+        ),
+        (
+            "Family AI Agreement",
+            "family-ai-agreement.pdf",
+            "A one-page agreement a parent and child read and sign together: a parent stays involved, no personal information is shared, AI helps with learning but does not do the work, and a child asks a parent if something feels off.",
+            "Best for: Families starting to use AI together · Sign and keep it nearby",
         ),
     ]
     cards = []

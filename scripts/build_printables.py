@@ -335,10 +335,44 @@ fieldtrip_html = wrap_html("Florida Field Trip Checklist & Log", f"""
 </div>
 """)
 
+
+agreement_html = f"""<!doctype html><html><head><meta charset="utf-8"><style>{BASE_CSS}
+.promise {{ margin: 0 0 8px; padding: 8px 10px 8px 12px; border: 1px solid #cfd8de; border-radius: 6px; background: #fffdf9; }}
+.promise strong {{ color: #12324a; }}
+.sign {{ display: flex; gap: 28px; margin-top: 18px; }}
+.sign div {{ flex: 1; }}
+.sign .rule {{ border-bottom: 1px solid #8a99a4; height: 28px; margin-bottom: 4px; }}
+.note {{ font-size: 9pt; color: #3d4c57; }}
+</style></head><body>
+<div class="hdr">
+  <div>
+    <p class="brand-kicker">Florida Homeschool Directory</p>
+    <h1>Family AI Agreement</h1>
+  </div>
+  <div class="meta-fields">Date: <span class="line-field"></span></div>
+</div>
+<p>We are learning to use AI together. A parent and child read this agreement and sign it together.</p>
+<h2>Our promises</h2>
+<div class="promise"><strong>1. A parent stays involved.</strong> I use AI with a parent present, or I show a parent what I asked and what the AI answered.</div>
+<div class="promise"><strong>2. I don&rsquo;t share personal information.</strong> I don&rsquo;t give an AI assistant my full name, address, school, phone number, passwords, or photos of myself or my family.</div>
+<div class="promise"><strong>3. AI helps me learn. It doesn&rsquo;t do the work for me.</strong> I can ask for an explanation, a quiz, or a hint. I still do the thinking and the work myself.</div>
+<div class="promise"><strong>4. I check the answers.</strong> AI can be wrong. I check facts with a book, a parent, or another reliable source.</div>
+<div class="promise"><strong>5. I ask a parent if something feels off.</strong> If an answer is confusing, unkind, scary, or doesn&rsquo;t seem right, I stop and tell a parent.</div>
+<div class="promise"><strong>6. We follow the tool&rsquo;s age rules.</strong> We check the minimum age and parental settings before a child uses an AI tool.</div>
+<h2>Something we want to add</h2>
+<div class="box" style="height:70px"></div>
+<div class="sign">
+  <div><div class="rule"></div>Child&rsquo;s signature</div>
+  <div><div class="rule"></div>Parent&rsquo;s signature</div>
+</div>
+<p class="note" style="margin-top:16px">This agreement is a conversation starter for families. It is not a guarantee that any AI tool is safe.</p>
+</body></html>"""
+
 files = [
     ("weekly-homeschool-planner.pdf", planner_html),
     ("homeschool-reading-log.pdf", reading_html),
     ("field-trip-checklist.pdf", fieldtrip_html),
+    ("family-ai-agreement.pdf", agreement_html),
 ]
 
 for fname, doc_html in files:
