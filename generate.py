@@ -229,6 +229,7 @@ SUBPAGES = {
     "ai/": ("Homeschooling with AI", [("Homeschooling with AI", "ai/")]),
     "this-week/": ("This Week in Florida Homeschooling", [("This Week", "this-week/")]),
     "step-up-dates/": ("Step Up For Students Key Dates Calendar", [("Step Up Key Dates", "step-up-dates/")]),
+    "step-up-handbooks/": ("Step Up Handbooks & Purchasing Guides, Explained", [("Step Up Guide", "step-up-guide/"), ("Step Up Handbooks & Purchasing Guides", "step-up-handbooks/")]),
     "printables/": ("Free Homeschool Printables", [("Free Printables", "printables/")]),
     "field-trips/": ("Florida Homeschool Field Trips & Events Calendar", [("Field Trips", "field-trips/")]),
 }
@@ -379,6 +380,10 @@ def add_jsonld(path, content):
         data = _subpage_jsonld(path[: -len("index.html")], _meta_description(content))
     if data is not None and path == "ai/index.html":
         data["@graph"][0]["image"] = SITE["base_url"] + "assets/ai/hero.jpg"
+    if path == "step-up-handbooks/index.html" and data is not None:
+        faq = {"@context": "https://schema.org", "@type": "FAQPage", "@id": SITE["base_url"] + "step-up-handbooks/#faq",
+               "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in STEP_UP_HANDBOOK_FAQ]}
+        return content.replace("</head>", jsonld_script(data) + "\n" + jsonld_script(faq) + "\n</head>", 1)
     if data is None or 'application/ld+json' in content:
         return content
     return content.replace("</head>", jsonld_script(data) + "\n</head>", 1)
@@ -411,6 +416,7 @@ def build_llms_txt(providers, evaluators, coops, curricula, counties, advanced):
 - [Parent Resources]({base}resources/): curated homeschool products grouped by subject, with age guidance and Amazon affiliate links.
 - [Homeschool Book Lists]({base}resources/books/): read-alouds, early readers, middle-grade classics, high school literature, and history and science living books.
 - [This Week in Florida Homeschooling]({base}this-week/): weekly Florida field trips and events, book pick, read-aloud pick, highlighted resource, and Step Up reminder.
+- [Step Up Handbooks & Purchasing Guides, Explained]({base}step-up-handbooks/): plain-English summaries of the 2026-27 PEP, FES-UA, and FES-EO handbooks and purchasing guides.
 - [Step Up For Students Key Dates Calendar]({base}step-up-dates/): 2026–27 and upcoming 2027–28 funding, reimbursement, and application dates cited from official Step Up For Students pages.
 - [Florida Homeschool Field Trips & Events]({base}field-trips/): statewide recurring museum homeschool days, zoos, aquariums, and state park programs filterable by county.
 - [Free Homeschool Printables]({base}printables/): free US Letter PDF downloads for a weekly homeschool planner, reading log, and field trip checklist.
@@ -511,7 +517,7 @@ def layout(path, title, description, body):
     <p>{e(SITE["disclaimer"])}</p>
     <p class="footer-trademark">Independent directory &mdash; not affiliated with, endorsed by, or sponsored by Step Up For Students&reg;, the Florida Department of Education, or any Florida school district. All trademarks belong to their respective owners.</p>
     <p class="muted">Always confirm details with the provider and your Step Up EMA portal.</p>
-    <p><a href="{url('this-week/')}">This Week</a> · <a href="{url('step-up-guide/')}">Step Up Guide</a> · <a href="{url('step-up-dates/')}">Step Up Dates</a> · <a href="{url('field-trips/')}">Field Trips</a> · <a href="{url('printables/')}">Printables</a> · <a href="{url('resources/books/')}">Book Lists</a> · <a href="{url('curricula/')}">Curricula</a> · <a href="{url('for-providers/')}">For Providers</a> · <a href="{e(SITE['repo_url'])}" rel="noopener">GitHub</a></p>
+    <p><a href="{url('this-week/')}">This Week</a> · <a href="{url('step-up-guide/')}">Step Up Guide</a> · <a href="{url('step-up-handbooks/')}">Step Up Handbooks</a> · <a href="{url('step-up-dates/')}">Step Up Dates</a> · <a href="{url('field-trips/')}">Field Trips</a> · <a href="{url('printables/')}">Printables</a> · <a href="{url('resources/books/')}">Book Lists</a> · <a href="{url('curricula/')}">Curricula</a> · <a href="{url('for-providers/')}">For Providers</a> · <a href="{e(SITE['repo_url'])}" rel="noopener">GitHub</a></p>
     <p class="footer-legal"><a href="{url('privacy/')}">Privacy Policy</a> · <a href="{url('terms/')}">Terms &amp; Disclaimer</a> · <a href="{url('disclosure/')}">Affiliate Disclosure</a></p>
   </div>
 </footer>
@@ -1239,6 +1245,8 @@ def build_guide(curricula):
 
 <aside class="note note-warn" role="note"><strong>Always confirm before you pay out of pocket.</strong> Step Up says eligibility requirements can change from year to year, so review the current handbook and Purchasing Guide before paying. Official sources: <a href="{PEP_HANDBOOK}" target="_blank" rel="noopener noreferrer">PEP Family Handbook ↗</a>, <a href="{UA_HANDBOOK}" target="_blank" rel="noopener noreferrer">FES-UA Family Handbook ↗</a>, <a href="{PEP_REIMB}" target="_blank" rel="noopener noreferrer">PEP Reimbursement ↗</a>, and the <a href="{PEP_GUIDE}" target="_blank" rel="noopener noreferrer">Step Up Purchasing Guides ↗</a>. Checked {e(VERIFIED)}.</aside>
 
+<p class="note"><strong>Handbooks and purchasing guides:</strong> See <a href="{url('step-up-handbooks/')}">Step Up handbooks &amp; purchasing guides, explained</a> for plain-English summaries of the 2026-27 PEP, FES-UA, and FES-EO handbooks and purchasing guides, with links to the official documents.</p>
+
 <h2>Key 2026–27 dates from Step Up</h2>
 <ul>
   <li>New PEP applications for 2026–27 were due April 30; new FES-UA applications were due November 15.</li>
@@ -1261,7 +1269,125 @@ def build_guide(curricula):
     return layout("step-up-guide/", "Step Up PEP & FES-UA Parent Guide", "Plain-English guide to Florida's Step Up PEP and FES-UA scholarships, direct pay vs. reimbursement, and a comparison of homeschool curricula options.", body)
 
 
+PEP_GUIDE_WEB = "https://www.stepupforstudents.org/handbook-web/pep-purchasing-guide/"
+PS_HANDBOOK_WEB = "https://www.stepupforstudents.org/handbook-web/private-school-family-handbook/"
+PS_GUIDE_WEB = "https://www.stepupforstudents.org/handbook-web/private-school-purchasing-guide/"
+UA_GUIDE_2627 = "https://fcsua.org/docs/fesua/2026-27-purchasing-english.pdf"
+SU_PDF_PEP_HANDBOOK = "https://go.stepupforstudents.org/hubfs/HANDBOOKS/Parent%20Handbooks/PEP-Family-Handbook.pdf"
+SU_PDF_UA_HANDBOOK = "https://go.stepupforstudents.org/hubfs/HANDBOOKS/Parent%20Handbooks/FES-UA-Parent-Handbook.pdf"
+SU_PDF_PS_HANDBOOK = "https://go.stepupforstudents.org/hubfs/HANDBOOKS/Parent%20Handbooks/Private-School-Family-Handbook.pdf"
+SU_PDF_PEP_GUIDE = "https://go.stepupforstudents.org/hubfs/GUIDES/PEP-Purchasing-Guide.pdf"
+SU_PDF_PS_GUIDE = "https://go.stepupforstudents.org/hubfs/GUIDES/Private-School-Purchasing-Guide.pdf"
+
+
+def _ext(href, label):
+    return f'<a href="{e(href)}" target="_blank" rel="noopener noreferrer">{label} &#8599;</a>'
+
+
+STEP_UP_HANDBOOK_FAQ = [
+    ("Where is the PEP purchasing guide for 2026-27?",
+     "Step Up For Students publishes the 2026-27 PEP Purchasing Guide as a web page at stepupforstudents.org/handbook-web/pep-purchasing-guide/. The PEP Purchasing Guide PDF linked from Step Up's handbook archive is the 2025-2026 edition."),
+    ("Where is the Step Up For Students purchasing guide?",
+     "Step Up's Purchasing Guides page links three guides: the PEP Purchasing Guide, the Private School Purchasing Guide (FES-EO and FTC), and the FES-UA Purchasing Guide. The FES-UA guide is published by the Florida Center for Students with Unique Abilities, and its 2026-27 edition is a PDF."),
+    ("How does the PEP reimbursement guide work?",
+     "The 2026-27 PEP Family Handbook explains reimbursement: you pay out of pocket for an eligible expense, then submit a reimbursement request in EMA with an itemized receipt or paid invoice. For 2026-27, eligible purchases run July 1, 2026 to June 30, 2027, and requests must be submitted by July 31, 2027. Step Up says review can take up to 60 days after all documentation is received."),
+    ("What does the FES-UA handbook cover?",
+     "The 2026-27 FES-UA Family Handbook covers eligibility, applying and accepting the scholarship, funding for private school and home education students, direct billing, MyScholarShop, reimbursement and proof of payment, parent responsibilities, annual assessment requirements, and leaving the program."),
+    ("Where is the Unique Abilities purchasing guide?",
+     "The 2026-27 FES-UA Purchasing Guidelines are published by the Florida Center for Students with Unique Abilities at fcsua.org, which Step Up's Purchasing Guides page links to. They list authorized expense categories such as instructional materials, curriculum, tuition and fees, testing, and tutoring, plus prohibited items and items that need pre-authorization."),
+    ("Can I pay with a gift card and still get reimbursed?",
+     "The 2026-27 PEP and FES-UA Family Handbooks say purchases made with gift cards, reward points, or credits may be eligible for reimbursement only if the proof of payment clearly shows the cash value of the payment method. In our experience, buying an Amazon gift card ahead of time and paying for the item with it makes reimbursement faster, because you don't have to track down and provide credit card information."),
+]
+
+
+def build_step_up_handbooks_page():
+    faq_html = "\n".join(
+        f'<details class="faq-item"><summary>{e(q)}</summary><p>{e(a)}</p></details>' for q, a in STEP_UP_HANDBOOK_FAQ
+    )
+    body = page_hero("Step Up For Students · 2026-27", "Step Up handbooks & purchasing guides, explained",
+                     "Plain-English summaries of the 2026-27 PEP, FES-UA, and FES-EO parent handbooks and purchasing guides, with direct links to the official documents and the reimbursement basics.")
+    body += f"""
+<section class="section"><div class="wrap prose">
+<p class="muted small">Last checked Jan 2, 2027. Summaries are based on the official 2026-27 documents linked below. Step Up updates these documents during the year, so rely on the current official version and your EMA account.</p>
+<p>Step Up For Students publishes a <strong>parent handbook</strong> for each scholarship, which explains applying, funding, spending, and reimbursement, and a <strong>purchasing guide</strong>, which lists what scholarship funds can and cannot buy. The 2026-27 handbooks and the PEP and Private School purchasing guides are published as web pages. The handbook and purchasing guide PDFs currently posted by Step Up are the 2025-2026 editions, so this page links the 2026-27 web versions and labels the PDF year.</p>
+
+<h2 id="pep">PEP: Personalized Education Program</h2>
+<div class="card handbook-card">
+<h3>2026-27 PEP Family Handbook</h3>
+<p>{_ext(PEP_HANDBOOK, "Read the 2026-27 PEP Family Handbook")} &middot; {_ext(SU_PDF_PEP_HANDBOOK, "PEP Family Handbook PDF (2025-2026 edition)")}</p>
+<p>The handbook walks through the FTC-PEP scholarship from start to finish:</p>
+<ul class="checklist">
+  <li><strong>Overview:</strong> PEP is an education savings account for families who customize their student's learning. It compares FTC-PEP with home education: PEP students are registered with a scholarship funding organization, do not file a letter of intent with the school district, submit a Student Learning Plan each year, and take a norm-referenced test annually.</li>
+  <li><strong>Eligibility and applying:</strong> age and Florida residency rules, the application timeline, creating an EMA account, required documents, eligibility notification, and accepting the scholarship.</li>
+  <li><strong>Participation requirements:</strong> Student Learning Plans, the full-time equivalent crosscheck, the public school enrollment prohibition, and grade level changes.</li>
+  <li><strong>Funding:</strong> how award amounts are determined, the quarterly funding schedule, funding requirements, rollover and balance limits, and when funding can be discontinued or revoked.</li>
+  <li><strong>Spending:</strong> eligible expenses, direct payment, MyScholarShop, and purchasing guidelines such as shipping, fees, pre-authorization, and subscriptions.</li>
+  <li><strong>Reimbursement:</strong> the reimbursement timeline, the process, appeals of denied requests, and the supporting documents needed as proof of payment.</li>
+</ul>
+<h3>2026-27 PEP Purchasing Guide</h3>
+<p>{_ext(PEP_GUIDE_WEB, "Read the 2026-27 PEP Purchasing Guide")} &middot; {_ext(SU_PDF_PEP_GUIDE, "PEP Purchasing Guide PDF (2025-2026 edition)")}</p>
+<p>The purchasing guide focuses on what PEP funds can buy. It covers purchasing policies and general purchasing provisions, shipping guidelines, and how to spend funds through EMA. Its authorized expense categories include instructional materials, electives, curriculum and curriculum materials, tuition and fees, testing and assessment fees, contracted services from a public school or district, and part-time tutoring and Choice Navigator services. The appendices summarize prohibited or ineligible items, items that need pre-authorization, and out-of-state items that need pre-authorization.</p>
+</div>
+
+<h2 id="fes-ua">FES-UA: Unique Abilities Scholarship</h2>
+<div class="card handbook-card">
+<h3>2026-27 FES-UA Family Handbook</h3>
+<p>{_ext(UA_HANDBOOK, "Read the 2026-27 FES-UA Family Handbook")} &middot; {_ext(SU_PDF_UA_HANDBOOK, "FES-UA Family Handbook PDF (2025-2026 edition)")}</p>
+<ul class="checklist">
+  <li><strong>Eligibility and applying:</strong> eligibility requirements, the application timeline, EMA account setup, required documentation, capacity limits and exceptions, and accepting the scholarship.</li>
+  <li><strong>Enrollment:</strong> hybrid eligible private school enrollment, the full-time equivalent crosscheck, the public school enrollment prohibition, and grade level changes.</li>
+  <li><strong>Funding:</strong> separate notes for students in private school and home education students, funding schedules, rollover and balance limits, and the invoice approval requirement.</li>
+  <li><strong>Spending:</strong> eligible expenses, direct billing for private schools and services, MyScholarShop, and reimbursement, including proof of payment and supporting documentation.</li>
+  <li><strong>Responsibilities:</strong> parent and guardian responsibilities, annual assessment requirements, keeping contact information current, continuing eligibility, and leaving the program.</li>
+</ul>
+<h3>2026-27 FES-UA Purchasing Guide (Unique Abilities purchasing guide)</h3>
+<p>{_ext(UA_GUIDE_2627, "Read the 2026-27 FES-UA Purchasing Guidelines (PDF)")} &middot; {_ext("https://www.stepupforstudents.org/purchasing-guides/", "Step Up Purchasing Guides page")}</p>
+<p>Step Up's Purchasing Guides page links the FES-UA Purchasing Guide to the Florida Center for Students with Unique Abilities, which publishes the FES-UA purchasing guidelines. The 2026-27 guidelines (dated July 1, 2026) cover purchasing policies and general purchasing provisions, then authorized expense categories such as instructional materials, curriculum and curriculum materials, tuition and fees, testing, and tutoring, along with prohibited items and items that require pre-authorization. The FES-UA Purchasing Guide PDF hosted by Step Up is the 2025-2026 edition.</p>
+</div>
+
+<h2 id="fes-eo">FES-EO: Family Empowerment Scholarship for Educational Options</h2>
+<div class="card handbook-card">
+<h3>2026-27 Private School Family Handbook (FTC and FES-EO)</h3>
+<p>{_ext(PS_HANDBOOK_WEB, "Read the 2026-27 Private School Family Handbook")} &middot; {_ext(SU_PDF_PS_HANDBOOK, "Private School Family Handbook PDF (2025-2026 edition)")}</p>
+<p>FES-EO is a private school scholarship, and Step Up covers it in the Private School Family Handbook, which also covers the Florida Tax Credit (FTC) scholarship. The 2026-27 handbook covers eligibility and applying, accepting the scholarship, entering parent information and uploading documents, scholarship participation requirements including full-time private school enrollment, funding amounts and schedules, rollover, direct payment to eligible private schools, direct billing, reimbursement and appeals, actions that may lead to loss of the scholarship, and parent rights and responsibilities.</p>
+<h3>2026-27 Private School Purchasing Guide (FES-EO and FTC)</h3>
+<p>{_ext(PS_GUIDE_WEB, "Read the 2026-27 Private School Purchasing Guide")} &middot; {_ext(SU_PDF_PS_GUIDE, "Private School Purchasing Guide PDF (2025-2026 edition)")}</p>
+<p>The Private School Purchasing Guide covers purchasing policies, authorized expense categories such as instructional materials, curriculum, tuition and fees at private schools, postsecondary institutions, dual enrollment, and Florida Virtual School as a private-pay student, testing, contracted public school services, and part-time tutoring. Its appendices list prohibited items, items needing pre-authorization, and a chart of authorized uses.</p>
+</div>
+
+<h2 id="reimbursement">Reimbursement basics</h2>
+<ul class="checklist">
+  <li><strong>Pay first, then request.</strong> If you pay out of pocket for an eligible expense, you submit a reimbursement request in EMA.</li>
+  <li><strong>2026-27 dates.</strong> The 2026-27 PEP and FES-UA Family Handbooks say items or services must be purchased using 2026-2027 scholarship funds between July 1, 2026 and June 30, 2027, and requests must be submitted by July 31, 2027.</li>
+  <li><strong>Timing.</strong> Step Up says requests may take up to 60 days to be reviewed and processed after all necessary documentation is received. If a request is placed on hold for more documentation, the 60-day review period starts over when the requested information is received.</li>
+  <li><strong>Proof of payment.</strong> A receipt with the complete transaction date and amount paid, or an invoice with the complete transaction date that shows it was paid in full. Receipts and invoices must show a clear breakdown of costs, and handwritten notes or unofficial documents are not accepted.</li>
+  <li><strong>Gift cards.</strong> Purchases made with gift cards, reward points, or credits may be eligible only if the proof of payment clearly shows the cash value of the payment method.</li>
+</ul>
+<aside class="note" role="note"><strong>In our experience:</strong> buying an Amazon gift card ahead of time and paying for the item with it makes reimbursement faster, because you don't have to track down and provide credit card information. Keep the gift card receipt and make sure the item receipt shows the full purchase price.</aside>
+<p>See also our <a href="{url('step-up-guide/')}#reimbursement-ready">receipt and credentials checklist</a> and the <a href="{url('step-up-dates/')}">Step Up key dates calendar</a>.</p>
+
+<h2 id="faq">Frequently asked questions</h2>
+<div class="faq-list">
+{faq_html}
+</div>
+<p class="muted small">Sources: {_ext(PEP_HANDBOOK, "2026-27 PEP Family Handbook")}, {_ext(PEP_GUIDE_WEB, "2026-27 PEP Purchasing Guide")}, {_ext(UA_HANDBOOK, "2026-27 FES-UA Family Handbook")}, {_ext(UA_GUIDE_2627, "2026-27 FES-UA Purchasing Guidelines")}, {_ext(PS_HANDBOOK_WEB, "2026-27 Private School Family Handbook")}, {_ext(PS_GUIDE_WEB, "2026-27 Private School Purchasing Guide")}, and the {_ext("https://www.stepupforstudents.org/handbooks/", "Step Up handbooks page")}. Florida Homeschool Directory is independent and not affiliated with Step Up For Students.</p>
+</div></section>"""
+    html_out = layout("step-up-handbooks/", "Step Up Handbooks & Purchasing Guides, Explained",
+                      "Step Up handbooks and purchasing guides explained: plain-English summaries of the 2026-27 PEP, FES-UA, and FES-EO handbooks and purchasing guides, plus reimbursement basics.", body)
+    faq_ld = {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "@id": SITE["base_url"] + "step-up-handbooks/#faq",
+        "mainEntity": [
+            {"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}}
+            for q, a in STEP_UP_HANDBOOK_FAQ
+        ],
+    }
+    return html_out
+
+
 def build_curricula_page(curricula):
+
     rows = []
     for c in curricula["listings"]:
         link = c.get("affiliate_url") or c["official_url"]
@@ -2125,6 +2251,11 @@ table.qf-compare thead a{color:#ffd97a}
 .home-ed-part p{margin:.35em 0}
 .home-ed-checked{margin:12px 0 0}
 @media (max-width:860px){.home-ed-grid{grid-template-columns:1fr}}
+.handbook-card{margin:1rem 0 1.6rem;padding:1.1rem 1.2rem}
+.handbook-card h3{margin-top:.2rem}
+.faq-item{border:1px solid var(--line);border-radius:12px;background:#fff;margin:.6rem 0;padding:.2rem .9rem}
+.faq-item summary{cursor:pointer;font-weight:700;color:var(--navy);padding:.7rem 0;min-height:44px}
+.faq-item p{margin:.2rem 0 .8rem}
 """
 
 JS = r"""(function(){
@@ -4264,7 +4395,7 @@ def build_step_up_dates_page(data):
     body = f"""{page_hero("Step Up For Students · 2026–27 & 2027–28", "Step Up For Students Key Dates Calendar", "Funding distribution dates, reimbursement windows, and application deadlines compiled solely from official Step Up For Students pages.")}
 <section class="section"><div class="wrap">
   <p class="verified">Last checked: {e(data["last_checked"])}</p>
-  <aside class="note note-warn" role="note"><strong>Confirm in EMA:</strong> Scholarship schedules, capacity limits, and reimbursement rules can change without notice. Always confirm your family&rsquo;s exact deadlines inside your <a href="{e(data["ema_url"])}" target="_blank" rel="noopener noreferrer">Step Up EMA portal</a>. New to Step Up? Read our <a href="{url('step-up-guide/')}">plain-English Step Up PEP &amp; FES-UA Guide</a>.</aside>
+  <aside class="note note-warn" role="note"><strong>Confirm in EMA:</strong> Scholarship schedules, capacity limits, and reimbursement rules can change without notice. Always confirm your family&rsquo;s exact deadlines inside your <a href="{e(data["ema_url"])}" target="_blank" rel="noopener noreferrer">Step Up EMA portal</a>. New to Step Up? Read our <a href="{url('step-up-guide/')}">plain-English Step Up PEP &amp; FES-UA Guide</a>, or see <a href="{url('step-up-handbooks/')}">Step Up handbooks &amp; purchasing guides, explained</a>.</aside>
   <p class="meta"><strong>Jump to:</strong> {jump}</p>
   {"".join(sections_html)}
 </div></section>"""
@@ -4457,6 +4588,7 @@ def main():
     write("florida-homeschool-evaluators/index.html", build_evaluators(evaluators))
     write("hillsborough-homeschool-coops/index.html", build_coops(coops))
     write("step-up-guide/index.html", build_guide(curricula))
+    write("step-up-handbooks/index.html", build_step_up_handbooks_page())
     write("curricula/index.html", build_curricula_page(curricula))
     write("resources/index.html", build_resources_page(load("resources.json")))
     write("resources/books/index.html", build_books_page(load("books.json")))
@@ -4488,7 +4620,7 @@ def main():
     urls = [SITE["base_url"] + p["path"] for p in SITE["pages"]]
     urls.append(SITE["base_url"] + "counties/")
     urls.append(SITE["base_url"] + "curricula/")
-    urls.extend(SITE["base_url"] + p for p in ("this-week/", "step-up-dates/", "printables/", "field-trips/", "resources/", "resources/books/", "ai/"))
+    urls.extend(SITE["base_url"] + p for p in ("this-week/", "step-up-dates/", "step-up-handbooks/", "printables/", "field-trips/", "resources/", "resources/books/", "ai/"))
     urls.extend(SITE["base_url"] + p for p in ("privacy/", "terms/", "disclosure/"))
     urls.append(SITE["base_url"] + "counties/hillsborough/")
     urls.extend(SITE["base_url"] + "counties/" + c["slug"] + "/" for c in counties)

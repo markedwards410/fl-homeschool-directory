@@ -641,3 +641,8 @@ table.qf-compare thead a{color:#ffd97a}
 .home-ed-part p{margin:.35em 0}
 .home-ed-checked{margin:12px 0 0}
 @media (max-width:860px){.home-ed-grid{grid-template-columns:1fr}}
+.handbook-card{margin:1rem 0 1.6rem;padding:1.1rem 1.2rem}
+.handbook-card h3{margin-top:.2rem}
+.faq-item{border:1px solid var(--line);border-radius:12px;background:#fff;margin:.6rem 0;padding:.2rem .9rem}
+.faq-item summary{cursor:pointer;font-weight:700;color:var(--navy);padding:.7rem 0;min-height:44px}
+.faq-item p{margin:.2rem 0 .8rem}
