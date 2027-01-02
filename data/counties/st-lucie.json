@@ -73,6 +73,199 @@
       "step_up": "accepted",
       "step_up_note": "Its Step Up Program page says Key To Music “is a trusted provider for the Step Up For Students Scholarship Program in Port St. Lucie, Florida,” and its homepage lists “Step Up Program Accepted (Direct Deposit Available).”",
       "summary": "Treasure Coast music school offering private, group, and early childhood music lessons and summer music camps, with a dedicated Step Up program page for homeschool families."
+    },
+    {
+      "name": "Behavior Basics",
+      "url": "https://www.behaviorbasicsinc.com/",
+      "location": "St. Lucie County",
+      "areas": [
+        "St. Lucie"
+      ],
+      "category": "Pediatric Therapy",
+      "tags": [
+        "pediatric therapy"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "Behavior Basics offers ABA therapy in St. Lucie County.",
+      "street_address": "1801 SE Hillmoor Dr Suites B101-103",
+      "address_zip": "34952",
+      "address_source_url": "https://www.behaviorbasicsinc.com/contact-us/"
+    },
+    {
+      "name": "Bilingual Key Therapy",
+      "url": "https://bilingualkeytherapy.com/",
+      "location": "St. Lucie County",
+      "areas": [
+        "St. Lucie"
+      ],
+      "category": "Pediatric Therapy",
+      "tags": [
+        "speech therapy",
+        "occupational therapy"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "Bilingual Key Therapy offers speech therapy and occupational therapy in St. Lucie County.",
+      "street_address": "1631 St Lucie W Blvd, Suite 208",
+      "address_zip": "34986",
+      "address_source_url": "https://bilingualkeytherapy.com/"
+    },
+    {
+      "name": "Dr. Walker's Learning Academy",
+      "url": "https://drwalkerslearningacademy.com/",
+      "location": "St. Lucie County",
+      "areas": [
+        "St. Lucie"
+      ],
+      "category": "Academic Programs",
+      "tags": [
+        "tutoring"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "Dr. Walker's Learning Academy offers tutoring in St. Lucie County."
+    },
+    {
+      "name": "Elvis Music Shop",
+      "url": "https://www.elvismusicshop.com/music-lessons",
+      "location": "Port St. Lucie",
+      "areas": [
+        "Port St. Lucie"
+      ],
+      "category": "Music & Performing Arts",
+      "tags": [
+        "music"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "Elvis Music Shop offers music lessons in Port St. Lucie.",
+      "street_address": "4007 SW Port St Lucie Blvd Unit 5",
+      "address_city": "Port St. Lucie",
+      "address_zip": "34953",
+      "address_source_url": "https://www.elvismusicshop.com/music-lessons"
+    },
+    {
+      "name": "Enlightening Pathways Academy (EPA Microschool)",
+      "url": "https://enlighteningpathwaysacademy.org/",
+      "location": "Fort Pierce",
+      "areas": [
+        "Fort Pierce"
+      ],
+      "category": "Academic Programs",
+      "tags": [
+        "homeschool"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "Enlightening Pathways Academy (EPA Microschool) offers a microschool program in Fort Pierce.",
+      "street_address": "2969 West Midway Road",
+      "address_city": "Fort Pierce",
+      "address_source_url": "https://enlighteningpathwaysacademy.org/"
+    },
+    {
+      "name": "Extreme Dance Company",
+      "url": "https://www.extremedancecompanypsl.com/",
+      "location": "St. Lucie County",
+      "areas": [
+        "St. Lucie"
+      ],
+      "category": "Dance",
+      "tags": [
+        "dance"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "Extreme Dance Company offers dance classes in St. Lucie County.",
+      "street_address": "660 Northwest Enterprise Drive",
+      "address_zip": "34986",
+      "address_source_url": "https://www.extremedancecompanypsl.com/"
+    },
+    {
+      "name": "Floating Otters Swim School",
+      "url": "https://www.floatingotters.com/",
+      "location": "Port Saint Lucie",
+      "areas": [
+        "Port Saint Lucie"
+      ],
+      "category": "Sports & PE",
+      "tags": [
+        "swim"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "Floating Otters Swim School offers swim lessons in Port Saint Lucie.",
+      "street_address": "1117 SW Irving St",
+      "address_city": "Port Saint Lucie",
+      "address_zip": "34983",
+      "address_source_url": "https://www.floatingotters.com/"
+    },
+    {
+      "name": "Foundations PSL",
+      "url": "https://www.foundationspsl.org/blog/a-homeschool-enrichment-option-in-port-st-lucie-designed-for-flexibility",
+      "location": "Port Saint Lucie",
+      "areas": [
+        "Port Saint Lucie"
+      ],
+      "category": "Academic Programs",
+      "tags": [
+        "homeschool"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "Foundations PSL offers homeschool programs in Port Saint Lucie.",
+      "street_address": "2250 SE Walton Rd.",
+      "address_city": "Port Saint Lucie",
+      "address_zip": "34952",
+      "address_source_url": "https://www.foundationspsl.org/blog/a-homeschool-enrichment-option-in-port-st-lucie-designed-for-flexibility"
+    },
+    {
+      "name": "Petrova Jones Music",
+      "url": "https://www.petrovajonesmusic.com/",
+      "location": "Port Saint Lucie",
+      "areas": [
+        "Port Saint Lucie"
+      ],
+      "category": "Music & Performing Arts",
+      "tags": [
+        "music"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "Petrova Jones Music offers music lessons in Port Saint Lucie.",
+      "street_address": "201 SW Gettysburg Drive",
+      "address_city": "Port Saint Lucie",
+      "address_zip": "34953",
+      "address_source_url": "https://www.petrovajonesmusic.com/singing-lessons-port-saint-lucie"
+    },
+    {
+      "name": "V3 MMA Gym & Fitness",
+      "url": "https://v3mma.com/",
+      "location": "Port St. Lucie",
+      "areas": [
+        "Port St. Lucie"
+      ],
+      "category": "Sports & PE",
+      "tags": [
+        "sports"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "V3 MMA Gym & Fitness offers sports and physical education programs in Port St. Lucie.",
+      "street_address": "476 NW Peacock Blvd #108",
+      "address_city": "Port St. Lucie",
+      "address_zip": "34986",
+      "address_source_url": "https://v3mma.com/"
     }
   ],
   "coops": [

@@ -75,6 +75,365 @@
       "step_up": "not-stated",
       "step_up_note": "No Step Up statement found on its site as of December 2026. Confirm in EMA / directly.",
       "summary": "Homeschool, mixed-ages microschool in Oviedo/East Orlando where K–12 learners work at their own pace, four, three, or two days per week. Describes itself as a small learning community that works as a homeschool hybrid, where the parent remains the official homeschool parent."
+    },
+    {
+      "name": "All About Behavior",
+      "url": "https://www.allaboutbehaviorfl.com/",
+      "location": "Seminole County",
+      "areas": [
+        "Seminole"
+      ],
+      "category": "Pediatric Therapy",
+      "tags": [
+        "pediatric therapy"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "All About Behavior offers pediatric therapy services in Seminole County."
+    },
+    {
+      "name": "BEAR Therapy Services",
+      "url": "https://www.beartherapyservices.com/contact-us",
+      "location": "Seminole County",
+      "areas": [
+        "Seminole"
+      ],
+      "category": "Pediatric Therapy",
+      "tags": [
+        "pediatric therapy"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "BEAR Therapy Services offers pediatric therapy services in Seminole County."
+    },
+    {
+      "name": "Beats and Tunes School of Music",
+      "url": "https://beatsandtunes.com/",
+      "location": "Longwood",
+      "areas": [
+        "Longwood"
+      ],
+      "category": "Music & Performing Arts",
+      "tags": [
+        "music"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "Beats and Tunes School of Music offers music lessons in Longwood.",
+      "street_address": "2401 West State Rd 434 #157",
+      "address_city": "Longwood",
+      "address_zip": "32779",
+      "address_source_url": "https://beatsandtunes.com/"
+    },
+    {
+      "name": "Blue Path ABA",
+      "url": "https://bluepathaba.com/",
+      "location": "Longwood",
+      "areas": [
+        "Longwood"
+      ],
+      "category": "Pediatric Therapy",
+      "tags": [
+        "pediatric therapy"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "Blue Path ABA offers ABA therapy in Longwood."
+    },
+    {
+      "name": "Budding Minds Tutoring (Wildflower Learning)",
+      "url": "https://www.buddingminds-orlando.com/",
+      "location": "Seminole County",
+      "areas": [
+        "Seminole"
+      ],
+      "category": "Academic Programs",
+      "tags": [
+        "tutoring"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "Budding Minds Tutoring (Wildflower Learning) offers tutoring in Seminole County."
+    },
+    {
+      "name": "Collaborative Solutions",
+      "url": "http://www.collaborative-solutions.org/",
+      "location": "Seminole County",
+      "areas": [
+        "Seminole"
+      ],
+      "category": "Pediatric Therapy",
+      "tags": [
+        "pediatric therapy"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "Collaborative Solutions offers pediatric therapy services in Seminole County."
+    },
+    {
+      "name": "Creating Balance",
+      "url": "https://www.creatingbalanceorlando.com/",
+      "location": "Seminole County",
+      "areas": [
+        "Seminole"
+      ],
+      "category": "Pediatric Therapy",
+      "tags": [
+        "pediatric therapy"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "Creating Balance offers pediatric therapy services in Seminole County."
+    },
+    {
+      "name": "Detroit Fight Company",
+      "url": "https://detroitfight.com/homeschool",
+      "location": "Winter Springs",
+      "areas": [
+        "Winter Springs"
+      ],
+      "category": "Sports & PE",
+      "tags": [
+        "homeschool"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "Detroit Fight Company offers homeschool programs in Winter Springs.",
+      "street_address": "1425 Tuskawilla Rd #209",
+      "address_city": "Winter Springs",
+      "address_zip": "32708",
+      "address_source_url": "https://detroitfight.com/homeschool"
+    },
+    {
+      "name": "Innovus Innovation Microschool",
+      "url": "https://innovusinnovation.com/",
+      "location": "Altamonte Springs",
+      "areas": [
+        "Altamonte Springs"
+      ],
+      "category": "Academic Programs",
+      "tags": [
+        "homeschool"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "Innovus Innovation Microschool offers a microschool program in Altamonte Springs.",
+      "street_address": "1201 W. SR 436",
+      "address_city": "Altamonte Springs",
+      "address_zip": "32714",
+      "address_source_url": "https://innovusinnovation.com/"
+    },
+    {
+      "name": "Lochwood Academy",
+      "url": "https://lochwoodacademy.com/",
+      "location": "Sanford",
+      "areas": [
+        "Sanford"
+      ],
+      "category": "Music & Performing Arts",
+      "tags": [
+        "music"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "Lochwood Academy offers music lessons in Sanford.",
+      "street_address": "109 W Commercial St",
+      "address_city": "Sanford",
+      "address_zip": "32771",
+      "address_source_url": "https://lochwoodacademy.com/"
+    },
+    {
+      "name": "Meta Humans",
+      "url": "https://www.metahumans.com/places/winter-park",
+      "location": "Altamonte Springs",
+      "areas": [
+        "Altamonte Springs"
+      ],
+      "category": "Academic Programs",
+      "tags": [
+        "homeschool"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "Meta Humans offers academic programs for homeschool families in Altamonte Springs."
+    },
+    {
+      "name": "Mindful Music Center",
+      "url": "https://mindfulmusicsanford.com/",
+      "location": "Sanford",
+      "areas": [
+        "Sanford"
+      ],
+      "category": "Music & Performing Arts",
+      "tags": [
+        "music"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "Mindful Music Center offers music lessons in Sanford.",
+      "street_address": "524 W Lake Mary Blvd.",
+      "address_city": "Sanford",
+      "address_zip": "32773",
+      "address_source_url": "https://mindfulmusicsanford.com/"
+    },
+    {
+      "name": "Musicalizo",
+      "url": "https://musicalizostudio.com/",
+      "location": "Winter Springs",
+      "areas": [
+        "Winter Springs"
+      ],
+      "category": "Music & Performing Arts",
+      "tags": [
+        "music"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "Musicalizo offers music classes in Winter Springs."
+    },
+    {
+      "name": "North Wind Martial Arts Academy",
+      "url": "https://www.northwindmartialarts.com/",
+      "location": "Oviedo",
+      "areas": [
+        "Oviedo"
+      ],
+      "category": "Martial Arts",
+      "tags": [
+        "martial arts",
+        "art"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "North Wind Martial Arts Academy offers martial arts classes in Oviedo.",
+      "street_address": "1753 W. Broadway St.",
+      "address_city": "Oviedo",
+      "address_source_url": "https://www.northwindmartialarts.com/"
+    },
+    {
+      "name": "Rolles Gracie Academy Lake Mary",
+      "url": "https://rollesgracielakemary.com/",
+      "location": "Lake Mary",
+      "areas": [
+        "Lake Mary"
+      ],
+      "category": "Martial Arts",
+      "tags": [
+        "martial arts",
+        "art",
+        "sports"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "Rolles Gracie Academy Lake Mary offers martial arts classes in Lake Mary.",
+      "street_address": "370 Waymont CT.",
+      "address_city": "Lake Mary",
+      "address_zip": "32746",
+      "address_source_url": "https://rollesgracielakemary.com/"
+    },
+    {
+      "name": "Speed Academy Athletics",
+      "url": "https://speedacad.com/",
+      "location": "Sanford",
+      "areas": [
+        "Sanford"
+      ],
+      "category": "Sports & PE",
+      "tags": [
+        "sports"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "Speed Academy Athletics offers sports and physical education programs in Sanford.",
+      "street_address": "2499 Old Lake Mary Road, Suite 124",
+      "address_city": "Sanford",
+      "address_zip": "32771",
+      "address_source_url": "https://speedacad.com/"
+    },
+    {
+      "name": "The Regent Academy",
+      "url": "https://www.trahomeschool.org/",
+      "location": "Seminole County",
+      "areas": [
+        "Seminole"
+      ],
+      "category": "Academic Programs",
+      "tags": [
+        "homeschool"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "The Regent Academy offers academic programs for homeschool families in Seminole County."
+    },
+    {
+      "name": "Think Cherry Tree",
+      "url": "https://thinkcherrytree.com/",
+      "location": "Seminole County",
+      "areas": [
+        "Seminole"
+      ],
+      "category": "Music & Performing Arts",
+      "tags": [
+        "music",
+        "art"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "Think Cherry Tree offers music and performing arts classes in Seminole County."
+    },
+    {
+      "name": "Tutoring by Teacher Damian",
+      "url": "https://damianttc.wixsite.com/website",
+      "location": "Seminole County",
+      "areas": [
+        "Seminole"
+      ],
+      "category": "Academic Programs",
+      "tags": [
+        "tutoring"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "Tutoring by Teacher Damian offers tutoring in Seminole County."
+    },
+    {
+      "name": "WonderHere Sanford",
+      "url": "https://wonderheresanford.com/",
+      "location": "Sanford",
+      "areas": [
+        "Sanford"
+      ],
+      "category": "Academic Programs",
+      "tags": [
+        "homeschool"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "WonderHere Sanford offers academic programs for homeschool families in Sanford.",
+      "street_address": "2455 Ark Academy Ct",
+      "address_city": "Sanford",
+      "address_zip": "32773",
+      "address_source_url": "https://wonderheresanford.com/contact/"
     }
   ],
   "coops": [

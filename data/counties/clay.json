@@ -94,6 +94,250 @@
       "step_up": "not-stated",
       "step_up_note": "No Step Up statement was found on its directory listing. Confirm in EMA / directly.",
       "summary": "Homeschool enrichment program at O2B Kids in Fleming Island with activities such as art, recess-style games, and a hands-on Tinkering Lab. Homeschool classes are included with O2B Kids membership, and families can try their first Homeschool Day free."
+    },
+    {
+      "name": "Art of War Jiu Jitsu",
+      "url": "https://aowjj.com/",
+      "location": "Orange Park",
+      "areas": [
+        "Orange Park"
+      ],
+      "category": "Martial Arts",
+      "tags": [
+        "martial arts"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "Art of War Jiu Jitsu offers martial arts classes in Orange Park."
+    },
+    {
+      "name": "Asbury Arts Center",
+      "url": "https://www.asburyartscenter.com/",
+      "location": "Green Cove Springs",
+      "areas": [
+        "Green Cove Springs"
+      ],
+      "category": "Dance",
+      "tags": [
+        "dance",
+        "music",
+        "art"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "Asbury Arts Center offers dance classes, music lessons, and art classes in Green Cove Springs.",
+      "street_address": "2853 Henley Road Suite 101",
+      "address_city": "Green Cove Springs",
+      "address_zip": "32043",
+      "address_source_url": "https://www.asburyartscenter.com/contact"
+    },
+    {
+      "name": "Chapman Education Services",
+      "url": "https://www.chapmaneducationservices.com/",
+      "location": "Orange Park",
+      "areas": [
+        "Orange Park"
+      ],
+      "category": "Academic Programs",
+      "tags": [
+        "tutoring"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "Chapman Education Services offers tutoring in Orange Park.",
+      "street_address": "1950 Miller Street Suite 2",
+      "address_city": "Orange Park",
+      "address_zip": "32073",
+      "address_source_url": "https://www.chapmaneducationservices.com/"
+    },
+    {
+      "name": "Education Transformation Enterprises",
+      "url": "https://www.eteinc.org/",
+      "location": "Orange Park",
+      "areas": [
+        "Orange Park"
+      ],
+      "category": "Academic Programs",
+      "tags": [
+        "homeschool"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "Education Transformation Enterprises offers academic programs for homeschool families in Orange Park.",
+      "street_address": "767 Blanding Blvd Unit 110-B",
+      "address_city": "Orange Park",
+      "address_zip": "32065",
+      "address_source_url": "https://www.eteinc.org/"
+    },
+    {
+      "name": "Goalline Behavior Services",
+      "url": "https://www.goallinebehaviorservices.com/",
+      "location": "Orange Park",
+      "areas": [
+        "Orange Park"
+      ],
+      "category": "Pediatric Therapy",
+      "tags": [
+        "pediatric therapy"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "Goalline Behavior Services offers pediatric therapy services in Orange Park.",
+      "street_address": "1075 Oakleaf Plantation Parkway Ste 101",
+      "address_city": "Orange Park",
+      "address_zip": "32065",
+      "address_source_url": "https://www.goallinebehaviorservices.com/about-us"
+    },
+    {
+      "name": "Invictus Grappling Club",
+      "url": "https://invictusgrapplingclub.com/",
+      "location": "Orange Park",
+      "areas": [
+        "Orange Park"
+      ],
+      "category": "Martial Arts",
+      "tags": [
+        "martial arts"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "Invictus Grappling Club offers Brazilian jiu-jitsu classes in Orange Park.",
+      "street_address": "2141 Loch Rane Blvd",
+      "address_city": "Orange Park",
+      "address_zip": "32073",
+      "address_source_url": "https://invictusgrapplingclub.com/"
+    },
+    {
+      "name": "Island Cove Behavioral Pediatrics",
+      "url": "https://islandcovebehavioralpediatrics.com/new-fleming-island-clinic/",
+      "location": "Fleming Island",
+      "areas": [
+        "Fleming Island"
+      ],
+      "category": "Pediatric Therapy",
+      "tags": [
+        "pediatric therapy"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "Island Cove Behavioral Pediatrics offers pediatric therapy services in Fleming Island."
+    },
+    {
+      "name": "Lakeside School of Music",
+      "url": "https://lakesideschoolofmusic.com/",
+      "location": "Clay County",
+      "areas": [
+        "Clay"
+      ],
+      "category": "Music & Performing Arts",
+      "tags": [
+        "music"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "Lakeside School of Music offers music classes in Clay County.",
+      "street_address": "2821 Bolton Road. Suite B",
+      "address_zip": "32073",
+      "address_source_url": "https://lakesideschoolofmusic.com/contact/"
+    },
+    {
+      "name": "Lobes 4 Literacy",
+      "url": "https://lobes4literacy.org/",
+      "location": "Orange Park",
+      "areas": [
+        "Orange Park"
+      ],
+      "category": "Academic Programs",
+      "tags": [
+        "homeschool"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "Lobes 4 Literacy offers academic programs for homeschool families in Orange Park."
+    },
+    {
+      "name": "No Limits Dance Studio",
+      "url": "https://www.nolimitsdance.com/",
+      "location": "Orange Park",
+      "areas": [
+        "Orange Park"
+      ],
+      "category": "Dance",
+      "tags": [
+        "dance"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "No Limits Dance Studio offers dance classes in Orange Park.",
+      "street_address": "1075 Oakleaf Plantation Pkwy.",
+      "address_city": "Orange Park",
+      "address_zip": "32065",
+      "address_source_url": "https://www.nolimitsdance.com/contact-us/"
+    },
+    {
+      "name": "Orange Park Community Theatre",
+      "url": "https://www.opct.info/",
+      "location": "Orange Park",
+      "areas": [
+        "Orange Park"
+      ],
+      "category": "Music & Performing Arts",
+      "tags": [
+        "theatre"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "Orange Park Community Theatre offers acting and theatre classes in Orange Park.",
+      "street_address": "2900 Moody Ave",
+      "address_city": "Orange Park",
+      "address_source_url": "https://www.opct.info/"
+    },
+    {
+      "name": "The Dirty Palette",
+      "url": "https://www.thedirtypalettekh.com/events-classes",
+      "location": "Keystone Heights",
+      "areas": [
+        "Keystone Heights"
+      ],
+      "category": "Art & Enrichment",
+      "tags": [
+        "art"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "The Dirty Palette offers arts and enrichment classes in Keystone Heights.",
+      "street_address": "124 S. Lawrence Boulevard",
+      "address_city": "Keystone Heights",
+      "address_zip": "32656",
+      "address_source_url": "https://www.thedirtypalettekh.com/events-classes"
+    },
+    {
+      "name": "The Island Theater",
+      "url": "https://www.theislandtheater.com/",
+      "location": "Fleming Island",
+      "areas": [
+        "Fleming Island"
+      ],
+      "category": "Music & Performing Arts",
+      "tags": [
+        "theatre"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "The Island Theater offers acting and theatre classes in Fleming Island."
     }
   ],
   "coops": [

@@ -18,7 +18,44 @@
       ]
     ]
   },
-  "providers": [],
+  "providers": [
+    {
+      "name": "John Stephens Music Studio",
+      "url": "http://moondog5200.com/",
+      "location": "Putnam County",
+      "areas": [
+        "Putnam"
+      ],
+      "category": "Music & Performing Arts",
+      "tags": [
+        "music"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "John Stephens Music Studio offers music classes in Putnam County."
+    },
+    {
+      "name": "USA Gymnastics Academy",
+      "url": "https://usagymnasticsacademy.com/",
+      "location": "Palatka",
+      "areas": [
+        "Palatka"
+      ],
+      "category": "Dance",
+      "tags": [
+        "dance",
+        "gymnastics"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "USA Gymnastics Academy offers gymnastics classes and dance classes in Palatka.",
+      "street_address": "3605 Crill Ave.",
+      "address_city": "Palatka",
+      "address_source_url": "https://usagymnasticsacademy.com/"
+    }
+  ],
   "coops": [
     {
       "name": "Heritage Homeschoolers of Florida",

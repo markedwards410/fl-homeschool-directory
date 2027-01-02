@@ -73,6 +73,222 @@
       "step_up": "confirm",
       "step_up_note": "Confirm in EMA / directly. Its services page says it offers in-person STAR assessment administration, “Accepted by Step Up for Students for scholarship compliance,” but the pages we reviewed do not say Kipe Academy itself is a Step Up provider.",
       "summary": "Nonprofit microschool in Winter Haven for students who remain registered homeschoolers, with small multi-age classrooms and instruction in reading, writing, and math for kindergarten through 8th grade. Also lists tutoring, STAR academic assessments, homeschool evaluations, Choice Navigator services, and an umbrella program. Enrollment begins with an interest form and a handbook review."
+    },
+    {
+      "name": "Family Martial Arts Lakeland",
+      "url": "https://www.fmacfamily.com/",
+      "location": "Lakeland",
+      "areas": [
+        "Lakeland"
+      ],
+      "category": "Martial Arts",
+      "tags": [
+        "martial arts",
+        "art"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "Family Martial Arts Lakeland offers martial arts classes in Lakeland.",
+      "street_address": "4525 Florida Avenue South",
+      "address_city": "Lakeland",
+      "address_zip": "33813",
+      "address_source_url": "https://www.fmacfamily.com/"
+    },
+    {
+      "name": "First Step Therapy",
+      "url": "https://firststep-therapy.com/",
+      "location": "Polk County",
+      "areas": [
+        "Polk"
+      ],
+      "category": "Pediatric Therapy",
+      "tags": [
+        "pediatric therapy"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "First Step Therapy offers pediatric therapy in Polk County."
+    },
+    {
+      "name": "Gracie Jiu-Jitsu Lakeland",
+      "url": "https://gracie-jiu-jitsu-lakeland.gymdesk.com/",
+      "location": "Lakeland",
+      "areas": [
+        "Lakeland"
+      ],
+      "category": "Martial Arts",
+      "tags": [
+        "martial arts"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "Gracie Jiu-Jitsu Lakeland offers Brazilian jiu-jitsu classes in Lakeland.",
+      "street_address": "6645 South Florida Ave, Unit B-4",
+      "address_city": "Lakeland",
+      "address_zip": "33813",
+      "address_source_url": "https://gracie-jiu-jitsu-lakeland.gymdesk.com/"
+    },
+    {
+      "name": "Lakeland Regional Health Pediatric Therapy",
+      "url": "https://www.mylrh.org/pediatric-therapy/",
+      "location": "Lakeland",
+      "areas": [
+        "Lakeland"
+      ],
+      "category": "Pediatric Therapy",
+      "tags": [
+        "speech therapy",
+        "occupational therapy"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "Lakeland Regional Health Pediatric Therapy offers speech therapy and occupational therapy in Lakeland."
+    },
+    {
+      "name": "Learn How To Braid",
+      "url": "https://learnhowtobraid.com/",
+      "location": "Lakeland",
+      "areas": [
+        "Lakeland"
+      ],
+      "category": "Art & Enrichment",
+      "tags": [
+        "art"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "Learn How To Braid offers arts and enrichment classes in Lakeland."
+    },
+    {
+      "name": "Playful Paths Speech Therapy",
+      "url": "https://www.playfulpathstherapy.com/polk-county-speech-therapy",
+      "location": "Polk County",
+      "areas": [
+        "Polk"
+      ],
+      "category": "Pediatric Therapy",
+      "tags": [
+        "speech therapy"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "Playful Paths Speech Therapy offers speech therapy in Polk County."
+    },
+    {
+      "name": "PoolSkool USA",
+      "url": "https://poolskoolusa.com/",
+      "location": "Polk County",
+      "areas": [
+        "Polk"
+      ],
+      "category": "Sports & PE",
+      "tags": [
+        "swim"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "PoolSkool USA offers swim lessons in Polk County."
+    },
+    {
+      "name": "Practically Speaking Therapy Services",
+      "url": "https://www.practicallyspeaking.net/",
+      "location": "Davenport",
+      "areas": [
+        "Davenport"
+      ],
+      "category": "Pediatric Therapy",
+      "tags": [
+        "pediatric therapy"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "Practically Speaking Therapy Services offers pediatric therapy services in Davenport."
+    },
+    {
+      "name": "Rising Farmers Academy",
+      "url": "https://www.athome-stead.com/",
+      "location": "Polk City",
+      "areas": [
+        "Polk City"
+      ],
+      "category": "Academic Programs",
+      "tags": [
+        "homeschool"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "Rising Farmers Academy offers academic programs for homeschool families in Polk City.",
+      "street_address": "9810 Fox Central",
+      "address_city": "Polk City",
+      "address_zip": "33868",
+      "address_source_url": "https://www.athome-stead.com/"
+    },
+    {
+      "name": "Sifu Och Wing Chun",
+      "url": "https://sifuochwingchun.com/kids-martial-arts-classes/",
+      "location": "Lakeland",
+      "areas": [
+        "Lakeland"
+      ],
+      "category": "Martial Arts",
+      "tags": [
+        "martial arts",
+        "art",
+        "sports"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "Sifu Och Wing Chun offers martial arts classes in Lakeland.",
+      "street_address": "116 East Pine Street",
+      "address_city": "Lakeland",
+      "address_zip": "33801",
+      "address_source_url": "https://sifuochwingchun.com/kids-martial-arts-classes/"
+    },
+    {
+      "name": "The Grove Homeschool Collective",
+      "url": "https://www.the-grove-collective.com/",
+      "location": "Polk County",
+      "areas": [
+        "Polk"
+      ],
+      "category": "Academic Programs",
+      "tags": [
+        "homeschool"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "The Grove Homeschool Collective offers homeschool programs in Polk County."
+    },
+    {
+      "name": "Tiny Wonders Speech and Language Therapy",
+      "url": "https://www.tinywondersspeech.com/",
+      "location": "Lakeland",
+      "areas": [
+        "Lakeland"
+      ],
+      "category": "Pediatric Therapy",
+      "tags": [
+        "speech therapy"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "Tiny Wonders Speech and Language Therapy offers speech therapy in Lakeland.",
+      "street_address": "921 Shadow Drive Suite 4",
+      "address_city": "Lakeland",
+      "address_zip": "33809",
+      "address_source_url": "https://www.tinywondersspeech.com/"
     }
   ],
   "coops": [

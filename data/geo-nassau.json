@@ -1,0 +1,121 @@
+{
+  "county": "nassau",
+  "note": "Build-time geocodes for listings with a public street address. City-only, county-only, and PO box listings are not pinned.",
+  "counts": {
+    "total": 12,
+    "geocoded": 4,
+    "no_street": 8,
+    "dropped": 0,
+    "wrong_county": 0
+  },
+  "listings": {
+    "provider:providence-extension-program-pep-fernandina": {
+      "name": "Providence Extension Program (PEP) – Fernandina",
+      "kind": "provider",
+      "location": "Fernandina Beach (meets at Amelia Baptist Church)",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "provider:a-learning-lifestyle": {
+      "name": "A Learning Lifestyle",
+      "kind": "provider",
+      "location": "Yulee",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "provider:amelia-art-studio": {
+      "query": "26 South 5th Street, Fernandina Beach, FL 32034",
+      "status": "geocoded",
+      "lat": 30.670661,
+      "lng": -81.461241,
+      "source": "census",
+      "match_quality": "exact",
+      "matched_address": "26 S 5TH ST, FERNANDINA BEACH, FL, 32034",
+      "census_county": "Nassau County",
+      "name": "Amelia Art Studio",
+      "kind": "provider",
+      "location": "Fernandina Beach"
+    },
+    "provider:belle-haven-equestrian-academy": {
+      "name": "Belle Haven Equestrian Academy",
+      "kind": "provider",
+      "location": "Yulee",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "provider:breakthroughs-of-north-florida": {
+      "name": "Breakthroughs of North Florida",
+      "kind": "provider",
+      "location": "Nassau County",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "provider:gracie-fernandina": {
+      "query": "463155 SR-200, #10, Yulee, FL 32097",
+      "status": "geocoded",
+      "lat": 30.632113,
+      "lng": -81.600735,
+      "source": "census",
+      "match_quality": "exact",
+      "matched_address": "463155 STATE RD 200, YULEE, FL, 32097",
+      "census_county": "Nassau County",
+      "name": "Gracie Fernandina",
+      "kind": "provider",
+      "location": "Yulee"
+    },
+    "provider:island-art-association": {
+      "query": "18 N 2nd St, Fernandina Beach, FL 32034",
+      "status": "geocoded",
+      "lat": 30.671554,
+      "lng": -81.463787,
+      "source": "census",
+      "match_quality": "exact",
+      "matched_address": "18 N 2ND ST, FERNANDINA BEACH, FL, 32034",
+      "census_county": "Nassau County",
+      "name": "Island Art Association",
+      "kind": "provider",
+      "location": "Fernandina Beach"
+    },
+    "provider:liv-literacy": {
+      "name": "Liv Literacy",
+      "kind": "provider",
+      "location": "Nassau County",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "provider:prince-equestrian-sports": {
+      "query": "57322 Foxhaven Lane, Hilliard, FL 32046",
+      "status": "geocoded",
+      "lat": 30.714874,
+      "lng": -81.772993,
+      "source": "census",
+      "match_quality": "exact",
+      "matched_address": "57322 FOXHAVEN LN, HILLIARD, FL, 32046",
+      "census_county": "Nassau County",
+      "name": "Prince Equestrian Sports",
+      "kind": "provider",
+      "location": "Hilliard"
+    },
+    "coop:nassau-county-home-educators-nche": {
+      "name": "Nassau County Home Educators (NCHE)",
+      "kind": "coop",
+      "location": "Nassau County, FL",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "coop:nassau-steamschoolers": {
+      "name": "Nassau STEAMschoolers",
+      "kind": "coop",
+      "location": "Nassau County, FL",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "coop:nassau-county-groups-on-fpea": {
+      "name": "Nassau County groups on FPEA",
+      "kind": "coop",
+      "location": "Nassau County, FL",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    }
+  }
+}

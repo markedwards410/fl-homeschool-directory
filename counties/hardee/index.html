@@ -229,6 +229,27 @@
   <nav class="county-tabs" aria-label="Jump to a section of this county page"><a class="county-tab" href="#providers">Providers <span class="tab-count">0</span></a><a class="county-tab" href="#coops">Co-ops &amp; Groups <span class="tab-count">2</span></a><a class="county-tab" href="#evaluators">Evaluators <span class="tab-count">7</span></a><a class="county-tab" href="#office">Home Ed Office</a></nav>
 </div></section>
 
+<section class="county-map" data-county-map data-asset-base="/" hidden><div class="wrap">
+  <div class="county-map-bar">
+    <h2>Map and distance</h2>
+    <button type="button" class="btn btn-outline" data-map-toggle aria-expanded="false" aria-controls="county-map-panel">Show map</button>
+  </div>
+  <div id="county-map-panel" data-map-panel hidden>
+    <div class="county-map-canvas" data-map-canvas role="region" aria-label="Map of Hardee County listings with a public street address"></div>
+    <p class="muted small"><span data-pin-count></span> · Pins show listings with a public street address. Some providers, like in-home tutors, don't have one.</p>
+  </div>
+  <form class="distance-form" data-zip-form>
+    <label for="home-zip">Distance from home</label>
+    <div class="distance-row">
+      <input id="home-zip" data-zip-input inputmode="numeric" autocomplete="postal-code" maxlength="5" pattern="[0-9]{5}" placeholder="ZIP code" aria-describedby="distance-status">
+      <button type="submit" class="btn btn-primary">Show distance</button>
+      <button type="button" class="btn btn-outline" data-use-location>Use my location</button>
+      <button type="button" class="btn btn-outline" data-sort-distance aria-pressed="false" hidden>Sort by distance</button>
+    </div>
+  </form>
+  <p class="muted small" id="distance-status" data-distance-status>Distances are approximate straight-line miles. Your ZIP or location stays in this browser.</p>
+</div></section>
+
 <section class="section section-alt county-sec" id="providers"><div class="wrap" data-listing-scope>
   <h2>Providers (0)</h2>
   <aside class="note note-warn" role="note"><strong>Before you buy:</strong> Scholarship approval can change. Before you buy, confirm the provider&#x27;s current direct-pay status and your eligibility inside your Step Up EMA portal.</aside>
@@ -242,19 +263,21 @@
 <section class="section county-sec" id="coops"><div class="wrap" data-listing-scope>
   <h2>Co-ops &amp; Groups (2)</h2>
   <div class="grid grid-3 listings">
-  <article class="card listing listing-compact" data-search="classical conversations – wauchula 912 n. 8th ave, wauchula, fl 33873 classical christian homeschool co-op classical conversations community listed by fpea as a co-op in hardee county, describing itself as christ-centered classical education in hardee, desoto, and highlands counties. fpea lists its location at 912 n. 8th ave, wauchula. wauchula hardee desoto highlands" data-category="Classical Christian homeschool co-op" data-groups="coop" data-stepup="no" data-su-tier="other" data-saveable="listing">
+  <article class="card listing listing-compact" id="listing-coop-classical-conversations-wauchula" data-listing-id="listing-coop-classical-conversations-wauchula" data-town="912 N. 8th Ave, Wauchula, FL 33873" data-lat="27.55646" data-lng="-81.815009" data-search="classical conversations – wauchula 912 n. 8th ave, wauchula, fl 33873 classical christian homeschool co-op classical conversations community listed by fpea as a co-op in hardee county, describing itself as christ-centered classical education in hardee, desoto, and highlands counties. fpea lists its location at 912 n. 8th ave, wauchula. wauchula hardee desoto highlands" data-category="Classical Christian homeschool co-op" data-groups="coop" data-stepup="no" data-su-tier="other" data-saveable="listing">
   <button type="button" class="save-button" data-personal data-save-id="coop:hardee:classical-conversations-wauchula" data-save-name="Classical Conversations – Wauchula" aria-label="Save Classical Conversations – Wauchula" aria-pressed="false" title="Save" hidden><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 20.5 4.6 13.3C1.3 10 2.4 5 6.5 4.2c2.2-.4 4.1.8 5.5 2.5 1.4-1.7 3.3-2.9 5.5-2.5 4.1.8 5.2 5.8 1.9 9.1L12 20.5Z"/></svg></button>
   <h3>Classical Conversations – Wauchula</h3>
   <p class="listing-meta">912 N. 8th Ave, Wauchula, FL 33873 · Classical Christian homeschool co-op</p>
+  <p class="listing-distance" data-distance hidden></p>
   <p class="listing-su">No Step Up statement found on its site</p>
   <p class="listing-preview">Classical Conversations community listed by FPEA as a co-op in Hardee County, describing itself as Christ-centered classical education in Hardee, DeSoto, and Highlands counties.…</p>
   <details class="listing-more"><summary>More details</summary><p>Classical Conversations community listed by FPEA as a co-op in Hardee County, describing itself as Christ-centered classical education in Hardee, DeSoto, and Highlands counties. FPEA lists its location at 912 N. 8th Ave, Wauchula.</p></details>
   <div class="card-actions"><a class="btn btn-outline" href="https://fpea.com/groups/classical-conversations-wauchula-0" target="_blank" rel="noopener noreferrer">Visit website <span aria-hidden="true">↗</span></a><span class="source-note">Source: provider's website</span></div>
 </article>
-<article class="card listing listing-compact" data-search="hardee county groups on fpea hardee county, fl fpea county group directory the florida parent-educators association (fpea) county page listing homeschool support groups, co-ops, and umbrella schools associated with hardee county, currently listing the s.h.a.r.e. homeschool support group, classical conversations – central sw fl (which lists a wauchula location), classical conversations – wauchula, learning and families, and the statewide citizen&#x27;s high school umbrella program. hardee" data-category="FPEA county group directory" data-groups="coop" data-stepup="no" data-su-tier="other" data-saveable="listing">
+<article class="card listing listing-compact" id="listing-coop-hardee-county-groups-on-fpea" data-listing-id="listing-coop-hardee-county-groups-on-fpea" data-town="Hardee County, FL" data-search="hardee county groups on fpea hardee county, fl fpea county group directory the florida parent-educators association (fpea) county page listing homeschool support groups, co-ops, and umbrella schools associated with hardee county, currently listing the s.h.a.r.e. homeschool support group, classical conversations – central sw fl (which lists a wauchula location), classical conversations – wauchula, learning and families, and the statewide citizen&#x27;s high school umbrella program. hardee" data-category="FPEA county group directory" data-groups="coop" data-stepup="no" data-su-tier="other" data-saveable="listing">
   <button type="button" class="save-button" data-personal data-save-id="coop:hardee:hardee-county-groups-on-fpea" data-save-name="Hardee County groups on FPEA" aria-label="Save Hardee County groups on FPEA" aria-pressed="false" title="Save" hidden><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 20.5 4.6 13.3C1.3 10 2.4 5 6.5 4.2c2.2-.4 4.1.8 5.5 2.5 1.4-1.7 3.3-2.9 5.5-2.5 4.1.8 5.2 5.8 1.9 9.1L12 20.5Z"/></svg></button>
   <h3>Hardee County groups on FPEA</h3>
   <p class="listing-meta">Hardee County, FL · FPEA county group directory</p>
+  <p class="listing-distance" data-distance hidden></p>
   <p class="listing-su">No Step Up statement found on its site</p>
   <p class="listing-preview">The Florida Parent-Educators Association (FPEA) county page listing homeschool support groups, co-ops, and umbrella schools associated with Hardee County, currently listing the…</p>
   <details class="listing-more"><summary>More details</summary><p>The Florida Parent-Educators Association (FPEA) county page listing homeschool support groups, co-ops, and umbrella schools associated with Hardee County, currently listing the S.H.A.R.E. Homeschool Support Group, Classical Conversations – Central SW FL (which lists a Wauchula location), Classical Conversations – Wauchula, Learning and Families, and the statewide Citizen&#x27;s High School umbrella program.</p></details>
@@ -320,6 +343,7 @@
   <p class="meta">📍 Florida, online (no appointment required)</p>
   <p>Online portfolio evaluations. After upload, reviewers check the student&#x27;s work and email feedback plus a signed evaluation letter ready to submit to the school district.</p>
   <p class="fee"><strong>Fees listed on its site:</strong> $50 for 1 student; $80 for 2; $105 for 3; $120 for 4+; optional 30-minute live portfolio evaluation +$25</p>
+  
   <div class="card-actions"><a class="btn btn-outline" href="https://www.thehomeschoolwell.com/florida-portfolio-evaluations" target="_blank" rel="noopener noreferrer">Visit website <span aria-hidden="true">↗</span></a></div>
 </article>
 <article class="card listing" data-search="inspire studios – homeschool evaluations lutz / land o&#x27; lakes (tampa bay) portfolio review and/or oral or written evaluation florida homeschool evaluation options, from a quick portfolio review to an evaluation plus a 20-minute planning consultation with curriculum suggestions." data-category="Portfolio review and/or oral or written evaluation">
@@ -328,6 +352,7 @@
   <p class="meta">📍 Lutz / Land O&#x27; Lakes (Tampa Bay)</p>
   <p>Florida homeschool evaluation options, from a quick portfolio review to an evaluation plus a 20-minute planning consultation with curriculum suggestions.</p>
   <p class="fee"><strong>Fees listed on its site:</strong> Portfolio review $50; oral or written evaluation $50; portfolio + oral or written evaluation $75; evaluation + support (with planning session) $150</p>
+  
   <div class="card-actions"><a class="btn btn-outline" href="https://www.inspirestudiosfl.com/homeschool-evaluations.html" target="_blank" rel="noopener noreferrer">Visit website <span aria-hidden="true">↗</span></a></div>
 </article>
   </div>
@@ -359,6 +384,7 @@
   <p class="muted small home-ed-checked">Last checked Jan 2, 2027 · Source: <a href="https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/2157/Hcs/cf2521d9-e93a-4642-925e-3ef3d30e4300/Home_Education_Packet_1.pdf?disposition=inline" target="_blank" rel="noopener noreferrer">Hardee County Schools Home Education Packet (updated June 2026)</a></p>
 </div>
   <p><a href="/counties/">All counties</a> · <a href="mailto:hello@floridahomeschooldirectory.com">Suggest a listing or correction</a></p>
+  
 </div></section>
 
 </main>
@@ -373,5 +399,6 @@
   </div>
 </footer>
 <script src="/assets/app.js" defer></script>
+<script src="/assets/county-map.js" defer></script>
 </body>
 </html>

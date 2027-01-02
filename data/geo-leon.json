@@ -1,0 +1,174 @@
+{
+  "county": "leon",
+  "note": "Build-time geocodes for listings with a public street address. City-only, county-only, and PO box listings are not pinned.",
+  "counts": {
+    "total": 16,
+    "geocoded": 8,
+    "no_street": 7,
+    "dropped": 1,
+    "wrong_county": 0
+  },
+  "listings": {
+    "provider:flourishing-family-academy": {
+      "query": "1506 Bannerman Road, Tallahassee, FL 32312",
+      "status": "geocoded",
+      "lat": 30.586995,
+      "lng": -84.252137,
+      "source": "census",
+      "match_quality": "exact",
+      "matched_address": "1506 BANNERMAN RD, TALLAHASSEE, FL, 32312",
+      "census_county": "Leon County",
+      "name": "Flourishing Family Academy",
+      "kind": "provider",
+      "location": "Tallahassee (1506 Bannerman Road, Tallahassee, FL 32312)"
+    },
+    "provider:anchor-collective": {
+      "name": "Anchor Collective",
+      "kind": "provider",
+      "location": "Tallahassee, Leon County",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "provider:homeschool-fit-sports-based-physical-education-classes": {
+      "query": "3 Railroad Square, Tallahassee, FL",
+      "status": "dropped",
+      "reason": "no-match",
+      "name": "Homeschool FIT – Sports Based Physical Education Classes",
+      "kind": "provider",
+      "location": "Tallahassee (608-3 Railroad Square, Tallahassee, Florida)"
+    },
+    "provider:area-15-dance-studio": {
+      "query": "6668 Thomasville Road, Suite 12, Tallahassee, FL 32312",
+      "status": "geocoded",
+      "lat": 30.560646,
+      "lng": -84.218211,
+      "source": "census",
+      "match_quality": "exact",
+      "matched_address": "6668 THOMASVILLE RD, TALLAHASSEE, FL, 32312",
+      "census_county": "Leon County",
+      "name": "Area 15 Dance Studio",
+      "kind": "provider",
+      "location": "Tallahassee"
+    },
+    "provider:artistry-dance-alliance": {
+      "query": "3360 Raymond Diehl Business Lane Road, Suite A, Tallahassee, FL 32308",
+      "status": "geocoded",
+      "lat": 30.499702,
+      "lng": -84.245398,
+      "source": "census",
+      "match_quality": "exact",
+      "matched_address": "3360 RAYMOND DIEHL BUSINESS LANE RD, TALLAHASSEE, FL, 32308",
+      "census_county": "Leon County",
+      "name": "Artistry Dance Alliance",
+      "kind": "provider",
+      "location": "Tallahassee"
+    },
+    "provider:brush-and-palette-art-classes": {
+      "query": "1379 Timberlane Rd., Tallahassee, FL",
+      "status": "geocoded",
+      "lat": 30.503589,
+      "lng": -84.25681,
+      "source": "census",
+      "match_quality": "exact",
+      "matched_address": "1379 TIMBERLANE RD, TALLAHASSEE, FL, 32312",
+      "census_county": "Leon County",
+      "name": "Brush and Palette Art Classes",
+      "kind": "provider",
+      "location": "Tallahassee"
+    },
+    "provider:capital-speech-language-therapy-services": {
+      "query": "2930 Capital Medical Blvd., Tallahassee, FL",
+      "status": "geocoded",
+      "lat": 30.476612,
+      "lng": -84.22787,
+      "source": "census",
+      "match_quality": "exact",
+      "matched_address": "2930 CAPITAL MEDICAL BLVD, TALLAHASSEE, FL, 32308",
+      "census_county": "Leon County",
+      "name": "Capital Speech & Language Therapy Services",
+      "kind": "provider",
+      "location": "Tallahassee"
+    },
+    "provider:grow-together-coaching": {
+      "name": "Grow Together Coaching",
+      "kind": "provider",
+      "location": "Tallahassee",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "provider:homeschool-classroom": {
+      "name": "Homeschool Classroom",
+      "kind": "provider",
+      "location": "Leon County",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "provider:killearn-lakes-taekwondo": {
+      "query": "6808 Thomasville Road Suite #107, Tallahassee, FL 32312",
+      "status": "geocoded",
+      "lat": 30.564232,
+      "lng": -84.214367,
+      "source": "census",
+      "match_quality": "exact",
+      "matched_address": "6808 THOMASVILLE RD, TALLAHASSEE, FL, 32312",
+      "census_county": "Leon County",
+      "name": "Killearn Lakes TaeKwonDo",
+      "kind": "provider",
+      "location": "Tallahassee"
+    },
+    "provider:moccasin-stables": {
+      "query": "4406 Veterans Memorial Dr, Tallahassee, FL 32309",
+      "status": "geocoded",
+      "lat": 30.527754,
+      "lng": -84.047647,
+      "source": "census",
+      "match_quality": "exact",
+      "matched_address": "4406 VETERANS MEMORIAL DR, TALLAHASSEE, FL, 32309",
+      "census_county": "Leon County",
+      "name": "Moccasin Stables",
+      "kind": "provider",
+      "location": "Tallahassee"
+    },
+    "provider:north-florida-learning-center": {
+      "name": "North Florida Learning Center",
+      "kind": "provider",
+      "location": "Leon County",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "coop:libertas-academic-collaborative": {
+      "name": "Libertas Academic Collaborative",
+      "kind": "coop",
+      "location": "Tallahassee, Leon County",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "coop:ne-tallahassee-homeschool-group": {
+      "name": "NE Tallahassee Homeschool Group",
+      "kind": "coop",
+      "location": "Tallahassee (32312), Leon County",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "coop:tallahassee-christian-homeschool-forum": {
+      "name": "Tallahassee Christian Homeschool Forum",
+      "kind": "coop",
+      "location": "Tallahassee, Leon County",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "coop:canopy-roads-homeschool-co-op": {
+      "query": "1583 Pedrick Rd, Tallahassee, FL 32317",
+      "status": "geocoded",
+      "lat": 30.47217,
+      "lng": -84.182659,
+      "source": "census",
+      "match_quality": "exact",
+      "matched_address": "1583 PEDRICK RD, TALLAHASSEE, FL, 32317",
+      "census_county": "Leon County",
+      "name": "Canopy Roads Homeschool Co-op",
+      "kind": "coop",
+      "location": "Tallahassee (1583 Pedrick Rd, Tallahassee, FL 32317)"
+    }
+  }
+}

@@ -1,0 +1,221 @@
+{
+  "county": "clay",
+  "note": "Build-time geocodes for listings with a public street address. City-only, county-only, and PO box listings are not pinned.",
+  "counts": {
+    "total": 20,
+    "geocoded": 11,
+    "no_street": 7,
+    "dropped": 2,
+    "wrong_county": 0
+  },
+  "listings": {
+    "provider:uncharted-academy-florida": {
+      "query": "1530 Kingsley Ave, Orange Park, FL 32073",
+      "status": "geocoded",
+      "lat": 30.165006,
+      "lng": -81.726656,
+      "source": "census",
+      "match_quality": "exact",
+      "matched_address": "1530 KINGSLEY AVE, ORANGE PARK, FL, 32073",
+      "census_county": "Clay County",
+      "name": "Uncharted Academy Florida",
+      "kind": "provider",
+      "location": "Orange Park (1530 Kingsley Ave, Orange Park, FL 32073)"
+    },
+    "provider:saltlight-homeschool": {
+      "name": "Saltlight Homeschool",
+      "kind": "provider",
+      "location": "Clay County",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "provider:island-leap-learn": {
+      "query": "2340 Market Drive, Fleming Island, FL 32003",
+      "status": "geocoded",
+      "lat": 30.084908,
+      "lng": -81.716041,
+      "source": "census",
+      "match_quality": "exact",
+      "matched_address": "2340 MARKET DR, FLEMING ISLAND, FL, 32003",
+      "census_county": "Clay County",
+      "name": "Island Leap & Learn",
+      "kind": "provider",
+      "location": "Fleming Island (2340 Market Drive, Fleming Island, FL 32003)"
+    },
+    "provider:o2b-kids-homeschool-classes": {
+      "query": "1821 Town Center Blvd, Fleming Island, FL 32003",
+      "status": "dropped",
+      "reason": "no-match",
+      "name": "O2B Kids – Homeschool Classes",
+      "kind": "provider",
+      "location": "Fleming Island (1821 Town Center Blvd, Fleming Island, FL 32003)"
+    },
+    "provider:art-of-war-jiu-jitsu": {
+      "name": "Art of War Jiu Jitsu",
+      "kind": "provider",
+      "location": "Orange Park",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "provider:asbury-arts-center": {
+      "query": "2853 Henley Road Suite 101, Green Cove Springs, FL 32043",
+      "status": "geocoded",
+      "lat": 30.046958,
+      "lng": -81.809206,
+      "source": "census",
+      "match_quality": "exact",
+      "matched_address": "2853 HENLEY RD, GREEN COVE SPRINGS, FL, 32043",
+      "census_county": "Clay County",
+      "name": "Asbury Arts Center",
+      "kind": "provider",
+      "location": "Green Cove Springs"
+    },
+    "provider:chapman-education-services": {
+      "query": "1950 Miller Street Suite 2, Orange Park, FL 32073",
+      "status": "geocoded",
+      "lat": 30.166613,
+      "lng": -81.713173,
+      "source": "census",
+      "match_quality": "exact",
+      "matched_address": "1950 MILLER ST, ORANGE PARK, FL, 32073",
+      "census_county": "Clay County",
+      "name": "Chapman Education Services",
+      "kind": "provider",
+      "location": "Orange Park"
+    },
+    "provider:education-transformation-enterprises": {
+      "query": "767 Blanding Blvd Unit 110-B, Orange Park, FL 32065",
+      "status": "geocoded",
+      "lat": 30.144936,
+      "lng": -81.762027,
+      "source": "census",
+      "match_quality": "exact",
+      "matched_address": "767 BLANDING BLVD, ORANGE PARK, FL, 32065",
+      "census_county": "Clay County",
+      "name": "Education Transformation Enterprises",
+      "kind": "provider",
+      "location": "Orange Park"
+    },
+    "provider:goalline-behavior-services": {
+      "query": "1075 Oakleaf Plantation Parkway Ste 101, Orange Park, FL 32065",
+      "status": "geocoded",
+      "lat": 30.159535,
+      "lng": -81.835047,
+      "source": "census",
+      "match_quality": "exact",
+      "matched_address": "1075 OAKLEAF PLANTATION PKWY, ORANGE PARK, FL, 32065",
+      "census_county": "Clay County",
+      "name": "Goalline Behavior Services",
+      "kind": "provider",
+      "location": "Orange Park"
+    },
+    "provider:invictus-grappling-club": {
+      "query": "2141 Loch Rane Blvd, Orange Park, FL 32073",
+      "status": "geocoded",
+      "lat": 30.164353,
+      "lng": -81.750117,
+      "source": "census",
+      "match_quality": "exact",
+      "matched_address": "2141 LOCH RANE BLVD, ORANGE PARK, FL, 32073",
+      "census_county": "Clay County",
+      "name": "Invictus Grappling Club",
+      "kind": "provider",
+      "location": "Orange Park"
+    },
+    "provider:island-cove-behavioral-pediatrics": {
+      "name": "Island Cove Behavioral Pediatrics",
+      "kind": "provider",
+      "location": "Fleming Island",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "provider:lakeside-school-of-music": {
+      "query": "2821 Bolton Road. Suite B, FL 32073",
+      "status": "geocoded",
+      "lat": 30.148499,
+      "lng": -81.751998,
+      "source": "census",
+      "match_quality": "exact",
+      "matched_address": "2821 BOLTON RD, ORANGE PARK, FL, 32073",
+      "census_county": "Clay County",
+      "name": "Lakeside School of Music",
+      "kind": "provider",
+      "location": "Clay County"
+    },
+    "provider:lobes-4-literacy": {
+      "name": "Lobes 4 Literacy",
+      "kind": "provider",
+      "location": "Orange Park",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "provider:no-limits-dance-studio": {
+      "query": "1075 Oakleaf Plantation Pkwy., Orange Park, FL 32065",
+      "status": "geocoded",
+      "lat": 30.159535,
+      "lng": -81.835047,
+      "source": "census",
+      "match_quality": "exact",
+      "matched_address": "1075 OAKLEAF PLANTATION PKWY, ORANGE PARK, FL, 32065",
+      "census_county": "Clay County",
+      "name": "No Limits Dance Studio",
+      "kind": "provider",
+      "location": "Orange Park"
+    },
+    "provider:orange-park-community-theatre": {
+      "query": "2900 Moody Ave, Orange Park, FL",
+      "status": "geocoded",
+      "lat": 30.145821,
+      "lng": -81.752744,
+      "source": "census",
+      "match_quality": "exact",
+      "matched_address": "2900 MOODY AVE, ORANGE PARK, FL, 32073",
+      "census_county": "Clay County",
+      "name": "Orange Park Community Theatre",
+      "kind": "provider",
+      "location": "Orange Park"
+    },
+    "provider:the-dirty-palette": {
+      "query": "124 S. Lawrence Boulevard, Keystone Heights, FL 32656",
+      "status": "geocoded",
+      "lat": 29.785193,
+      "lng": -82.031326,
+      "source": "census",
+      "match_quality": "exact",
+      "matched_address": "124 S LAWRENCE BLVD, KEYSTONE HEIGHTS, FL, 32656",
+      "census_county": "Clay County",
+      "name": "The Dirty Palette",
+      "kind": "provider",
+      "location": "Keystone Heights"
+    },
+    "provider:the-island-theater": {
+      "name": "The Island Theater",
+      "kind": "provider",
+      "location": "Fleming Island",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "coop:walking-in-truth-homeschool-co-op": {
+      "query": "871 County Rd 220, Fleming Island, FL 32003",
+      "status": "dropped",
+      "reason": "no-match",
+      "name": "Walking in Truth Homeschool Co-op",
+      "kind": "coop",
+      "location": "Fleming Island (871 County Rd 220, Fleming Island, FL 32003)"
+    },
+    "coop:adventures-beyond-the-bus": {
+      "name": "Adventures Beyond the Bus",
+      "kind": "coop",
+      "location": "Orange Park (Orange Park, FL 32003)",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "coop:home-education-resources-and-information-heri": {
+      "name": "Home Education Resources and Information (HERI)",
+      "kind": "coop",
+      "location": "Northeast Florida (serves Clay County)",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    }
+  }
+}

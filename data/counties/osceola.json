@@ -32,6 +32,294 @@
       "step_up": "approved",
       "step_up_note": "Its tuition and FAQ pages say “Sunbeams Co-op is an approved provider for Step Up for Students (PEP/UA).”",
       "summary": "Enrichment co-op in St. Cloud focused on community, exploration, and the great outdoors, with enrichment class options for the 2026–27 school year. Children remain registered as home education students."
+    },
+    {
+      "name": "RunTheCode",
+      "url": "https://runthecode.tech/",
+      "location": "Davenport",
+      "areas": [
+        "Davenport"
+      ],
+      "category": "Academic Programs",
+      "tags": [
+        "STEM",
+        "homeschool"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "RunTheCode offers after-school programs, STEM camps, and homeschool programs for kids ages 6-15 in Champions Gate, including coding, robotics, and 3D printing.",
+      "street_address": "9023 Hooton Way",
+      "address_city": "Davenport",
+      "address_zip": "33896",
+      "address_source_url": "https://runthecode.tech/"
+    },
+    {
+      "name": "ABA Spot",
+      "url": "https://www.abaspotfl.com/",
+      "location": "Saint Cloud",
+      "areas": [
+        "Saint Cloud"
+      ],
+      "category": "Pediatric Therapy",
+      "tags": [
+        "pediatric therapy"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "ABA Spot offers ABA therapy in Saint Cloud.",
+      "street_address": "816 Pennsylvania Ave",
+      "address_city": "Saint Cloud",
+      "address_zip": "34769",
+      "address_source_url": "https://www.abaspotfl.com/"
+    },
+    {
+      "name": "ABC Music Studio",
+      "url": "https://www.abcmusicstudio.com/contact",
+      "location": "Kissimmee",
+      "areas": [
+        "Kissimmee"
+      ],
+      "category": "Music & Performing Arts",
+      "tags": [
+        "music"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "ABC Music Studio offers music classes in Kissimmee."
+    },
+    {
+      "name": "American Top Team Kissimmee",
+      "url": "https://attkissimmee.com/",
+      "location": "Kissimmee",
+      "areas": [
+        "Kissimmee"
+      ],
+      "category": "Martial Arts",
+      "tags": [
+        "martial arts",
+        "art"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "American Top Team Kissimmee offers martial arts classes in Kissimmee.",
+      "street_address": "2254 E. Irlo Bronson Hwy",
+      "address_city": "Kissimmee",
+      "address_zip": "34744",
+      "address_source_url": "https://attkissimmee.com/"
+    },
+    {
+      "name": "Florece Therapy",
+      "url": "https://www.florecetherapy.com/",
+      "location": "Osceola County",
+      "areas": [
+        "Osceola"
+      ],
+      "category": "Pediatric Therapy",
+      "tags": [
+        "speech therapy"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "Florece Therapy offers speech therapy in Osceola County."
+    },
+    {
+      "name": "Florida Junior Golf",
+      "url": "https://www.fljrgolf.com/",
+      "location": "St. Cloud",
+      "areas": [
+        "St. Cloud"
+      ],
+      "category": "Sports & PE",
+      "tags": [
+        "sports"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "Florida Junior Golf offers golf lessons in St. Cloud.",
+      "street_address": "5310 Michigan Avenue",
+      "address_city": "St. Cloud",
+      "address_zip": "34772",
+      "address_source_url": "https://www.fljrgolf.com/"
+    },
+    {
+      "name": "Future Focus Academy",
+      "url": "https://www.myfuturefocus.org/",
+      "location": "Kissimmee",
+      "areas": [
+        "Kissimmee"
+      ],
+      "category": "Academic Programs",
+      "tags": [
+        "homeschool"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "Future Focus Academy offers academic programs for homeschool families in Kissimmee."
+    },
+    {
+      "name": "House of T'heArts International Dance School",
+      "url": "https://www.hotaischool.com/",
+      "location": "Kissimmee",
+      "areas": [
+        "Kissimmee"
+      ],
+      "category": "Dance",
+      "tags": [
+        "dance"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "House of T'heArts International Dance School offers dance classes in Kissimmee."
+    },
+    {
+      "name": "Inspiration ATA Martial Arts",
+      "url": "https://inspirationata.com/",
+      "location": "St. Cloud",
+      "areas": [
+        "St. Cloud"
+      ],
+      "category": "Martial Arts",
+      "tags": [
+        "martial arts",
+        "art"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "Inspiration ATA Martial Arts offers martial arts classes in St. Cloud.",
+      "street_address": "2090 Old Hickory Tree Road, Suite #105",
+      "address_city": "St. Cloud",
+      "address_zip": "34772",
+      "address_source_url": "https://inspirationata.com/"
+    },
+    {
+      "name": "Kids First Therapy Center",
+      "url": "https://kidsfirsttc.com/about/",
+      "location": "Kissimmee",
+      "areas": [
+        "Kissimmee"
+      ],
+      "category": "Pediatric Therapy",
+      "tags": [
+        "pediatric therapy"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "Kids First Therapy Center offers pediatric therapy services in Kissimmee.",
+      "street_address": "1040 Kevstin Dr.",
+      "address_city": "Kissimmee",
+      "address_zip": "34744",
+      "address_source_url": "https://kidsfirsttc.com/about/"
+    },
+    {
+      "name": "Orlando Metro Gymnastics",
+      "url": "https://www.orlandometrogyms.com/recreational/",
+      "location": "Osceola County",
+      "areas": [
+        "Osceola"
+      ],
+      "category": "Sports & PE",
+      "tags": [
+        "gymnastics"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "Orlando Metro Gymnastics offers gymnastics classes in Osceola County."
+    },
+    {
+      "name": "Rising Sun Dojo",
+      "url": "https://www.rising-sun-dojo.com/",
+      "location": "Kissimmee",
+      "areas": [
+        "Kissimmee"
+      ],
+      "category": "Martial Arts",
+      "tags": [
+        "martial arts",
+        "art"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "Rising Sun Dojo offers martial arts classes in Kissimmee.",
+      "street_address": "2220 E. Irlo Bronson Memorial Hwy, #10",
+      "address_city": "Kissimmee",
+      "address_source_url": "https://www.rising-sun-dojo.com/"
+    },
+    {
+      "name": "St. Cloud Unschooling Network",
+      "url": "https://www.stcloudunschoolingnetwork.org/",
+      "location": "Osceola County",
+      "areas": [
+        "Osceola"
+      ],
+      "category": "Academic Programs",
+      "tags": [
+        "homeschool"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "St. Cloud Unschooling Network offers academic programs for homeschool families in Osceola County."
+    },
+    {
+      "name": "Stepping Stones Learning Studio",
+      "url": "https://www.steppingstoneslearningstudio.com/",
+      "location": "Osceola County",
+      "areas": [
+        "Osceola"
+      ],
+      "category": "Academic Programs",
+      "tags": [
+        "homeschool"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "Stepping Stones Learning Studio offers academic programs for homeschool families in Osceola County."
+    },
+    {
+      "name": "Talk Active Therapy Clinic",
+      "url": "https://www.talkactiveclinic.com/",
+      "location": "Kissimmee",
+      "areas": [
+        "Kissimmee"
+      ],
+      "category": "Pediatric Therapy",
+      "tags": [
+        "speech therapy",
+        "occupational therapy"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "Talk Active Therapy Clinic offers speech therapy and occupational therapy in Kissimmee."
+    },
+    {
+      "name": "The World of Music School",
+      "url": "https://theworldofmusicschool.com/",
+      "location": "Kissimmee",
+      "areas": [
+        "Kissimmee"
+      ],
+      "category": "Music & Performing Arts",
+      "tags": [
+        "music"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "The World of Music School offers music lessons in Kissimmee."
     }
   ],
   "coops": [

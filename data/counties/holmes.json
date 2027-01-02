@@ -18,7 +18,30 @@
       ]
     ]
   },
-  "providers": [],
+  "providers": [
+    {
+      "name": "Dream Acres Sport Horses",
+      "url": "https://www.dasporthorses.com/",
+      "location": "Ponce de Leon",
+      "areas": [
+        "Ponce de Leon"
+      ],
+      "category": "Sports & PE",
+      "tags": [
+        "horseback riding",
+        "homeschool",
+        "sports"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "Dream Acres Sport Horses offers equestrian riding programs for homeschool families and runs Wild Things Forest School in Ponce de Leon.",
+      "street_address": "2650 N Hwy 81",
+      "address_city": "Ponce de Leon",
+      "address_zip": "32455",
+      "address_source_url": "https://www.dasporthorses.com/"
+    }
+  ],
   "coops": [
     {
       "name": "Holmes County, Jackson County, and Washington County Homeschool Families",

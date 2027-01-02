@@ -1,0 +1,214 @@
+{
+  "county": "marion",
+  "note": "Build-time geocodes for listings with a public street address. City-only, county-only, and PO box listings are not pinned.",
+  "counts": {
+    "total": 20,
+    "geocoded": 10,
+    "no_street": 9,
+    "dropped": 1,
+    "wrong_county": 0
+  },
+  "listings": {
+    "provider:ember-academy": {
+      "query": "5851 SE 5th St, Units 4 & 5, FL 34472",
+      "status": "geocoded",
+      "lat": 29.181889,
+      "lng": -82.053026,
+      "source": "census",
+      "match_quality": "exact",
+      "matched_address": "5851 SE 5TH ST, OCALA, FL, 34472",
+      "census_county": "Marion County",
+      "name": "Ember Academy",
+      "kind": "provider",
+      "location": "Ocala (5851 SE 5th St., Units 4 & 5, Ocala, FL 34472)"
+    },
+    "provider:inspire-academy": {
+      "name": "InSPIRE Academy",
+      "kind": "provider",
+      "location": "Ocala (Ocala, FL 34470)",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "provider:christian-homeschool-education-center-c-h-e-c": {
+      "query": "5066 SE 64th Ave Rd, Ocala, FL 34472",
+      "status": "dropped",
+      "reason": "no-match",
+      "name": "Christian Homeschool Education Center (C.H.E.C.)",
+      "kind": "provider",
+      "location": "Ocala (5066 SE 64th Ave Rd, Ocala, FL 34472)"
+    },
+    "provider:art-in-motion-conservatory-of-dance": {
+      "name": "Art in Motion Conservatory of Dance",
+      "kind": "provider",
+      "location": "Marion County",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "provider:christian-homeschool-education-center": {
+      "name": "Christian Homeschool Education Center",
+      "kind": "provider",
+      "location": "Ocala",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "provider:empowered-ata-martial-arts": {
+      "query": "20372 E Pennsylvania Ave # H, FL 34432",
+      "status": "geocoded",
+      "lat": 29.049425,
+      "lng": -82.459181,
+      "source": "census",
+      "match_quality": "exact",
+      "matched_address": "20372 E PENNSYLVANIA AVE, DUNNELLON, FL, 34432",
+      "census_county": "Marion County",
+      "name": "Empowered ATA Martial Arts",
+      "kind": "provider",
+      "location": "Marion County"
+    },
+    "provider:grace-full-gymnastics": {
+      "query": "4330 se 53rd ave, Ocala, FL 34480",
+      "status": "geocoded",
+      "lat": 29.144636,
+      "lng": -82.061199,
+      "source": "census",
+      "match_quality": "exact",
+      "matched_address": "4330 SE 53RD AVE, OCALA, FL, 34480",
+      "census_county": "Marion County",
+      "name": "Grace'full Gymnastics",
+      "kind": "provider",
+      "location": "Ocala"
+    },
+    "provider:legacy-in-motion-dance-center": {
+      "query": "5741 S Pine Avenue, Bldg 7, Ocala, FL 34480",
+      "status": "geocoded",
+      "lat": 29.129502,
+      "lng": -82.104417,
+      "source": "census",
+      "match_quality": "exact",
+      "matched_address": "5741 S PINE AVE, OCALA, FL, 34480",
+      "census_county": "Marion County",
+      "name": "Legacy in Motion Dance Center",
+      "kind": "provider",
+      "location": "Ocala"
+    },
+    "provider:lighthouse-homeschool-education-center": {
+      "name": "Lighthouse Homeschool Education Center",
+      "kind": "provider",
+      "location": "Marion County",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "provider:milestones-in-motion-therapy-gym": {
+      "name": "Milestones in Motion Therapy Gym",
+      "kind": "provider",
+      "location": "Ocala",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "provider:olivet-learning-and-advocacy-center": {
+      "query": "1515 E Silver Springs BLVD, STE 219, Ocala, FL 34470",
+      "status": "geocoded",
+      "lat": 29.18709,
+      "lng": -82.118728,
+      "source": "census",
+      "match_quality": "exact",
+      "matched_address": "1515 E SILVER SPRINGS BLVD, OCALA, FL, 34470",
+      "census_county": "Marion County",
+      "name": "Olivet Learning and Advocacy Center",
+      "kind": "provider",
+      "location": "Ocala"
+    },
+    "provider:rainbow-springs-art": {
+      "query": "20826 Walnut St, Dunnellon, FL 34431",
+      "status": "geocoded",
+      "lat": 29.050278,
+      "lng": -82.465774,
+      "source": "census",
+      "match_quality": "exact",
+      "matched_address": "20826 WALNUT ST, DUNNELLON, FL, 34431",
+      "census_county": "Marion County",
+      "name": "Rainbow Springs Art",
+      "kind": "provider",
+      "location": "Dunnellon"
+    },
+    "provider:skate-mania": {
+      "query": "5461 SE Maricamp Rd, Ocala, FL",
+      "status": "geocoded",
+      "lat": 29.140841,
+      "lng": -82.057268,
+      "source": "census",
+      "match_quality": "exact",
+      "matched_address": "5461 SE MARICAMP RD, OCALA, FL, 34480",
+      "census_county": "Marion County",
+      "name": "Skate Mania",
+      "kind": "provider",
+      "location": "Ocala"
+    },
+    "provider:stable-life-farm": {
+      "name": "Stable Life Farm",
+      "kind": "provider",
+      "location": "Marion County",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "provider:the-morris-center": {
+      "name": "The Morris Center",
+      "kind": "provider",
+      "location": "Marion County",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "coop:h-e-a-r-t-home-education-after-righteous-teaching-ocala": {
+      "query": "11993 SE 72nd Ct Rd, Belleview, FL 34420",
+      "status": "geocoded",
+      "lat": 29.047563,
+      "lng": -82.031629,
+      "source": "census",
+      "match_quality": "exact",
+      "matched_address": "11993 SE 72ND COURT RD, BELLEVIEW, FL, 34420",
+      "census_county": "Marion County",
+      "name": "H.E.A.R.T. – Home Education After Righteous Teaching (Ocala)",
+      "kind": "coop",
+      "location": "Belleview (11993 SE 72nd Ct Rd, Belleview, FL 34420)"
+    },
+    "coop:csh-ocala": {
+      "name": "CSH Ocala",
+      "kind": "coop",
+      "location": "Ocala, Marion County",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "coop:classical-conversations-belleview": {
+      "query": "17382 SE 58th Ave, Summerfield, FL 34491",
+      "status": "geocoded",
+      "lat": 28.965774,
+      "lng": -82.053737,
+      "source": "census",
+      "match_quality": "exact",
+      "matched_address": "17382 SE 58TH AVE, SUMMERFIELD, FL, 34491",
+      "census_county": "Marion County",
+      "name": "Classical Conversations – Belleview",
+      "kind": "coop",
+      "location": "Summerfield (17382 SE 58th Ave, Summerfield, FL 34491)"
+    },
+    "coop:orange-springs-lighthouse-academy-homeschool-co-op": {
+      "name": "Orange Springs Lighthouse Academy Homeschool Co-Op",
+      "kind": "coop",
+      "location": "Orange Springs, Marion County",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "coop:liturgical-playdates": {
+      "query": "4015 SE 15th St, Ocala, FL 34471",
+      "status": "geocoded",
+      "lat": 29.173056,
+      "lng": -82.079829,
+      "source": "census",
+      "match_quality": "exact",
+      "matched_address": "4015 SE 15TH ST, OCALA, FL, 34471",
+      "census_county": "Marion County",
+      "name": "Liturgical Playdates",
+      "kind": "coop",
+      "location": "Ocala (4015 SE 15th St, Ocala, FL 34471)"
+    }
+  }
+}

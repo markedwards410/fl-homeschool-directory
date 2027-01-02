@@ -229,6 +229,27 @@
   <nav class="county-tabs" aria-label="Jump to a section of this county page"><a class="county-tab" href="#providers">Providers <span class="tab-count">0</span></a><a class="county-tab" href="#coops">Co-ops &amp; Groups <span class="tab-count">2</span></a><a class="county-tab" href="#evaluators">Evaluators <span class="tab-count">7</span></a><a class="county-tab" href="#office">Home Ed Office</a></nav>
 </div></section>
 
+<section class="county-map" data-county-map data-asset-base="/" hidden><div class="wrap">
+  <div class="county-map-bar">
+    <h2>Map and distance</h2>
+    <button type="button" class="btn btn-outline" data-map-toggle aria-expanded="false" aria-controls="county-map-panel">Show map</button>
+  </div>
+  <div id="county-map-panel" data-map-panel hidden>
+    <div class="county-map-canvas" data-map-canvas role="region" aria-label="Map of Hendry County listings with a public street address"></div>
+    <p class="muted small"><span data-pin-count></span> · Pins show listings with a public street address. Some providers, like in-home tutors, don't have one.</p>
+  </div>
+  <form class="distance-form" data-zip-form>
+    <label for="home-zip">Distance from home</label>
+    <div class="distance-row">
+      <input id="home-zip" data-zip-input inputmode="numeric" autocomplete="postal-code" maxlength="5" pattern="[0-9]{5}" placeholder="ZIP code" aria-describedby="distance-status">
+      <button type="submit" class="btn btn-primary">Show distance</button>
+      <button type="button" class="btn btn-outline" data-use-location>Use my location</button>
+      <button type="button" class="btn btn-outline" data-sort-distance aria-pressed="false" hidden>Sort by distance</button>
+    </div>
+  </form>
+  <p class="muted small" id="distance-status" data-distance-status>Distances are approximate straight-line miles. Your ZIP or location stays in this browser.</p>
+</div></section>
+
 <section class="section section-alt county-sec" id="providers"><div class="wrap" data-listing-scope>
   <h2>Providers (0)</h2>
   <aside class="note note-warn" role="note"><strong>Before you buy:</strong> Scholarship approval can change. Before you buy, confirm the provider&#x27;s current direct-pay status and your eligibility inside your Step Up EMA portal.</aside>
@@ -242,19 +263,21 @@
 <section class="section county-sec" id="coops"><div class="wrap" data-listing-scope>
   <h2>Co-ops &amp; Groups (2)</h2>
   <div class="grid grid-3 listings">
-  <article class="card listing listing-compact" data-search="home educators reaching for excellence (h.e.r.e.) labelle (95 fort thompson avenue, labelle, fl 33935) christian homeschool support group homeschool support group made up of homeschool families from hendry, glades, and eastern lee county, florida. listed by fpea as a support group in hendry county. labelle clewiston hendry glades" data-category="Christian homeschool support group" data-groups="coop" data-stepup="no" data-su-tier="other" data-saveable="listing">
+  <article class="card listing listing-compact" id="listing-coop-home-educators-reaching-for-excellence-h-e-r-e" data-listing-id="listing-coop-home-educators-reaching-for-excellence-h-e-r-e" data-town="LaBelle" data-lat="26.76598" data-lng="-81.437063" data-search="home educators reaching for excellence (h.e.r.e.) labelle (95 fort thompson avenue, labelle, fl 33935) christian homeschool support group homeschool support group made up of homeschool families from hendry, glades, and eastern lee county, florida. listed by fpea as a support group in hendry county. labelle clewiston hendry glades" data-category="Christian homeschool support group" data-groups="coop" data-stepup="no" data-su-tier="other" data-saveable="listing">
   <button type="button" class="save-button" data-personal data-save-id="coop:hendry:home-educators-reaching-for-excellence-h-e-r-e" data-save-name="Home Educators Reaching for Excellence (H.E.R.E.)" aria-label="Save Home Educators Reaching for Excellence (H.E.R.E.)" aria-pressed="false" title="Save" hidden><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 20.5 4.6 13.3C1.3 10 2.4 5 6.5 4.2c2.2-.4 4.1.8 5.5 2.5 1.4-1.7 3.3-2.9 5.5-2.5 4.1.8 5.2 5.8 1.9 9.1L12 20.5Z"/></svg></button>
   <h3>Home Educators Reaching for Excellence (H.E.R.E.)</h3>
   <p class="listing-meta">LaBelle · Christian homeschool support group</p>
+  <p class="listing-distance" data-distance hidden></p>
   <p class="listing-su">No Step Up statement found on its site</p>
   <p class="listing-preview">Homeschool support group made up of homeschool families from Hendry, Glades, and eastern Lee County, Florida. Listed by FPEA as a support group in Hendry County.</p>
   <details class="listing-more"><summary>More details</summary><p class="meta">📍 LaBelle (95 Fort Thompson Avenue, LaBelle, FL 33935)</p></details>
   <div class="card-actions"><a class="btn btn-outline" href="https://fpea.com/groups/home-educators-reaching-excellence-here" target="_blank" rel="noopener noreferrer">Visit website <span aria-hidden="true">↗</span></a><span class="source-note">Source: provider's website</span></div>
 </article>
-<article class="card listing listing-compact" data-search="hendry county groups on fpea hendry county, fl fpea county group directory the florida parent-educators association (fpea) county page listing homeschool support groups, co-ops, and umbrella schools associated with hendry county, including home educators reaching for excellence (h.e.r.e.), classical conversations – central sw fl, and the statewide citizen&#x27;s high school umbrella program. hendry" data-category="FPEA county group directory" data-groups="coop" data-stepup="no" data-su-tier="other" data-saveable="listing">
+<article class="card listing listing-compact" id="listing-coop-hendry-county-groups-on-fpea" data-listing-id="listing-coop-hendry-county-groups-on-fpea" data-town="Hendry County, FL" data-search="hendry county groups on fpea hendry county, fl fpea county group directory the florida parent-educators association (fpea) county page listing homeschool support groups, co-ops, and umbrella schools associated with hendry county, including home educators reaching for excellence (h.e.r.e.), classical conversations – central sw fl, and the statewide citizen&#x27;s high school umbrella program. hendry" data-category="FPEA county group directory" data-groups="coop" data-stepup="no" data-su-tier="other" data-saveable="listing">
   <button type="button" class="save-button" data-personal data-save-id="coop:hendry:hendry-county-groups-on-fpea" data-save-name="Hendry County groups on FPEA" aria-label="Save Hendry County groups on FPEA" aria-pressed="false" title="Save" hidden><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 20.5 4.6 13.3C1.3 10 2.4 5 6.5 4.2c2.2-.4 4.1.8 5.5 2.5 1.4-1.7 3.3-2.9 5.5-2.5 4.1.8 5.2 5.8 1.9 9.1L12 20.5Z"/></svg></button>
   <h3>Hendry County groups on FPEA</h3>
   <p class="listing-meta">Hendry County, FL · FPEA county group directory</p>
+  <p class="listing-distance" data-distance hidden></p>
   <p class="listing-su">No Step Up statement found on its site</p>
   <p class="listing-preview">The Florida Parent-Educators Association (FPEA) county page listing homeschool support groups, co-ops, and umbrella schools associated with Hendry County, including Home Educators…</p>
   <details class="listing-more"><summary>More details</summary><p>The Florida Parent-Educators Association (FPEA) county page listing homeschool support groups, co-ops, and umbrella schools associated with Hendry County, including Home Educators Reaching for Excellence (H.E.R.E.), Classical Conversations – Central SW FL, and the statewide Citizen&#x27;s High School umbrella program.</p></details>
@@ -320,6 +343,7 @@
   <p class="meta">📍 Florida, online (no appointment required)</p>
   <p>Online portfolio evaluations. After upload, reviewers check the student&#x27;s work and email feedback plus a signed evaluation letter ready to submit to the school district.</p>
   <p class="fee"><strong>Fees listed on its site:</strong> $50 for 1 student; $80 for 2; $105 for 3; $120 for 4+; optional 30-minute live portfolio evaluation +$25</p>
+  
   <div class="card-actions"><a class="btn btn-outline" href="https://www.thehomeschoolwell.com/florida-portfolio-evaluations" target="_blank" rel="noopener noreferrer">Visit website <span aria-hidden="true">↗</span></a></div>
 </article>
 <article class="card listing" data-search="inspire studios – homeschool evaluations lutz / land o&#x27; lakes (tampa bay) portfolio review and/or oral or written evaluation florida homeschool evaluation options, from a quick portfolio review to an evaluation plus a 20-minute planning consultation with curriculum suggestions." data-category="Portfolio review and/or oral or written evaluation">
@@ -328,6 +352,7 @@
   <p class="meta">📍 Lutz / Land O&#x27; Lakes (Tampa Bay)</p>
   <p>Florida homeschool evaluation options, from a quick portfolio review to an evaluation plus a 20-minute planning consultation with curriculum suggestions.</p>
   <p class="fee"><strong>Fees listed on its site:</strong> Portfolio review $50; oral or written evaluation $50; portfolio + oral or written evaluation $75; evaluation + support (with planning session) $150</p>
+  
   <div class="card-actions"><a class="btn btn-outline" href="https://www.inspirestudiosfl.com/homeschool-evaluations.html" target="_blank" rel="noopener noreferrer">Visit website <span aria-hidden="true">↗</span></a></div>
 </article>
   </div>
@@ -359,6 +384,7 @@
   <p class="muted small home-ed-checked">Last checked Jan 2, 2027 · Source: <a href="https://www.hendry-schools.org/parents/parent-resources/home-school-information" target="_blank" rel="noopener noreferrer">Hendry County School District Home School Information page</a></p>
 </div>
   <p><a href="/counties/">All counties</a> · <a href="mailto:hello@floridahomeschooldirectory.com">Suggest a listing or correction</a></p>
+  
 </div></section>
 
 </main>
@@ -373,5 +399,6 @@
   </div>
 </footer>
 <script src="/assets/app.js" defer></script>
+<script src="/assets/county-map.js" defer></script>
 </body>
 </html>

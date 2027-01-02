@@ -1,0 +1,95 @@
+{
+  "county": "santa-rosa",
+  "note": "Build-time geocodes for listings with a public street address. City-only, county-only, and PO box listings are not pinned.",
+  "counts": {
+    "total": 10,
+    "geocoded": 2,
+    "no_street": 8,
+    "dropped": 0,
+    "wrong_county": 0
+  },
+  "listings": {
+    "provider:epic-prep-academy-pace": {
+      "query": "3654 Berryhill Road, Pace, FL 32571",
+      "status": "geocoded",
+      "lat": 30.645985,
+      "lng": -87.170223,
+      "source": "census",
+      "match_quality": "exact",
+      "matched_address": "3654 BERRYHILL RD, PACE, FL, 32571",
+      "census_county": "Santa Rosa County",
+      "name": "EPIC Prep Academy – Pace",
+      "kind": "provider",
+      "location": "Pace (3654 Berryhill Road, Pace, FL 32571)"
+    },
+    "provider:st-francis-classical-academy": {
+      "name": "St. Francis Classical Academy",
+      "kind": "provider",
+      "location": "Santa Rosa County",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "provider:beachside-tutoring": {
+      "name": "Beachside Tutoring",
+      "kind": "provider",
+      "location": "Santa Rosa County",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "provider:bright-futures-speech-therapy": {
+      "name": "Bright Futures Speech Therapy",
+      "kind": "provider",
+      "location": "Santa Rosa County",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "provider:school-house-on-the-ridge": {
+      "name": "School House on the Ridge",
+      "kind": "provider",
+      "location": "Pace",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "provider:white-tiger-taekwondo": {
+      "query": "4218 HWY 90, Pace, FL 32571",
+      "status": "geocoded",
+      "lat": 30.603953,
+      "lng": -87.144881,
+      "source": "census",
+      "match_quality": "exact",
+      "matched_address": "4218 HWY 90, PACE, FL, 32571",
+      "census_county": "Santa Rosa County",
+      "name": "White Tiger Taekwondo",
+      "kind": "provider",
+      "location": "Pace"
+    },
+    "coop:explorers-homeschool-co-op": {
+      "name": "Explorers Homeschool Co-op",
+      "kind": "coop",
+      "location": "Pace, FL",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "coop:eccho-co-op-emerald-coast-christian-homeschool-organization": {
+      "name": "ECCHO Co-op (Emerald Coast Christian Homeschool Organization)",
+      "kind": "coop",
+      "location": "Navarre (Calvary Chapel Navarre)",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "coop:cornerstone-cottage-academics": {
+      "name": "Cornerstone Cottage Academics",
+      "kind": "coop",
+      "location": "Navarre, FL",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "coop:west-florida-home-education-support-league-wfhesl": {
+      "name": "West Florida Home Education Support League (WFHESL)",
+      "kind": "coop",
+      "location": "Escambia & Santa Rosa Counties (PO Box 27, Bagdad, FL 32530)",
+      "status": "not-geocoded",
+      "reason": "po-box"
+    }
+  }
+}

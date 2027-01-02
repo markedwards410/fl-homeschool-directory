@@ -1,0 +1,286 @@
+{
+  "county": "sarasota",
+  "note": "Build-time geocodes for listings with a public street address. City-only, county-only, and PO box listings are not pinned.",
+  "counts": {
+    "total": 25,
+    "geocoded": 15,
+    "no_street": 9,
+    "dropped": 1,
+    "wrong_county": 1
+  },
+  "listings": {
+    "provider:thrive-communities-sarasota-campus": {
+      "name": "Thrive Communities – Sarasota Campus",
+      "kind": "provider",
+      "location": "Sarasota (near Whitfield Ave and US-301, Sarasota, FL 34243)",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "provider:homeschool-steam": {
+      "name": "Homeschool STEAM",
+      "kind": "provider",
+      "location": "Sarasota (3757 S Tuttle Ave, Sarasota, FL 34239) and Parrish (Hidden Harbor Park, 1740 Fort Hamer Rd); serves Sarasota & Manatee County",
+      "status": "not-geocoded",
+      "reason": "multiple-locations",
+      "query": "3757 S Tuttle Ave, Sarasota, FL 34239"
+    },
+    "provider:art-center-sarasota": {
+      "query": "707 N. Tamiami Trail, Sarasota, FL 34236",
+      "status": "geocoded",
+      "lat": 27.344332,
+      "lng": -82.546882,
+      "source": "census",
+      "match_quality": "exact",
+      "matched_address": "707 N TAMIAMI TRL, SARASOTA, FL, 34236",
+      "census_county": "Sarasota County",
+      "name": "Art Center Sarasota",
+      "kind": "provider",
+      "location": "Sarasota"
+    },
+    "provider:arts-alliance-of-lemon-bay": {
+      "query": "452 W Dearborn St, Englewood, FL 34223",
+      "status": "geocoded",
+      "lat": 26.962272,
+      "lng": -82.362144,
+      "source": "census",
+      "match_quality": "exact",
+      "matched_address": "452 W DEARBORN ST, ENGLEWOOD, FL, 34223",
+      "census_county": "Sarasota County",
+      "name": "Arts Alliance of Lemon Bay",
+      "kind": "provider",
+      "location": "Englewood"
+    },
+    "provider:attitudes-in-dance": {
+      "query": "674 Tamiami Trail, Venice, FL 34285",
+      "status": "geocoded",
+      "lat": 27.088085,
+      "lng": -82.442853,
+      "source": "census",
+      "match_quality": "exact",
+      "matched_address": "674 S TAMIAMI TRL, VENICE, FL, 34285",
+      "census_county": "Sarasota County",
+      "name": "Attitudes in Dance",
+      "kind": "provider",
+      "location": "Venice"
+    },
+    "provider:children-s-art-classes-sarasota": {
+      "query": "4028 Cattlemen Rd., Sarasota, FL 34233",
+      "status": "geocoded",
+      "lat": 27.295924,
+      "lng": -82.451683,
+      "source": "census",
+      "match_quality": "exact",
+      "matched_address": "4028 CATTLEMEN RD, SARASOTA, FL, 34233",
+      "census_county": "Sarasota County",
+      "name": "Children's Art Classes - Sarasota",
+      "kind": "provider",
+      "location": "Sarasota"
+    },
+    "provider:edge-therapies": {
+      "query": "40 Sarasota Center Blvd Ste 102, Sarasota, FL 34240",
+      "status": "geocoded",
+      "lat": 27.339325,
+      "lng": -82.406717,
+      "source": "census",
+      "match_quality": "exact",
+      "matched_address": "40 SARASOTA CENTER BLVD, SARASOTA, FL, 34240",
+      "census_county": "Sarasota County",
+      "name": "Edge Therapies",
+      "kind": "provider",
+      "location": "Sarasota"
+    },
+    "provider:elizabeth-farrell-music": {
+      "name": "Elizabeth Farrell Music",
+      "kind": "provider",
+      "location": "Sarasota",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "provider:elizabeth-mission-of-dance": {
+      "query": "1740 E Venice Ave Unit 5, Venice, FL 34292",
+      "status": "geocoded",
+      "lat": 27.099846,
+      "lng": -82.403264,
+      "source": "census",
+      "match_quality": "exact",
+      "matched_address": "1740 E VENICE AVE, VENICE, FL, 34292",
+      "census_county": "Sarasota County",
+      "name": "Elizabeth Mission of Dance",
+      "kind": "provider",
+      "location": "Venice"
+    },
+    "provider:florida-center-for-early-childhood": {
+      "name": "Florida Center for Early Childhood",
+      "kind": "provider",
+      "location": "Sarasota County",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "provider:limitless-ata": {
+      "query": "1315 Observation Boulevard, Venice, FL 34293",
+      "status": "geocoded",
+      "lat": 27.074113,
+      "lng": -82.341474,
+      "source": "census",
+      "match_quality": "exact",
+      "matched_address": "1315 OBSERVATION BLVD, VENICE, FL, 34293",
+      "census_county": "Sarasota County",
+      "name": "Limitless ATA",
+      "kind": "provider",
+      "location": "Venice"
+    },
+    "provider:lina-rincon-art": {
+      "name": "Lina Rincon Art",
+      "kind": "provider",
+      "location": "Sarasota",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "provider:nokido-jujitsu-judo-and-bjj": {
+      "query": "1050 Innovation Ave., Unit B109, North Port, FL 34289",
+      "status": "geocoded",
+      "lat": 27.088185,
+      "lng": -82.156669,
+      "source": "census",
+      "match_quality": "exact",
+      "matched_address": "1050 INNOVATION AVE, NORTH PORT, FL, 34289",
+      "census_county": "Sarasota County",
+      "name": "Nokido Jujitsu, Judo and BJJ",
+      "kind": "provider",
+      "location": "North Port"
+    },
+    "provider:nxt-generation-wellness": {
+      "query": "1471 5th St., Sarasota, FL 34236",
+      "status": "geocoded",
+      "lat": 27.340507,
+      "lng": -82.541234,
+      "source": "census",
+      "match_quality": "exact",
+      "matched_address": "1471 5TH ST, SARASOTA, FL, 34236",
+      "census_county": "Sarasota County",
+      "name": "NXT Generation Wellness",
+      "kind": "provider",
+      "location": "Sarasota"
+    },
+    "provider:otterhelp": {
+      "name": "OtterHelp",
+      "kind": "provider",
+      "location": "Sarasota",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "provider:purposeful-play-pediatric-therapy": {
+      "query": "712 The Rialto, Venice, FL 34285",
+      "status": "geocoded",
+      "lat": 27.088605,
+      "lng": -82.444429,
+      "source": "census",
+      "match_quality": "exact",
+      "matched_address": "712 THE RIALTO, VENICE, FL, 34285",
+      "census_county": "Sarasota County",
+      "name": "Purposeful Play Pediatric Therapy",
+      "kind": "provider",
+      "location": "Venice"
+    },
+    "provider:sandhill-speech-and-language-services": {
+      "query": "14224 Tamiami Trail, Suite 104, North Port, FL",
+      "status": "geocoded",
+      "lat": 27.043657,
+      "lng": -82.238013,
+      "source": "census",
+      "match_quality": "exact",
+      "matched_address": "14224 TAMIAMI TRL, NORTH PORT, FL, 34287",
+      "census_county": "Sarasota County",
+      "name": "Sandhill Speech and Language Services",
+      "kind": "provider",
+      "location": "North Port"
+    },
+    "provider:sewista-studio": {
+      "query": "3755 S Tuttle Ave, Sarasota, FL 34239",
+      "status": "geocoded",
+      "lat": 27.30045,
+      "lng": -82.514103,
+      "source": "census",
+      "match_quality": "exact",
+      "matched_address": "3755 S TUTTLE AVE, SARASOTA, FL, 34239",
+      "census_county": "Sarasota County",
+      "name": "Sewista Studio",
+      "kind": "provider",
+      "location": "Sarasota"
+    },
+    "provider:the-french-academy-clear-haven-llc": {
+      "query": "935 N Beneva Rd, Suite 609, Sarasota, FL 34232",
+      "status": "geocoded",
+      "lat": 27.341784,
+      "lng": -82.497441,
+      "source": "census",
+      "match_quality": "exact",
+      "matched_address": "935 N BENEVA RD, SARASOTA, FL, 34232",
+      "census_county": "Sarasota County",
+      "name": "The French Academy (Clear Haven LLC)",
+      "kind": "provider",
+      "location": "Sarasota"
+    },
+    "provider:tito-gaona-s-flying-trapeze-academy": {
+      "query": "1401 Ringling Drive, Venice, FL 34285",
+      "status": "geocoded",
+      "lat": 27.079459,
+      "lng": -82.435148,
+      "source": "census",
+      "match_quality": "exact",
+      "matched_address": "1401 RINGLING DR, VENICE, FL, 34285",
+      "census_county": "Sarasota County",
+      "name": "Tito Gaona's Flying Trapeze Academy",
+      "kind": "provider",
+      "location": "Venice"
+    },
+    "provider:total-martial-arts-and-fitness": {
+      "query": "14906 Tamiami Trail, Suite E, North Port, FL 34287",
+      "status": "geocoded",
+      "lat": 27.039106,
+      "lng": -82.223063,
+      "source": "census",
+      "match_quality": "exact",
+      "matched_address": "14906 TAMIAMI TRL S, NORTH PORT, FL, 34287",
+      "census_county": "Sarasota County",
+      "name": "Total Martial Arts and Fitness",
+      "kind": "provider",
+      "location": "North Port"
+    },
+    "coop:the-village-community-school-of-sarasota": {
+      "name": "The Village Community School of Sarasota",
+      "kind": "coop",
+      "location": "Bee Ridge, Sarasota (FL 34233)",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "coop:lemon-bay-homeschool-explorers": {
+      "name": "Lemon Bay Homeschool Explorers",
+      "kind": "coop",
+      "location": "Venice / South Sarasota County",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "coop:the-bridge-sarasota-suncoast": {
+      "name": "The Bridge Sarasota/Suncoast",
+      "kind": "coop",
+      "location": "Sarasota/Suncoast (site mentions Bradenton, Sarasota, Brandon, and Venice)",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "coop:share-homeschool-support-group": {
+      "query": "2616 27th Avenue Drive West, Bradenton, FL 34205",
+      "status": "dropped",
+      "lat": 27.475906,
+      "lng": -82.587914,
+      "source": "census",
+      "match_quality": "exact",
+      "matched_address": "2616 27TH AVENUE DR W, BRADENTON, FL, 34205",
+      "census_county": "Manatee County",
+      "name": "SHARE Homeschool Support Group",
+      "kind": "coop",
+      "location": "Bradenton (FPEA lists 2616 27th Avenue Drive West, Bradenton, FL 34205)",
+      "reason": "wrong-county"
+    }
+  }
+}

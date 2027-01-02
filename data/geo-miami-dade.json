@@ -1,0 +1,300 @@
+{
+  "county": "miami-dade",
+  "note": "Build-time geocodes for listings with a public street address. City-only, county-only, and PO box listings are not pinned.",
+  "counts": {
+    "total": 29,
+    "geocoded": 14,
+    "no_street": 15,
+    "dropped": 0,
+    "wrong_county": 0
+  },
+  "listings": {
+    "provider:speech-and-language-connection-services-home-education-instructional-program": {
+      "query": "10550 NW 77th Ct #224, Hialeah Gardens, FL 33016",
+      "status": "geocoded",
+      "lat": 25.867951,
+      "lng": -80.32472,
+      "source": "census",
+      "match_quality": "exact",
+      "matched_address": "10550 NW 77TH CT, HIALEAH GARDENS, FL, 33016",
+      "census_county": "Miami-Dade County",
+      "name": "Speech and Language Connection Services – Home Education Instructional Program",
+      "kind": "provider",
+      "location": "Hialeah Gardens (10550 NW 77th Ct #224, Hialeah Gardens, FL 33016)"
+    },
+    "provider:acton-academy-miami-south": {
+      "query": "6750 SUNSET DRIVE, Miami, FL 33143",
+      "status": "geocoded",
+      "lat": 25.703653,
+      "lng": -80.302463,
+      "source": "census",
+      "match_quality": "exact",
+      "matched_address": "6750 SUNSET DR, MIAMI, FL, 33143",
+      "census_county": "Miami-Dade County",
+      "name": "Acton Academy Miami South",
+      "kind": "provider",
+      "location": "Miami"
+    },
+    "provider:akl-pediatric-therapy-services": {
+      "name": "AKL Pediatric Therapy Services",
+      "kind": "provider",
+      "location": "Miami",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "provider:anta-martial-arts": {
+      "query": "10721 NW 58th St, Miami, FL 33178",
+      "status": "geocoded",
+      "lat": 25.826144,
+      "lng": -80.367266,
+      "source": "census",
+      "match_quality": "exact",
+      "matched_address": "10721 NW 58TH ST, MIAMI, FL, 33178",
+      "census_county": "Miami-Dade County",
+      "name": "Anta Martial Arts",
+      "kind": "provider",
+      "location": "Miami"
+    },
+    "provider:av-kids-miami": {
+      "query": "8854 Southwest 129th Terrace, Miami, FL 33176",
+      "status": "geocoded",
+      "lat": 25.649612,
+      "lng": -80.337474,
+      "source": "census",
+      "match_quality": "exact",
+      "matched_address": "8854 SW 129TH TER, MIAMI, FL, 33176",
+      "census_county": "Miami-Dade County",
+      "name": "AV Kids Miami",
+      "kind": "provider",
+      "location": "Miami"
+    },
+    "provider:brain-gymnasium": {
+      "name": "Brain Gymnasium",
+      "kind": "provider",
+      "location": "Miami",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "provider:ctx-martial-arts": {
+      "query": "11155 SW 112th Ave, Bldg. 6, Studio 1, Miami, FL 33176",
+      "status": "geocoded",
+      "lat": 25.665851,
+      "lng": -80.375545,
+      "source": "census",
+      "match_quality": "exact",
+      "matched_address": "11155 SW 112TH AVE, MIAMI, FL, 33176",
+      "census_county": "Miami-Dade County",
+      "name": "CTX Martial Arts",
+      "kind": "provider",
+      "location": "Miami"
+    },
+    "provider:eardley-education-solutions": {
+      "name": "Eardley Education Solutions",
+      "kind": "provider",
+      "location": "Coral Gables",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "provider:eaton-academic": {
+      "name": "Eaton Academic",
+      "kind": "provider",
+      "location": "Miami",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "provider:exceptional-speech-therapy": {
+      "query": "10200 NW 25th Street, Suite A-108, Miami, FL 33172",
+      "status": "geocoded",
+      "lat": 25.796815,
+      "lng": -80.36114,
+      "source": "census",
+      "match_quality": "exact",
+      "matched_address": "10200 NW 25TH ST, MIAMI, FL, 33172",
+      "census_county": "Miami-Dade County",
+      "name": "Exceptional Speech Therapy",
+      "kind": "provider",
+      "location": "Miami"
+    },
+    "provider:forte-music-arts-academy": {
+      "query": "13499 Biscayne Blvd, Suite 105, North Miami, FL 33181",
+      "status": "geocoded",
+      "lat": 25.899862,
+      "lng": -80.160494,
+      "source": "census",
+      "match_quality": "exact",
+      "matched_address": "13499 BISCAYNE BLVD, NORTH MIAMI, FL, 33181",
+      "census_county": "Miami-Dade County",
+      "name": "Forte Music & Arts Academy",
+      "kind": "provider",
+      "location": "North Miami"
+    },
+    "provider:gymagination": {
+      "name": "Gymagination",
+      "kind": "provider",
+      "location": "Miami",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "provider:ke-art-studio": {
+      "name": "KE Art Studio",
+      "kind": "provider",
+      "location": "Miami",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "provider:little-beats-miami": {
+      "name": "Little Beats Miami",
+      "kind": "provider",
+      "location": "Miami",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "provider:meagan-s-academic-center": {
+      "query": "100 NE 191st St., Miami, FL 33179",
+      "status": "geocoded",
+      "lat": 25.950033,
+      "lng": -80.199662,
+      "source": "census",
+      "match_quality": "exact",
+      "matched_address": "100 NE 191ST ST, MIAMI, FL, 33179",
+      "census_county": "Miami-Dade County",
+      "name": "Meagan's Academic Center",
+      "kind": "provider",
+      "location": "Miami"
+    },
+    "provider:miami-dance-project": {
+      "name": "Miami Dance Project",
+      "kind": "provider",
+      "location": "Miami",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "provider:miami-stars-gymnastics": {
+      "name": "Miami Stars Gymnastics",
+      "kind": "provider",
+      "location": "Miami",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "provider:musik-mogul": {
+      "name": "Musik Mogul",
+      "kind": "provider",
+      "location": "Miami",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "provider:next-level-dance-co": {
+      "query": "13275 SW 136th St, Unit 9, Miami, FL 33186",
+      "status": "geocoded",
+      "lat": 25.641148,
+      "lng": -80.409628,
+      "source": "census",
+      "match_quality": "exact",
+      "matched_address": "13275 SW 136TH ST, MIAMI, FL, 33186",
+      "census_county": "Miami-Dade County",
+      "name": "Next Level Dance Co.",
+      "kind": "provider",
+      "location": "Miami"
+    },
+    "provider:ocaquatics-swim-school": {
+      "name": "Ocaquatics Swim School",
+      "kind": "provider",
+      "location": "Miami",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "provider:step-up-learning": {
+      "name": "Step Up Learning",
+      "kind": "provider",
+      "location": "Miami",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "provider:the-grove-art-studio": {
+      "query": "2911 Grand Avenue, Suite 4A, Miami, FL",
+      "status": "geocoded",
+      "lat": 25.728263,
+      "lng": -80.240557,
+      "source": "census",
+      "match_quality": "exact",
+      "matched_address": "2911 GRAND AVE, MIAMI, FL, 33133",
+      "census_county": "Miami-Dade County",
+      "name": "The Grove Art Studio",
+      "kind": "provider",
+      "location": "Miami"
+    },
+    "provider:the-learning-tree-of-arts": {
+      "query": "13863 South Dixie Highway, Miami, FL 33176",
+      "status": "geocoded",
+      "lat": 25.642231,
+      "lng": -80.334803,
+      "source": "census",
+      "match_quality": "exact",
+      "matched_address": "13863 S DIXIE HWY, MIAMI, FL, 33176",
+      "census_county": "Miami-Dade County",
+      "name": "The Learning Tree of Arts",
+      "kind": "provider",
+      "location": "Miami"
+    },
+    "provider:wisdom-warehouse": {
+      "query": "21 Almeria Avenue, Coral Gables, FL 33134",
+      "status": "geocoded",
+      "lat": 25.747368,
+      "lng": -80.254977,
+      "source": "census",
+      "match_quality": "exact",
+      "matched_address": "21 ALMERIA AVE, CORAL GABLES, FL, 33134",
+      "census_county": "Miami-Dade County",
+      "name": "Wisdom Warehouse",
+      "kind": "provider",
+      "location": "Coral Gables"
+    },
+    "coop:path-parents-association-for-teaching-at-home": {
+      "query": "10775 SW 104th St, FL",
+      "status": "geocoded",
+      "lat": 25.672414,
+      "lng": -80.369058,
+      "source": "census",
+      "match_quality": "exact",
+      "matched_address": "10775 SW 104TH ST, MIAMI, FL, 33176",
+      "census_county": "Miami-Dade County",
+      "name": "PATH (Parents' Association for Teaching at Home)",
+      "kind": "coop",
+      "location": "Kendall (co-op classes at Riverside Baptist Church, 10775 SW 104th St)"
+    },
+    "coop:pace-parents-association-for-christian-enrichment-of-miami": {
+      "query": "10775 SW 104th St, Miami, FL 33176",
+      "status": "geocoded",
+      "lat": 25.672414,
+      "lng": -80.369058,
+      "source": "census",
+      "match_quality": "exact",
+      "matched_address": "10775 SW 104TH ST, MIAMI, FL, 33176",
+      "census_county": "Miami-Dade County",
+      "name": "PACE (Parents' Association for Christian Enrichment of Miami)",
+      "kind": "coop",
+      "location": "Miami (10775 SW 104th St, Miami, FL 33176)"
+    },
+    "coop:chrism-catholic-homeschoolers-renewing-individuals-sacred-mission": {
+      "name": "CHRISM (Catholic Homeschoolers Renewing Individuals' Sacred Mission)",
+      "kind": "coop",
+      "location": "Palmetto Bay (FL 33157)",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "coop:dade-broward-homeschoolers": {
+      "name": "Dade Broward Homeschoolers",
+      "kind": "coop",
+      "location": "Hialeah (FL 33014); events centered in North Dade and South Broward",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "coop:south-miami-and-homestead-homeschoolers": {
+      "name": "South Miami and Homestead Homeschoolers",
+      "kind": "coop",
+      "location": "Miami (FL 33196)",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    }
+  }
+}

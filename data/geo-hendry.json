@@ -1,0 +1,33 @@
+{
+  "county": "hendry",
+  "note": "Build-time geocodes for listings with a public street address. City-only, county-only, and PO box listings are not pinned.",
+  "counts": {
+    "total": 2,
+    "geocoded": 1,
+    "no_street": 1,
+    "dropped": 0,
+    "wrong_county": 0
+  },
+  "listings": {
+    "coop:home-educators-reaching-for-excellence-h-e-r-e": {
+      "query": "95 Fort Thompson Avenue, LaBelle, FL 33935",
+      "status": "geocoded",
+      "lat": 26.76598,
+      "lng": -81.437063,
+      "source": "census",
+      "match_quality": "exact",
+      "matched_address": "95 FORT THOMPSON AVE, LABELLE, FL, 33935",
+      "census_county": "Hendry County",
+      "name": "Home Educators Reaching for Excellence (H.E.R.E.)",
+      "kind": "coop",
+      "location": "LaBelle (95 Fort Thompson Avenue, LaBelle, FL 33935)"
+    },
+    "coop:hendry-county-groups-on-fpea": {
+      "name": "Hendry County groups on FPEA",
+      "kind": "coop",
+      "location": "Hendry County, FL",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    }
+  }
+}

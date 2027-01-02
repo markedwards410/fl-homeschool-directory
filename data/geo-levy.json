@@ -1,0 +1,92 @@
+{
+  "county": "levy",
+  "note": "Build-time geocodes for listings with a public street address. City-only, county-only, and PO box listings are not pinned.",
+  "counts": {
+    "total": 7,
+    "geocoded": 5,
+    "no_street": 2,
+    "dropped": 0,
+    "wrong_county": 0
+  },
+  "listings": {
+    "provider:c-l-a-p-williston-dance-academy": {
+      "query": "46 East Noble Avenue, Williston, FL 32629",
+      "status": "geocoded",
+      "lat": 29.3875,
+      "lng": -82.446794,
+      "source": "census",
+      "match_quality": "exact",
+      "matched_address": "46 E NOBLE AVE, WILLISTON, FL, 32696",
+      "census_county": "Levy County",
+      "name": "C.L.A.P. Williston Dance Academy",
+      "kind": "provider",
+      "location": "Williston"
+    },
+    "provider:cedar-key-arts-center": {
+      "query": "457 2nd Street, Cedar Key, FL",
+      "status": "geocoded",
+      "lat": 29.136784,
+      "lng": -83.031903,
+      "source": "census",
+      "match_quality": "exact",
+      "matched_address": "457 2ND ST, CEDAR KEY, FL, 32625",
+      "census_county": "Levy County",
+      "name": "Cedar Key Arts Center",
+      "kind": "provider",
+      "location": "Cedar Key"
+    },
+    "provider:kickin-dust-performance-horses": {
+      "query": "1251 Northeast 160th Avenue, Williston, FL 32696",
+      "status": "geocoded",
+      "lat": 29.349683,
+      "lng": -82.505745,
+      "source": "census",
+      "match_quality": "exact",
+      "matched_address": "1251 NE 160TH AVE, WILLISTON, FL, 32696",
+      "census_county": "Levy County",
+      "name": "Kickin' Dust Performance Horses",
+      "kind": "provider",
+      "location": "Williston"
+    },
+    "provider:tomorrow-s-equestrian-center": {
+      "name": "Tomorrow's Equestrian Center",
+      "kind": "provider",
+      "location": "Levy County",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "provider:williston-school-of-dance": {
+      "query": "153 NW 6th Street, Williston, FL",
+      "status": "geocoded",
+      "lat": 29.388172,
+      "lng": -82.454484,
+      "source": "census",
+      "match_quality": "exact",
+      "matched_address": "153 NW 6TH ST, WILLISTON, FL, 32696",
+      "census_county": "Levy County",
+      "name": "Williston School of Dance",
+      "kind": "provider",
+      "location": "Williston"
+    },
+    "coop:kirby-family-farm-homeschoolers": {
+      "query": "19650 NE 30th St, Williston, FL 32696",
+      "status": "geocoded",
+      "lat": 29.373838,
+      "lng": -82.443337,
+      "source": "census",
+      "match_quality": "exact",
+      "matched_address": "19650 NE 30TH ST, WILLISTON, FL, 32696",
+      "census_county": "Levy County",
+      "name": "Kirby Family Farm Homeschoolers",
+      "kind": "coop",
+      "location": "Williston (19650 NE 30th St, Williston, FL 32696)"
+    },
+    "coop:levy-county-groups-on-fpea": {
+      "name": "Levy County groups on FPEA",
+      "kind": "coop",
+      "location": "Levy County, FL",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    }
+  }
+}

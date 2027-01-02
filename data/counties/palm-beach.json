@@ -91,6 +91,387 @@
       "step_up": "accepted",
       "step_up_note": "Its PE for Homeschool and Co-Op page says it is “currently accepting the Step Up for Students scholarship for all the programs listed.”",
       "summary": "Martial arts studio offering PE for Homeschool and Co-Op programs for homeschooled students, along with martial arts classes and homeschool pods."
+    },
+    {
+      "name": "10th Planet Jiu-Jitsu Boca Raton",
+      "url": "https://10thplanetboca.com/kids-jiu-jitsu-in-boca-raton/",
+      "location": "Boca Raton",
+      "areas": [
+        "Boca Raton"
+      ],
+      "category": "Martial Arts",
+      "tags": [
+        "martial arts"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "10th Planet Jiu-Jitsu Boca Raton offers Brazilian jiu-jitsu classes in Boca Raton."
+    },
+    {
+      "name": "artNEST Boca/Delray",
+      "url": "https://bocadelray.artneststudios.com/classes",
+      "location": "Palm Beach County",
+      "areas": [
+        "Palm Beach"
+      ],
+      "category": "Art & Enrichment",
+      "tags": [
+        "art"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "artNEST Boca/Delray offers art classes in Palm Beach County."
+    },
+    {
+      "name": "Boca Dance Studio",
+      "url": "https://www.bocadancestudio.com",
+      "location": "Boca Raton",
+      "areas": [
+        "Boca Raton"
+      ],
+      "category": "Dance",
+      "tags": [
+        "dance"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "Boca Dance Studio offers dance classes in Boca Raton.",
+      "street_address": "6030 SW 18th Street, Suite A-1",
+      "address_city": "Boca Raton",
+      "address_zip": "33433",
+      "address_source_url": "https://www.bocadancestudio.com/"
+    },
+    {
+      "name": "Clearversation Speech and Stuttering Therapy",
+      "url": "https://clearversation.com/",
+      "location": "Boca Raton",
+      "areas": [
+        "Boca Raton"
+      ],
+      "category": "Pediatric Therapy",
+      "tags": [
+        "speech therapy"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "Clearversation Speech and Stuttering Therapy offers speech therapy in Boca Raton."
+    },
+    {
+      "name": "Connected Kids Therapy",
+      "url": "https://www.connected-kids-therapy.com/",
+      "location": "Palm Beach Gardens",
+      "areas": [
+        "Palm Beach Gardens"
+      ],
+      "category": "Pediatric Therapy",
+      "tags": [
+        "pediatric therapy"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "Connected Kids Therapy offers pediatric therapy in Palm Beach Gardens."
+    },
+    {
+      "name": "Diverge Learning",
+      "url": "https://www.divergelearning.com/",
+      "location": "Palm Beach County",
+      "areas": [
+        "Palm Beach"
+      ],
+      "category": "Academic Programs",
+      "tags": [
+        "homeschool"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "Diverge Learning offers academic programs for homeschool families in Palm Beach County."
+    },
+    {
+      "name": "Empower Martial Arts Academy",
+      "url": "https://www.empowermaa.com/",
+      "location": "Lake Worth",
+      "areas": [
+        "Lake Worth"
+      ],
+      "category": "Martial Arts",
+      "tags": [
+        "martial arts",
+        "art"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "Empower Martial Arts Academy offers martial arts classes in Lake Worth.",
+      "street_address": "8776 Lantana Rd Suite 112 A",
+      "address_city": "Lake Worth",
+      "address_zip": "33467",
+      "address_source_url": "https://www.empowermaa.com/"
+    },
+    {
+      "name": "Expressions 4 Kids",
+      "url": "https://www.expressions4kids.com/",
+      "location": "Boca Raton",
+      "areas": [
+        "Boca Raton"
+      ],
+      "category": "Pediatric Therapy",
+      "tags": [
+        "speech therapy"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "Expressions 4 Kids offers speech therapy in Boca Raton.",
+      "street_address": "7601 North Federal Highway",
+      "address_city": "Boca Raton",
+      "address_zip": "33487",
+      "address_source_url": "https://www.expressions4kids.com/"
+    },
+    {
+      "name": "Garnet Heart Wellness",
+      "url": "https://www.garnetheartwellness.com/",
+      "location": "Palm Beach County",
+      "areas": [
+        "Palm Beach"
+      ],
+      "category": "Sports & PE",
+      "tags": [
+        "sports"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "Garnet Heart Wellness offers yoga classes in Palm Beach County."
+    },
+    {
+      "name": "Getz Arts",
+      "url": "https://www.getzarts.com/",
+      "location": "West Palm Beach",
+      "areas": [
+        "West Palm Beach"
+      ],
+      "category": "Music & Performing Arts",
+      "tags": [
+        "music",
+        "art"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "Getz Arts offers music lessons and art classes in West Palm Beach.",
+      "street_address": "6301 Garden Ave.",
+      "address_city": "West Palm Beach",
+      "address_zip": "33405",
+      "address_source_url": "https://www.getzarts.com/contact-us"
+    },
+    {
+      "name": "Gracie Jiu-Jitsu Boca Raton",
+      "url": "https://graciejiujitsubocaraton.com/",
+      "location": "Boca Raton",
+      "areas": [
+        "Boca Raton"
+      ],
+      "category": "Martial Arts",
+      "tags": [
+        "martial arts"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "Gracie Jiu-Jitsu Boca Raton offers Brazilian jiu-jitsu classes in Boca Raton.",
+      "street_address": "11401 W. Palmetto Park Rd.",
+      "address_city": "Boca Raton",
+      "address_zip": "33428",
+      "address_source_url": "https://graciejiujitsubocaraton.com/"
+    },
+    {
+      "name": "I Heard You Can Draw!",
+      "url": "https://iheardyoucandraw.com/",
+      "location": "Boca Raton",
+      "areas": [
+        "Boca Raton"
+      ],
+      "category": "Art & Enrichment",
+      "tags": [
+        "art"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "I Heard You Can Draw! offers art classes in Boca Raton.",
+      "street_address": "4950 Communication Ave.",
+      "address_city": "Boca Raton",
+      "address_zip": "33431",
+      "address_source_url": "https://iheardyoucandraw.com/"
+    },
+    {
+      "name": "iReading Tutor",
+      "url": "https://ireadingtutor.com/",
+      "location": "Palm Beach County",
+      "areas": [
+        "Palm Beach"
+      ],
+      "category": "Academic Programs",
+      "tags": [
+        "tutoring"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "iReading Tutor offers tutoring and reading support in Palm Beach County."
+    },
+    {
+      "name": "Jupiter Music Center",
+      "url": "https://www.jupitermusicstore.com/",
+      "location": "Jupiter",
+      "areas": [
+        "Jupiter"
+      ],
+      "category": "Music & Performing Arts",
+      "tags": [
+        "music"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "Jupiter Music Center offers music classes in Jupiter.",
+      "street_address": "275 Toney Penna Dr Ste 2",
+      "address_city": "Jupiter",
+      "address_zip": "33458",
+      "address_source_url": "https://www.jupitermusicstore.com/"
+    },
+    {
+      "name": "Little Palms Pediatric Speech and OT",
+      "url": "https://www.littlepalmsspeechandot.com/",
+      "location": "Palm Beach County",
+      "areas": [
+        "Palm Beach"
+      ],
+      "category": "Pediatric Therapy",
+      "tags": [
+        "speech therapy",
+        "occupational therapy"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "Little Palms Pediatric Speech and OT offers speech therapy and occupational therapy in Palm Beach County."
+    },
+    {
+      "name": "Olive Tree Jiu Jitsu",
+      "url": "https://www.olivetreebjj.com/",
+      "location": "Boca Raton",
+      "areas": [
+        "Boca Raton"
+      ],
+      "category": "Martial Arts",
+      "tags": [
+        "martial arts",
+        "sports"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "Olive Tree Jiu Jitsu offers Brazilian jiu-jitsu classes in Boca Raton.",
+      "street_address": "2500 NW 5th Ave",
+      "address_city": "Boca Raton",
+      "address_zip": "33431",
+      "address_source_url": "https://www.olivetreebjj.com/"
+    },
+    {
+      "name": "Palm Beach Speech & OT Specialists",
+      "url": "https://www.palmbeachsos.com/",
+      "location": "West Palm Beach",
+      "areas": [
+        "West Palm Beach"
+      ],
+      "category": "Pediatric Therapy",
+      "tags": [
+        "speech therapy"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "Palm Beach Speech & OT Specialists offers speech therapy in West Palm Beach."
+    },
+    {
+      "name": "Robin Cotler Dance Center",
+      "url": "https://cotlerdancecenter.com/",
+      "location": "Palm Beach Gardens",
+      "areas": [
+        "Palm Beach Gardens"
+      ],
+      "category": "Dance",
+      "tags": [
+        "dance"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "Robin Cotler Dance Center offers dance classes in Palm Beach Gardens.",
+      "street_address": "4208A Northlake Blvd",
+      "address_city": "Palm Beach Gardens",
+      "address_zip": "33410",
+      "address_source_url": "https://cotlerdancecenter.com/"
+    },
+    {
+      "name": "Say What? Speech Therapy Services",
+      "url": "https://www.saywhatboca.com/",
+      "location": "Palm Beach County",
+      "areas": [
+        "Palm Beach"
+      ],
+      "category": "Pediatric Therapy",
+      "tags": [
+        "speech therapy"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "Say What? Speech Therapy Services offers speech therapy in Palm Beach County."
+    },
+    {
+      "name": "Senjutsu Martial Arts",
+      "url": "https://senjutsumartialarts.com/kids-martial-arts",
+      "location": "Lake Worth",
+      "areas": [
+        "Lake Worth"
+      ],
+      "category": "Martial Arts",
+      "tags": [
+        "martial arts",
+        "art"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "Senjutsu Martial Arts offers Brazilian jiu-jitsu classes in Lake Worth.",
+      "street_address": "6680 Lantana Road, Suite 8",
+      "address_city": "Lake Worth",
+      "address_zip": "33467",
+      "address_source_url": "https://senjutsumartialarts.com/kids-martial-arts"
+    },
+    {
+      "name": "Tutors Who Care",
+      "url": "https://tutorswhocare.org/",
+      "location": "Palm Beach County",
+      "areas": [
+        "Palm Beach"
+      ],
+      "category": "Academic Programs",
+      "tags": [
+        "tutoring"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "Tutors Who Care offers tutoring in Palm Beach County."
     }
   ],
   "coops": [

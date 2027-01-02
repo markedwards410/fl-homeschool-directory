@@ -1,0 +1,33 @@
+{
+  "county": "hardee",
+  "note": "Build-time geocodes for listings with a public street address. City-only, county-only, and PO box listings are not pinned.",
+  "counts": {
+    "total": 2,
+    "geocoded": 1,
+    "no_street": 1,
+    "dropped": 0,
+    "wrong_county": 0
+  },
+  "listings": {
+    "coop:classical-conversations-wauchula": {
+      "query": "912 N. 8th Ave, Wauchula, FL 33873",
+      "status": "geocoded",
+      "lat": 27.55646,
+      "lng": -81.815009,
+      "source": "census",
+      "match_quality": "exact",
+      "matched_address": "912 N 8TH AVE, WAUCHULA, FL, 33873",
+      "census_county": "Hardee County",
+      "name": "Classical Conversations – Wauchula",
+      "kind": "coop",
+      "location": "912 N. 8th Ave, Wauchula, FL 33873"
+    },
+    "coop:hardee-county-groups-on-fpea": {
+      "name": "Hardee County groups on FPEA",
+      "kind": "coop",
+      "location": "Hardee County, FL",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    }
+  }
+}

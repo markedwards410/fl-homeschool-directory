@@ -1,0 +1,315 @@
+{
+  "county": "orange",
+  "note": "Build-time geocodes for listings with a public street address. City-only, county-only, and PO box listings are not pinned.",
+  "counts": {
+    "total": 31,
+    "geocoded": 14,
+    "no_street": 16,
+    "dropped": 1,
+    "wrong_county": 0
+  },
+  "listings": {
+    "provider:the-dreamers-school": {
+      "name": "The Dreamers' School",
+      "kind": "provider",
+      "location": "Orlando",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "provider:watermark-homeschool-enrichment": {
+      "query": "9580 Curry Ford Rd, FL",
+      "status": "geocoded",
+      "lat": 28.510029,
+      "lng": -81.249365,
+      "source": "census",
+      "match_quality": "exact",
+      "matched_address": "9580 CURRY FORD RD, ORLANDO, FL, 32825",
+      "census_county": "Orange County",
+      "name": "Watermark Homeschool Enrichment",
+      "kind": "provider",
+      "location": "Orlando (East Campus, 9580 Curry Ford Rd) & Casselberry (North Campus, 910 South Winter Park Drive)"
+    },
+    "provider:the-first-academy-hybrid-home-school": {
+      "name": "The First Academy – Hybrid Home+School",
+      "kind": "provider",
+      "location": "Orlando",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "provider:developing-minds-morning-program": {
+      "name": "Developing Minds – Morning Program",
+      "kind": "provider",
+      "location": "Lake Nona, Orlando",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "provider:jcr-bjj-homeschool-jiu-jitsu": {
+      "query": "1681 Amazing Way, Ocoee, FL",
+      "status": "dropped",
+      "reason": "no-match",
+      "name": "JCR BJJ – Homeschool Jiu-Jitsu",
+      "kind": "provider",
+      "location": "Ocoee (1681 Amazing Way, Suite 107-109)"
+    },
+    "provider:plant-street-academy": {
+      "query": "855 E. Plant St, Ste. 900, FL",
+      "status": "geocoded",
+      "lat": 28.567251,
+      "lng": -81.575892,
+      "source": "census",
+      "match_quality": "exact",
+      "matched_address": "855 E PLANT ST, WINTER GARDEN, FL, 34787",
+      "census_county": "Orange County",
+      "name": "Plant Street Academy",
+      "kind": "provider",
+      "location": "Winter Garden (855 E. Plant St, Ste. 900); Clermont campus listed"
+    },
+    "provider:grace-notes-apopka": {
+      "name": "Grace Notes Apopka",
+      "kind": "provider",
+      "location": "Apopka",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "provider:in-home-tutors-orlando": {
+      "name": "In-Home Tutors Orlando",
+      "kind": "provider",
+      "location": "Orlando (serving Central Florida, including Orange County)",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "provider:apogee-central-florida": {
+      "name": "Apogee Central Florida",
+      "kind": "provider",
+      "location": "Orlando",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "provider:breakthrough-theatre-company": {
+      "name": "Breakthrough Theatre Company",
+      "kind": "provider",
+      "location": "Winter Park",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "provider:central-florida-performing-arts": {
+      "name": "Central Florida Performing Arts",
+      "kind": "provider",
+      "location": "Orlando",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "provider:dramatic-education": {
+      "query": "2471 Aloma Ave., Orlando, FL 32792",
+      "status": "geocoded",
+      "lat": 28.601526,
+      "lng": -81.320294,
+      "source": "census",
+      "match_quality": "exact",
+      "matched_address": "2471 ALOMA AVE, WINTER PARK, FL, 32792",
+      "census_county": "Orange County",
+      "name": "Dramatic Education",
+      "kind": "provider",
+      "location": "Orlando"
+    },
+    "provider:elevate-therapy-center": {
+      "query": "6100 Lake Ellenor Drive, Suite 261, Orlando, FL 32809",
+      "status": "geocoded",
+      "lat": 28.471229,
+      "lng": -81.403527,
+      "source": "census",
+      "match_quality": "exact",
+      "matched_address": "6100 LAKE ELLENOR DR, ORLANDO, FL, 32809",
+      "census_county": "Orange County",
+      "name": "Elevate Therapy Center",
+      "kind": "provider",
+      "location": "Orlando"
+    },
+    "provider:engage-the-brain": {
+      "query": "620 North Wymore Road Suite 240, Maitland, FL 32751",
+      "status": "geocoded",
+      "lat": 28.631348,
+      "lng": -81.385079,
+      "source": "census",
+      "match_quality": "exact",
+      "matched_address": "620 WYMORE RD, MAITLAND, FL, 32751",
+      "census_county": "Orange County",
+      "name": "Engage the Brain",
+      "kind": "provider",
+      "location": "Maitland"
+    },
+    "provider:flex-academy": {
+      "name": "FLEX Academy",
+      "kind": "provider",
+      "location": "Orlando",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "provider:full-sail-labs": {
+      "query": "221 S Semoran Blvd., Winter Park, FL 32792",
+      "status": "geocoded",
+      "lat": 28.595112,
+      "lng": -81.307033,
+      "source": "census",
+      "match_quality": "exact",
+      "matched_address": "221 S SEMORAN BLVD, WINTER PARK, FL, 32792",
+      "census_county": "Orange County",
+      "name": "Full Sail Labs",
+      "kind": "provider",
+      "location": "Winter Park"
+    },
+    "provider:gregory-archery": {
+      "name": "Gregory Archery",
+      "kind": "provider",
+      "location": "Orange County",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "provider:keystone-academy": {
+      "name": "Keystone Academy",
+      "kind": "provider",
+      "location": "Orlando",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "provider:kids-create-art-wellness": {
+      "query": "625 Main Street, Windermere, FL 34786",
+      "status": "geocoded",
+      "lat": 28.494165,
+      "lng": -81.53433,
+      "source": "census",
+      "match_quality": "exact",
+      "matched_address": "625 MAIN ST, WINDERMERE, FL, 34786",
+      "census_county": "Orange County",
+      "name": "Kids Create Art & Wellness",
+      "kind": "provider",
+      "location": "Windermere"
+    },
+    "provider:life-skills-the-sensory-integration-specialists": {
+      "query": "100 East Sybelia Avenue, Maitland, FL 32751",
+      "status": "geocoded",
+      "lat": 28.631209,
+      "lng": -81.364406,
+      "source": "census",
+      "match_quality": "exact",
+      "matched_address": "100 W SYBELIA AVE, MAITLAND, FL, 32751",
+      "census_county": "Orange County",
+      "name": "Life Skills - The Sensory Integration Specialists",
+      "kind": "provider",
+      "location": "Maitland"
+    },
+    "provider:mga-gymnastics": {
+      "name": "MGA Gymnastics",
+      "kind": "provider",
+      "location": "Apopka",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "provider:new-world-music-school-of-orlando": {
+      "name": "New World Music School of Orlando",
+      "kind": "provider",
+      "location": "Orlando",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "provider:oakland-nature-preserve": {
+      "query": "747 Machete Trail, Oakland, FL 34760",
+      "status": "geocoded",
+      "lat": 28.554797,
+      "lng": -81.63815,
+      "source": "census",
+      "match_quality": "exact",
+      "matched_address": "747 MACHETE TRL, OAKLAND, FL, 34760",
+      "census_county": "Orange County",
+      "name": "Oakland Nature Preserve",
+      "kind": "provider",
+      "location": "Oakland"
+    },
+    "provider:shine-bright-performing-arts": {
+      "query": "720 Crown Point Cross Road, Winter Garden, FL 34787",
+      "status": "geocoded",
+      "lat": 28.580426,
+      "lng": -81.563283,
+      "source": "census",
+      "match_quality": "exact",
+      "matched_address": "720 CROWN POINT CROSS RD, WINTER GARDEN, FL, 34787",
+      "census_county": "Orange County",
+      "name": "Shine Bright Performing Arts",
+      "kind": "provider",
+      "location": "Winter Garden"
+    },
+    "provider:stroke-of-art": {
+      "query": "805 W Central Blvd., Orlando, FL 32805",
+      "status": "geocoded",
+      "lat": 28.542049,
+      "lng": -81.391147,
+      "source": "census",
+      "match_quality": "exact",
+      "matched_address": "805 W CENTRAL BLVD, ORLANDO, FL, 32805",
+      "census_county": "Orange County",
+      "name": "Stroke of Art",
+      "kind": "provider",
+      "location": "Orlando"
+    },
+    "provider:the-kitchen-house": {
+      "query": "26 East King Street, Orlando, FL 32804",
+      "status": "geocoded",
+      "lat": 28.576556,
+      "lng": -81.378215,
+      "source": "census",
+      "match_quality": "exact",
+      "matched_address": "26 E KING ST, ORLANDO, FL, 32804",
+      "census_county": "Orange County",
+      "name": "The Kitchen House",
+      "kind": "provider",
+      "location": "Orlando"
+    },
+    "provider:therapy-west-2": {
+      "name": "Therapy West 2",
+      "kind": "provider",
+      "location": "Maitland",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "provider:thrive-music-school": {
+      "query": "951 N Park Ave, Apopka, FL 32712",
+      "status": "geocoded",
+      "lat": 28.697533,
+      "lng": -81.509191,
+      "source": "census",
+      "match_quality": "exact",
+      "matched_address": "951 N PARK AVE, APOPKA, FL, 32712",
+      "census_county": "Orange County",
+      "name": "Thrive Music School",
+      "kind": "provider",
+      "location": "Apopka"
+    },
+    "provider:wildheart-riding-school": {
+      "query": "7700 Stone Rd, Apopka, FL 32703",
+      "status": "geocoded",
+      "lat": 28.632773,
+      "lng": -81.488874,
+      "source": "census",
+      "match_quality": "exact",
+      "matched_address": "7700 STONE RD, APOPKA, FL, 32703",
+      "census_county": "Orange County",
+      "name": "WildHeart Riding School",
+      "kind": "provider",
+      "location": "Apopka"
+    },
+    "provider:young-chefs-academy-maitland": {
+      "name": "Young Chefs Academy Maitland",
+      "kind": "provider",
+      "location": "Maitland",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "coop:home-grown-kids": {
+      "name": "Home Grown Kids",
+      "kind": "coop",
+      "location": "Greater Orlando area (mailing address listed in Oviedo, FL)",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    }
+  }
+}

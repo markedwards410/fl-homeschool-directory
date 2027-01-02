@@ -33,6 +33,186 @@
       "step_up": "not-stated",
       "step_up_note": "No Step Up statement found on its FPEA listing.",
       "summary": "Project-based enrichment center and 1- or 2-day-a-week drop-off elective program in Palm Coast, FL, serving homeschool students from PreK through 8th grade with hands-on classes and community for local homeschool families. Listed by FPEA as a Microschool in Flagler County."
+    },
+    {
+      "name": "Coastal Speech and Language Centers",
+      "url": "https://www.coastalslp.com/",
+      "location": "Palm Coast",
+      "areas": [
+        "Palm Coast"
+      ],
+      "category": "Pediatric Therapy",
+      "tags": [
+        "speech therapy"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "Coastal Speech and Language Centers offers speech therapy in Palm Coast.",
+      "street_address": "55 Plaza Drive",
+      "address_city": "Palm Coast",
+      "address_zip": "32137",
+      "address_source_url": "https://www.coastalslp.com/"
+    },
+    {
+      "name": "Dance Amadis Studio",
+      "url": "https://danceamadis.com/classes",
+      "location": "Palm Coast",
+      "areas": [
+        "Palm Coast"
+      ],
+      "category": "Dance",
+      "tags": [
+        "dance"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "Dance Amadis Studio offers dance classes in Palm Coast."
+    },
+    {
+      "name": "Flagler School of Dance",
+      "url": "http://flaglerschoolofdance.org/",
+      "location": "Bunnell",
+      "areas": [
+        "Bunnell"
+      ],
+      "category": "Dance",
+      "tags": [
+        "dance"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "Flagler School of Dance offers dance classes in Bunnell."
+    },
+    {
+      "name": "Hit House Academy",
+      "url": "https://hithouseacademy.com/",
+      "location": "Bunnell",
+      "areas": [
+        "Bunnell"
+      ],
+      "category": "Sports & PE",
+      "tags": [
+        "sports"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "Hit House Academy offers baseball lessons in Bunnell."
+    },
+    {
+      "name": "Integral Academy",
+      "url": "https://www.integralacademy.org/",
+      "location": "Palm Coast",
+      "areas": [
+        "Palm Coast"
+      ],
+      "category": "Academic Programs",
+      "tags": [
+        "tutoring"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "Integral Academy offers tutoring in Palm Coast."
+    },
+    {
+      "name": "Kascel Therapy",
+      "url": "https://kasceltherapy.com/",
+      "location": "Palm Coast",
+      "areas": [
+        "Palm Coast"
+      ],
+      "category": "Pediatric Therapy",
+      "tags": [
+        "pediatric therapy"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "Kascel Therapy offers pediatric therapy services in Palm Coast.",
+      "street_address": "15 Cypress Branch Way, Suite 207D",
+      "address_city": "Palm Coast",
+      "address_zip": "32164",
+      "address_source_url": "https://kasceltherapy.com/contact/"
+    },
+    {
+      "name": "Level Up Dance and Acro",
+      "url": "https://www.levelupdanceacro.com/",
+      "location": "Bunnell",
+      "areas": [
+        "Bunnell"
+      ],
+      "category": "Dance",
+      "tags": [
+        "dance"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "Level Up Dance and Acro offers dance classes in Bunnell.",
+      "street_address": "500 Ninth Street, Unit 2",
+      "address_city": "Bunnell",
+      "address_zip": "32110",
+      "address_source_url": "https://www.levelupdanceacro.com/"
+    },
+    {
+      "name": "Mia Bella Academy of Dance",
+      "url": "http://miabelladance.com/",
+      "location": "Palm Coast",
+      "areas": [
+        "Palm Coast"
+      ],
+      "category": "Dance",
+      "tags": [
+        "dance"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "Mia Bella Academy of Dance offers dance classes in Palm Coast.",
+      "street_address": "160 Cypress Point Pkwy, Suite D201",
+      "address_city": "Palm Coast",
+      "address_zip": "32164",
+      "address_source_url": "http://miabelladance.com/"
+    },
+    {
+      "name": "Poppy's True Market Community Classroom",
+      "url": "https://www.poppystruemarket.com/communityclassroom",
+      "location": "Bunnell",
+      "areas": [
+        "Bunnell"
+      ],
+      "category": "Art & Enrichment",
+      "tags": [
+        "art"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "Poppy's True Market Community Classroom offers arts and enrichment classes in Bunnell.",
+      "street_address": "802 E Moody Blvd",
+      "address_city": "Bunnell",
+      "address_zip": "32110",
+      "address_source_url": "https://www.poppystruemarket.com/communityclassroom"
+    },
+    {
+      "name": "The Dance Method",
+      "url": "http://www.thedancemethodfl.com/?m=1",
+      "location": "Bunnell",
+      "areas": [
+        "Bunnell"
+      ],
+      "category": "Dance",
+      "tags": [
+        "dance"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "The Dance Method offers dance classes in Bunnell."
     }
   ],
   "coops": [

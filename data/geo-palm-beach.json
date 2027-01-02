@@ -1,0 +1,301 @@
+{
+  "county": "palm-beach",
+  "note": "Build-time geocodes for listings with a public street address. City-only, county-only, and PO box listings are not pinned.",
+  "counts": {
+    "total": 30,
+    "geocoded": 13,
+    "no_street": 17,
+    "dropped": 0,
+    "wrong_county": 0
+  },
+  "listings": {
+    "provider:heed-home-education-enrichment-day": {
+      "name": "HEED (Home Education Enrichment Day)",
+      "kind": "provider",
+      "location": "Palm Beach County",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "provider:curious-innovators": {
+      "query": "4239 Northlake Blvd, Palm Beach Gardens, FL 33410",
+      "status": "geocoded",
+      "lat": 26.808771,
+      "lng": -80.100382,
+      "source": "census",
+      "match_quality": "exact",
+      "matched_address": "4239 NORTHLAKE BLVD, PALM BEACH GARDENS, FL, 33410",
+      "census_county": "Palm Beach County",
+      "name": "Curious Innovators",
+      "kind": "provider",
+      "location": "Palm Beach Gardens (4239 Northlake Blvd, Palm Beach Gardens, FL 33410)"
+    },
+    "provider:oakridge-academy": {
+      "query": "2601 Saint Andrews Blvd, Boca Raton, FL 33434",
+      "status": "geocoded",
+      "lat": 26.373806,
+      "lng": -80.13758,
+      "source": "census",
+      "match_quality": "exact",
+      "matched_address": "2601 ST ANDREWS BLVD, BOCA RATON, FL, 33434",
+      "census_county": "Palm Beach County",
+      "name": "Oakridge Academy",
+      "kind": "provider",
+      "location": "Boca Raton (2601 Saint Andrews Blvd, Boca Raton, FL 33434)"
+    },
+    "provider:palm-beach-gardens-martial-arts-pe-for-homeschool-co-op": {
+      "query": "802 10th Street, Lake Park, FL 33403",
+      "status": "geocoded",
+      "lat": 26.800437,
+      "lng": -80.072891,
+      "source": "census",
+      "match_quality": "exact",
+      "matched_address": "802 10TH ST, LAKE PARK, FL, 33403",
+      "census_county": "Palm Beach County",
+      "name": "Palm Beach Gardens Martial Arts – PE for Homeschool & Co-Op",
+      "kind": "provider",
+      "location": "Lake Park (802 10th Street, Lake Park, FL 33403)"
+    },
+    "provider:10th-planet-jiu-jitsu-boca-raton": {
+      "name": "10th Planet Jiu-Jitsu Boca Raton",
+      "kind": "provider",
+      "location": "Boca Raton",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "provider:artnest-boca-delray": {
+      "name": "artNEST Boca/Delray",
+      "kind": "provider",
+      "location": "Palm Beach County",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "provider:boca-dance-studio": {
+      "query": "6030 SW 18th Street, Suite A-1, Boca Raton, FL 33433",
+      "status": "geocoded",
+      "lat": 26.331808,
+      "lng": -80.138081,
+      "source": "census",
+      "match_quality": "exact",
+      "matched_address": "6030 SW 18TH ST, BOCA RATON, FL, 33433",
+      "census_county": "Palm Beach County",
+      "name": "Boca Dance Studio",
+      "kind": "provider",
+      "location": "Boca Raton"
+    },
+    "provider:clearversation-speech-and-stuttering-therapy": {
+      "name": "Clearversation Speech and Stuttering Therapy",
+      "kind": "provider",
+      "location": "Boca Raton",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "provider:connected-kids-therapy": {
+      "name": "Connected Kids Therapy",
+      "kind": "provider",
+      "location": "Palm Beach Gardens",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "provider:diverge-learning": {
+      "name": "Diverge Learning",
+      "kind": "provider",
+      "location": "Palm Beach County",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "provider:empower-martial-arts-academy": {
+      "query": "8776 Lantana Rd Suite 112 A, Lake Worth, FL 33467",
+      "status": "geocoded",
+      "lat": 26.590692,
+      "lng": -80.185078,
+      "source": "census",
+      "match_quality": "exact",
+      "matched_address": "8776 LANTANA RD, LAKE WORTH, FL, 33467",
+      "census_county": "Palm Beach County",
+      "name": "Empower Martial Arts Academy",
+      "kind": "provider",
+      "location": "Lake Worth"
+    },
+    "provider:expressions-4-kids": {
+      "query": "7601 North Federal Highway, Boca Raton, FL 33487",
+      "status": "geocoded",
+      "lat": 26.417765,
+      "lng": -80.074822,
+      "source": "census",
+      "match_quality": "exact",
+      "matched_address": "7601 N FEDERAL HWY, BOCA RATON, FL, 33487",
+      "census_county": "Palm Beach County",
+      "name": "Expressions 4 Kids",
+      "kind": "provider",
+      "location": "Boca Raton"
+    },
+    "provider:garnet-heart-wellness": {
+      "name": "Garnet Heart Wellness",
+      "kind": "provider",
+      "location": "Palm Beach County",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "provider:getz-arts": {
+      "query": "6301 Garden Ave., West Palm Beach, FL 33405",
+      "status": "geocoded",
+      "lat": 26.658849,
+      "lng": -80.060464,
+      "source": "census",
+      "match_quality": "exact",
+      "matched_address": "6301 GARDEN AVE, WEST PALM BEACH, FL, 33405",
+      "census_county": "Palm Beach County",
+      "name": "Getz Arts",
+      "kind": "provider",
+      "location": "West Palm Beach"
+    },
+    "provider:gracie-jiu-jitsu-boca-raton": {
+      "query": "11401 W. Palmetto Park Rd., Boca Raton, FL 33428",
+      "status": "geocoded",
+      "lat": 26.348286,
+      "lng": -80.22815,
+      "source": "census",
+      "match_quality": "exact",
+      "matched_address": "11401 PALMETTO PARK RD, BOCA RATON, FL, 33428",
+      "census_county": "Palm Beach County",
+      "name": "Gracie Jiu-Jitsu Boca Raton",
+      "kind": "provider",
+      "location": "Boca Raton"
+    },
+    "provider:i-heard-you-can-draw": {
+      "query": "4950 Communication Ave., Boca Raton, FL 33431",
+      "status": "geocoded",
+      "lat": 26.390904,
+      "lng": -80.111275,
+      "source": "census",
+      "match_quality": "exact",
+      "matched_address": "4950 COMMUNICATION AVE, BOCA RATON, FL, 33431",
+      "census_county": "Palm Beach County",
+      "name": "I Heard You Can Draw!",
+      "kind": "provider",
+      "location": "Boca Raton"
+    },
+    "provider:ireading-tutor": {
+      "name": "iReading Tutor",
+      "kind": "provider",
+      "location": "Palm Beach County",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "provider:jupiter-music-center": {
+      "query": "275 Toney Penna Dr Ste 2, Jupiter, FL 33458",
+      "status": "geocoded",
+      "lat": 26.926344,
+      "lng": -80.09747,
+      "source": "census",
+      "match_quality": "exact",
+      "matched_address": "275 TONEY PENNA DR, JUPITER, FL, 33458",
+      "census_county": "Palm Beach County",
+      "name": "Jupiter Music Center",
+      "kind": "provider",
+      "location": "Jupiter"
+    },
+    "provider:little-palms-pediatric-speech-and-ot": {
+      "name": "Little Palms Pediatric Speech and OT",
+      "kind": "provider",
+      "location": "Palm Beach County",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "provider:olive-tree-jiu-jitsu": {
+      "query": "2500 NW 5th Ave, Boca Raton, FL 33431",
+      "status": "geocoded",
+      "lat": 26.374965,
+      "lng": -80.094195,
+      "source": "census",
+      "match_quality": "exact",
+      "matched_address": "2500 NW 5TH AVE, BOCA RATON, FL, 33431",
+      "census_county": "Palm Beach County",
+      "name": "Olive Tree Jiu Jitsu",
+      "kind": "provider",
+      "location": "Boca Raton"
+    },
+    "provider:palm-beach-speech-ot-specialists": {
+      "name": "Palm Beach Speech & OT Specialists",
+      "kind": "provider",
+      "location": "West Palm Beach",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "provider:robin-cotler-dance-center": {
+      "query": "4208A Northlake Blvd, Palm Beach Gardens, FL 33410",
+      "status": "geocoded",
+      "lat": 26.808782,
+      "lng": -80.10079,
+      "source": "census",
+      "match_quality": "exact",
+      "matched_address": "4208A NORTHLAKE BLVD, PALM BEACH GARDENS, FL, 33410",
+      "census_county": "Palm Beach County",
+      "name": "Robin Cotler Dance Center",
+      "kind": "provider",
+      "location": "Palm Beach Gardens"
+    },
+    "provider:say-what-speech-therapy-services": {
+      "name": "Say What? Speech Therapy Services",
+      "kind": "provider",
+      "location": "Palm Beach County",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "provider:senjutsu-martial-arts": {
+      "query": "6680 Lantana Road, Suite 8, Lake Worth, FL 33467",
+      "status": "geocoded",
+      "lat": 26.589696,
+      "lng": -80.15136,
+      "source": "census",
+      "match_quality": "exact",
+      "matched_address": "6680 LANTANA RD, LAKE WORTH, FL, 33467",
+      "census_county": "Palm Beach County",
+      "name": "Senjutsu Martial Arts",
+      "kind": "provider",
+      "location": "Lake Worth"
+    },
+    "provider:tutors-who-care": {
+      "name": "Tutors Who Care",
+      "kind": "provider",
+      "location": "Palm Beach County",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "coop:parents-educating-children-pec": {
+      "name": "Parents Educating Children (PEC)",
+      "kind": "coop",
+      "location": "Palm Beach County",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "coop:boca-home-schoolers-inc": {
+      "name": "Boca Home Schoolers Inc.",
+      "kind": "coop",
+      "location": "Boca Raton area, Palm Beach County",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "coop:southeast-florida-homeschooling": {
+      "name": "Southeast Florida Homeschooling",
+      "kind": "coop",
+      "location": "Broward & Palm Beach counties",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "coop:living-and-learning-home-lifegroup": {
+      "name": "Living and Learning @ Home Lifegroup",
+      "kind": "coop",
+      "location": "Palm Beach County",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "coop:classical-conversations-jupiter": {
+      "name": "Classical Conversations – Jupiter",
+      "kind": "coop",
+      "location": "Jupiter, Palm Beach County",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    }
+  }
+}

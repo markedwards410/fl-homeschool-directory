@@ -1,0 +1,191 @@
+{
+  "county": "polk",
+  "note": "Build-time geocodes for listings with a public street address. City-only, county-only, and PO box listings are not pinned.",
+  "counts": {
+    "total": 19,
+    "geocoded": 7,
+    "no_street": 9,
+    "dropped": 3,
+    "wrong_county": 0
+  },
+  "listings": {
+    "provider:education-empowered-learning-studio": {
+      "name": "Education Empowered Learning Studio",
+      "kind": "provider",
+      "location": "Bartow (serving Lakeland and surrounding Polk County communities)",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "provider:winter-haven-jiu-jitsu-boxing": {
+      "query": "6290 Cypress Gardens Blvd, inside TKO Martial Arts Academy, FL",
+      "status": "dropped",
+      "reason": "no-match",
+      "name": "Winter Haven Jiu-Jitsu & Boxing",
+      "kind": "provider",
+      "location": "Winter Haven (6290 Cypress Gardens Blvd, inside TKO Martial Arts Academy)"
+    },
+    "provider:kipe-academy": {
+      "query": "1800 Cypress Gardens Blvd, Winter Haven, FL 33884",
+      "status": "dropped",
+      "reason": "no-match",
+      "name": "Kipe Academy",
+      "kind": "provider",
+      "location": "Winter Haven (mailing address 1800 Cypress Gardens Blvd., Winter Haven, FL 33884)"
+    },
+    "provider:family-martial-arts-lakeland": {
+      "query": "4525 Florida Avenue South, Lakeland, FL 33813",
+      "status": "geocoded",
+      "lat": 27.9837,
+      "lng": -81.956961,
+      "source": "census",
+      "match_quality": "exact",
+      "matched_address": "4525 S FLORIDA AVE, LAKELAND, FL, 33813",
+      "census_county": "Polk County",
+      "name": "Family Martial Arts Lakeland",
+      "kind": "provider",
+      "location": "Lakeland"
+    },
+    "provider:first-step-therapy": {
+      "name": "First Step Therapy",
+      "kind": "provider",
+      "location": "Polk County",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "provider:gracie-jiu-jitsu-lakeland": {
+      "query": "6645 South Florida Ave, Unit B-4, Lakeland, FL 33813",
+      "status": "geocoded",
+      "lat": 27.946448,
+      "lng": -81.972245,
+      "source": "census",
+      "match_quality": "exact",
+      "matched_address": "6645 S FLORIDA AVE, LAKELAND, FL, 33813",
+      "census_county": "Polk County",
+      "name": "Gracie Jiu-Jitsu Lakeland",
+      "kind": "provider",
+      "location": "Lakeland"
+    },
+    "provider:lakeland-regional-health-pediatric-therapy": {
+      "name": "Lakeland Regional Health Pediatric Therapy",
+      "kind": "provider",
+      "location": "Lakeland",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "provider:learn-how-to-braid": {
+      "name": "Learn How To Braid",
+      "kind": "provider",
+      "location": "Lakeland",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "provider:playful-paths-speech-therapy": {
+      "name": "Playful Paths Speech Therapy",
+      "kind": "provider",
+      "location": "Polk County",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "provider:poolskool-usa": {
+      "name": "PoolSkool USA",
+      "kind": "provider",
+      "location": "Polk County",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "provider:practically-speaking-therapy-services": {
+      "name": "Practically Speaking Therapy Services",
+      "kind": "provider",
+      "location": "Davenport",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "provider:rising-farmers-academy": {
+      "query": "9810 Fox Central, Polk City, FL 33868",
+      "status": "geocoded",
+      "lat": 28.177533,
+      "lng": -81.871127,
+      "source": "census",
+      "match_quality": "exact",
+      "matched_address": "9810 FOX CENTRAL, POLK CITY, FL, 33868",
+      "census_county": "Polk County",
+      "name": "Rising Farmers Academy",
+      "kind": "provider",
+      "location": "Polk City"
+    },
+    "provider:sifu-och-wing-chun": {
+      "query": "116 East Pine Street, Lakeland, FL 33801",
+      "status": "geocoded",
+      "lat": 28.045971,
+      "lng": -81.956664,
+      "source": "census",
+      "match_quality": "exact",
+      "matched_address": "116 E PINE ST, LAKELAND, FL, 33801",
+      "census_county": "Polk County",
+      "name": "Sifu Och Wing Chun",
+      "kind": "provider",
+      "location": "Lakeland"
+    },
+    "provider:the-grove-homeschool-collective": {
+      "name": "The Grove Homeschool Collective",
+      "kind": "provider",
+      "location": "Polk County",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "provider:tiny-wonders-speech-and-language-therapy": {
+      "query": "921 Shadow Drive Suite 4, Lakeland, FL 33809",
+      "status": "geocoded",
+      "lat": 28.114692,
+      "lng": -81.97252,
+      "source": "census",
+      "match_quality": "exact",
+      "matched_address": "921 SHADOW DR, LAKELAND, FL, 33809",
+      "census_county": "Polk County",
+      "name": "Tiny Wonders Speech and Language Therapy",
+      "kind": "provider",
+      "location": "Lakeland"
+    },
+    "coop:adventure-labs": {
+      "query": "209 W. Polk Street, FL",
+      "status": "dropped",
+      "reason": "ambiguous",
+      "name": "Adventure Labs",
+      "kind": "coop",
+      "location": "Auburndale (The Well Church, 209 W. Polk Street); Groveland location listed as opening August 2027"
+    },
+    "coop:free-spirit-co-op": {
+      "query": "1848 5th Street SE, Winter Haven, FL",
+      "status": "geocoded",
+      "lat": 28.002433,
+      "lng": -81.720015,
+      "source": "census",
+      "match_quality": "exact",
+      "matched_address": "1848 5TH ST SE, WINTER HAVEN, FL, 33880",
+      "census_county": "Polk County",
+      "name": "Free Spirit Co-op",
+      "kind": "coop",
+      "location": "Winter Haven (1848 5th Street SE, Winter Haven)"
+    },
+    "coop:wonderhere": {
+      "name": "WonderHere",
+      "kind": "coop",
+      "location": "North Lakeland, South Lakeland, and Haines City (also lists Sanford, FL)",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "coop:main-street-homeschool-auxiliary": {
+      "query": "942 South Blvd, Lakeland, FL 33803",
+      "status": "geocoded",
+      "lat": 28.032046,
+      "lng": -81.954024,
+      "source": "census",
+      "match_quality": "exact",
+      "matched_address": "942 SOUTH BLVD, LAKELAND, FL, 33803",
+      "census_county": "Polk County",
+      "name": "Main Street Homeschool Auxiliary",
+      "kind": "coop",
+      "location": "Lakeland (942 South Blvd, Lakeland, FL 33803)"
+    }
+  }
+}

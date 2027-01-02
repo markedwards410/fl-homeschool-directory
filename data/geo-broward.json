@@ -1,0 +1,314 @@
+{
+  "county": "broward",
+  "note": "Build-time geocodes for listings with a public street address. City-only, county-only, and PO box listings are not pinned.",
+  "counts": {
+    "total": 29,
+    "geocoded": 16,
+    "no_street": 11,
+    "dropped": 2,
+    "wrong_county": 0
+  },
+  "listings": {
+    "provider:south-florida-homeschool-resource-center-sflhrc": {
+      "query": "13794 NW 4th St, Sunrise, FL 33325",
+      "status": "geocoded",
+      "lat": 26.125499,
+      "lng": -80.335897,
+      "source": "census",
+      "match_quality": "exact",
+      "matched_address": "13794 NW 4TH ST, SUNRISE, FL, 33325",
+      "census_county": "Broward County",
+      "name": "South Florida Homeschool Resource Center (SFLHRC)",
+      "kind": "provider",
+      "location": "Sunrise (13794 NW 4th St, Suites #204-209, Sunrise, FL 33325)"
+    },
+    "provider:camp-lingua-home-education-program-broward": {
+      "query": "4700 Dykes Rd, Southwest Ranches, FL 33331",
+      "status": "dropped",
+      "reason": "no-match",
+      "name": "Camp Lingua – Home Education Program (Broward)",
+      "kind": "provider",
+      "location": "Southwest Ranches (Broward Campus, 4700 Dykes Rd, Southwest Ranches, FL 33331)"
+    },
+    "provider:ags-youth-soccer": {
+      "query": "3488 N Andrews Ave, Oakland Park, FL 33309",
+      "status": "geocoded",
+      "lat": 26.170942,
+      "lng": -80.146513,
+      "source": "census",
+      "match_quality": "exact",
+      "matched_address": "3488 N ANDREWS AVE, OAKLAND PARK, FL, 33309",
+      "census_county": "Broward County",
+      "name": "AGS Youth Soccer",
+      "kind": "provider",
+      "location": "Oakland Park"
+    },
+    "provider:alliance-jiu-jitsu-coral-springs": {
+      "query": "4674 Coral Ridge Dr, Coral Springs, FL 33076",
+      "status": "geocoded",
+      "lat": 26.288709,
+      "lng": -80.282719,
+      "source": "census",
+      "match_quality": "exact",
+      "matched_address": "4674 CORAL RIDGE DR, CORAL SPRINGS, FL, 33076",
+      "census_county": "Broward County",
+      "name": "Alliance Jiu-Jitsu Coral Springs",
+      "kind": "provider",
+      "location": "Coral Springs"
+    },
+    "provider:arrows-acting-academy": {
+      "query": "9820 Griffin Road, Cooper City, FL 33328",
+      "status": "geocoded",
+      "lat": 26.064042,
+      "lng": -80.278315,
+      "source": "census",
+      "match_quality": "exact",
+      "matched_address": "9820 GRIFFIN RD, COOPER CITY, FL, 33328",
+      "census_county": "Broward County",
+      "name": "Arrows Acting Academy",
+      "kind": "provider",
+      "location": "Cooper City"
+    },
+    "provider:beyond-play-coral-springs": {
+      "name": "Beyond PLAY - Coral Springs",
+      "kind": "provider",
+      "location": "Coral Springs",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "provider:bridge-therapy": {
+      "name": "Bridge Therapy",
+      "kind": "provider",
+      "location": "Coral Springs",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "provider:coach-antman-baseball": {
+      "query": "1900 NW 122nd terrace, Pembroke Pines, FL 33026",
+      "status": "geocoded",
+      "lat": 26.023587,
+      "lng": -80.309891,
+      "source": "census",
+      "match_quality": "exact",
+      "matched_address": "1900 NW 122ND TER, PEMBROKE PINES, FL, 33026",
+      "census_county": "Broward County",
+      "name": "Coach Antman Baseball",
+      "kind": "provider",
+      "location": "Pembroke Pines"
+    },
+    "provider:dance-fx": {
+      "query": "10120 West Oakland Park Blvd, Sunrise, FL 33351",
+      "status": "geocoded",
+      "lat": 26.169889,
+      "lng": -80.286751,
+      "source": "census",
+      "match_quality": "exact",
+      "matched_address": "10120 W OAKLAND PARK BLVD, SUNRISE, FL, 33351",
+      "census_county": "Broward County",
+      "name": "Dance FX",
+      "kind": "provider",
+      "location": "Sunrise"
+    },
+    "provider:delmar-arts-academy": {
+      "name": "Delmar Arts Academy",
+      "kind": "provider",
+      "location": "Fort Lauderdale",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "provider:eventful-learning-center": {
+      "query": "8360 West Oakland Park Boulevard, Sunrise, FL 33351",
+      "status": "geocoded",
+      "lat": 26.167255,
+      "lng": -80.261532,
+      "source": "census",
+      "match_quality": "exact",
+      "matched_address": "8360 W OAKLAND PARK BLVD, SUNRISE, FL, 33351",
+      "census_county": "Broward County",
+      "name": "Eventful Learning Center",
+      "kind": "provider",
+      "location": "Sunrise"
+    },
+    "provider:forking-delicious-cooking-school": {
+      "name": "Forking Delicious Cooking School",
+      "kind": "provider",
+      "location": "Broward County",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "provider:impact-learning": {
+      "name": "Impact Learning",
+      "kind": "provider",
+      "location": "Coral Springs",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "provider:matter-of-speech-therapy": {
+      "query": "10620 Griffin Road, Suite 106, Cooper City, FL 33328",
+      "status": "geocoded",
+      "lat": 26.063786,
+      "lng": -80.288838,
+      "source": "census",
+      "match_quality": "exact",
+      "matched_address": "10620 GRIFFIN RD, COOPER CITY, FL, 33328",
+      "census_county": "Broward County",
+      "name": "Matter of Speech Therapy",
+      "kind": "provider",
+      "location": "Cooper City"
+    },
+    "provider:ptc-zone": {
+      "query": "8981 Pembroke Road, Pembroke Pines, FL 33025",
+      "status": "geocoded",
+      "lat": 25.99428,
+      "lng": -80.264075,
+      "source": "census",
+      "match_quality": "exact",
+      "matched_address": "8981 PEMBROKE RD, PEMBROKE PINES, FL, 33025",
+      "census_county": "Broward County",
+      "name": "PTC Zone",
+      "kind": "provider",
+      "location": "Pembroke Pines"
+    },
+    "provider:renzo-gracie-jiu-jitsu": {
+      "query": "1091 Shotgun Road, Sunrise, FL 33326",
+      "status": "geocoded",
+      "lat": 26.106724,
+      "lng": -80.351927,
+      "source": "census",
+      "match_quality": "exact",
+      "matched_address": "1091 SHOTGUN RD, SUNRISE, FL, 33326",
+      "census_county": "Broward County",
+      "name": "Renzo Gracie Jiu-Jitsu",
+      "kind": "provider",
+      "location": "Sunrise"
+    },
+    "provider:ritmo-dance-studio": {
+      "query": "8210 pines Blvd, Pembroke Pines, FL 33024",
+      "status": "geocoded",
+      "lat": 26.008858,
+      "lng": -80.25316,
+      "source": "census",
+      "match_quality": "exact",
+      "matched_address": "8210 PINES BLVD, PEMBROKE PINES, FL, 33024",
+      "census_county": "Broward County",
+      "name": "Ritmo Dance Studio",
+      "kind": "provider",
+      "location": "Pembroke Pines"
+    },
+    "provider:talk-with-us": {
+      "name": "Talk With Us",
+      "kind": "provider",
+      "location": "Coral Springs",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "provider:terra-nova-educational-resource-center": {
+      "query": "8455 W. Oakland Park Blvd, Sunrise, FL 33351",
+      "status": "geocoded",
+      "lat": 26.167993,
+      "lng": -80.263809,
+      "source": "census",
+      "match_quality": "exact",
+      "matched_address": "8455 W OAKLAND PARK BLVD, SUNRISE, FL, 33351",
+      "census_county": "Broward County",
+      "name": "Terra Nova Educational Resource Center",
+      "kind": "provider",
+      "location": "Sunrise"
+    },
+    "provider:the-discovery-lab-and-learning-center": {
+      "query": "10235 W Sample Road, Coral Springs, FL 33065",
+      "status": "geocoded",
+      "lat": 26.27267,
+      "lng": -80.262459,
+      "source": "census",
+      "match_quality": "exact",
+      "matched_address": "10235 W SAMPLE RD, CORAL SPRINGS, FL, 33065",
+      "census_county": "Broward County",
+      "name": "The Discovery Lab and Learning Center",
+      "kind": "provider",
+      "location": "Coral Springs"
+    },
+    "provider:tutor-zone-weston": {
+      "query": "1840 Main St, Suite 202, Weston, FL",
+      "status": "geocoded",
+      "lat": 26.096684,
+      "lng": -80.381331,
+      "source": "census",
+      "match_quality": "exact",
+      "matched_address": "1840 MAIN ST, WESTON, FL, 33326",
+      "census_county": "Broward County",
+      "name": "Tutor Zone Weston",
+      "kind": "provider",
+      "location": "Weston"
+    },
+    "provider:village-academy-village-life-fl": {
+      "name": "Village Academy (Village Life FL)",
+      "kind": "provider",
+      "location": "Broward County",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "provider:xcyte-fitness": {
+      "name": "Xcyte Fitness",
+      "kind": "provider",
+      "location": "Broward County",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "provider:youth-environmental-alliance": {
+      "query": "6900 Southwest 21st Court, FL 33317",
+      "status": "geocoded",
+      "lat": 26.092209,
+      "lng": -80.237788,
+      "source": "census",
+      "match_quality": "exact",
+      "matched_address": "6900 SW 21ST CT, FORT LAUDERDALE, FL, 33317",
+      "census_county": "Broward County",
+      "name": "Youth Environmental Alliance",
+      "kind": "provider",
+      "location": "Broward County"
+    },
+    "coop:broward-homeschool-parent-support-group-psg": {
+      "query": "9161 SW 55 Street, Cooper City, FL 33328",
+      "status": "geocoded",
+      "lat": 26.049583,
+      "lng": -80.272505,
+      "source": "census",
+      "match_quality": "exact",
+      "matched_address": "9161 SW 55TH ST, COOPER CITY, FL, 33328",
+      "census_county": "Broward County",
+      "name": "Broward Homeschool Parent Support Group (PSG)",
+      "kind": "coop",
+      "location": "Cooper City (9161 SW 55 Street, Cooper City, FL 33328)"
+    },
+    "coop:calvary-chapel-homeschoolers-cch": {
+      "name": "Calvary Chapel Homeschoolers (CCH)",
+      "kind": "coop",
+      "location": "Fort Lauderdale area; serves Broward, Dade, and Palm Beach counties",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "coop:hollywood-hills-homeschoolers": {
+      "query": "1701 Monroe Street, FL",
+      "status": "dropped",
+      "reason": "ambiguous",
+      "name": "Hollywood Hills Homeschoolers",
+      "kind": "coop",
+      "location": "Hollywood (First Baptist Church of Hollywood, 1701 Monroe Street)"
+    },
+    "coop:parkridge-church-homeschool-group-pch": {
+      "name": "Parkridge Church Homeschool Group (PCH)",
+      "kind": "coop",
+      "location": "Coral Springs (FL 33065)",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "coop:hearts-homeschoolers-broward": {
+      "name": "Hearts Homeschoolers Broward",
+      "kind": "coop",
+      "location": "Cooper City (FL 33328)",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    }
+  }
+}

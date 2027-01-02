@@ -1,0 +1,202 @@
+{
+  "county": "osceola",
+  "note": "Build-time geocodes for listings with a public street address. City-only, county-only, and PO box listings are not pinned.",
+  "counts": {
+    "total": 21,
+    "geocoded": 7,
+    "no_street": 14,
+    "dropped": 0,
+    "wrong_county": 0
+  },
+  "listings": {
+    "provider:sunbeams-co-op": {
+      "name": "Sunbeams Co-op",
+      "kind": "provider",
+      "location": "St. Cloud",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "provider:runthecode": {
+      "query": "9023 Hooton Way, Davenport, FL 33896",
+      "status": "geocoded",
+      "lat": 28.287023,
+      "lng": -81.649373,
+      "source": "census",
+      "match_quality": "exact",
+      "matched_address": "9023 HOOTON WAY, DAVENPORT, FL, 33896",
+      "census_county": "Osceola County",
+      "name": "RunTheCode",
+      "kind": "provider",
+      "location": "Davenport"
+    },
+    "provider:aba-spot": {
+      "query": "816 Pennsylvania Ave, Saint Cloud, FL 34769",
+      "status": "geocoded",
+      "lat": 28.250447,
+      "lng": -81.28249,
+      "source": "census",
+      "match_quality": "exact",
+      "matched_address": "816 PENNSYLVANIA AVE, SAINT CLOUD, FL, 34769",
+      "census_county": "Osceola County",
+      "name": "ABA Spot",
+      "kind": "provider",
+      "location": "Saint Cloud"
+    },
+    "provider:abc-music-studio": {
+      "name": "ABC Music Studio",
+      "kind": "provider",
+      "location": "Kissimmee",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "provider:american-top-team-kissimmee": {
+      "query": "2254 E. Irlo Bronson Hwy, Kissimmee, FL 34744",
+      "status": "geocoded",
+      "lat": 28.285033,
+      "lng": -81.352945,
+      "source": "census",
+      "match_quality": "exact",
+      "matched_address": "2254 E IRLO BRONSON MEMORIAL HWY, KISSIMMEE, FL, 34744",
+      "census_county": "Osceola County",
+      "name": "American Top Team Kissimmee",
+      "kind": "provider",
+      "location": "Kissimmee"
+    },
+    "provider:florece-therapy": {
+      "name": "Florece Therapy",
+      "kind": "provider",
+      "location": "Osceola County",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "provider:florida-junior-golf": {
+      "query": "5310 Michigan Avenue, St. Cloud, FL 34772",
+      "status": "geocoded",
+      "lat": 28.210845,
+      "lng": -81.278859,
+      "source": "census",
+      "match_quality": "exact",
+      "matched_address": "5310 MICHIGAN AVE, SAINT CLOUD, FL, 34772",
+      "census_county": "Osceola County",
+      "name": "Florida Junior Golf",
+      "kind": "provider",
+      "location": "St. Cloud"
+    },
+    "provider:future-focus-academy": {
+      "name": "Future Focus Academy",
+      "kind": "provider",
+      "location": "Kissimmee",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "provider:house-of-t-hearts-international-dance-school": {
+      "name": "House of T'heArts International Dance School",
+      "kind": "provider",
+      "location": "Kissimmee",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "provider:inspiration-ata-martial-arts": {
+      "query": "2090 Old Hickory Tree Road, Suite #105, St. Cloud, FL 34772",
+      "status": "geocoded",
+      "lat": 28.241884,
+      "lng": -81.256108,
+      "source": "census",
+      "match_quality": "exact",
+      "matched_address": "2090 OLD HICKORY TREE RD, SAINT CLOUD, FL, 34772",
+      "census_county": "Osceola County",
+      "name": "Inspiration ATA Martial Arts",
+      "kind": "provider",
+      "location": "St. Cloud"
+    },
+    "provider:kids-first-therapy-center": {
+      "query": "1040 Kevstin Dr., Kissimmee, FL 34744",
+      "status": "geocoded",
+      "lat": 28.300867,
+      "lng": -81.3947,
+      "source": "census",
+      "match_quality": "exact",
+      "matched_address": "1040 KEVSTIN DR, KISSIMMEE, FL, 34744",
+      "census_county": "Osceola County",
+      "name": "Kids First Therapy Center",
+      "kind": "provider",
+      "location": "Kissimmee"
+    },
+    "provider:orlando-metro-gymnastics": {
+      "name": "Orlando Metro Gymnastics",
+      "kind": "provider",
+      "location": "Osceola County",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "provider:rising-sun-dojo": {
+      "query": "2220 E. Irlo Bronson Memorial Hwy, #10, Kissimmee, FL",
+      "status": "geocoded",
+      "lat": 28.285941,
+      "lng": -81.354329,
+      "source": "census",
+      "match_quality": "exact",
+      "matched_address": "2220 E IRLO BRONSON MEMORIAL HWY, KISSIMMEE, FL, 34744",
+      "census_county": "Osceola County",
+      "name": "Rising Sun Dojo",
+      "kind": "provider",
+      "location": "Kissimmee"
+    },
+    "provider:st-cloud-unschooling-network": {
+      "name": "St. Cloud Unschooling Network",
+      "kind": "provider",
+      "location": "Osceola County",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "provider:stepping-stones-learning-studio": {
+      "name": "Stepping Stones Learning Studio",
+      "kind": "provider",
+      "location": "Osceola County",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "provider:talk-active-therapy-clinic": {
+      "name": "Talk Active Therapy Clinic",
+      "kind": "provider",
+      "location": "Kissimmee",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "provider:the-world-of-music-school": {
+      "name": "The World of Music School",
+      "kind": "provider",
+      "location": "Kissimmee",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "coop:carolina-kids-co-op-st-cloud": {
+      "name": "Carolina Kids Co-Op – St. Cloud",
+      "kind": "coop",
+      "location": "St. Cloud",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "coop:attaining-righteous-knowledge-a-r-k-co-op": {
+      "name": "Attaining Righteous Knowledge (A.R.K.) Co-op",
+      "kind": "coop",
+      "location": "St. Cloud",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "coop:classical-conversations-narcoossee": {
+      "name": "Classical Conversations – Narcoossee",
+      "kind": "coop",
+      "location": "Narcoossee, Osceola County",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "coop:southeast-orlando-lake-nona-area-homeschool-group": {
+      "name": "Southeast Orlando Lake Nona Area Homeschool Group",
+      "kind": "coop",
+      "location": "Lake Nona / Osceola area",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    }
+  }
+}

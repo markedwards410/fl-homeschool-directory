@@ -82,6 +82,189 @@
       "step_up": "not-stated",
       "step_up_note": "No Step Up statement found on its website.",
       "summary": "Classical Christian academy that blends the personal support of a co-op with the structure of a private school, with a 10:1 student-to-teacher ratio, certified educators, a 3.5-hour school day, Monday electives, and Fridays off. Offers in-person learning, an online academy, academic mentoring, and tutoring; lists two locations serving Crestview and Navarre, plus a Pace campus."
+    },
+    {
+      "name": "Amplified Studio 850",
+      "url": "https://www.amplifiedstudio850.com/",
+      "location": "Niceville",
+      "areas": [
+        "Niceville"
+      ],
+      "category": "Dance",
+      "tags": [
+        "dance"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "Amplified Studio 850 offers dance classes in Niceville."
+    },
+    {
+      "name": "Atlas Martial Arts",
+      "url": "https://atlasma.com/",
+      "location": "Crestview",
+      "areas": [
+        "Crestview"
+      ],
+      "category": "Martial Arts",
+      "tags": [
+        "martial arts",
+        "art",
+        "sports"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "Atlas Martial Arts offers martial arts classes in Crestview.",
+      "street_address": "4385 S Ferdon Blvd",
+      "address_city": "Crestview",
+      "address_zip": "32536",
+      "address_source_url": "https://atlasma.com/"
+    },
+    {
+      "name": "Beyond Expectations",
+      "url": "https://www.beitherapy.com/",
+      "location": "Okaloosa County",
+      "areas": [
+        "Okaloosa"
+      ],
+      "category": "Pediatric Therapy",
+      "tags": [
+        "pediatric therapy"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "Beyond Expectations offers pediatric therapy services in Okaloosa County."
+    },
+    {
+      "name": "Emerald Coast Martial Arts",
+      "url": "https://ecmafwb.com/home-school-karate-classes-fort-walton-beach/",
+      "location": "Fort Walton Beach",
+      "areas": [
+        "Fort Walton Beach"
+      ],
+      "category": "Martial Arts",
+      "tags": [
+        "martial arts",
+        "art"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "Emerald Coast Martial Arts offers karate classes in Fort Walton Beach.",
+      "street_address": "726 N Beal Pkwy",
+      "address_city": "Fort Walton Beach",
+      "address_zip": "32547",
+      "address_source_url": "https://ecmafwb.com/home-school-karate-classes-fort-walton-beach/"
+    },
+    {
+      "name": "Emerald Coast Science Center",
+      "url": "https://www.ecscience.org/home-school-middle",
+      "location": "Fort Walton Beach",
+      "areas": [
+        "Fort Walton Beach"
+      ],
+      "category": "Academic Programs",
+      "tags": [
+        "homeschool"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "Emerald Coast Science Center offers academic programs for homeschool families in Fort Walton Beach.",
+      "street_address": "31 SW Memorial Parkway",
+      "address_city": "Fort Walton Beach",
+      "address_zip": "32548",
+      "address_source_url": "https://www.ecscience.org/home-school-middle"
+    },
+    {
+      "name": "Emerald Coast Scuba - ScienceSEA",
+      "url": "https://divedestin.net/science-sea",
+      "location": "Destin",
+      "areas": [
+        "Destin"
+      ],
+      "category": "Sports & PE",
+      "tags": [
+        "sports"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "Emerald Coast Scuba - ScienceSEA offers sports and physical education programs in Destin."
+    },
+    {
+      "name": "Glass Deer",
+      "url": "https://www.glassdeer.com/kids-classes",
+      "location": "Destin",
+      "areas": [
+        "Destin"
+      ],
+      "category": "Art & Enrichment",
+      "tags": [
+        "art"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "Glass Deer offers art classes in Destin."
+    },
+    {
+      "name": "Kidz Corner",
+      "url": "https://www.kidzkornerspot.com/",
+      "location": "Okaloosa County",
+      "areas": [
+        "Okaloosa"
+      ],
+      "category": "Pediatric Therapy",
+      "tags": [
+        "pediatric therapy"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "Kidz Corner offers pediatric therapy services in Okaloosa County."
+    },
+    {
+      "name": "Spires Gallery (Artful Things)",
+      "url": "https://spiresgallery.com/",
+      "location": "Niceville",
+      "areas": [
+        "Niceville"
+      ],
+      "category": "Art & Enrichment",
+      "tags": [
+        "art"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "Spires Gallery (Artful Things) offers art classes in Niceville.",
+      "street_address": "1087 John Sims Parkway East",
+      "address_city": "Niceville",
+      "address_zip": "32578",
+      "address_source_url": "https://spiresgallery.com/"
+    },
+    {
+      "name": "Verve Dance Company",
+      "url": "https://www.thevervedancecompany.com/",
+      "location": "Fort Walton Beach",
+      "areas": [
+        "Fort Walton Beach"
+      ],
+      "category": "Dance",
+      "tags": [
+        "dance"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "Verve Dance Company offers dance classes in Fort Walton Beach.",
+      "street_address": "906 Skipper Avenue",
+      "address_city": "Fort Walton Beach",
+      "address_zip": "32547",
+      "address_source_url": "https://www.thevervedancecompany.com/"
     }
   ],
   "coops": [

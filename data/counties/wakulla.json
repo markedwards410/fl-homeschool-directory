@@ -18,7 +18,87 @@
       ]
     ]
   },
-  "providers": [],
+  "providers": [
+    {
+      "name": "Edge Athletics",
+      "url": "https://www.wakullaedge.com/",
+      "location": "Crawfordville",
+      "areas": [
+        "Crawfordville"
+      ],
+      "category": "Sports & PE",
+      "tags": [
+        "sports"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "Edge Athletics offers sports and physical education programs in Crawfordville.",
+      "street_address": "54 Feli Way",
+      "address_city": "Crawfordville",
+      "address_source_url": "https://www.wakullaedge.com/"
+    },
+    {
+      "name": "Full Circle Martial Arts",
+      "url": "https://www.fcmacrawfordville.com/",
+      "location": "Crawfordville",
+      "areas": [
+        "Crawfordville"
+      ],
+      "category": "Martial Arts",
+      "tags": [
+        "martial arts",
+        "art"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "Full Circle Martial Arts offers martial arts classes in Crawfordville.",
+      "street_address": "117 Shadeville Rd Suite B",
+      "address_city": "Crawfordville",
+      "address_zip": "32327",
+      "address_source_url": "https://www.fcmacrawfordville.com/contact.html"
+    },
+    {
+      "name": "Studio 88 Dance Productions",
+      "url": "https://www.dancestudio88.com/",
+      "location": "Crawfordville",
+      "areas": [
+        "Crawfordville"
+      ],
+      "category": "Dance",
+      "tags": [
+        "dance"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "Studio 88 Dance Productions offers dance classes in Crawfordville.",
+      "street_address": "12 Towles Rd",
+      "address_city": "Crawfordville",
+      "address_zip": "32327",
+      "address_source_url": "https://www.dancestudio88.com/"
+    },
+    {
+      "name": "Wakulla Dance Academy",
+      "url": "https://www.wakulladance.com/",
+      "location": "Crawfordville",
+      "areas": [
+        "Crawfordville"
+      ],
+      "category": "Dance",
+      "tags": [
+        "dance"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "Wakulla Dance Academy offers dance classes in Crawfordville.",
+      "street_address": "2613 Crawfordville Highway",
+      "address_city": "Crawfordville",
+      "address_source_url": "https://www.wakulladance.com/"
+    }
+  ],
   "coops": [
     {
       "name": "Forgotten Coast Homeschool Co-op (FCHC)",

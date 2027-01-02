@@ -1,0 +1,40 @@
+{
+  "county": "jackson",
+  "note": "Build-time geocodes for listings with a public street address. City-only, county-only, and PO box listings are not pinned.",
+  "counts": {
+    "total": 3,
+    "geocoded": 1,
+    "no_street": 2,
+    "dropped": 0,
+    "wrong_county": 0
+  },
+  "listings": {
+    "provider:kids-by-design": {
+      "query": "4404A Lafayette Street, Marianna, FL 32446",
+      "status": "geocoded",
+      "lat": 30.774116,
+      "lng": -85.226684,
+      "source": "census",
+      "match_quality": "exact",
+      "matched_address": "4404A LAFAYETTE ST, MARIANNA, FL, 32446",
+      "census_county": "Jackson County",
+      "name": "Kids By Design",
+      "kind": "provider",
+      "location": "4404A Lafayette Street, Marianna, FL 32446"
+    },
+    "coop:chipola-home-educators-che": {
+      "name": "Chipola Home Educators (CHE)",
+      "kind": "coop",
+      "location": "Jackson County, FL",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "coop:jackson-county-groups-on-fpea": {
+      "name": "Jackson County groups on FPEA",
+      "kind": "coop",
+      "location": "Jackson County, FL",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    }
+  }
+}

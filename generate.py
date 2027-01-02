@@ -644,8 +644,20 @@ def resource_save(it, book=False):
     return save_button("resource:" + it["asin"].lower(), name, "Book" if book or _is_resource_book(it) else "Resource",
                        detail or "", "resources/books/" if book else "resources/", amazon_url(it["asin"]), True)
 
-# County provider map. Add a county slug here to turn the map on for that county.
-MAP_COUNTIES = {"hillsborough"}
+# County provider map. A county gets the map when its geocode file has at least one pin.
+def _map_counties():
+    found = set()
+    for path in (ROOT / "data").glob("geo-*.json"):
+        slug = path.name[len("geo-"):-len(".json")]
+        try:
+            listings = json.loads(path.read_text()).get("listings", {})
+        except Exception:
+            continue
+        if any(rec.get("status") == "geocoded" for rec in listings.values()):
+            found.add(slug)
+    return found
+
+MAP_COUNTIES = _map_counties()
 MAP_ACTIVE = False
 MAP_GEO = {}
 

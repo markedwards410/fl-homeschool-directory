@@ -38,6 +38,421 @@
       "step_up": "approved",
       "step_up_note": "Site states it is a “FES-UA Provider in EMA Marketplace” and that the service “is available exclusively for FES-UA scholarship families through EMA.”",
       "summary": "In-person home education instructional program for K–12 at the Hialeah Gardens center, running Monday through Friday, 9:00 AM to 2:00 PM, with small groups, self-paced instruction, and integrated speech, occupational, and music therapy support. Works alongside a child's ABA team (RBT and BCBA) and notes that a scholarship home education instructional program is not the same as Florida's legal home education program under s. 1002.41."
+    },
+    {
+      "name": "Acton Academy Miami South",
+      "url": "https://actonmiamisouth.com/",
+      "location": "Miami",
+      "areas": [
+        "Miami"
+      ],
+      "category": "Academic Programs",
+      "tags": [
+        "homeschool"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "Micro-school in South Miami for school-age children in grades K-6, with a hybrid homeschool model.",
+      "street_address": "6750 SUNSET DRIVE",
+      "address_city": "Miami",
+      "address_zip": "33143",
+      "address_source_url": "https://actonmiamisouth.com/"
+    },
+    {
+      "name": "AKL Pediatric Therapy Services",
+      "url": "https://akltherapy.com/",
+      "location": "Miami",
+      "areas": [
+        "Miami"
+      ],
+      "category": "Pediatric Therapy",
+      "tags": [
+        "pediatric therapy"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "AKL Pediatric Therapy Services offers pediatric therapy in Miami."
+    },
+    {
+      "name": "Anta Martial Arts",
+      "url": "https://antamartialarts.com/schedule/",
+      "location": "Miami",
+      "areas": [
+        "Miami"
+      ],
+      "category": "Martial Arts",
+      "tags": [
+        "martial arts",
+        "art"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "Anta Martial Arts offers martial arts classes in Miami.",
+      "street_address": "10721 NW 58th St",
+      "address_city": "Miami",
+      "address_zip": "33178",
+      "address_source_url": "https://antamartialarts.com/schedule/"
+    },
+    {
+      "name": "AV Kids Miami",
+      "url": "https://www.avkidsmiami.com/",
+      "location": "Miami",
+      "areas": [
+        "Miami"
+      ],
+      "category": "Music & Performing Arts",
+      "tags": [
+        "theatre"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "AV Kids Miami offers acting and theatre classes in Miami.",
+      "street_address": "8854 Southwest 129th Terrace",
+      "address_city": "Miami",
+      "address_zip": "33176",
+      "address_source_url": "https://www.avkidsmiami.com/"
+    },
+    {
+      "name": "Brain Gymnasium",
+      "url": "https://www.braingymnasium.org/",
+      "location": "Miami",
+      "areas": [
+        "Miami"
+      ],
+      "category": "Academic Programs",
+      "tags": [
+        "tutoring"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "Brain Gymnasium offers tutoring in Miami."
+    },
+    {
+      "name": "CTX Martial Arts",
+      "url": "https://ctxmartialarts.com/programs/",
+      "location": "Miami",
+      "areas": [
+        "Miami"
+      ],
+      "category": "Martial Arts",
+      "tags": [
+        "martial arts",
+        "art"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "CTX Martial Arts offers karate classes in Miami.",
+      "street_address": "11155 SW 112th Ave, Bldg. 6, Studio 1",
+      "address_city": "Miami",
+      "address_zip": "33176",
+      "address_source_url": "https://ctxmartialarts.com/programs/"
+    },
+    {
+      "name": "Eardley Education Solutions",
+      "url": "https://eardleyeducation.com/",
+      "location": "Coral Gables",
+      "areas": [
+        "Coral Gables"
+      ],
+      "category": "Academic Programs",
+      "tags": [
+        "tutoring"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "Eardley Education Solutions offers tutoring and reading support in Coral Gables."
+    },
+    {
+      "name": "Eaton Academic",
+      "url": "https://eatonacademic.com/programs",
+      "location": "Miami",
+      "areas": [
+        "Miami"
+      ],
+      "category": "Academic Programs",
+      "tags": [
+        "homeschool"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "Eaton Academic offers homeschool programs in Miami."
+    },
+    {
+      "name": "Exceptional Speech Therapy",
+      "url": "https://exceptionalspeechtherapy.com/pediatric-speech-therapy-in-miami-dade-county-fl/",
+      "location": "Miami",
+      "areas": [
+        "Miami"
+      ],
+      "category": "Pediatric Therapy",
+      "tags": [
+        "speech therapy"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "Exceptional Speech Therapy offers speech therapy in Miami.",
+      "street_address": "10200 NW 25th Street, Suite A-108",
+      "address_city": "Miami",
+      "address_zip": "33172",
+      "address_source_url": "https://exceptionalspeechtherapy.com/contact/"
+    },
+    {
+      "name": "Forte Music & Arts Academy",
+      "url": "https://www.fortemusicarts.com/",
+      "location": "North Miami",
+      "areas": [
+        "North Miami"
+      ],
+      "category": "Music & Performing Arts",
+      "tags": [
+        "music",
+        "art"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "Forte Music & Arts Academy offers music lessons in North Miami.",
+      "street_address": "13499 Biscayne Blvd, Suite 105",
+      "address_city": "North Miami",
+      "address_zip": "33181",
+      "address_source_url": "https://www.fortemusicarts.com/"
+    },
+    {
+      "name": "Gymagination",
+      "url": "https://gymagination.com/",
+      "location": "Miami",
+      "areas": [
+        "Miami"
+      ],
+      "category": "Music & Performing Arts",
+      "tags": [
+        "gymnastics"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "Gymagination offers gymnastics classes in Miami."
+    },
+    {
+      "name": "KE Art Studio",
+      "url": "https://keartstudio.com/",
+      "location": "Miami",
+      "areas": [
+        "Miami"
+      ],
+      "category": "Art & Enrichment",
+      "tags": [
+        "art"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "KE Art Studio offers art classes in Miami."
+    },
+    {
+      "name": "Little Beats Miami",
+      "url": "https://littlebeatsmiami.com/",
+      "location": "Miami",
+      "areas": [
+        "Miami"
+      ],
+      "category": "Music & Performing Arts",
+      "tags": [
+        "music"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "Little Beats Miami offers live music classes with its educators."
+    },
+    {
+      "name": "Meagan's Academic Center",
+      "url": "https://www.mactutoring.org/",
+      "location": "Miami",
+      "areas": [
+        "Miami"
+      ],
+      "category": "Art & Enrichment",
+      "tags": [
+        "tutoring"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "Meagan's Academic Center offers tutoring in Miami.",
+      "street_address": "100 NE 191st St.",
+      "address_city": "Miami",
+      "address_zip": "33179",
+      "address_source_url": "https://www.mactutoring.org/"
+    },
+    {
+      "name": "Miami Dance Project",
+      "url": "https://miamidanceproject.com/",
+      "location": "Miami",
+      "areas": [
+        "Miami"
+      ],
+      "category": "Dance",
+      "tags": [
+        "dance"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "Miami Dance Project offers dance classes in Miami."
+    },
+    {
+      "name": "Miami Stars Gymnastics",
+      "url": "https://miamistarsgymnastics.com/",
+      "location": "Miami",
+      "areas": [
+        "Miami"
+      ],
+      "category": "Sports & PE",
+      "tags": [
+        "gymnastics"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "Miami Stars Gymnastics offers rhythmic gymnastics classes in Miami."
+    },
+    {
+      "name": "Musik Mogul",
+      "url": "https://www.musikmogulonline.com/",
+      "location": "Miami",
+      "areas": [
+        "Miami"
+      ],
+      "category": "Music & Performing Arts",
+      "tags": [
+        "music",
+        "art"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "Musik Mogul offers music classes in Miami."
+    },
+    {
+      "name": "Next Level Dance Co.",
+      "url": "https://www.nextleveldanceco.com/",
+      "location": "Miami",
+      "areas": [
+        "Miami"
+      ],
+      "category": "Dance",
+      "tags": [
+        "dance"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "Next Level Dance Co. offers dance classes in Miami.",
+      "street_address": "13275 SW 136th St, Unit 9",
+      "address_city": "Miami",
+      "address_zip": "33186",
+      "address_source_url": "https://www.nextleveldanceco.com/"
+    },
+    {
+      "name": "Ocaquatics Swim School",
+      "url": "https://www.ocaquatics.com/parent-and-me-swim-lessons",
+      "location": "Miami",
+      "areas": [
+        "Miami"
+      ],
+      "category": "Sports & PE",
+      "tags": [
+        "swim"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "Ocaquatics Swim School offers swim lessons in Miami."
+    },
+    {
+      "name": "Step Up Learning",
+      "url": "https://www.slp.miami/",
+      "location": "Miami",
+      "areas": [
+        "Miami"
+      ],
+      "category": "Pediatric Therapy",
+      "tags": [
+        "pediatric therapy"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "Step Up Learning offers sensory-informed therapy, consultations, and coaching for children, parents, and teachers."
+    },
+    {
+      "name": "The Grove Art Studio",
+      "url": "https://www.thegroveartstudio.com/",
+      "location": "Miami",
+      "areas": [
+        "Miami"
+      ],
+      "category": "Art & Enrichment",
+      "tags": [
+        "art"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "The Grove Art Studio offers art classes in Miami.",
+      "street_address": "2911 Grand Avenue, Suite 4A",
+      "address_city": "Miami",
+      "address_source_url": "https://www.thegroveartstudio.com/"
+    },
+    {
+      "name": "The Learning Tree of Arts",
+      "url": "https://learningtreeofarts.com/",
+      "location": "Miami",
+      "areas": [
+        "Miami"
+      ],
+      "category": "Art & Enrichment",
+      "tags": [
+        "art"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "The Learning Tree of Arts offers art classes in Miami.",
+      "street_address": "13863 South Dixie Highway",
+      "address_city": "Miami",
+      "address_zip": "33176",
+      "address_source_url": "https://learningtreeofarts.com/"
+    },
+    {
+      "name": "Wisdom Warehouse",
+      "url": "https://www.wisdomwarehousemiami.com:443/tutoring-classes/",
+      "location": "Coral Gables",
+      "areas": [
+        "Coral Gables"
+      ],
+      "category": "Academic Programs",
+      "tags": [
+        "tutoring"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "Wisdom Warehouse offers tutoring in Coral Gables.",
+      "street_address": "21 Almeria Avenue",
+      "address_city": "Coral Gables",
+      "address_zip": "33134",
+      "address_source_url": "https://www.wisdomwarehousemiami.com:443/tutoring-classes/"
     }
   ],
   "coops": [

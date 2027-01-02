@@ -1,0 +1,107 @@
+{
+  "county": "citrus",
+  "note": "Build-time geocodes for listings with a public street address. City-only, county-only, and PO box listings are not pinned.",
+  "counts": {
+    "total": 10,
+    "geocoded": 4,
+    "no_street": 6,
+    "dropped": 0,
+    "wrong_county": 0
+  },
+  "listings": {
+    "provider:anchor-language-and-literacy": {
+      "name": "Anchor Language and Literacy",
+      "kind": "provider",
+      "location": "Inverness",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "provider:center-stage-dance-academy": {
+      "query": "1925 Southeast US Highway 19, Crystal River, FL 34429",
+      "status": "geocoded",
+      "lat": 28.880816,
+      "lng": -82.581782,
+      "source": "census",
+      "match_quality": "exact",
+      "matched_address": "1925 US HWY 19, CRYSTAL RIVER, FL, 34429",
+      "census_county": "Citrus County",
+      "name": "Center Stage Dance Academy",
+      "kind": "provider",
+      "location": "Crystal River"
+    },
+    "provider:chatterbox-speech-and-language-therapy": {
+      "name": "Chatterbox Speech and Language Therapy",
+      "kind": "provider",
+      "location": "Citrus County",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "provider:citrus-youth-educational-symphonic-orchestra": {
+      "query": "550 Pleasant Grove Rd, Inverness, FL 34452",
+      "status": "geocoded",
+      "lat": 28.825588,
+      "lng": -82.352872,
+      "source": "census",
+      "match_quality": "exact",
+      "matched_address": "550 PLEASANT GROVE RD, INVERNESS, FL, 34452",
+      "census_county": "Citrus County",
+      "name": "Citrus Youth Educational Symphonic Orchestra",
+      "kind": "provider",
+      "location": "Inverness"
+    },
+    "provider:school-of-dance-arts": {
+      "query": "581 E Gulf to Lake Hwy, Lecanto, FL 34461",
+      "status": "geocoded",
+      "lat": 28.858028,
+      "lng": -82.425341,
+      "source": "census",
+      "match_quality": "exact",
+      "matched_address": "581 E GULF TO LAKE HWY, LECANTO, FL, 34461",
+      "census_county": "Citrus County",
+      "name": "School of Dance Arts",
+      "kind": "provider",
+      "location": "Lecanto"
+    },
+    "provider:sharper-image-performance-dance-studio": {
+      "query": "6621 W. Gulf to Lake Hwy., Crystal River, FL 34429",
+      "status": "geocoded",
+      "lat": 28.887605,
+      "lng": -82.545065,
+      "source": "census",
+      "match_quality": "exact",
+      "matched_address": "6621 W GULF TO LAKE HWY, CRYSTAL RIVER, FL, 34429",
+      "census_county": "Citrus County",
+      "name": "Sharper Image Performance Dance Studio",
+      "kind": "provider",
+      "location": "Crystal River"
+    },
+    "provider:wilder-roots-gathering-grove": {
+      "name": "Wilder Roots Gathering Grove",
+      "kind": "provider",
+      "location": "Citrus County",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "coop:gulf-coast-manatees-homeschool-group-gcmhg": {
+      "name": "Gulf Coast Manatees Homeschool Group (GCMHG)",
+      "kind": "coop",
+      "location": "Citrus County, FL",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "coop:citrus-county-christian-homeschool-group-ccc": {
+      "name": "Citrus County Christian Homeschool Group (CCC)",
+      "kind": "coop",
+      "location": "Inverness, FL 34452",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "coop:citrus-county-groups-on-fpea": {
+      "name": "Citrus County groups on FPEA",
+      "kind": "coop",
+      "location": "Citrus County, FL",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    }
+  }
+}

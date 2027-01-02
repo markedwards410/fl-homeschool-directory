@@ -53,6 +53,374 @@
       "step_up": "direct-pay",
       "step_up_note": "Site states tickets “can be paid by reserving funds via the Step Up For Students EMA portal. Use code STEPUP at checkout when paying via Step Up.”",
       "summary": "Hands-on STEAM learning for curious kids ages 6 to 12 in Sarasota and Manatee County, including Sphero robotics monthly workshops, a home education program, and free virtual family nights one Tuesday a month. Also offers mobile classes for small groups, microschools, private schools, libraries, and homeschooling groups. A STEAMventure open house is listed for January 15, 2027, ahead of Spring 2027 enrollment."
+    },
+    {
+      "name": "Art Center Sarasota",
+      "url": "https://www.artsarasota.org/youthandfamily",
+      "location": "Sarasota",
+      "areas": [
+        "Sarasota"
+      ],
+      "category": "Art & Enrichment",
+      "tags": [
+        "art"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "Art Center Sarasota offers art classes in Sarasota.",
+      "street_address": "707 N. Tamiami Trail",
+      "address_city": "Sarasota",
+      "address_zip": "34236",
+      "address_source_url": "https://www.artsarasota.org/youthandfamily"
+    },
+    {
+      "name": "Arts Alliance of Lemon Bay",
+      "url": "https://www.artsallianceoflemonbay.com/?fbclid=IwY2xjawLYtg5leHRuA2FlbQIxMQABHiVXhaBd3wvGEbYkdMX6QErRzkykGr1UrGaefEplpCgOKCYxeuf6_tStxUqD_aem_HlonE6i0ViJM3PEM-AfShg",
+      "location": "Englewood",
+      "areas": [
+        "Englewood"
+      ],
+      "category": "Art & Enrichment",
+      "tags": [
+        "art"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "Arts Alliance of Lemon Bay offers arts and enrichment classes in Englewood.",
+      "street_address": "452 W Dearborn St",
+      "address_city": "Englewood",
+      "address_zip": "34223",
+      "address_source_url": "https://www.artsallianceoflemonbay.com/?fbclid=IwY2xjawLYtg5leHRuA2FlbQIxMQABHiVXhaBd3wvGEbYkdMX6QErRzkykGr1UrGaefEplpCgOKCYxeuf6_tStxUqD_aem_HlonE6i0ViJM3PEM-AfShg"
+    },
+    {
+      "name": "Attitudes in Dance",
+      "url": "https://www.attitudesindance.com/",
+      "location": "Venice",
+      "areas": [
+        "Venice"
+      ],
+      "category": "Dance",
+      "tags": [
+        "dance"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "Attitudes in Dance offers dance classes in Venice.",
+      "street_address": "674 Tamiami Trail",
+      "address_city": "Venice",
+      "address_zip": "34285",
+      "address_source_url": "https://www.attitudesindance.com/contact-us1"
+    },
+    {
+      "name": "Children's Art Classes - Sarasota",
+      "url": "https://fl-manasota.childrensartclasses.com/",
+      "location": "Sarasota",
+      "areas": [
+        "Sarasota"
+      ],
+      "category": "Art & Enrichment",
+      "tags": [
+        "art"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "Children's Art Classes - Sarasota offers art classes in Sarasota.",
+      "street_address": "4028 Cattlemen Rd.",
+      "address_city": "Sarasota",
+      "address_zip": "34233",
+      "address_source_url": "https://fl-manasota.childrensartclasses.com/"
+    },
+    {
+      "name": "Edge Therapies",
+      "url": "https://www.edgetherapiesfl.com/",
+      "location": "Sarasota",
+      "areas": [
+        "Sarasota"
+      ],
+      "category": "Pediatric Therapy",
+      "tags": [
+        "speech therapy",
+        "occupational therapy"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "Edge Therapies offers speech therapy and occupational therapy in Sarasota.",
+      "street_address": "40 Sarasota Center Blvd Ste 102",
+      "address_city": "Sarasota",
+      "address_zip": "34240",
+      "address_source_url": "https://www.edgetherapiesfl.com/"
+    },
+    {
+      "name": "Elizabeth Farrell Music",
+      "url": "https://elizabethfarrellmusic.com/",
+      "location": "Sarasota",
+      "areas": [
+        "Sarasota"
+      ],
+      "category": "Music & Performing Arts",
+      "tags": [
+        "music"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "Elizabeth Farrell Music offers music lessons in Sarasota."
+    },
+    {
+      "name": "Elizabeth Mission of Dance",
+      "url": "https://elizabethmissionofdance.com/",
+      "location": "Venice",
+      "areas": [
+        "Venice"
+      ],
+      "category": "Dance",
+      "tags": [
+        "dance"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "Elizabeth Mission of Dance offers dance classes in Venice.",
+      "street_address": "1740 E Venice Ave Unit 5",
+      "address_city": "Venice",
+      "address_zip": "34292",
+      "address_source_url": "https://elizabethmissionofdance.com/contact-us"
+    },
+    {
+      "name": "Florida Center for Early Childhood",
+      "url": "https://www.thefloridacenter.org/",
+      "location": "Sarasota County",
+      "areas": [
+        "Sarasota"
+      ],
+      "category": "Pediatric Therapy",
+      "tags": [
+        "pediatric therapy"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "Florida Center for Early Childhood offers pediatric therapy services in Sarasota County."
+    },
+    {
+      "name": "Limitless ATA",
+      "url": "https://limitlessata.com/?fbclid=IwY2xjawMZZ3VleHRuA2FlbQIxMABicmlkETFidHVzbERwUjRXTnQzaHdtAR5kLQ4VDELBKQFKKEhSDRFY7lswTrK_FAOm6sbMKK22XrXzAofC-Xad9HDu-Q_aem_1jjRUUlYMV99FSNwdNNyKw",
+      "location": "Venice",
+      "areas": [
+        "Venice"
+      ],
+      "category": "Martial Arts",
+      "tags": [
+        "martial arts",
+        "art"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "Limitless ATA offers martial arts classes in Venice.",
+      "street_address": "1315 Observation Boulevard",
+      "address_city": "Venice",
+      "address_zip": "34293",
+      "address_source_url": "https://limitlessata.com/?fbclid=IwY2xjawMZZ3VleHRuA2FlbQIxMABicmlkETFidHVzbERwUjRXTnQzaHdtAR5kLQ4VDELBKQFKKEhSDRFY7lswTrK_FAOm6sbMKK22XrXzAofC-Xad9HDu-Q_aem_1jjRUUlYMV99FSNwdNNyKw"
+    },
+    {
+      "name": "Lina Rincon Art",
+      "url": "https://www.linarinconart.com/kids-art-class",
+      "location": "Sarasota",
+      "areas": [
+        "Sarasota"
+      ],
+      "category": "Art & Enrichment",
+      "tags": [
+        "art"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "Lina Rincon Art offers art classes in Sarasota."
+    },
+    {
+      "name": "Nokido Jujitsu, Judo and BJJ",
+      "url": "https://www.nokido.com/",
+      "location": "North Port",
+      "areas": [
+        "North Port"
+      ],
+      "category": "Sports & PE",
+      "tags": [
+        "sports"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "Nokido Jujitsu, Judo and BJJ offers sports and physical education programs in North Port.",
+      "street_address": "1050 Innovation Ave., Unit B109",
+      "address_city": "North Port",
+      "address_zip": "34289",
+      "address_source_url": "https://www.nokido.com/"
+    },
+    {
+      "name": "NXT Generation Wellness",
+      "url": "https://www.nxtgenerationwellness.com/",
+      "location": "Sarasota",
+      "areas": [
+        "Sarasota"
+      ],
+      "category": "Art & Enrichment",
+      "tags": [
+        "art"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "NXT Generation Wellness offers arts and enrichment classes in Sarasota.",
+      "street_address": "1471 5th St.",
+      "address_city": "Sarasota",
+      "address_zip": "34236",
+      "address_source_url": "https://www.nxtgenerationwellness.com/"
+    },
+    {
+      "name": "OtterHelp",
+      "url": "https://otterhelp.org/",
+      "location": "Sarasota",
+      "areas": [
+        "Sarasota"
+      ],
+      "category": "Pediatric Therapy",
+      "tags": [
+        "pediatric therapy"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "OtterHelp offers pediatric therapy services in Sarasota."
+    },
+    {
+      "name": "Purposeful Play Pediatric Therapy",
+      "url": "https://www.purposefulplaypediatrictherapy.com/",
+      "location": "Venice",
+      "areas": [
+        "Venice"
+      ],
+      "category": "Pediatric Therapy",
+      "tags": [
+        "speech therapy"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "Purposeful Play Pediatric Therapy offers speech therapy and pediatric therapy in Venice.",
+      "street_address": "712 The Rialto",
+      "address_city": "Venice",
+      "address_zip": "34285",
+      "address_source_url": "https://www.purposefulplaypediatrictherapy.com/"
+    },
+    {
+      "name": "Sandhill Speech and Language Services",
+      "url": "https://www.sandhillspeech.com/",
+      "location": "North Port",
+      "areas": [
+        "North Port"
+      ],
+      "category": "Pediatric Therapy",
+      "tags": [
+        "speech therapy"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "Sandhill Speech and Language Services offers speech therapy in North Port.",
+      "street_address": "14224 Tamiami Trail, Suite 104",
+      "address_city": "North Port",
+      "address_source_url": "https://www.sandhillspeech.com/contact-us"
+    },
+    {
+      "name": "Sewista Studio",
+      "url": "https://sewistastudio.com/resources/art-classes-kids-sarasota",
+      "location": "Sarasota",
+      "areas": [
+        "Sarasota"
+      ],
+      "category": "Art & Enrichment",
+      "tags": [
+        "art"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "Sewista Studio offers art classes in Sarasota.",
+      "street_address": "3755 S Tuttle Ave",
+      "address_city": "Sarasota",
+      "address_zip": "34239",
+      "address_source_url": "https://sewistastudio.com/resources/art-classes-kids-sarasota"
+    },
+    {
+      "name": "The French Academy (Clear Haven LLC)",
+      "url": "https://www.thefrench.academy",
+      "location": "Sarasota",
+      "areas": [
+        "Sarasota"
+      ],
+      "category": "Academic Programs",
+      "tags": [
+        "homeschool"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "The French Academy (Clear Haven LLC) offers academic programs for homeschool families in Sarasota.",
+      "street_address": "935 N Beneva Rd, Suite 609",
+      "address_city": "Sarasota",
+      "address_zip": "34232",
+      "address_source_url": "https://www.thefrench.academy/"
+    },
+    {
+      "name": "Tito Gaona's Flying Trapeze Academy",
+      "url": "https://titogaona.com/page/2/",
+      "location": "Venice",
+      "areas": [
+        "Venice"
+      ],
+      "category": "Music & Performing Arts",
+      "tags": [
+        "music",
+        "art"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "Tito Gaona's Flying Trapeze Academy offers music and performing arts classes in Venice.",
+      "street_address": "1401 Ringling Drive",
+      "address_city": "Venice",
+      "address_zip": "34285",
+      "address_source_url": "https://titogaona.com/page/2/"
+    },
+    {
+      "name": "Total Martial Arts and Fitness",
+      "url": "https://www.totalmaf.com/",
+      "location": "North Port",
+      "areas": [
+        "North Port"
+      ],
+      "category": "Martial Arts",
+      "tags": [
+        "martial arts",
+        "art",
+        "sports"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "Total Martial Arts and Fitness offers martial arts classes in North Port.",
+      "street_address": "14906 Tamiami Trail, Suite E",
+      "address_city": "North Port",
+      "address_zip": "34287",
+      "address_source_url": "https://www.totalmaf.com/"
     }
   ],
   "coops": [

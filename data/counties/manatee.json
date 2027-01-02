@@ -76,6 +76,131 @@
       "step_up": "direct-pay",
       "step_up_note": "Site states tickets “can be paid by reserving funds via the Step Up For Students EMA portal. Use code STEPUP at checkout when paying via Step Up.”",
       "summary": "Hands-on STEAM learning for curious kids ages 6 to 12 in Sarasota and Manatee County, including Sphero robotics monthly workshops, a home education program, and free virtual family nights one Tuesday a month. Also offers mobile classes for small groups, microschools, private schools, libraries, and homeschooling groups. A STEAMventure open house is listed for January 15, 2027, ahead of Spring 2027 enrollment."
+    },
+    {
+      "name": "Creative Arts Academy",
+      "url": "https://www.creativeartsacademyfl.org/",
+      "location": "Manatee County",
+      "areas": [
+        "Manatee"
+      ],
+      "category": "Music & Performing Arts",
+      "tags": [
+        "music",
+        "art"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "Creative Arts Academy offers music and performing arts classes in Manatee County.",
+      "street_address": "6510 3rd Ave W",
+      "address_zip": "34209",
+      "address_source_url": "https://www.creativeartsacademyfl.org/"
+    },
+    {
+      "name": "Flip Zone Gymnastics",
+      "url": "https://www.flipzoneswfl.com/",
+      "location": "Bradenton",
+      "areas": [
+        "Bradenton"
+      ],
+      "category": "Sports & PE",
+      "tags": [
+        "gymnastics"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "Flip Zone Gymnastics offers gymnastics classes in Bradenton."
+    },
+    {
+      "name": "Goodlad Therapy Services",
+      "url": "https://goodladtherapy.com/",
+      "location": "Bradenton",
+      "areas": [
+        "Bradenton"
+      ],
+      "category": "Pediatric Therapy",
+      "tags": [
+        "speech therapy"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "Goodlad Therapy Services offers speech therapy in Bradenton."
+    },
+    {
+      "name": "Gracie Bradenton",
+      "url": "https://graciebradenton.com/program/kids-martial-arts/",
+      "location": "Bradenton",
+      "areas": [
+        "Bradenton"
+      ],
+      "category": "Martial Arts",
+      "tags": [
+        "martial arts",
+        "art"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "Gracie Bradenton offers martial arts classes in Bradenton."
+    },
+    {
+      "name": "Kickin It Karate",
+      "url": "https://www.kickinitkarate.com/",
+      "location": "Bradenton",
+      "areas": [
+        "Bradenton"
+      ],
+      "category": "Martial Arts",
+      "tags": [
+        "martial arts"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "Kickin It Karate offers karate classes in Bradenton.",
+      "street_address": "7323 52nd PL E",
+      "address_city": "Bradenton",
+      "address_zip": "34203",
+      "address_source_url": "https://www.kickinitkarate.com/"
+    },
+    {
+      "name": "Premier Music Academy",
+      "url": "https://premiermusicacademy.com/",
+      "location": "Bradenton",
+      "areas": [
+        "Bradenton"
+      ],
+      "category": "Music & Performing Arts",
+      "tags": [
+        "music"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "Premier Music Academy offers music lessons in Bradenton."
+    },
+    {
+      "name": "Takes2toLingo",
+      "url": "https://www.takes2tolingo.com/",
+      "location": "Bradenton",
+      "areas": [
+        "Bradenton"
+      ],
+      "category": "Pediatric Therapy",
+      "tags": [
+        "speech therapy"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "Takes2toLingo offers speech therapy in Bradenton.",
+      "street_address": "13712 18th Place East",
+      "address_city": "Bradenton",
+      "address_zip": "34212",
+      "address_source_url": "https://www.takes2tolingo.com/"
     }
   ],
   "coops": [

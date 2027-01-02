@@ -49,6 +49,302 @@
       "step_up": "accepted",
       "step_up_note": "Site states: “We accept Step Up for Students Personalized Education Program (PEP) Scholarships and Unique Abilities (UA) Scholarships.”",
       "summary": "Microschools for homeschool families offering programs including NatureQuest, CoreQuest, and SkillsQuest, for school-aged children in grades K–8 (ages 5–13). Describes itself as an approved Home Education Instructional Program that puts parents in the driver's seat, with largely self-directed, experiential, social learning. Now enrolling for 2026–27."
+    },
+    {
+      "name": "Dance Arts by Maria",
+      "url": "https://www.naplesdancearts.com/",
+      "location": "Naples",
+      "areas": [
+        "Naples"
+      ],
+      "category": "Dance",
+      "tags": [
+        "dance",
+        "art"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "Dance Arts by Maria offers dance classes in Naples."
+    },
+    {
+      "name": "Dance City Productions",
+      "url": "https://www.dancecitypro.com/",
+      "location": "Naples",
+      "areas": [
+        "Naples"
+      ],
+      "category": "Dance",
+      "tags": [
+        "dance"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "Dance City Productions offers dance classes in Naples.",
+      "street_address": "2700 Immokalee Rd",
+      "address_city": "Naples",
+      "address_zip": "34110",
+      "address_source_url": "https://www.dancecitypro.com/contact"
+    },
+    {
+      "name": "Elite Dance Center",
+      "url": "https://www.edcfl.com/",
+      "location": "Naples",
+      "areas": [
+        "Naples"
+      ],
+      "category": "Dance",
+      "tags": [
+        "dance"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "Elite Dance Center offers dance classes in Naples.",
+      "street_address": "1786 Trade Center Way",
+      "address_city": "Naples",
+      "address_zip": "34109",
+      "address_source_url": "https://www.edcfl.com/"
+    },
+    {
+      "name": "Express Languages",
+      "url": "https://expresslanguages.com/kids/",
+      "location": "Naples",
+      "areas": [
+        "Naples"
+      ],
+      "category": "Academic Programs",
+      "tags": [
+        "homeschool"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "Express Languages offers academic programs for homeschool families in Naples."
+    },
+    {
+      "name": "Gulfshore Playhouse",
+      "url": "https://www.gulfshoreplayhouse.org/shows-events/category/conservatory-students",
+      "location": "Naples",
+      "areas": [
+        "Naples"
+      ],
+      "category": "Music & Performing Arts",
+      "tags": [
+        "music",
+        "art"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "Gulfshore Playhouse offers music and performing arts classes in Naples."
+    },
+    {
+      "name": "Impact Naples",
+      "url": "https://www.impactnaples.com/",
+      "location": "Naples",
+      "areas": [
+        "Naples"
+      ],
+      "category": "Sports & PE",
+      "tags": [
+        "sports"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "Impact Naples offers sports and physical education programs in Naples.",
+      "street_address": "5926 Premier Way unit 108",
+      "address_city": "Naples",
+      "address_zip": "34109",
+      "address_source_url": "https://www.impactnaples.com/contact-us.html"
+    },
+    {
+      "name": "Naples Dance Conservatory",
+      "url": "https://www.ndcballet.com/",
+      "location": "Naples",
+      "areas": [
+        "Naples"
+      ],
+      "category": "Dance",
+      "tags": [
+        "dance",
+        "art"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "Naples Dance Conservatory offers dance classes in Naples.",
+      "street_address": "1100 Commercial Blvd, Suite 111",
+      "address_city": "Naples",
+      "address_zip": "34104",
+      "address_source_url": "https://www.ndcballet.com/"
+    },
+    {
+      "name": "Naples Family Martial Arts",
+      "url": "https://naplesfamilymartialarts.com/",
+      "location": "Naples",
+      "areas": [
+        "Naples"
+      ],
+      "category": "Martial Arts",
+      "tags": [
+        "martial arts",
+        "art"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "Naples Family Martial Arts offers martial arts classes in Naples.",
+      "street_address": "5926 Premier Way Unit #108",
+      "address_city": "Naples",
+      "address_zip": "34109",
+      "address_source_url": "https://naplesfamilymartialarts.com/"
+    },
+    {
+      "name": "Naples Performing Arts Center",
+      "url": "https://naplesperformingartscenter.com/",
+      "location": "Naples",
+      "areas": [
+        "Naples"
+      ],
+      "category": "Dance",
+      "tags": [
+        "dance",
+        "music",
+        "theatre",
+        "art"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "Naples Performing Arts Center offers dance classes, music classes, and acting and theatre classes in Naples.",
+      "street_address": "5450 YMCA Rd",
+      "address_city": "Naples",
+      "address_zip": "34109",
+      "address_source_url": "https://naplesperformingartscenter.com/about"
+    },
+    {
+      "name": "Naples Progressive Gymnastics",
+      "url": "https://naplesgymnastics.wordpress.com/",
+      "location": "Naples",
+      "areas": [
+        "Naples"
+      ],
+      "category": "Sports & PE",
+      "tags": [
+        "gymnastics"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "Naples Progressive Gymnastics offers gymnastics classes in Naples."
+    },
+    {
+      "name": "Naples Swim School",
+      "url": "https://www.naplesswimschool.org/",
+      "location": "Naples",
+      "areas": [
+        "Naples"
+      ],
+      "category": "Sports & PE",
+      "tags": [
+        "swim"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "Naples Swim School offers swim lessons in Naples.",
+      "street_address": "13275 Livingston Rd.",
+      "address_city": "Naples",
+      "address_zip": "34109",
+      "address_source_url": "https://www.naplesswimschool.org/"
+    },
+    {
+      "name": "Opera Naples",
+      "url": "https://operanaples.org/",
+      "location": "Naples",
+      "areas": [
+        "Naples"
+      ],
+      "category": "Music & Performing Arts",
+      "tags": [
+        "music",
+        "art"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "Opera Naples offers music and performing arts classes in Naples."
+    },
+    {
+      "name": "RISE Pediatric Therapy",
+      "url": "https://www.rise-pediatric-therapy.com/",
+      "location": "Naples",
+      "areas": [
+        "Naples"
+      ],
+      "category": "Pediatric Therapy",
+      "tags": [
+        "occupational therapy"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "RISE Pediatric Therapy offers occupational therapy and pediatric therapy in Naples."
+    },
+    {
+      "name": "Susan Leanues Tutoring",
+      "url": "https://susanleanues.com/",
+      "location": "Naples",
+      "areas": [
+        "Naples"
+      ],
+      "category": "Academic Programs",
+      "tags": [
+        "tutoring"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "Susan Leanues Tutoring offers tutoring in Naples."
+    },
+    {
+      "name": "The Sewing Bar",
+      "url": "https://www.thesewingbar.com/",
+      "location": "Naples",
+      "areas": [
+        "Naples"
+      ],
+      "category": "Art & Enrichment",
+      "tags": [
+        "art & enrichment"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "The Sewing Bar offers sewing classes in Naples.",
+      "street_address": "1826 Trade Center Way, Ste B",
+      "address_city": "Naples",
+      "address_zip": "34109",
+      "address_source_url": "https://www.thesewingbar.com/"
+    },
+    {
+      "name": "Tutoring with Carissa",
+      "url": "https://www.tutoringwithcarissa.org/",
+      "location": "Naples",
+      "areas": [
+        "Naples"
+      ],
+      "category": "Academic Programs",
+      "tags": [
+        "tutoring"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "Tutoring with Carissa offers tutoring in Naples."
     }
   ],
   "coops": [

@@ -56,6 +56,372 @@
       "step_up": "approved",
       "step_up_note": "Site states: “We are an approved Step Up for Students provider and proudly accept Step Up Scholarship funds for the programs listed below.”",
       "summary": "Homeschool and juniors boxing programs designed for homeschool students ages 8–15, focused on physical education, boxing fundamentals, fitness, discipline, and confidence. Lists weekly class times Monday through Saturday, plus boxing-focused youth personal training and strength and conditioning."
+    },
+    {
+      "name": "Achievement Therapy Services",
+      "url": "https://www.achievementtherapyservices.com/",
+      "location": "Pasco County",
+      "areas": [
+        "Pasco"
+      ],
+      "category": "Pediatric Therapy",
+      "tags": [
+        "pediatric therapy"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "Achievement Therapy Services offers pediatric therapy services in Pasco County."
+    },
+    {
+      "name": "Arts in Motion",
+      "url": "https://www.artsinmotionpasco.org/",
+      "location": "Dade City",
+      "areas": [
+        "Dade City"
+      ],
+      "category": "Music & Performing Arts",
+      "tags": [
+        "theatre",
+        "art"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "Arts in Motion offers acting and theatre classes in Dade City."
+    },
+    {
+      "name": "Blackwood Studios",
+      "url": "https://blackwoodstudiosdance.com/",
+      "location": "Dade City",
+      "areas": [
+        "Dade City"
+      ],
+      "category": "Sports & PE",
+      "tags": [
+        "sports"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "Blackwood Studios offers sports and physical education programs in Dade City.",
+      "street_address": "37747 Meridian Ave",
+      "address_city": "Dade City",
+      "address_zip": "33525",
+      "address_source_url": "https://blackwoodstudiosdance.com/contact/"
+    },
+    {
+      "name": "Center Stage Youth Theatre",
+      "url": "https://www.centerstageyouththeatre.org/",
+      "location": "New Port Richey",
+      "areas": [
+        "New Port Richey"
+      ],
+      "category": "Music & Performing Arts",
+      "tags": [
+        "theatre"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "Center Stage Youth Theatre offers acting and theatre classes in New Port Richey.",
+      "street_address": "1726 Davenport Dr",
+      "address_city": "New Port Richey",
+      "address_zip": "34655",
+      "address_source_url": "https://www.centerstageyouththeatre.org/"
+    },
+    {
+      "name": "Divino ABA Services",
+      "url": "https://divinoabaservices.com/",
+      "location": "Hudson",
+      "areas": [
+        "Hudson"
+      ],
+      "category": "Pediatric Therapy",
+      "tags": [
+        "pediatric therapy"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "Divino ABA Services offers ABA therapy in Hudson.",
+      "street_address": "13911 Lakeshore Boulevard Suite 103",
+      "address_city": "Hudson",
+      "address_zip": "34667",
+      "address_source_url": "https://divinoabaservices.com/"
+    },
+    {
+      "name": "Ignite Dance Company",
+      "url": "https://www.ignitedancers.com/",
+      "location": "Port Richey",
+      "areas": [
+        "Port Richey"
+      ],
+      "category": "Dance",
+      "tags": [
+        "dance",
+        "art"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "Ignite Dance Company offers dance classes in Port Richey."
+    },
+    {
+      "name": "Joleen R. Fernald Pediatric Therapy Services",
+      "url": "https://www.joleenfernald.com/",
+      "location": "Trinity",
+      "areas": [
+        "Trinity"
+      ],
+      "category": "Pediatric Therapy",
+      "tags": [
+        "pediatric therapy"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "Joleen R. Fernald Pediatric Therapy Services offers pediatric therapy in Trinity.",
+      "street_address": "2144 Duck Slough Blvd, Suite 101",
+      "address_city": "Trinity",
+      "address_zip": "34655",
+      "address_source_url": "https://www.joleenfernald.com/"
+    },
+    {
+      "name": "Just Dance Academy",
+      "url": "https://www.jdaandco.com/",
+      "location": "Holiday",
+      "areas": [
+        "Holiday"
+      ],
+      "category": "Dance",
+      "tags": [
+        "dance"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "Just Dance Academy offers dance classes in Holiday."
+    },
+    {
+      "name": "New Port Richey Judo Jujitsu Dojo",
+      "url": "https://newportricheyjudo.com/kids-judo.html",
+      "location": "Hudson",
+      "areas": [
+        "Hudson"
+      ],
+      "category": "Sports & PE",
+      "tags": [
+        "sports"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "New Port Richey Judo Jujitsu Dojo offers sports and physical education programs in Hudson."
+    },
+    {
+      "name": "Out of Our Hands Gallery",
+      "url": "https://www.outofourhandsgallery.com/classes-events",
+      "location": "Pasco County",
+      "areas": [
+        "Pasco"
+      ],
+      "category": "Art & Enrichment",
+      "tags": [
+        "art"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "Out of Our Hands Gallery offers arts and enrichment classes in Pasco County."
+    },
+    {
+      "name": "Protential Sports",
+      "url": "https://protentialsports.com/",
+      "location": "Wesley Chapel",
+      "areas": [
+        "Wesley Chapel"
+      ],
+      "category": "Sports & PE",
+      "tags": [
+        "sports"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "Protential Sports offers sports and physical education programs in Wesley Chapel."
+    },
+    {
+      "name": "REConnections DIR Center",
+      "url": "https://www.recdircenter.com/",
+      "location": "Trinity",
+      "areas": [
+        "Trinity"
+      ],
+      "category": "Pediatric Therapy",
+      "tags": [
+        "music",
+        "speech therapy",
+        "occupational therapy"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "REConnections DIR Center offers music classes, speech therapy, and occupational therapy in Trinity.",
+      "street_address": "2144 Duck Slough Blvd, Suite 101",
+      "address_city": "Trinity",
+      "address_zip": "34655",
+      "address_source_url": "https://www.recdircenter.com/"
+    },
+    {
+      "name": "Richey Suncoast Theatre",
+      "url": "https://www.richeysuncoasttheatre.com/",
+      "location": "New Port Richey",
+      "areas": [
+        "New Port Richey"
+      ],
+      "category": "Music & Performing Arts",
+      "tags": [
+        "theatre",
+        "art"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "Richey Suncoast Theatre offers acting and theatre classes in New Port Richey.",
+      "street_address": "6237 Grand Boulevard",
+      "address_city": "New Port Richey",
+      "address_zip": "34652",
+      "address_source_url": "https://www.richeysuncoasttheatre.com/"
+    },
+    {
+      "name": "RL Martial Arts",
+      "url": "https://rlmartialarts.com/",
+      "location": "New Port Richey",
+      "areas": [
+        "New Port Richey"
+      ],
+      "category": "Martial Arts",
+      "tags": [
+        "martial arts",
+        "art"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "RL Martial Arts offers martial arts classes in New Port Richey."
+    },
+    {
+      "name": "Spellers Center Tampa",
+      "url": "https://www.spellers.com/tampa",
+      "location": "Trinity",
+      "areas": [
+        "Trinity"
+      ],
+      "category": "Pediatric Therapy",
+      "tags": [
+        "pediatric therapy"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "Spellers Center Tampa offers pediatric therapy services in Trinity."
+    },
+    {
+      "name": "Studio 7 Dance",
+      "url": "https://www.studio7dancellc.com/",
+      "location": "New Port Richey",
+      "areas": [
+        "New Port Richey"
+      ],
+      "category": "Dance",
+      "tags": [
+        "dance"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "Studio 7 Dance offers dance classes in New Port Richey.",
+      "street_address": "2325 Seven Springs Blvd",
+      "address_city": "New Port Richey",
+      "address_zip": "34655",
+      "address_source_url": "https://www.studio7dancellc.com/contact"
+    },
+    {
+      "name": "The Dance Company Trinity",
+      "url": "https://www.thedancecompanytrinity.com/",
+      "location": "New Port Richey",
+      "areas": [
+        "New Port Richey"
+      ],
+      "category": "Dance",
+      "tags": [
+        "dance"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "The Dance Company Trinity offers dance classes in New Port Richey.",
+      "street_address": "7813 Mitchell Boulevard",
+      "address_city": "New Port Richey",
+      "address_zip": "34655",
+      "address_source_url": "https://www.thedancecompanytrinity.com/"
+    },
+    {
+      "name": "The Forte School of Fine Arts",
+      "url": "https://theforteschool.org/",
+      "location": "New Port Richey",
+      "areas": [
+        "New Port Richey"
+      ],
+      "category": "Art & Enrichment",
+      "tags": [
+        "art"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "The Forte School of Fine Arts offers arts and enrichment classes in New Port Richey.",
+      "street_address": "6825 Trouble Creek Rd",
+      "address_city": "New Port Richey",
+      "address_zip": "34653",
+      "address_source_url": "https://theforteschool.org/"
+    },
+    {
+      "name": "Thrive Behavioral Solutions",
+      "url": "https://www.thrivebehavioralsolutions.com/",
+      "location": "Dade City",
+      "areas": [
+        "Dade City"
+      ],
+      "category": "Pediatric Therapy",
+      "tags": [
+        "pediatric therapy"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "Thrive Behavioral Solutions offers pediatric therapy services in Dade City.",
+      "street_address": "15048 14th Street",
+      "address_city": "Dade City",
+      "address_zip": "33523",
+      "address_source_url": "https://www.thrivebehavioralsolutions.com/"
+    },
+    {
+      "name": "Yes You Can Tutoring",
+      "url": "https://www.yesyoucantutoring.com/",
+      "location": "Dade City",
+      "areas": [
+        "Dade City"
+      ],
+      "category": "Academic Programs",
+      "tags": [
+        "tutoring"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "Yes You Can Tutoring offers tutoring in Dade City."
     }
   ],
   "coops": [

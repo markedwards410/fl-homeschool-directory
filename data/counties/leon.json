@@ -70,6 +70,174 @@
       "step_up": "not-stated",
       "step_up_note": "No Step Up statement was found on its directory listing. Confirm in EMA / directly.",
       "summary": "Sports-based physical education program for homeschool students in Tallahassee, hosted by Grappling House Wrestling Club. Classes generally serve ages 5–18 and meet Mondays 2–3 PM and Wednesdays 11 AM–12 PM, with monthly enrollment, drop-in attendance, and a free trial."
+    },
+    {
+      "name": "Area 15 Dance Studio",
+      "url": "https://www.area15dancestudio.com/",
+      "location": "Tallahassee",
+      "areas": [
+        "Tallahassee"
+      ],
+      "category": "Dance",
+      "tags": [
+        "dance"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "Area 15 Dance Studio offers dance classes in Tallahassee.",
+      "street_address": "6668 Thomasville Road, Suite 12",
+      "address_city": "Tallahassee",
+      "address_zip": "32312",
+      "address_source_url": "https://www.area15dancestudio.com/"
+    },
+    {
+      "name": "Artistry Dance Alliance",
+      "url": "https://www.artistrydancealliance.com/",
+      "location": "Tallahassee",
+      "areas": [
+        "Tallahassee"
+      ],
+      "category": "Dance",
+      "tags": [
+        "dance",
+        "art"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "Artistry Dance Alliance offers dance classes in Tallahassee.",
+      "street_address": "3360 Raymond Diehl Business Lane Road, Suite A",
+      "address_city": "Tallahassee",
+      "address_zip": "32308",
+      "address_source_url": "https://www.artistrydancealliance.com/contact"
+    },
+    {
+      "name": "Brush and Palette Art Classes",
+      "url": "https://www.brushandpalettestudio.com/youngartistsclasses",
+      "location": "Tallahassee",
+      "areas": [
+        "Tallahassee"
+      ],
+      "category": "Art & Enrichment",
+      "tags": [
+        "art"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "Brush and Palette Art Classes offers art classes in Tallahassee.",
+      "street_address": "1379 Timberlane Rd.",
+      "address_city": "Tallahassee",
+      "address_source_url": "https://www.brushandpalettestudio.com/youngartistsclasses"
+    },
+    {
+      "name": "Capital Speech & Language Therapy Services",
+      "url": "https://www.capitalspeechlanguagetherapy.com/",
+      "location": "Tallahassee",
+      "areas": [
+        "Tallahassee"
+      ],
+      "category": "Pediatric Therapy",
+      "tags": [
+        "speech therapy"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "Capital Speech & Language Therapy Services offers speech therapy in Tallahassee.",
+      "street_address": "2930 Capital Medical Blvd.",
+      "address_city": "Tallahassee",
+      "address_source_url": "https://www.capitalspeechlanguagetherapy.com/"
+    },
+    {
+      "name": "Grow Together Coaching",
+      "url": "https://www.growtogethercoaching.net/",
+      "location": "Tallahassee",
+      "areas": [
+        "Tallahassee"
+      ],
+      "category": "Pediatric Therapy",
+      "tags": [
+        "pediatric therapy"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "Grow Together Coaching offers pediatric therapy services in Tallahassee."
+    },
+    {
+      "name": "Homeschool Classroom",
+      "url": "https://www.homeschoolclassroom.net/",
+      "location": "Leon County",
+      "areas": [
+        "Leon"
+      ],
+      "category": "Academic Programs",
+      "tags": [
+        "homeschool"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "Homeschool Classroom offers homeschool programs in Leon County."
+    },
+    {
+      "name": "Killearn Lakes TaeKwonDo",
+      "url": "https://killearnlakestkd.com/",
+      "location": "Tallahassee",
+      "areas": [
+        "Tallahassee"
+      ],
+      "category": "Martial Arts",
+      "tags": [
+        "martial arts",
+        "art"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "Killearn Lakes TaeKwonDo offers taekwondo classes and martial arts classes in Tallahassee.",
+      "street_address": "6808 Thomasville Road Suite #107",
+      "address_city": "Tallahassee",
+      "address_zip": "32312",
+      "address_source_url": "https://killearnlakestkd.com/"
+    },
+    {
+      "name": "Moccasin Stables",
+      "url": "http://www.moccasinstablesllc.com/",
+      "location": "Tallahassee",
+      "areas": [
+        "Tallahassee"
+      ],
+      "category": "Sports & PE",
+      "tags": [
+        "sports"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "Moccasin Stables offers sports and physical education programs in Tallahassee.",
+      "street_address": "4406 Veterans Memorial Dr",
+      "address_city": "Tallahassee",
+      "address_zip": "32309",
+      "address_source_url": "http://www.moccasinstablesllc.com/"
+    },
+    {
+      "name": "North Florida Learning Center",
+      "url": "https://northfloridalearningcenter.com/",
+      "location": "Leon County",
+      "areas": [
+        "Leon"
+      ],
+      "category": "Academic Programs",
+      "tags": [
+        "homeschool"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "North Florida Learning Center offers academic programs for homeschool families in Leon County."
     }
   ],
   "coops": [

@@ -1,0 +1,346 @@
+{
+  "county": "lee",
+  "note": "Build-time geocodes for listings with a public street address. City-only, county-only, and PO box listings are not pinned.",
+  "counts": {
+    "total": 32,
+    "geocoded": 18,
+    "no_street": 13,
+    "dropped": 1,
+    "wrong_county": 0
+  },
+  "listings": {
+    "provider:full-steam-ahead-fort-myers-homeschool-program": {
+      "query": "1901 Brantley Rd #12, Ft. Myers, FL 33907",
+      "status": "geocoded",
+      "lat": 26.560978,
+      "lng": -81.874238,
+      "source": "census",
+      "match_quality": "exact",
+      "matched_address": "1901 BRANTLEY RD, FORT MYERS, FL, 33907",
+      "census_county": "Lee County",
+      "name": "Full STEAM Ahead – Fort Myers Homeschool Program",
+      "kind": "provider",
+      "location": "Fort Myers (1901 Brantley Rd #12, Ft. Myers, FL 33907)"
+    },
+    "provider:sylvan-learning-of-fort-myers-daytime-academic-homeschool-program": {
+      "name": "Sylvan Learning of Fort Myers – Daytime Academic Homeschool Program",
+      "kind": "provider",
+      "location": "Fort Myers; the page also lists Sylvan Learning of Estero/Bonita and Cape Coral",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "provider:gulf-coast-scholars-scholars-club": {
+      "query": "2930 Del Prado Blvd S, Cape Coral, FL 33904",
+      "status": "geocoded",
+      "lat": 26.597346,
+      "lng": -81.941727,
+      "source": "census",
+      "match_quality": "exact",
+      "matched_address": "2930 DEL PRADO BLVD S, CAPE CORAL, FL, 33904",
+      "census_county": "Lee County",
+      "name": "Gulf Coast Scholars – Scholars Club",
+      "kind": "provider",
+      "location": "Cape Coral (Homeschool Haven, 2930 Del Prado Blvd S, Suite D, Cape Coral, FL 33904)"
+    },
+    "provider:alliance-for-the-arts": {
+      "query": "10091 McGregor Blvd., Fort Myers, FL 33919",
+      "status": "geocoded",
+      "lat": 26.595076,
+      "lng": -81.89129,
+      "source": "census",
+      "match_quality": "exact",
+      "matched_address": "10091 MCGREGOR BLVD, FORT MYERS, FL, 33919",
+      "census_county": "Lee County",
+      "name": "Alliance for the Arts",
+      "kind": "provider",
+      "location": "Fort Myers"
+    },
+    "provider:angelic-academy-of-dance": {
+      "name": "Angelic Academy of Dance",
+      "kind": "provider",
+      "location": "Bonita Springs",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "provider:arise-and-shine-christian-academy": {
+      "query": "4461 Buckingham Rd., Fort Myers, FL 33905",
+      "status": "geocoded",
+      "lat": 26.679789,
+      "lng": -81.732064,
+      "source": "census",
+      "match_quality": "exact",
+      "matched_address": "4461 BUCKINGHAM RD, FORT MYERS, FL, 33905",
+      "census_county": "Lee County",
+      "name": "Arise and Shine Christian Academy",
+      "kind": "provider",
+      "location": "Fort Myers"
+    },
+    "provider:art-in-the-cape": {
+      "query": "1625 SE 47th Terrace Unit 2, Cape Coral, FL 33904",
+      "status": "geocoded",
+      "lat": 26.56379,
+      "lng": -81.943262,
+      "source": "census",
+      "match_quality": "exact",
+      "matched_address": "1625 SE 47TH TER, CAPE CORAL, FL, 33904",
+      "census_county": "Lee County",
+      "name": "Art in the Cape",
+      "kind": "provider",
+      "location": "Cape Coral"
+    },
+    "provider:cape-coral-art-league": {
+      "name": "Cape Coral Art League",
+      "kind": "provider",
+      "location": "Cape Coral",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "provider:cephas-institute": {
+      "query": "6431 Arc Way, Fort Myers, FL 33966",
+      "status": "geocoded",
+      "lat": 26.572948,
+      "lng": -81.847996,
+      "source": "census",
+      "match_quality": "exact",
+      "matched_address": "6431 ARC WAY, FORT MYERS, FL, 33966",
+      "census_county": "Lee County",
+      "name": "Cephas Institute",
+      "kind": "provider",
+      "location": "Fort Myers"
+    },
+    "provider:chatterbox-therapy-co": {
+      "name": "Chatterbox Therapy Co",
+      "kind": "provider",
+      "location": "Fort Myers",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "provider:coast-elite-gymnastics": {
+      "query": "6360 Arc Way, Fort Myers, FL 33966",
+      "status": "geocoded",
+      "lat": 26.572813,
+      "lng": -81.849262,
+      "source": "census",
+      "match_quality": "exact",
+      "matched_address": "6360 ARC WAY, FORT MYERS, FL, 33966",
+      "census_county": "Lee County",
+      "name": "Coast Elite Gymnastics",
+      "kind": "provider",
+      "location": "Fort Myers"
+    },
+    "provider:creative-arts-dance-center": {
+      "query": "9131 College Pkwy Suite 130, Fort Myers, FL 33919",
+      "status": "geocoded",
+      "lat": 26.556442,
+      "lng": -81.904626,
+      "source": "census",
+      "match_quality": "exact",
+      "matched_address": "9131 COLLEGE PKWY, FORT MYERS, FL, 33919",
+      "census_county": "Lee County",
+      "name": "Creative Arts Dance Center",
+      "kind": "provider",
+      "location": "Fort Myers"
+    },
+    "provider:crescent-kids-therapy": {
+      "name": "Crescent Kids Therapy",
+      "kind": "provider",
+      "location": "Fort Myers",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "provider:dance-dimensions-of-swfl": {
+      "query": "1925 NE 10th Terrace Unit 103, Cape Coral, FL 33909",
+      "status": "geocoded",
+      "lat": 26.672954,
+      "lng": -81.935544,
+      "source": "census",
+      "match_quality": "exact",
+      "matched_address": "1925 NE 10TH TER, CAPE CORAL, FL, 33909",
+      "census_county": "Lee County",
+      "name": "Dance Dimensions of SWFL",
+      "kind": "provider",
+      "location": "Cape Coral"
+    },
+    "provider:focus-therapy": {
+      "query": "4997 Royal Gulf Cir., Fort Myers, FL 33966",
+      "status": "geocoded",
+      "lat": 26.593898,
+      "lng": -81.814204,
+      "source": "census",
+      "match_quality": "exact",
+      "matched_address": "4997 ROYAL GULF CIR, FORT MYERS, FL, 33966",
+      "census_county": "Lee County",
+      "name": "FOCUS Therapy",
+      "kind": "provider",
+      "location": "Fort Myers"
+    },
+    "provider:gregory-ranch-homeschool-classes": {
+      "name": "Gregory Ranch Homeschool Classes",
+      "kind": "provider",
+      "location": "Lee County",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "provider:gulfshore-behavioral-health": {
+      "query": "1555 Matthew Drive, FL 33907",
+      "status": "geocoded",
+      "lat": 26.590005,
+      "lng": -81.881556,
+      "source": "census",
+      "match_quality": "exact",
+      "matched_address": "1555 MATTHEW DR, FORT MYERS, FL, 33907",
+      "census_county": "Lee County",
+      "name": "Gulfshore Behavioral Health",
+      "kind": "provider",
+      "location": "Lee County"
+    },
+    "provider:homeschool-rocks": {
+      "query": "13411 Shire Ln, Fort Myers, FL 33912",
+      "status": "geocoded",
+      "lat": 26.549644,
+      "lng": -81.818724,
+      "source": "census",
+      "match_quality": "exact",
+      "matched_address": "13411 SHIRE LN, FORT MYERS, FL, 33912",
+      "census_county": "Lee County",
+      "name": "Homeschool Rocks!",
+      "kind": "provider",
+      "location": "Fort Myers"
+    },
+    "provider:i-n-c-investigate-navigate-create": {
+      "query": "5330 Dana Road, Fort Myers, FL 33905",
+      "status": "geocoded",
+      "lat": 26.667978,
+      "lng": -81.715761,
+      "source": "census",
+      "match_quality": "exact",
+      "matched_address": "5330 DANA RD, FORT MYERS, FL, 33905",
+      "census_county": "Lee County",
+      "name": "I.N.C. Investigate, Navigate, Create",
+      "kind": "provider",
+      "location": "Fort Myers"
+    },
+    "provider:musikidz-piano-studio": {
+      "query": "2366 East Mall Drive, Fort Myers, FL 33901",
+      "status": "geocoded",
+      "lat": 26.599827,
+      "lng": -81.863575,
+      "source": "census",
+      "match_quality": "exact",
+      "matched_address": "2366 E MALL DR, FORT MYERS, FL, 33901",
+      "census_county": "Lee County",
+      "name": "MusiKidz Piano Studio",
+      "kind": "provider",
+      "location": "Fort Myers"
+    },
+    "provider:palm-tree-prep-academy-sullivan-education": {
+      "name": "Palm Tree Prep Academy (Sullivan Education)",
+      "kind": "provider",
+      "location": "Lee County",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "provider:shaker-s-acres": {
+      "name": "Shaker's Acres",
+      "kind": "provider",
+      "location": "Fort Myers",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "provider:shark-bite-gymnastics": {
+      "query": "307 SW 7th Pl, Cape Coral, FL 33991",
+      "status": "geocoded",
+      "lat": 26.643871,
+      "lng": -81.991108,
+      "source": "census",
+      "match_quality": "exact",
+      "matched_address": "307 SW 7TH PL, CAPE CORAL, FL, 33991",
+      "census_county": "Lee County",
+      "name": "Shark Bite Gymnastics",
+      "kind": "provider",
+      "location": "Cape Coral"
+    },
+    "provider:star-taekwondo-and-wellness-center": {
+      "name": "Star Taekwondo and Wellness Center",
+      "kind": "provider",
+      "location": "Lee County",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "provider:stepping-stone-kids-therapy": {
+      "name": "Stepping Stone Kids Therapy",
+      "kind": "provider",
+      "location": "Lee County",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "provider:swfl-stem-day-school": {
+      "name": "SWFL STEM Day School",
+      "kind": "provider",
+      "location": "Fort Myers",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "provider:the-belle-theatre": {
+      "query": "2708 Santa Barbara Blvd #135, FL 33914",
+      "status": "geocoded",
+      "lat": 26.602142,
+      "lng": -81.974426,
+      "source": "census",
+      "match_quality": "exact",
+      "matched_address": "2708 SANTA BARBARA BLVD N, CAPE CORAL, FL, 33914",
+      "census_county": "Lee County",
+      "name": "The Belle Theatre",
+      "kind": "provider",
+      "location": "Lee County"
+    },
+    "provider:whispering-oaks-farm": {
+      "query": "5330 Dana Rd, Fort Myers, FL",
+      "status": "geocoded",
+      "lat": 26.667978,
+      "lng": -81.715761,
+      "source": "census",
+      "match_quality": "exact",
+      "matched_address": "5330 DANA RD, FORT MYERS, FL, 33905",
+      "census_county": "Lee County",
+      "name": "Whispering Oaks Farm",
+      "kind": "provider",
+      "location": "Fort Myers"
+    },
+    "coop:christian-home-educators-of-southwest-florida-chesf": {
+      "name": "Christian Home Educators of Southwest Florida (CHESF)",
+      "kind": "coop",
+      "location": "Estero (FL 33928)",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "coop:heart-and-home-christian-homeschoolers": {
+      "name": "Heart and Home Christian Homeschoolers",
+      "kind": "coop",
+      "location": "Cape Coral (FL 33990)",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "coop:relevance-community-homeschool-ministries-co-op": {
+      "query": "13421 Griffin Drive, Fort Myers, FL 33913",
+      "status": "dropped",
+      "reason": "no-match",
+      "name": "Relevance Community Homeschool Ministries Co-op",
+      "kind": "coop",
+      "location": "Fort Myers (13421 Griffin Drive, Fort Myers, FL 33913)"
+    },
+    "coop:vibrant-minds-learning-collective": {
+      "query": "2415 Grand Ave, Fort Myers, FL 33916",
+      "status": "geocoded",
+      "lat": 26.632569,
+      "lng": -81.870403,
+      "source": "census",
+      "match_quality": "exact",
+      "matched_address": "2415 GRAND AVE, FORT MYERS, FL, 33901",
+      "census_county": "Lee County",
+      "name": "Vibrant Minds Learning Collective",
+      "kind": "coop",
+      "location": "Fort Myers (2415 Grand Ave, Fort Myers, FL 33916)"
+    }
+  }
+}

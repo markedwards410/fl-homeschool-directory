@@ -34,6 +34,153 @@
       "step_up": "not-stated",
       "step_up_note": "No Step Up For Students statement found on its Fernandina page (the “PEP” in its name refers to Providence Extension Program, not the Step Up scholarship).",
       "summary": "Classical, Christ-centered homeschool extension program that partners with parents during the teen years, meeting Tuesdays and Thursdays at Amelia Baptist Church in Fernandina Beach, with a new PEP Prep program for 6th grade."
+    },
+    {
+      "name": "A Learning Lifestyle",
+      "url": "https://www.alearninglifestyle.com/",
+      "location": "Yulee",
+      "areas": [
+        "Yulee"
+      ],
+      "category": "Academic Programs",
+      "tags": [
+        "homeschool"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "A Learning Lifestyle offers academic programs for homeschool families in Yulee."
+    },
+    {
+      "name": "Amelia Art Studio",
+      "url": "https://www.ameliaartstudio.com/",
+      "location": "Fernandina Beach",
+      "areas": [
+        "Fernandina Beach"
+      ],
+      "category": "Art & Enrichment",
+      "tags": [
+        "art"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "Amelia Art Studio offers art classes in Fernandina Beach.",
+      "street_address": "26 South 5th Street",
+      "address_city": "Fernandina Beach",
+      "address_zip": "32034",
+      "address_source_url": "https://www.ameliaartstudio.com/contact-us/"
+    },
+    {
+      "name": "Belle Haven Equestrian Academy",
+      "url": "https://www.bellehavenequestrian.com/",
+      "location": "Yulee",
+      "areas": [
+        "Yulee"
+      ],
+      "category": "Sports & PE",
+      "tags": [
+        "horseback riding"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "Belle Haven Equestrian Academy offers horseback riding lessons in Yulee."
+    },
+    {
+      "name": "Breakthroughs of North Florida",
+      "url": "https://www.breakthroughsnf.com/home",
+      "location": "Nassau County",
+      "areas": [
+        "Nassau"
+      ],
+      "category": "Academic Programs",
+      "tags": [
+        "homeschool"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "Breakthroughs of North Florida offers academic programs for homeschool families in Nassau County."
+    },
+    {
+      "name": "Gracie Fernandina",
+      "url": "https://graciefernandina.com/",
+      "location": "Yulee",
+      "areas": [
+        "Yulee"
+      ],
+      "category": "Martial Arts",
+      "tags": [
+        "martial arts",
+        "art",
+        "sports"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "Gracie Fernandina offers martial arts classes in Yulee.",
+      "street_address": "463155 SR-200, #10",
+      "address_city": "Yulee",
+      "address_zip": "32097",
+      "address_source_url": "https://graciefernandina.com/"
+    },
+    {
+      "name": "Island Art Association",
+      "url": "https://www.islandart.org/classes-and-workshops",
+      "location": "Fernandina Beach",
+      "areas": [
+        "Fernandina Beach"
+      ],
+      "category": "Art & Enrichment",
+      "tags": [
+        "art"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "Island Art Association offers art classes in Fernandina Beach.",
+      "street_address": "18 N 2nd St",
+      "address_city": "Fernandina Beach",
+      "address_zip": "32034",
+      "address_source_url": "https://www.islandart.org/classes-and-workshops"
+    },
+    {
+      "name": "Liv Literacy",
+      "url": "https://livliteracy.com/",
+      "location": "Nassau County",
+      "areas": [
+        "Nassau"
+      ],
+      "category": "Academic Programs",
+      "tags": [
+        "academic programs"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "Liv Literacy offers reading support in Nassau County."
+    },
+    {
+      "name": "Prince Equestrian Sports",
+      "url": "https://www.princeequestrian.com/",
+      "location": "Hilliard",
+      "areas": [
+        "Hilliard"
+      ],
+      "category": "Sports & PE",
+      "tags": [
+        "horseback riding",
+        "sports"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "Prince Equestrian Sports offers horseback riding lessons in Hilliard.",
+      "street_address": "57322 Foxhaven Lane",
+      "address_city": "Hilliard",
+      "address_zip": "32046",
+      "address_source_url": "https://www.princeequestrian.com/"
     }
   ],
   "coops": [

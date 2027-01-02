@@ -18,7 +18,138 @@
       ]
     ]
   },
-  "providers": [],
+  "providers": [
+    {
+      "name": "Anchor Language and Literacy",
+      "url": "https://www.anchorlanguageandliteracy.com/",
+      "location": "Inverness",
+      "areas": [
+        "Inverness"
+      ],
+      "category": "Pediatric Therapy",
+      "tags": [
+        "speech therapy"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "Anchor Language and Literacy offers speech therapy in Inverness."
+    },
+    {
+      "name": "Center Stage Dance Academy",
+      "url": "https://www.csdacademy.com/",
+      "location": "Crystal River",
+      "areas": [
+        "Crystal River"
+      ],
+      "category": "Dance",
+      "tags": [
+        "dance"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "Center Stage Dance Academy offers dance classes in Crystal River.",
+      "street_address": "1925 Southeast US Highway 19",
+      "address_city": "Crystal River",
+      "address_zip": "34429",
+      "address_source_url": "https://www.csdacademy.com/"
+    },
+    {
+      "name": "Chatterbox Speech and Language Therapy",
+      "url": "https://chatterbox-speech.com/",
+      "location": "Citrus County",
+      "areas": [
+        "Citrus"
+      ],
+      "category": "Pediatric Therapy",
+      "tags": [
+        "speech therapy"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "Chatterbox Speech and Language Therapy provides pediatric speech therapy in Citrus County, including language development, speech clarity, feeding therapy, literacy support, and AAC."
+    },
+    {
+      "name": "Citrus Youth Educational Symphonic Orchestra",
+      "url": "https://www.service-life.com/2074/custom/38331",
+      "location": "Inverness",
+      "areas": [
+        "Inverness"
+      ],
+      "category": "Music & Performing Arts",
+      "tags": [
+        "music",
+        "art"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "Citrus Youth Educational Symphonic Orchestra offers music and performing arts classes in Inverness.",
+      "street_address": "550 Pleasant Grove Rd",
+      "address_city": "Inverness",
+      "address_zip": "34452",
+      "address_source_url": "https://www.service-life.com/2074/custom/38331"
+    },
+    {
+      "name": "School of Dance Arts",
+      "url": "https://www.schofdancearts.com/",
+      "location": "Lecanto",
+      "areas": [
+        "Lecanto"
+      ],
+      "category": "Dance",
+      "tags": [
+        "dance",
+        "art"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "School of Dance Arts offers dance classes in Lecanto.",
+      "street_address": "581 E Gulf to Lake Hwy",
+      "address_city": "Lecanto",
+      "address_zip": "34461",
+      "address_source_url": "https://www.schofdancearts.com/"
+    },
+    {
+      "name": "Sharper Image Performance Dance Studio",
+      "url": "https://www.sharperimagedance.com/",
+      "location": "Crystal River",
+      "areas": [
+        "Crystal River"
+      ],
+      "category": "Dance",
+      "tags": [
+        "dance"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "Sharper Image Performance Dance Studio offers dance classes in Crystal River.",
+      "street_address": "6621 W. Gulf to Lake Hwy.",
+      "address_city": "Crystal River",
+      "address_zip": "34429",
+      "address_source_url": "https://www.sharperimagedance.com/contact-us"
+    },
+    {
+      "name": "Wilder Roots Gathering Grove",
+      "url": "https://www.wilderrootsgatheringgrove.com/",
+      "location": "Citrus County",
+      "areas": [
+        "Citrus"
+      ],
+      "category": "Academic Programs",
+      "tags": [
+        "homeschool"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "Wilder Roots Gathering Grove offers academic programs for homeschool families in Citrus County."
+    }
+  ],
   "coops": [
     {
       "name": "Gulf Coast Manatees Homeschool Group (GCMHG)",

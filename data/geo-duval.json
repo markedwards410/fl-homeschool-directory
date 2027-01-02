@@ -1,0 +1,306 @@
+{
+  "county": "duval",
+  "note": "Build-time geocodes for listings with a public street address. City-only, county-only, and PO box listings are not pinned.",
+  "counts": {
+    "total": 29,
+    "geocoded": 15,
+    "no_street": 14,
+    "dropped": 0,
+    "wrong_county": 0
+  },
+  "listings": {
+    "provider:our-homeroom-jax": {
+      "query": "4421 Linn Street, Jacksonville, FL 32206",
+      "status": "geocoded",
+      "lat": 30.367196,
+      "lng": -81.635776,
+      "source": "census",
+      "match_quality": "exact",
+      "matched_address": "4421 LINN ST, JACKSONVILLE, FL, 32206",
+      "census_county": "Duval County",
+      "name": "Our Homeroom Jax",
+      "kind": "provider",
+      "location": "Jacksonville (4421 Linn Street, Jacksonville FL 32206)"
+    },
+    "provider:mrs-tracy-s-tutoring-services-llc": {
+      "name": "Mrs. Tracy's Tutoring Services, LLC",
+      "kind": "provider",
+      "location": "Jacksonville (Florida 32218); in-person areas include Jacksonville's Southside, Arlington, Oceanway, Airport area, and Jax Beaches/Mayport",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "provider:atlantic-beach-arts-market": {
+      "query": "1805 Mayport Road, Atlantic Beach, FL",
+      "status": "geocoded",
+      "lat": 30.33772,
+      "lng": -81.413838,
+      "source": "census",
+      "match_quality": "exact",
+      "matched_address": "1805 MAYPORT RD, ATLANTIC BEACH, FL, 32233",
+      "census_county": "Duval County",
+      "name": "Atlantic Beach Arts Market",
+      "kind": "provider",
+      "location": "Atlantic Beach"
+    },
+    "provider:beacon-pediatric-behavioral-health": {
+      "name": "Beacon Pediatric Behavioral Health",
+      "kind": "provider",
+      "location": "Duval County",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "provider:bloom-behavioral-solutions": {
+      "query": "997 Atlantic Blvd, Atlantic Beach, FL 32233",
+      "status": "geocoded",
+      "lat": 30.324459,
+      "lng": -81.41624,
+      "source": "census",
+      "match_quality": "exact",
+      "matched_address": "997 ATLANTIC BLVD, ATLANTIC BEACH, FL, 32233",
+      "census_county": "Duval County",
+      "name": "Bloom Behavioral Solutions",
+      "kind": "provider",
+      "location": "Atlantic Beach"
+    },
+    "provider:bloom-grow-play": {
+      "name": "Bloom Grow Play",
+      "kind": "provider",
+      "location": "Jacksonville",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "provider:brightstone-therapy": {
+      "name": "Brightstone Therapy",
+      "kind": "provider",
+      "location": "Duval County",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "provider:champion-robotics-academy": {
+      "query": "6100 Greenland Rd, Suite 404, Jacksonville, FL 32258",
+      "status": "geocoded",
+      "lat": 30.16178,
+      "lng": -81.547301,
+      "source": "census",
+      "match_quality": "exact",
+      "matched_address": "6100 GREENLAND RD, JACKSONVILLE, FL, 32258",
+      "census_county": "Duval County",
+      "name": "Champion Robotics Academy",
+      "kind": "provider",
+      "location": "Jacksonville"
+    },
+    "provider:gradegrower-tutoring": {
+      "name": "GradeGrower Tutoring",
+      "kind": "provider",
+      "location": "Duval County",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "provider:greenlight-theatre-company": {
+      "query": "8021 Philips Highway, Jacksonville, FL 32256",
+      "status": "geocoded",
+      "lat": 30.224207,
+      "lng": -81.587643,
+      "source": "census",
+      "match_quality": "exact",
+      "matched_address": "8021 PHILIPS HWY, JACKSONVILLE, FL, 32256",
+      "census_county": "Duval County",
+      "name": "Greenlight Theatre Company",
+      "kind": "provider",
+      "location": "Jacksonville"
+    },
+    "provider:growing-wings-therapy": {
+      "name": "Growing Wings Therapy",
+      "kind": "provider",
+      "location": "Duval County",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "provider:jacksonville-school-of-music": {
+      "query": "12192 Beach Blvd., Jacksonville, FL 32246",
+      "status": "geocoded",
+      "lat": 30.287164,
+      "lng": -81.49728,
+      "source": "census",
+      "match_quality": "exact",
+      "matched_address": "12192 BEACH BLVD, JACKSONVILLE, FL, 32246",
+      "census_county": "Duval County",
+      "name": "Jacksonville School of Music",
+      "kind": "provider",
+      "location": "Jacksonville"
+    },
+    "provider:kids-can-code-jax": {
+      "name": "Kids Can Code Jax",
+      "kind": "provider",
+      "location": "Duval County",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "provider:little-bits-of-learning": {
+      "name": "Little Bits of Learning",
+      "kind": "provider",
+      "location": "Jacksonville",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "provider:mentality-martial-arts": {
+      "name": "Mentality Martial Arts",
+      "kind": "provider",
+      "location": "Duval County",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "provider:mini-miii-prep": {
+      "query": "2294 Edison Avenue, Jacksonville, FL 32204",
+      "status": "geocoded",
+      "lat": 30.322869,
+      "lng": -81.689072,
+      "source": "census",
+      "match_quality": "exact",
+      "matched_address": "2294 EDISON AVE, JACKSONVILLE, FL, 32204",
+      "census_county": "Duval County",
+      "name": "Mini MIII Prep",
+      "kind": "provider",
+      "location": "Jacksonville"
+    },
+    "provider:my-tutor-connections": {
+      "query": "2919 Bernice Court, Jacksonville, FL 32257",
+      "status": "geocoded",
+      "lat": 30.19544,
+      "lng": -81.629971,
+      "source": "census",
+      "match_quality": "exact",
+      "matched_address": "2919 BERNICE CT, JACKSONVILLE, FL, 32257",
+      "census_county": "Duval County",
+      "name": "My Tutor Connections",
+      "kind": "provider",
+      "location": "Jacksonville"
+    },
+    "provider:north-florida-gymnastics": {
+      "query": "11653 Central Parkway, Suite 212, Jacksonville, FL 32224",
+      "status": "geocoded",
+      "lat": 30.281742,
+      "lng": -81.516827,
+      "source": "census",
+      "match_quality": "exact",
+      "matched_address": "11653 CENTRAL PKWY, JACKSONVILLE, FL, 32224",
+      "census_county": "Duval County",
+      "name": "North Florida Gymnastics",
+      "kind": "provider",
+      "location": "Jacksonville"
+    },
+    "provider:panther-tae-kwon-do": {
+      "query": "6855 Wilson Boulevard, Jacksonville, FL 32210",
+      "status": "geocoded",
+      "lat": 30.270158,
+      "lng": -81.755859,
+      "source": "census",
+      "match_quality": "exact",
+      "matched_address": "6855 WILSON BLVD, JACKSONVILLE, FL, 32210",
+      "census_county": "Duval County",
+      "name": "Panther Tae Kwon Do",
+      "kind": "provider",
+      "location": "Jacksonville"
+    },
+    "provider:proactive-life-skills": {
+      "query": "13121 Atlantic Boulevard, Suite 200, Jacksonville, FL 32225",
+      "status": "geocoded",
+      "lat": 30.319933,
+      "lng": -81.464165,
+      "source": "census",
+      "match_quality": "exact",
+      "matched_address": "13121 ATLANTIC BLVD, JACKSONVILLE, FL, 32225",
+      "census_county": "Duval County",
+      "name": "Proactive Life Skills",
+      "kind": "provider",
+      "location": "Jacksonville"
+    },
+    "provider:swimming-safari-swim-school": {
+      "query": "4775 Windsor Commons Court, Jacksonville, FL 32224",
+      "status": "geocoded",
+      "lat": 30.254046,
+      "lng": -81.465161,
+      "source": "census",
+      "match_quality": "exact",
+      "matched_address": "4775 WINDSOR COMMONS CT, JACKSONVILLE, FL, 32224",
+      "census_county": "Duval County",
+      "name": "Swimming Safari Swim School",
+      "kind": "provider",
+      "location": "Jacksonville"
+    },
+    "provider:the-art-garage": {
+      "name": "The Art Garage",
+      "kind": "provider",
+      "location": "Duval County",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "provider:the-performance-academy-jax-tpa": {
+      "query": "3674 Beach Blvd., Jacksonville, FL",
+      "status": "geocoded",
+      "lat": 30.301383,
+      "lng": -81.62587,
+      "source": "census",
+      "match_quality": "exact",
+      "matched_address": "3674 BEACH BLVD, JACKSONVILLE, FL, 32207",
+      "census_county": "Duval County",
+      "name": "The Performance Academy (Jax TPA)",
+      "kind": "provider",
+      "location": "Jacksonville"
+    },
+    "provider:tnt-homeschool-gymnastics": {
+      "query": "2683 St Johns Bluff Rd S, Jacksonville, FL",
+      "status": "geocoded",
+      "lat": 30.298295,
+      "lng": -81.525802,
+      "source": "census",
+      "match_quality": "exact",
+      "matched_address": "2683 SAINT JOHNS BLUFF RD S, JACKSONVILLE, FL, 32246",
+      "census_county": "Duval County",
+      "name": "TNT Homeschool Gymnastics",
+      "kind": "provider",
+      "location": "Jacksonville"
+    },
+    "coop:the-vine-homeschooling-co-op": {
+      "name": "The Vine Homeschooling Co-op",
+      "kind": "coop",
+      "location": "Jacksonville",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "coop:crosspointe-co-op": {
+      "name": "CrossPointe Co-op",
+      "kind": "coop",
+      "location": "Jacksonville",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "coop:free-range-learning-cooperative-frlc": {
+      "name": "Free Range Learning Cooperative (FRLC)",
+      "kind": "coop",
+      "location": "Jacksonville",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "coop:jacksonville-homeschool-community-jhc": {
+      "name": "Jacksonville Homeschool Community (JHC)",
+      "kind": "coop",
+      "location": "Northeast Florida (Duval, Clay, St. Johns, Nassau)",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "coop:living-waters-homeschool-group": {
+      "query": "4274 Herschel St, FL",
+      "status": "geocoded",
+      "lat": 30.283795,
+      "lng": -81.713557,
+      "source": "census",
+      "match_quality": "exact",
+      "matched_address": "4274 HERSCHEL ST, JACKSONVILLE, FL, 32210",
+      "census_county": "Duval County",
+      "name": "Living Waters Homeschool Group",
+      "kind": "coop",
+      "location": "Jacksonville Westside (meets at Be The Light Dance Studio, 4274 Herschel St)"
+    }
+  }
+}

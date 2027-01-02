@@ -72,6 +72,222 @@
       "step_up": "not-stated",
       "step_up_note": "No Step Up statement was found on its FPEA listing. Confirm in EMA / directly.",
       "summary": "Full-time facility supporting homeschool families. This community-driven, ministerial nonprofit resource center offers students field trips, special events, tutoring, and hands-on education, and offers parents portfolio checks, assessments, and Bible studies."
+    },
+    {
+      "name": "Art in Motion Conservatory of Dance",
+      "url": "https://www.artinmotionconservatoryofdance.com/",
+      "location": "Marion County",
+      "areas": [
+        "Marion"
+      ],
+      "category": "Dance",
+      "tags": [
+        "dance",
+        "art"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "Art in Motion Conservatory of Dance offers dance classes and art classes in Marion County."
+    },
+    {
+      "name": "Christian Homeschool Education Center",
+      "url": "https://www.ourhomeschool.org/",
+      "location": "Ocala",
+      "areas": [
+        "Ocala"
+      ],
+      "category": "Academic Programs",
+      "tags": [
+        "homeschool"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "Christian Homeschool Education Center offers homeschool programs in Ocala."
+    },
+    {
+      "name": "Empowered ATA Martial Arts",
+      "url": "https://empoweredata.com/",
+      "location": "Marion County",
+      "areas": [
+        "Marion"
+      ],
+      "category": "Martial Arts",
+      "tags": [
+        "martial arts",
+        "art"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "Empowered ATA Martial Arts offers martial arts classes in Marion County.",
+      "street_address": "20372 E Pennsylvania Ave # H",
+      "address_zip": "34432",
+      "address_source_url": "https://empoweredata.com/"
+    },
+    {
+      "name": "Grace'full Gymnastics",
+      "url": "https://gracefulgymnasticsocala.website2.me/",
+      "location": "Ocala",
+      "areas": [
+        "Ocala"
+      ],
+      "category": "Sports & PE",
+      "tags": [
+        "gymnastics"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "Grace'full Gymnastics offers gymnastics classes in Ocala.",
+      "street_address": "4330 se 53rd ave",
+      "address_city": "Ocala",
+      "address_zip": "34480",
+      "address_source_url": "https://gracefulgymnasticsocala.website2.me/"
+    },
+    {
+      "name": "Legacy in Motion Dance Center",
+      "url": "https://hsdocala.com/",
+      "location": "Ocala",
+      "areas": [
+        "Ocala"
+      ],
+      "category": "Dance",
+      "tags": [
+        "dance"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "Legacy in Motion Dance Center offers dance classes in Ocala.",
+      "street_address": "5741 S Pine Avenue, Bldg 7",
+      "address_city": "Ocala",
+      "address_zip": "34480",
+      "address_source_url": "https://hsdocala.com/"
+    },
+    {
+      "name": "Lighthouse Homeschool Education Center",
+      "url": "https://www.oslighthousekids.org/",
+      "location": "Marion County",
+      "areas": [
+        "Marion"
+      ],
+      "category": "Academic Programs",
+      "tags": [
+        "homeschool"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "Lighthouse Homeschool Education Center offers homeschool programs and a microschool program in Marion County."
+    },
+    {
+      "name": "Milestones in Motion Therapy Gym",
+      "url": "https://milestonesinmotionocala.com/",
+      "location": "Ocala",
+      "areas": [
+        "Ocala"
+      ],
+      "category": "Pediatric Therapy",
+      "tags": [
+        "occupational therapy"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "Milestones in Motion Therapy Gym offers occupational therapy in Ocala."
+    },
+    {
+      "name": "Olivet Learning and Advocacy Center",
+      "url": "https://www.olivetlearningandadvocacy.org/",
+      "location": "Ocala",
+      "areas": [
+        "Ocala"
+      ],
+      "category": "Pediatric Therapy",
+      "tags": [
+        "pediatric therapy"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "Olivet Learning and Advocacy Center offers pediatric therapy services in Ocala.",
+      "street_address": "1515 E Silver Springs BLVD, STE 219",
+      "address_city": "Ocala",
+      "address_zip": "34470",
+      "address_source_url": "https://www.olivetlearningandadvocacy.org/"
+    },
+    {
+      "name": "Rainbow Springs Art",
+      "url": "https://www.rainbowspringsart.com:443/",
+      "location": "Dunnellon",
+      "areas": [
+        "Dunnellon"
+      ],
+      "category": "Art & Enrichment",
+      "tags": [
+        "art"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "Rainbow Springs Art offers art classes in Dunnellon.",
+      "street_address": "20826 Walnut St",
+      "address_city": "Dunnellon",
+      "address_zip": "34431",
+      "address_source_url": "https://www.rainbowspringsart.com:443/store/contact"
+    },
+    {
+      "name": "Skate Mania",
+      "url": "https://skatemania.fun/",
+      "location": "Ocala",
+      "areas": [
+        "Ocala"
+      ],
+      "category": "Sports & PE",
+      "tags": [
+        "sports"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "Skate Mania offers sports and physical education programs in Ocala.",
+      "street_address": "5461 SE Maricamp Rd",
+      "address_city": "Ocala",
+      "address_source_url": "https://skatemania.fun/"
+    },
+    {
+      "name": "Stable Life Farm",
+      "url": "https://slfsilversprings.wixsite.com/stable-life-farm/riding-lessons",
+      "location": "Marion County",
+      "areas": [
+        "Marion"
+      ],
+      "category": "Sports & PE",
+      "tags": [
+        "horseback riding"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "Stable Life Farm offers horseback riding lessons in Marion County."
+    },
+    {
+      "name": "The Morris Center",
+      "url": "https://themorriscenter.com/",
+      "location": "Marion County",
+      "areas": [
+        "Marion"
+      ],
+      "category": "Pediatric Therapy",
+      "tags": [
+        "pediatric therapy"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "The Morris Center offers pediatric therapy services in Marion County."
     }
   ],
   "coops": [

@@ -71,6 +71,171 @@
       "step_up": "accepted",
       "step_up_note": "Its site says families at PRCA “are currently being reimbursed who are specifically participating in the PEP and UA programs,” adding “We are not a direct-pay organization.”",
       "summary": "Classical Christian academy in Pensacola providing education rooted in Christ for K–8th grade, now accepting applications for the 2026–27 academic year. Families in the PEP and UA programs report being reimbursed for its services."
+    },
+    {
+      "name": "Center for Pediatric Rehabilitation (Therapy Solutions for Kids)",
+      "url": "https://www.therapysolutionsforkids.com/provider/center-for-pediatric-rehabilitation-inc-fl-32504",
+      "location": "Pensacola",
+      "areas": [
+        "Pensacola"
+      ],
+      "category": "Pediatric Therapy",
+      "tags": [
+        "pediatric therapy"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "Center for Pediatric Rehabilitation (Therapy Solutions for Kids) offers pediatric therapy in Pensacola."
+    },
+    {
+      "name": "Children's Art Classes - Pensacola",
+      "url": "https://fl-pensacola.childrensartclasses.com/",
+      "location": "Pensacola",
+      "areas": [
+        "Pensacola"
+      ],
+      "category": "Art & Enrichment",
+      "tags": [
+        "art"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "Children's Art Classes - Pensacola offers art classes in Pensacola."
+    },
+    {
+      "name": "First City Art Center - ART LAB",
+      "url": "https://firstcityart.org/product/thursday-afternoon-art-lab/",
+      "location": "Pensacola",
+      "areas": [
+        "Pensacola"
+      ],
+      "category": "Art & Enrichment",
+      "tags": [
+        "art"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "First City Art Center - ART LAB offers art classes in Pensacola.",
+      "street_address": "1060 N. Guillemard St.",
+      "address_city": "Pensacola",
+      "address_zip": "32501",
+      "address_source_url": "https://firstcityart.org/product/thursday-afternoon-art-lab/"
+    },
+    {
+      "name": "Gulf Coast Speech Language",
+      "url": "https://www.gulfcoastspeechpensacola.com/",
+      "location": "Pensacola",
+      "areas": [
+        "Pensacola"
+      ],
+      "category": "Pediatric Therapy",
+      "tags": [
+        "speech therapy"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "Gulf Coast Speech Language offers speech therapy in Pensacola.",
+      "street_address": "5972 DAHOON DR",
+      "address_city": "Pensacola",
+      "address_zip": "32526",
+      "address_source_url": "https://www.gulfcoastspeechpensacola.com/"
+    },
+    {
+      "name": "Lindsey Torgersen Speech Therapy",
+      "url": "https://ltspeechtherapy.com/",
+      "location": "Pensacola",
+      "areas": [
+        "Pensacola"
+      ],
+      "category": "Pediatric Therapy",
+      "tags": [
+        "speech therapy"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "Lindsey Torgersen Speech Therapy offers speech therapy in Pensacola."
+    },
+    {
+      "name": "Pensacola Children's Chorus (PCC Studio)",
+      "url": "https://www.pensacolasings.org/studio",
+      "location": "Pensacola",
+      "areas": [
+        "Pensacola"
+      ],
+      "category": "Music & Performing Arts",
+      "tags": [
+        "music",
+        "art"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "Pensacola Children's Chorus (PCC Studio) offers music and performing arts classes in Pensacola.",
+      "street_address": "46 East Chase Street",
+      "address_city": "Pensacola",
+      "address_zip": "32502",
+      "address_source_url": "https://www.pensacolasings.org/studio"
+    },
+    {
+      "name": "Rising Minds Learning",
+      "url": "https://risingmindscollective.com/tutoring",
+      "location": "Pensacola",
+      "areas": [
+        "Pensacola"
+      ],
+      "category": "Academic Programs",
+      "tags": [
+        "tutoring"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "Rising Minds Learning offers tutoring in Pensacola.",
+      "street_address": "29 E Wright Street",
+      "address_city": "Pensacola",
+      "address_source_url": "https://risingmindscollective.com/tutoring"
+    },
+    {
+      "name": "Turning Tides Speech Therapy",
+      "url": "https://www.turningtidesintegrated.com/",
+      "location": "Escambia County",
+      "areas": [
+        "Escambia"
+      ],
+      "category": "Pediatric Therapy",
+      "tags": [
+        "speech therapy"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "Turning Tides Speech Therapy offers speech therapy in Escambia County."
+    },
+    {
+      "name": "West End Martial Arts",
+      "url": "https://westendmartialarts.com/",
+      "location": "Pensacola",
+      "areas": [
+        "Pensacola"
+      ],
+      "category": "Martial Arts",
+      "tags": [
+        "martial arts",
+        "art"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "West End Martial Arts offers martial arts classes in Pensacola.",
+      "street_address": "3890 Durango rd.",
+      "address_city": "Pensacola",
+      "address_zip": "32504",
+      "address_source_url": "https://westendmartialarts.com/"
     }
   ],
   "coops": [

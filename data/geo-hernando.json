@@ -1,0 +1,153 @@
+{
+  "county": "hernando",
+  "note": "Build-time geocodes for listings with a public street address. City-only, county-only, and PO box listings are not pinned.",
+  "counts": {
+    "total": 13,
+    "geocoded": 7,
+    "no_street": 5,
+    "dropped": 1,
+    "wrong_county": 1
+  },
+  "listings": {
+    "provider:palmetto-pine-arts-and-learning-community": {
+      "name": "Palmetto + Pine Arts and Learning Community",
+      "kind": "provider",
+      "location": "Brooksville, FL",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "provider:all-star-speech": {
+      "query": "12601 Spring Hill Dr., Spring Hill, FL 34609",
+      "status": "geocoded",
+      "lat": 28.465908,
+      "lng": -82.513631,
+      "source": "census",
+      "match_quality": "exact",
+      "matched_address": "12601 SPRING HILL DR, SPRING HILL, FL, 34609",
+      "census_county": "Hernando County",
+      "name": "All-Star Speech",
+      "kind": "provider",
+      "location": "Spring Hill"
+    },
+    "provider:erin-s-danceworks": {
+      "query": "3013 Landover Blvd., Spring Hill, FL 34608",
+      "status": "geocoded",
+      "lat": 28.48337,
+      "lng": -82.545829,
+      "source": "census",
+      "match_quality": "exact",
+      "matched_address": "3013 LANDOVER BLVD, SPRING HILL, FL, 34608",
+      "census_county": "Hernando County",
+      "name": "Erin's Danceworks",
+      "kind": "provider",
+      "location": "Spring Hill"
+    },
+    "provider:infinity-aba": {
+      "query": "10483 Heley St, Spring Hill, FL 34608",
+      "status": "geocoded",
+      "lat": 28.487924,
+      "lng": -82.544455,
+      "source": "census",
+      "match_quality": "exact",
+      "matched_address": "10483 HELEY RD, SPRING HILL, FL, 34608",
+      "census_county": "Hernando County",
+      "name": "Infinity ABA",
+      "kind": "provider",
+      "location": "Spring Hill"
+    },
+    "provider:jaynes-dance-academy": {
+      "name": "Jaynes Dance Academy",
+      "kind": "provider",
+      "location": "Hernando County",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "provider:live-oak-theatre-company": {
+      "name": "Live Oak Theatre Company",
+      "kind": "provider",
+      "location": "Hernando County",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "provider:stir-up-the-gift-talent-studio": {
+      "query": "3321 Princeton Road, Brooksville, FL",
+      "status": "geocoded",
+      "lat": 28.482046,
+      "lng": -82.448912,
+      "source": "census",
+      "match_quality": "exact",
+      "matched_address": "3321 PRINCETON RD, BROOKSVILLE, FL, 34604",
+      "census_county": "Hernando County",
+      "name": "Stir Up The Gift Talent Studio",
+      "kind": "provider",
+      "location": "Brooksville"
+    },
+    "provider:the-artist-s-realm": {
+      "query": "9 North Georgia Avenue, Brooksville, FL 34601",
+      "status": "geocoded",
+      "lat": 28.555554,
+      "lng": -82.383153,
+      "source": "census",
+      "match_quality": "exact",
+      "matched_address": "9 N GEORGIA AVE, BROOKSVILLE, FL, 34601",
+      "census_county": "Hernando County",
+      "name": "The Artist's Realm",
+      "kind": "provider",
+      "location": "Brooksville"
+    },
+    "provider:the-dance-collaborative": {
+      "query": "12530 Spring Hill Drive, Spring Hill, FL 34609",
+      "status": "geocoded",
+      "lat": 28.465671,
+      "lng": -82.513852,
+      "source": "census",
+      "match_quality": "exact",
+      "matched_address": "12530 SPRING HILL DR, SPRING HILL, FL, 34609",
+      "census_county": "Hernando County",
+      "name": "The Dance Collaborative",
+      "kind": "provider",
+      "location": "Spring Hill"
+    },
+    "provider:tina-s-dance-academy": {
+      "query": "11107 Hearth Road, Spring Hill, FL 34608",
+      "status": "geocoded",
+      "lat": 28.494738,
+      "lng": -82.541962,
+      "source": "census",
+      "match_quality": "exact",
+      "matched_address": "11107 HEARTH RD, SPRING HILL, FL, 34608",
+      "census_county": "Hernando County",
+      "name": "Tina's Dance Academy",
+      "kind": "provider",
+      "location": "Spring Hill"
+    },
+    "coop:home-circle-of-hernando": {
+      "query": "5472 S. Brent Pt, Homosassa, FL 34446",
+      "status": "dropped",
+      "lat": 28.782724,
+      "lng": -82.5297,
+      "source": "census",
+      "match_quality": "exact",
+      "matched_address": "5472 S BRENT PT, HOMOSASSA, FL, 34446",
+      "census_county": "Citrus County",
+      "name": "Home Circle of Hernando",
+      "kind": "coop",
+      "location": "Brooksville (Vineyard Christian Church); mailing address 5472 S. Brent Pt, Homosassa, FL 34446",
+      "reason": "wrong-county"
+    },
+    "coop:think-homeschool-co-op": {
+      "name": "THINK Homeschool Co-Op",
+      "kind": "coop",
+      "location": "Tampa Bay area (meets Mondays at Spirit of Life UU)",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "coop:ivory-sage-homeschool": {
+      "name": "Ivory & Sage Homeschool",
+      "kind": "coop",
+      "location": "Hernando County",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    }
+  }
+}

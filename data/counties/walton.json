@@ -76,6 +76,123 @@
       "step_up": "not-stated",
       "step_up_note": "No Step Up statement found on its site.",
       "summary": "Nonprofit tutoring center in Santa Rosa Beach, Florida, serving homeschool students in all subjects Monday–Thursday, 8:30–1:30pm, with individual and small-group tutoring after 1:30pm and homeschool curriculum support in all subjects for grades K–8 by Florida certified teachers. Phone: 1-850-687-0643."
+    },
+    {
+      "name": "WagyuMama Schoolhouse",
+      "url": "https://www.wagyumamaschoolhouse.com/",
+      "location": "Laurel Hill",
+      "areas": [
+        "Laurel Hill"
+      ],
+      "category": "Academic Programs",
+      "tags": [
+        "homeschool"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "WagyuMama Schoolhouse is a hybrid homeschool instructional program with campuses in Laurel Hill and Freeport."
+    },
+    {
+      "name": "Alfonso Academy",
+      "url": "https://alfonsoacademy.com/",
+      "location": "Walton County",
+      "areas": [
+        "Walton"
+      ],
+      "category": "Sports & PE",
+      "tags": [
+        "sports"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "Alfonso Academy offers sports and physical education programs in Walton County."
+    },
+    {
+      "name": "Emerald Coast Theatre Company",
+      "url": "https://www.emeraldcoasttheatre.org/youthclasses",
+      "location": "Walton County",
+      "areas": [
+        "Walton"
+      ],
+      "category": "Music & Performing Arts",
+      "tags": [
+        "theatre"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "Emerald Coast Theatre Company offers acting and theatre classes in Walton County."
+    },
+    {
+      "name": "Freedom Jiu Jitsu Collective",
+      "url": "https://www.freedomjjc.com/",
+      "location": "Freeport",
+      "areas": [
+        "Freeport"
+      ],
+      "category": "Martial Arts",
+      "tags": [
+        "martial arts",
+        "sports"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "Freedom Jiu Jitsu Collective offers sports and physical education programs in Freeport."
+    },
+    {
+      "name": "Luna Ballroom",
+      "url": "https://www.lunaballroom.com/",
+      "location": "Santa Rosa Beach",
+      "areas": [
+        "Santa Rosa Beach"
+      ],
+      "category": "Dance",
+      "tags": [
+        "dance"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "Luna Ballroom offers dance classes in Santa Rosa Beach.",
+      "street_address": "4552 US Highway 98 W",
+      "address_city": "Santa Rosa Beach",
+      "address_zip": "32459",
+      "address_source_url": "https://www.lunaballroom.com/"
+    },
+    {
+      "name": "Paradise City Dance & Wellness",
+      "url": "https://www.paradisecitydwc.com/",
+      "location": "Walton County",
+      "areas": [
+        "Walton"
+      ],
+      "category": "Dance",
+      "tags": [
+        "dance"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "Paradise City Dance & Wellness offers dance classes in Walton County."
+    },
+    {
+      "name": "Wild + Rooted Collective",
+      "url": "https://www.wildandrootedcollective.com/",
+      "location": "Walton County",
+      "areas": [
+        "Walton"
+      ],
+      "category": "Art & Enrichment",
+      "tags": [
+        "art"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "Wild + Rooted Collective offers arts and enrichment classes in Walton County."
     }
   ],
   "coops": [

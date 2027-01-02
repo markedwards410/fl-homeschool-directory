@@ -1,0 +1,214 @@
+{
+  "county": "volusia",
+  "note": "Build-time geocodes for listings with a public street address. City-only, county-only, and PO box listings are not pinned.",
+  "counts": {
+    "total": 21,
+    "geocoded": 9,
+    "no_street": 12,
+    "dropped": 0,
+    "wrong_county": 0
+  },
+  "listings": {
+    "provider:the-welcome-place-learning-center": {
+      "query": "4A Ruckert Circle, DeLand, FL 32720",
+      "status": "geocoded",
+      "lat": 28.975049,
+      "lng": -81.300974,
+      "source": "census",
+      "match_quality": "exact",
+      "matched_address": "4A RUCKERT CIR, DELAND, FL, 32720",
+      "census_county": "Volusia County",
+      "name": "The Welcome Place Learning Center",
+      "kind": "provider",
+      "location": "DeLand (4A Ruckert Circle, DeLand, FL 32720)"
+    },
+    "provider:pianodrumsguitar-music-mentorship-academy": {
+      "name": "PianoDrumsGuitar – Music Mentorship Academy",
+      "kind": "provider",
+      "location": "DeLand",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "provider:ontop-spanish": {
+      "query": "238 N. Clara Avenue, DeLand, FL",
+      "status": "geocoded",
+      "lat": 29.030591,
+      "lng": -81.307683,
+      "source": "census",
+      "match_quality": "exact",
+      "matched_address": "238 N CLARA AVE, DELAND, FL, 32720",
+      "census_county": "Volusia County",
+      "name": "OnTop Spanish",
+      "kind": "provider",
+      "location": "DeLand (238 N. Clara Avenue, DeLand)"
+    },
+    "provider:academic-oasis": {
+      "query": "595 North Nova Road, Ormond Beach, FL 32174",
+      "status": "geocoded",
+      "lat": 29.294219,
+      "lng": -81.087684,
+      "source": "census",
+      "match_quality": "exact",
+      "matched_address": "595 N NOVA RD, ORMOND BEACH, FL, 32174",
+      "census_county": "Volusia County",
+      "name": "Academic Oasis",
+      "kind": "provider",
+      "location": "Ormond Beach"
+    },
+    "provider:class-act-kids": {
+      "name": "Class Act Kids",
+      "kind": "provider",
+      "location": "Ormond Beach",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "provider:dehner-elite-arts": {
+      "query": "840 Deltona Blvd Suite O, FL 32725",
+      "status": "geocoded",
+      "lat": 28.885348,
+      "lng": -81.276942,
+      "source": "census",
+      "match_quality": "exact",
+      "matched_address": "840 DELTONA BLVD, DELTONA, FL, 32725",
+      "census_county": "Volusia County",
+      "name": "Dehner Elite Arts",
+      "kind": "provider",
+      "location": "Volusia County"
+    },
+    "provider:dynoclimb": {
+      "query": "528 S Woodland Blvd, DeLand, FL 32720",
+      "status": "geocoded",
+      "lat": 29.020373,
+      "lng": -81.30326,
+      "source": "census",
+      "match_quality": "exact",
+      "matched_address": "528 S WOODLAND BLVD, DELAND, FL, 32720",
+      "census_county": "Volusia County",
+      "name": "DynoClimb",
+      "kind": "provider",
+      "location": "DeLand"
+    },
+    "provider:f-a-i-t-h-homeschool-academy": {
+      "name": "F.A.I.T.H. Homeschool Academy",
+      "kind": "provider",
+      "location": "Port Orange",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "provider:impact-therapy-wellness": {
+      "name": "Impact Therapy & Wellness",
+      "kind": "provider",
+      "location": "Volusia County",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "provider:infinite-hollow": {
+      "name": "Infinite Hollow",
+      "kind": "provider",
+      "location": "Pierson",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "provider:kaiwa-art-play-space": {
+      "query": "38 North Charles Richard Beall Boulevard, DeBary, FL 32713",
+      "status": "geocoded",
+      "lat": 28.885489,
+      "lng": -81.308077,
+      "source": "census",
+      "match_quality": "exact",
+      "matched_address": "38 S CHARLES RICHARD BEALL BLVD, DEBARY, FL, 32713",
+      "census_county": "Volusia County",
+      "name": "Kaiwa Art & Play Space",
+      "kind": "provider",
+      "location": "DeBary"
+    },
+    "provider:new-smyrna-beach-jiu-jitsu": {
+      "query": "415 N Ridgewood Ave, Edgewater, FL 32132",
+      "status": "geocoded",
+      "lat": 29.000543,
+      "lng": -80.912181,
+      "source": "census",
+      "match_quality": "exact",
+      "matched_address": "415 N RIDGEWOOD AVE, EDGEWATER, FL, 32132",
+      "census_county": "Volusia County",
+      "name": "New Smyrna Beach Jiu Jitsu",
+      "kind": "provider",
+      "location": "Edgewater"
+    },
+    "provider:orion-s-belt-learning-group": {
+      "name": "Orion's Belt Learning Group",
+      "kind": "provider",
+      "location": "Volusia County",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "provider:the-performing-arts-collective": {
+      "name": "The Performing Arts Collective",
+      "kind": "provider",
+      "location": "Volusia County",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "provider:tiny-voices": {
+      "name": "Tiny Voices",
+      "kind": "provider",
+      "location": "Volusia County",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "provider:weirdly-wired": {
+      "query": "1780 Doyle Road, Deltona, FL 32725",
+      "status": "geocoded",
+      "lat": 28.869698,
+      "lng": -81.224834,
+      "source": "census",
+      "match_quality": "exact",
+      "matched_address": "1780 DOYLE RD, DELTONA, FL, 32725",
+      "census_county": "Volusia County",
+      "name": "Weirdly Wired",
+      "kind": "provider",
+      "location": "Deltona"
+    },
+    "coop:black-homeschoolers-of-central-florida-inc-bhcfl": {
+      "query": "1067 West Seagate Drive, Deltona, FL 32725",
+      "status": "geocoded",
+      "lat": 28.940651,
+      "lng": -81.242752,
+      "source": "census",
+      "match_quality": "exact",
+      "matched_address": "1067 W SEAGATE DR, DELTONA, FL, 32725",
+      "census_county": "Volusia County",
+      "name": "Black Homeschoolers of Central Florida, Inc. (BHCFL)",
+      "kind": "coop",
+      "location": "Deltona (1067 West Seagate Drive, Deltona, FL 32725)"
+    },
+    "coop:for-his-glory-homeschool-co-op": {
+      "name": "For His Glory Homeschool Co-op",
+      "kind": "coop",
+      "location": "Volusia County",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "coop:blue-oak-homeschool-cooperative-inc": {
+      "name": "Blue Oak Homeschool Cooperative Inc",
+      "kind": "coop",
+      "location": "Volusia County",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "coop:home-base-homeschool-group": {
+      "name": "Home Base Homeschool Group",
+      "kind": "coop",
+      "location": "Volusia County",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "coop:family-academics-in-the-home-inc": {
+      "name": "Family Academics in the Home, Inc.",
+      "kind": "coop",
+      "location": "Volusia County",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    }
+  }
+}

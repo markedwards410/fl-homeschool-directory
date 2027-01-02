@@ -1,0 +1,180 @@
+{
+  "county": "lake",
+  "note": "Build-time geocodes for listings with a public street address. City-only, county-only, and PO box listings are not pinned.",
+  "counts": {
+    "total": 17,
+    "geocoded": 8,
+    "no_street": 9,
+    "dropped": 0,
+    "wrong_county": 0
+  },
+  "listings": {
+    "provider:seed-time-harvest-farm-school": {
+      "query": "21067 County Road 455, Clermont, FL 34715",
+      "status": "geocoded",
+      "lat": 28.661438,
+      "lng": -81.728802,
+      "source": "census",
+      "match_quality": "exact",
+      "matched_address": "21067 CO RD 455, CLERMONT, FL, 34715",
+      "census_county": "Lake County",
+      "name": "Seed Time Harvest Farm School",
+      "kind": "provider",
+      "location": "Clermont (21067 County Road 455, Clermont, FL 34715)"
+    },
+    "provider:war-peace-mma-home-school-pe-class": {
+      "query": "411 N. 14th Street, Leesburg, FL 34748",
+      "status": "geocoded",
+      "lat": 28.81539,
+      "lng": -81.88764,
+      "source": "census",
+      "match_quality": "exact",
+      "matched_address": "411 N 14TH ST, LEESBURG, FL, 34748",
+      "census_county": "Lake County",
+      "name": "War & Peace MMA – Home School PE Class",
+      "kind": "provider",
+      "location": "Leesburg (411 N. 14th Street, Leesburg, FL 34748)"
+    },
+    "provider:ability-rehabilitation": {
+      "name": "Ability Rehabilitation",
+      "kind": "provider",
+      "location": "Clermont",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "provider:ace-dance-project": {
+      "query": "427 Citrus Tower Boulevard, Clermont, FL 34711",
+      "status": "geocoded",
+      "lat": 28.564779,
+      "lng": -81.732529,
+      "source": "census",
+      "match_quality": "exact",
+      "matched_address": "427 CITRUS TOWER BLVD, CLERMONT, FL, 34711",
+      "census_county": "Lake County",
+      "name": "Ace Dance Project",
+      "kind": "provider",
+      "location": "Clermont"
+    },
+    "provider:artnest-clermont": {
+      "query": "1012 East Ave, Clermont, FL 34711",
+      "status": "geocoded",
+      "lat": 28.552128,
+      "lng": -81.756331,
+      "source": "census",
+      "match_quality": "exact",
+      "matched_address": "1012 EAST AVE, CLERMONT, FL, 34711",
+      "census_county": "Lake County",
+      "name": "artNEST Clermont",
+      "kind": "provider",
+      "location": "Clermont"
+    },
+    "provider:assured-aquatics": {
+      "query": "182 W. Magnolia Street, Clermont, FL 34711",
+      "status": "geocoded",
+      "lat": 28.547861,
+      "lng": -81.758814,
+      "source": "census",
+      "match_quality": "exact",
+      "matched_address": "182 W MAGNOLIA ST, CLERMONT, FL, 34711",
+      "census_county": "Lake County",
+      "name": "Assured Aquatics",
+      "kind": "provider",
+      "location": "Clermont"
+    },
+    "provider:dreamcatcher-horse-ranch": {
+      "query": "10639 Toad Rd, Clermont, FL 34715",
+      "status": "geocoded",
+      "lat": 28.612208,
+      "lng": -81.780064,
+      "source": "census",
+      "match_quality": "exact",
+      "matched_address": "10639 TOAD RD, CLERMONT, FL, 34715",
+      "census_county": "Lake County",
+      "name": "DreamCatcher Horse Ranch",
+      "kind": "provider",
+      "location": "Clermont"
+    },
+    "provider:ms-crusen-s-kids-becky-crusen-services": {
+      "name": "Ms. Crusen's Kids (Becky Crusen Services)",
+      "kind": "provider",
+      "location": "Tavares",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "provider:mytek-lab": {
+      "name": "MyTEK Lab",
+      "kind": "provider",
+      "location": "Lake County",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "provider:neuroplay-studio": {
+      "name": "NeuroPlay Studio",
+      "kind": "provider",
+      "location": "Mount Dora",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "provider:oxford-farm-school": {
+      "name": "Oxford Farm School",
+      "kind": "provider",
+      "location": "Lake County",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "provider:piano-lessons-by-logan": {
+      "name": "Piano Lessons by Logan",
+      "kind": "provider",
+      "location": "Lake County",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "provider:sewing-studio": {
+      "query": "918 Bichara Blvd., Lady Lake, FL 32159",
+      "status": "geocoded",
+      "lat": 28.939043,
+      "lng": -81.945334,
+      "source": "census",
+      "match_quality": "exact",
+      "matched_address": "918 BICHARA BLVD, LADY LAKE, FL, 32159",
+      "census_county": "Lake County",
+      "name": "Sewing Studio",
+      "kind": "provider",
+      "location": "Lady Lake"
+    },
+    "provider:tangerine-schoolhouse": {
+      "name": "Tangerine Schoolhouse",
+      "kind": "provider",
+      "location": "Eustis",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "coop:axis-homeschool-group-co-op": {
+      "query": "19455 Villa City Rd, Groveland, FL 34736",
+      "status": "geocoded",
+      "lat": 28.630361,
+      "lng": -81.852934,
+      "source": "census",
+      "match_quality": "exact",
+      "matched_address": "19455 VILLA CITY RD, GROVELAND, FL, 34736",
+      "census_county": "Lake County",
+      "name": "Axis Homeschool Group & Co-op",
+      "kind": "coop",
+      "location": "Groveland (19455 Villa City Rd., Groveland, FL 34736)"
+    },
+    "coop:south-lake-home-educators-slhe": {
+      "name": "South Lake Home Educators (SLHE)",
+      "kind": "coop",
+      "location": "Based in Clermont; weekly meetings in Winter Garden",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "coop:covenant-light-private-school-co-op": {
+      "name": "Covenant Light Private School & Co-op",
+      "kind": "coop",
+      "location": "Mount Dora (weekly co-op classes at First Baptist Church of Mount Dora)",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    }
+  }
+}

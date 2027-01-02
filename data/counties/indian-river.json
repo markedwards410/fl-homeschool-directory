@@ -55,6 +55,54 @@
       "step_up": "approved",
       "step_up_note": "Its classes list several courses, such as Algebra 1, Geometry, and American Literature & Composition, marked “Step Up Provider.” Confirm current status in EMA / directly.",
       "summary": "À la carte high school homeschool co-op in Indian River County where families pick the classes they need. Classes meet on Tuesdays and Thursdays, yearly or by semester, with experienced teachers and credits noted where applicable. Contact: contact@academicinitiative.org."
+    },
+    {
+      "name": "Exceptional Pathway Education",
+      "url": "https://exceptionalpathwayeducation.com/",
+      "location": "Indian River County",
+      "areas": [
+        "Indian River"
+      ],
+      "category": "Pediatric Therapy",
+      "tags": [
+        "tutoring"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "Exceptional Pathway Education offers tutoring in Indian River County."
+    },
+    {
+      "name": "Open Seas Learning Academy",
+      "url": "https://openseasla.org/",
+      "location": "Vero Beach",
+      "areas": [
+        "Vero Beach"
+      ],
+      "category": "Academic Programs",
+      "tags": [
+        "homeschool"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "Open Seas Learning Academy offers academic programs for homeschool families in Vero Beach."
+    },
+    {
+      "name": "Sprout and Sky",
+      "url": "https://sproutandsky.com/",
+      "location": "Vero Beach",
+      "areas": [
+        "Vero Beach"
+      ],
+      "category": "Academic Programs",
+      "tags": [
+        "STEM"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "Sprout and Sky offers STEM programs in Vero Beach."
     }
   ],
   "coops": [

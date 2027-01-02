@@ -55,6 +55,418 @@
       "step_up": "confirm",
       "step_up_note": "The page labels the program “Home Education Step Up Program,” but no explicit Step Up acceptance or provider statement was found. Confirm in EMA / directly.",
       "summary": "Flexible, bilingual academic program for homeschooled students in Kindergarten through 10th grade on Camp Lingua's working ranch in Southwest Ranches, with structured academics, bilingual instruction, and hands-on outdoor learning. Families can choose from a single class to a full four-day program, plus optional Friday Explorations."
+    },
+    {
+      "name": "AGS Youth Soccer",
+      "url": "https://agsyouthsoccer.com/homeschool-pe",
+      "location": "Oakland Park",
+      "areas": [
+        "Oakland Park"
+      ],
+      "category": "Sports & PE",
+      "tags": [
+        "homeschool",
+        "sports"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "AGS Youth Soccer offers soccer programs and homeschool programs in Oakland Park.",
+      "street_address": "3488 N Andrews Ave",
+      "address_city": "Oakland Park",
+      "address_zip": "33309",
+      "address_source_url": "https://agsyouthsoccer.com/homeschool-pe"
+    },
+    {
+      "name": "Alliance Jiu-Jitsu Coral Springs",
+      "url": "https://alliancecoralsprings.com/",
+      "location": "Coral Springs",
+      "areas": [
+        "Coral Springs"
+      ],
+      "category": "Martial Arts",
+      "tags": [
+        "martial arts"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "Alliance Jiu-Jitsu Coral Springs offers Brazilian jiu-jitsu classes in Coral Springs.",
+      "street_address": "4674 Coral Ridge Dr",
+      "address_city": "Coral Springs",
+      "address_zip": "33076",
+      "address_source_url": "https://alliancecoralsprings.com/"
+    },
+    {
+      "name": "Arrows Acting Academy",
+      "url": "https://www.arrowsactingacademy.com/",
+      "location": "Cooper City",
+      "areas": [
+        "Cooper City"
+      ],
+      "category": "Music & Performing Arts",
+      "tags": [
+        "theatre",
+        "homeschool"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "Arrows Acting Academy offers acting and theatre classes and homeschool programs in Cooper City.",
+      "street_address": "9820 Griffin Road",
+      "address_city": "Cooper City",
+      "address_zip": "33328",
+      "address_source_url": "https://www.arrowsactingacademy.com/"
+    },
+    {
+      "name": "Beyond PLAY - Coral Springs",
+      "url": "https://playschoolacademy.com/",
+      "location": "Coral Springs",
+      "areas": [
+        "Coral Springs"
+      ],
+      "category": "Academic Programs",
+      "tags": [
+        "homeschool"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "Beyond PLAY in Coral Springs offers homeschool programs and enrichment classes."
+    },
+    {
+      "name": "Bridge Therapy",
+      "url": "https://mybridgetherapy.com/",
+      "location": "Coral Springs",
+      "areas": [
+        "Coral Springs"
+      ],
+      "category": "Pediatric Therapy",
+      "tags": [
+        "speech therapy"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "Bridge Therapy offers speech therapy in Coral Springs."
+    },
+    {
+      "name": "Coach Antman Baseball",
+      "url": "https://www.coachantmanbaseball.com/",
+      "location": "Pembroke Pines",
+      "areas": [
+        "Pembroke Pines"
+      ],
+      "category": "Sports & PE",
+      "tags": [
+        "sports"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "Coach Antman Baseball offers baseball lessons in Pembroke Pines.",
+      "street_address": "1900 NW 122nd terrace",
+      "address_city": "Pembroke Pines",
+      "address_zip": "33026",
+      "address_source_url": "https://www.coachantmanbaseball.com/blank-1"
+    },
+    {
+      "name": "Dance FX",
+      "url": "https://dancefxsunrise.com/",
+      "location": "Sunrise",
+      "areas": [
+        "Sunrise"
+      ],
+      "category": "Dance",
+      "tags": [
+        "dance"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "Dance FX offers dance classes in Sunrise.",
+      "street_address": "10120 West Oakland Park Blvd",
+      "address_city": "Sunrise",
+      "address_zip": "33351",
+      "address_source_url": "https://dancefxsunrise.com/"
+    },
+    {
+      "name": "Delmar Arts Academy",
+      "url": "https://www.delmarartsacademy.com/",
+      "location": "Fort Lauderdale",
+      "areas": [
+        "Fort Lauderdale"
+      ],
+      "category": "Music & Performing Arts",
+      "tags": [
+        "art",
+        "homeschool"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "Delmar Arts Academy offers a microschool program in Fort Lauderdale."
+    },
+    {
+      "name": "Eventful Learning Center",
+      "url": "https://www.eventfullearningcenter.com/",
+      "location": "Sunrise",
+      "areas": [
+        "Sunrise"
+      ],
+      "category": "Academic Programs",
+      "tags": [
+        "tutoring"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "Eventful Learning Center offers tutoring in Sunrise.",
+      "street_address": "8360 West Oakland Park Boulevard",
+      "address_city": "Sunrise",
+      "address_zip": "33351",
+      "address_source_url": "https://www.eventfullearningcenter.com/"
+    },
+    {
+      "name": "Forking Delicious Cooking School",
+      "url": "https://www.forkingdelicious.com/",
+      "location": "Broward County",
+      "areas": [
+        "Broward"
+      ],
+      "category": "Art & Enrichment",
+      "tags": [
+        "art & enrichment"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "Forking Delicious Cooking School offers cooking classes in Broward County."
+    },
+    {
+      "name": "Impact Learning",
+      "url": "https://www.impact-learning.org/",
+      "location": "Coral Springs",
+      "areas": [
+        "Coral Springs"
+      ],
+      "category": "Academic Programs",
+      "tags": [
+        "tutoring",
+        "homeschool"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "Impact Learning offers tutoring and homeschool programs in Coral Springs."
+    },
+    {
+      "name": "Matter of Speech Therapy",
+      "url": "https://matterofspeechtherapy.com/",
+      "location": "Cooper City",
+      "areas": [
+        "Cooper City"
+      ],
+      "category": "Pediatric Therapy",
+      "tags": [
+        "speech therapy"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "Matter of Speech Therapy offers speech therapy in Cooper City.",
+      "street_address": "10620 Griffin Road, Suite 106",
+      "address_city": "Cooper City",
+      "address_zip": "33328",
+      "address_source_url": "https://matterofspeechtherapy.com/contact-us/"
+    },
+    {
+      "name": "PTC Zone",
+      "url": "https://williamsptc.com/",
+      "location": "Pembroke Pines",
+      "areas": [
+        "Pembroke Pines"
+      ],
+      "category": "Martial Arts",
+      "tags": [
+        "martial arts"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "PTC Zone offers kung fu classes in Pembroke Pines.",
+      "street_address": "8981 Pembroke Road",
+      "address_city": "Pembroke Pines",
+      "address_zip": "33025",
+      "address_source_url": "https://williamsptc.com/"
+    },
+    {
+      "name": "Renzo Gracie Jiu-Jitsu",
+      "url": "https://renzogracieflorida.com/",
+      "location": "Sunrise",
+      "areas": [
+        "Sunrise"
+      ],
+      "category": "Martial Arts",
+      "tags": [
+        "martial arts",
+        "art"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "Renzo Gracie Jiu-Jitsu offers martial arts classes in Sunrise.",
+      "street_address": "1091 Shotgun Road",
+      "address_city": "Sunrise",
+      "address_zip": "33326",
+      "address_source_url": "https://renzogracieflorida.com/"
+    },
+    {
+      "name": "Ritmo Dance Studio",
+      "url": "https://www.ritmodancestudio.com/",
+      "location": "Pembroke Pines",
+      "areas": [
+        "Pembroke Pines"
+      ],
+      "category": "Dance",
+      "tags": [
+        "dance"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "Ritmo Dance Studio offers dance classes in Pembroke Pines.",
+      "street_address": "8210 pines Blvd",
+      "address_city": "Pembroke Pines",
+      "address_zip": "33024",
+      "address_source_url": "https://www.ritmodancestudio.com/"
+    },
+    {
+      "name": "Talk With Us",
+      "url": "https://www.talkwithus.com/",
+      "location": "Coral Springs",
+      "areas": [
+        "Coral Springs"
+      ],
+      "category": "Pediatric Therapy",
+      "tags": [
+        "speech therapy"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "Talk With Us offers speech therapy in Coral Springs."
+    },
+    {
+      "name": "Terra Nova Educational Resource Center",
+      "url": "https://www.terranovaeducation.org/",
+      "location": "Sunrise",
+      "areas": [
+        "Sunrise"
+      ],
+      "category": "Academic Programs",
+      "tags": [
+        "homeschool"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "Terra Nova Educational Resource Center offers academic programs for homeschool families in Sunrise.",
+      "street_address": "8455 W. Oakland Park Blvd",
+      "address_city": "Sunrise",
+      "address_zip": "33351",
+      "address_source_url": "https://www.terranovaeducation.org/"
+    },
+    {
+      "name": "The Discovery Lab and Learning Center",
+      "url": "https://www.thediscoverylabco.com/",
+      "location": "Coral Springs",
+      "areas": [
+        "Coral Springs"
+      ],
+      "category": "Academic Programs",
+      "tags": [
+        "homeschool"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "The Discovery Lab and Learning Center offers academic programs for homeschool families in Coral Springs.",
+      "street_address": "10235 W Sample Road",
+      "address_city": "Coral Springs",
+      "address_zip": "33065",
+      "address_source_url": "https://www.thediscoverylabco.com/"
+    },
+    {
+      "name": "Tutor Zone Weston",
+      "url": "https://tutorzoneweston.com/",
+      "location": "Weston",
+      "areas": [
+        "Weston"
+      ],
+      "category": "Academic Programs",
+      "tags": [
+        "tutoring",
+        "homeschool"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "Tutor Zone Weston offers tutoring and a microschool program in Weston.",
+      "street_address": "1840 Main St, Suite 202",
+      "address_city": "Weston",
+      "address_source_url": "https://tutorzoneweston.com/"
+    },
+    {
+      "name": "Village Academy (Village Life FL)",
+      "url": "https://villageacademyfl.org/",
+      "location": "Broward County",
+      "areas": [
+        "Broward"
+      ],
+      "category": "Academic Programs",
+      "tags": [
+        "homeschool"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "Village Academy (Village Life FL) offers academic programs for homeschool families in Broward County."
+    },
+    {
+      "name": "Xcyte Fitness",
+      "url": "https://www.xcytefitness.com/",
+      "location": "Broward County",
+      "areas": [
+        "Broward"
+      ],
+      "category": "Sports & PE",
+      "tags": [
+        "sports"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "Xcyte Fitness offers sports and physical education programs in Broward County."
+    },
+    {
+      "name": "Youth Environmental Alliance",
+      "url": "https://www.youthenvironmentalalliance.com/",
+      "location": "Broward County",
+      "areas": [
+        "Broward"
+      ],
+      "category": "Academic Programs",
+      "tags": [
+        "homeschool"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "Youth Environmental Alliance offers academic programs for homeschool families in Broward County.",
+      "street_address": "6900 Southwest 21st Court",
+      "address_zip": "33317",
+      "address_source_url": "https://www.youthenvironmentalalliance.com/"
     }
   ],
   "coops": [

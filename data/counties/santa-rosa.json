@@ -53,6 +53,75 @@
       "step_up": "not-stated",
       "step_up_note": "No Step Up statement found on its website or tuition page.",
       "summary": "Traditionalist classical Christian academy for grades K–12 that meets Monday to Thursday, pairing some of the flexibility of homeschooling with the structure and rigor of private schooling. Offers a la carte individual courses. Tuition for 2026–2027 is $8,800 per year or $1,500 per course period, and admission asks families to maintain homeschooling documentation."
+    },
+    {
+      "name": "Beachside Tutoring",
+      "url": "https://www.beachsidetutoring.net/",
+      "location": "Santa Rosa County",
+      "areas": [
+        "Santa Rosa"
+      ],
+      "category": "Academic Programs",
+      "tags": [
+        "tutoring",
+        "homeschool"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "Beachside Tutoring offers tutoring and homeschool programs in Santa Rosa County."
+    },
+    {
+      "name": "Bright Futures Speech Therapy",
+      "url": "https://www.brightfuturesspeechtherapy.com/",
+      "location": "Santa Rosa County",
+      "areas": [
+        "Santa Rosa"
+      ],
+      "category": "Pediatric Therapy",
+      "tags": [
+        "speech therapy"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "Bright Futures Speech Therapy offers speech therapy in Santa Rosa County."
+    },
+    {
+      "name": "School House on the Ridge",
+      "url": "https://schoolhouseontheridge.com/",
+      "location": "Pace",
+      "areas": [
+        "Pace"
+      ],
+      "category": "Academic Programs",
+      "tags": [
+        "homeschool"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "School House on the Ridge offers academic programs for homeschool families in Pace."
+    },
+    {
+      "name": "White Tiger Taekwondo",
+      "url": "https://wttkdpace.com/",
+      "location": "Pace",
+      "areas": [
+        "Pace"
+      ],
+      "category": "Martial Arts",
+      "tags": [
+        "martial arts"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "White Tiger Taekwondo offers taekwondo classes in Pace.",
+      "street_address": "4218 HWY 90",
+      "address_city": "Pace",
+      "address_zip": "32571",
+      "address_source_url": "https://wttkdpace.com/"
     }
   ],
   "coops": [

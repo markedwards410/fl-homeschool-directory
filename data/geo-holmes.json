@@ -1,0 +1,40 @@
+{
+  "county": "holmes",
+  "note": "Build-time geocodes for listings with a public street address. City-only, county-only, and PO box listings are not pinned.",
+  "counts": {
+    "total": 3,
+    "geocoded": 1,
+    "no_street": 2,
+    "dropped": 0,
+    "wrong_county": 0
+  },
+  "listings": {
+    "provider:dream-acres-sport-horses": {
+      "query": "2650 N Highway 81, Ponce de Leon, FL 32455",
+      "status": "geocoded",
+      "lat": 30.751341,
+      "lng": -85.959117,
+      "source": "census",
+      "match_quality": "exact",
+      "matched_address": "2650 N STATE HWY 81, PONCE DE LEON, FL, 32455",
+      "census_county": "Holmes County",
+      "name": "Dream Acres Sport Horses",
+      "kind": "provider",
+      "location": "Ponce de Leon"
+    },
+    "coop:holmes-county-jackson-county-and-washington-county-homeschool-families": {
+      "name": "Holmes County, Jackson County, and Washington County Homeschool Families",
+      "kind": "coop",
+      "location": "Holmes, Jackson, and Washington Counties, FL",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "coop:holmes-county-groups-on-fpea": {
+      "name": "Holmes County groups on FPEA",
+      "kind": "coop",
+      "location": "Holmes County, FL",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    }
+  }
+}

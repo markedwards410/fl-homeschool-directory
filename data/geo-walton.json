@@ -1,0 +1,150 @@
+{
+  "county": "walton",
+  "note": "Build-time geocodes for listings with a public street address. City-only, county-only, and PO box listings are not pinned.",
+  "counts": {
+    "total": 16,
+    "geocoded": 3,
+    "no_street": 12,
+    "dropped": 1,
+    "wrong_county": 1
+  },
+  "listings": {
+    "provider:wildlife-30a-30a-nature-school": {
+      "name": "Wildlife 30A (30A Nature School)",
+      "kind": "provider",
+      "location": "Santa Rosa Beach, FL",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "provider:30a-adventure-academy": {
+      "query": "30A area, FL",
+      "status": "dropped",
+      "lat": 28.546832,
+      "lng": -81.301065,
+      "source": "census",
+      "match_quality": "exact",
+      "matched_address": "30A ARECA DR, ORLANDO, FL, 32807",
+      "census_county": "Orange County",
+      "name": "30A Adventure Academy",
+      "kind": "provider",
+      "location": "Santa Rosa Beach / 30A area, FL",
+      "reason": "wrong-county"
+    },
+    "provider:abadie-academy": {
+      "name": "Abadie Academy",
+      "kind": "provider",
+      "location": "Santa Rosa Beach, FL",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "provider:wagyumama-schoolhouse": {
+      "name": "WagyuMama Schoolhouse",
+      "kind": "provider",
+      "location": "Laurel Hill",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "provider:alfonso-academy": {
+      "name": "Alfonso Academy",
+      "kind": "provider",
+      "location": "Walton County",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "provider:emerald-coast-theatre-company": {
+      "name": "Emerald Coast Theatre Company",
+      "kind": "provider",
+      "location": "Walton County",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "provider:freedom-jiu-jitsu-collective": {
+      "name": "Freedom Jiu Jitsu Collective",
+      "kind": "provider",
+      "location": "Freeport",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "provider:luna-ballroom": {
+      "query": "4552 US Highway 98 W, Santa Rosa Beach, FL 32459",
+      "status": "geocoded",
+      "lat": 30.374602,
+      "lng": -86.252998,
+      "source": "census",
+      "match_quality": "exact",
+      "matched_address": "4552 US HWY 98, SANTA ROSA BEACH, FL, 32459",
+      "census_county": "Walton County",
+      "name": "Luna Ballroom",
+      "kind": "provider",
+      "location": "Santa Rosa Beach"
+    },
+    "provider:paradise-city-dance-wellness": {
+      "name": "Paradise City Dance & Wellness",
+      "kind": "provider",
+      "location": "Walton County",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "provider:wild-rooted-collective": {
+      "name": "Wild + Rooted Collective",
+      "kind": "provider",
+      "location": "Walton County",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "coop:sowal-homeschoolers": {
+      "name": "SoWal Homeschoolers",
+      "kind": "coop",
+      "location": "Santa Rosa Beach, FL",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "coop:schoolhouse-30a": {
+      "query": "3524 US Hwy 98, Santa Rosa Beach, FL",
+      "status": "geocoded",
+      "lat": 30.374289,
+      "lng": -86.23579,
+      "source": "census",
+      "match_quality": "exact",
+      "matched_address": "3524 US HWY 98, SANTA ROSA BEACH, FL, 32459",
+      "census_county": "Walton County",
+      "name": "Schoolhouse 30A",
+      "kind": "coop",
+      "location": "Santa Rosa Beach (The Community Church, 3524 US Hwy 98, Santa Rosa Beach)"
+    },
+    "coop:traditions-of-roman-catholic-homes-t-o-r-c-h": {
+      "name": "Traditions of Roman Catholic Homes (T.O.R.C.H.)",
+      "kind": "coop",
+      "location": "Walton County (Freeport, Santa Rosa Beach, DeFuniak Springs)",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "coop:lifeworks-academy": {
+      "query": "461 Stewart Dr, Defuniak Springs, FL 32433",
+      "status": "geocoded",
+      "lat": 30.76852,
+      "lng": -86.19226,
+      "source": "census",
+      "match_quality": "exact",
+      "matched_address": "461 STEWART DR, DEFUNIAK SPRINGS, FL, 32433",
+      "census_county": "Walton County",
+      "name": "LifeWorks Academy",
+      "kind": "coop",
+      "location": "DeFuniak Springs (461 Stewart Dr., Defuniak Springs, FL 32433)"
+    },
+    "coop:emerald-coast-co-op": {
+      "name": "Emerald Coast Co-op",
+      "kind": "coop",
+      "location": "Emerald Coast (includes Santa Rosa Beach and Miramar Beach)",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "coop:nwfl-hub": {
+      "name": "NWFL HUB",
+      "kind": "coop",
+      "location": "Northwest Florida (Escambia, Santa Rosa, Okaloosa, and Walton counties)",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    }
+  }
+}

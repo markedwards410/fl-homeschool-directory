@@ -18,7 +18,27 @@
       ]
     ]
   },
-  "providers": [],
+  "providers": [
+    {
+      "name": "Twin Rivers Academy",
+      "url": "https://www.twin-rivers-academy-llc.com/",
+      "location": "Lee",
+      "areas": [
+        "Lee"
+      ],
+      "category": "Academic Programs",
+      "tags": [
+        "homeschool"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "Twin Rivers Academy offers academic programs for homeschool families in Lee.",
+      "street_address": "226 SE Lee School Avenue",
+      "address_city": "Lee",
+      "address_source_url": "https://www.twin-rivers-academy-llc.com/"
+    }
+  ],
   "coops": [
     {
       "name": "Training Arrows",

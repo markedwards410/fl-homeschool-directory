@@ -1,0 +1,166 @@
+{
+  "county": "st-johns",
+  "note": "Build-time geocodes for listings with a public street address. City-only, county-only, and PO box listings are not pinned.",
+  "counts": {
+    "total": 15,
+    "geocoded": 8,
+    "no_street": 7,
+    "dropped": 0,
+    "wrong_county": 0
+  },
+  "listings": {
+    "provider:st-augustine-co-op": {
+      "name": "St. Augustine Co-op",
+      "kind": "provider",
+      "location": "St. Augustine (near Treaty Park)",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "provider:alpha-hybrid-academy": {
+      "query": "701 Market Street Suite 111, St. Augustine, FL",
+      "status": "geocoded",
+      "lat": 30.025138,
+      "lng": -81.387237,
+      "source": "census",
+      "match_quality": "exact",
+      "matched_address": "701 MARKET ST, ST AUGUSTINE, FL, 32095",
+      "census_county": "St. Johns County",
+      "name": "Alpha Hybrid Academy",
+      "kind": "provider",
+      "location": "St. Augustine (701 Market Street Suite 111, St. Augustine)"
+    },
+    "provider:atlantic-coast-dance-studio": {
+      "query": "248 Solana Road, Ponte Vedra Beach, FL 32082",
+      "status": "geocoded",
+      "lat": 30.227286,
+      "lng": -81.387986,
+      "source": "census",
+      "match_quality": "exact",
+      "matched_address": "248 SOLANA RD, PONTE VEDRA BEACH, FL, 32082",
+      "census_county": "St. Johns County",
+      "name": "Atlantic Coast Dance Studio",
+      "kind": "provider",
+      "location": "Ponte Vedra Beach"
+    },
+    "provider:grace-conservatory-of-dance": {
+      "query": "445 Town Plaza Avenue, Ponte Vedra, FL 32081",
+      "status": "geocoded",
+      "lat": 30.109166,
+      "lng": -81.420817,
+      "source": "census",
+      "match_quality": "exact",
+      "matched_address": "445 TOWN PLAZA AVE, PONTE VEDRA, FL, 32081",
+      "census_county": "St. Johns County",
+      "name": "Grace Conservatory of Dance",
+      "kind": "provider",
+      "location": "Ponte Vedra"
+    },
+    "provider:look-whoo-s-talking": {
+      "query": "1637 Racetrack Road, Suite 222A, Fruit Cove, FL 32259",
+      "status": "geocoded",
+      "lat": 30.121217,
+      "lng": -81.623285,
+      "source": "census",
+      "match_quality": "exact",
+      "matched_address": "1637 RACE TRACK RD, FRUIT COVE, FL, 32259",
+      "census_county": "St. Johns County",
+      "name": "Look Whoo's Talking",
+      "kind": "provider",
+      "location": "Fruit Cove"
+    },
+    "provider:my-school-of-athens": {
+      "name": "My School of Athens",
+      "kind": "provider",
+      "location": "St. Johns County",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "provider:orange-branch-therapy": {
+      "name": "Orange Branch Therapy",
+      "kind": "provider",
+      "location": "St. Johns",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "provider:ponte-vedra-ballet-and-dance-company": {
+      "query": "886 A1A N #5, Ponte Vedra Beach, FL 32082",
+      "status": "geocoded",
+      "lat": 30.189139,
+      "lng": -81.379965,
+      "source": "census",
+      "match_quality": "exact",
+      "matched_address": "886 STATE RD A1A, PONTE VEDRA BEACH, FL, 32082",
+      "census_county": "St. Johns County",
+      "name": "Ponte Vedra Ballet and Dance Company",
+      "kind": "provider",
+      "location": "Ponte Vedra Beach"
+    },
+    "provider:ponte-vedra-christian-co-op": {
+      "query": "4510 Palm Valley Rd, Ponte Vedra Beach, FL 32082",
+      "status": "geocoded",
+      "lat": 30.168294,
+      "lng": -81.386416,
+      "source": "census",
+      "match_quality": "exact",
+      "matched_address": "4510 PALM VALLEY RD, PONTE VEDRA BEACH, FL, 32082",
+      "census_county": "St. Johns County",
+      "name": "Ponte Vedra Christian Co-Op",
+      "kind": "provider",
+      "location": "Ponte Vedra Beach"
+    },
+    "provider:tenacity-sports-performance": {
+      "name": "Tenacity Sports Performance",
+      "kind": "provider",
+      "location": "Ponte Vedra",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "provider:the-art-house": {
+      "query": "3920 A1A South Unit 8, FL 32080",
+      "status": "geocoded",
+      "lat": 29.824108,
+      "lng": -81.271173,
+      "source": "census",
+      "match_quality": "exact",
+      "matched_address": "3920 A1A S, SAINT AUGUSTINE, FL, 32080",
+      "census_county": "St. Johns County",
+      "name": "The Art House",
+      "kind": "provider",
+      "location": "St. Johns County"
+    },
+    "provider:the-little-social": {
+      "query": "145 Hilden Rd., #122, Ponte Vedra, FL",
+      "status": "geocoded",
+      "lat": 30.066452,
+      "lng": -81.439553,
+      "source": "census",
+      "match_quality": "exact",
+      "matched_address": "145 HILDEN RD, PONTE VEDRA, FL, 32081",
+      "census_county": "St. Johns County",
+      "name": "The Little Social",
+      "kind": "provider",
+      "location": "Ponte Vedra"
+    },
+    "provider:the-reading-doctor": {
+      "name": "The Reading Doctor",
+      "kind": "provider",
+      "location": "St. Johns County",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "provider:unlockt": {
+      "name": "Unlockt",
+      "kind": "provider",
+      "location": "St. Johns County",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "coop:homeschoolers-by-the-sea-hbts": {
+      "name": "Homeschoolers By The Sea (HBTS)",
+      "kind": "coop",
+      "location": "St. Johns County",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    }
+  }
+}

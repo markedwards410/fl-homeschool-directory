@@ -13,7 +13,120 @@
     "notes": "Official Home School office for families registering as home education students in Bay County.",
     "links": []
   },
-  "providers": [],
+  "providers": [
+    {
+      "name": "Aerial Dance Panama City",
+      "url": "https://www.aerialdancepanamacity.com/afterschool",
+      "location": "Panama City",
+      "areas": [
+        "Panama City"
+      ],
+      "category": "Music & Performing Arts",
+      "tags": [
+        "dance"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "Aerial Dance Panama City offers dance classes in Panama City.",
+      "street_address": "653 Jackson Way",
+      "address_city": "Panama City",
+      "address_zip": "32405",
+      "address_source_url": "https://www.aerialdancepanamacity.com/afterschool"
+    },
+    {
+      "name": "Audience of One Dance Studio",
+      "url": "https://www.audienceofonedance.com/",
+      "location": "Lynn Haven",
+      "areas": [
+        "Lynn Haven"
+      ],
+      "category": "Dance",
+      "tags": [
+        "dance"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "Audience of One Dance Studio offers dance classes in Lynn Haven.",
+      "street_address": "801 Florida Avenue",
+      "address_city": "Lynn Haven",
+      "address_zip": "32444",
+      "address_source_url": "https://www.audienceofonedance.com/"
+    },
+    {
+      "name": "Dailey Therapy",
+      "url": "https://www.daileytherapy.com/",
+      "location": "Bay County",
+      "areas": [
+        "Bay"
+      ],
+      "category": "Pediatric Therapy",
+      "tags": [
+        "speech therapy"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "Dailey Therapy offers speech therapy in Bay County."
+    },
+    {
+      "name": "Focus On Behavior",
+      "url": "https://focusonbehavior.com/",
+      "location": "Panama City",
+      "areas": [
+        "Panama City"
+      ],
+      "category": "Pediatric Therapy",
+      "tags": [
+        "pediatric therapy"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "Focus On Behavior offers ABA therapy in Panama City.",
+      "street_address": "2211 St Andrews Blvd",
+      "address_city": "Panama City",
+      "address_zip": "32405",
+      "address_source_url": "https://focusonbehavior.com/"
+    },
+    {
+      "name": "L&C Artistry",
+      "url": "https://www.lncartistry.com/",
+      "location": "Bay County",
+      "areas": [
+        "Bay"
+      ],
+      "category": "Art & Enrichment",
+      "tags": [
+        "art"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "L&C Artistry offers arts and enrichment classes in Bay County."
+    },
+    {
+      "name": "Science and Discovery Center",
+      "url": "https://scienceanddiscoverycenter.org/student-homeschool/",
+      "location": "Panama City",
+      "areas": [
+        "Panama City"
+      ],
+      "category": "Academic Programs",
+      "tags": [
+        "homeschool"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "Science and Discovery Center offers homeschool programs in Panama City.",
+      "street_address": "308 Airport Rd",
+      "address_city": "Panama City",
+      "address_zip": "32405",
+      "address_source_url": "https://scienceanddiscoverycenter.org/student-homeschool/"
+    }
+  ],
   "coops": [
     {
       "name": "Arete Homeschooling Collaborative",

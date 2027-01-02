@@ -1,0 +1,215 @@
+{
+  "county": "brevard",
+  "note": "Build-time geocodes for listings with a public street address. City-only, county-only, and PO box listings are not pinned.",
+  "counts": {
+    "total": 22,
+    "geocoded": 8,
+    "no_street": 14,
+    "dropped": 0,
+    "wrong_county": 0
+  },
+  "listings": {
+    "provider:discovery-junction-nature-school-space-coast": {
+      "name": "Discovery Junction Nature School – Space Coast",
+      "kind": "provider",
+      "location": "Space Coast, Melbourne to Titusville (rotating outdoor locations)",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "provider:321-ignite-athletics": {
+      "query": "500 Friday Road, Cocoa, FL 32926",
+      "status": "geocoded",
+      "lat": 28.361988,
+      "lng": -80.804458,
+      "source": "census",
+      "match_quality": "exact",
+      "matched_address": "500 FRIDAY RD, COCOA, FL, 32926",
+      "census_county": "Brevard County",
+      "name": "321 Ignite Athletics",
+      "kind": "provider",
+      "location": "Cocoa"
+    },
+    "provider:all-florida-speech-therapy": {
+      "name": "All Florida Speech Therapy",
+      "kind": "provider",
+      "location": "Brevard County",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "provider:bailiwicks-enrichment-campus": {
+      "name": "Bailiwicks Enrichment Campus",
+      "kind": "provider",
+      "location": "Brevard County",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "provider:brevard-ballet-academy": {
+      "query": "1399 Highland Ave, Melbourne, FL 32935",
+      "status": "geocoded",
+      "lat": 28.130035,
+      "lng": -80.626799,
+      "source": "census",
+      "match_quality": "exact",
+      "matched_address": "1399 HIGHLAND AVE, MELBOURNE, FL, 32935",
+      "census_county": "Brevard County",
+      "name": "Brevard Ballet Academy",
+      "kind": "provider",
+      "location": "Melbourne"
+    },
+    "provider:creative-connections-learning": {
+      "name": "Creative Connections Learning",
+      "kind": "provider",
+      "location": "Satellite Beach",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "provider:empowered-through-communication": {
+      "query": "2419 S Babcock Street Unit B, Melbourne, FL 32901",
+      "status": "geocoded",
+      "lat": 28.072261,
+      "lng": -80.621139,
+      "source": "census",
+      "match_quality": "exact",
+      "matched_address": "2419 S BABCOCK ST, MELBOURNE, FL, 32901",
+      "census_county": "Brevard County",
+      "name": "Empowered Through Communication",
+      "kind": "provider",
+      "location": "Melbourne"
+    },
+    "provider:in-bloom-academy": {
+      "query": "801 Forrest Avenue, Cocoa, FL 32922",
+      "status": "geocoded",
+      "lat": 28.364245,
+      "lng": -80.732516,
+      "source": "census",
+      "match_quality": "exact",
+      "matched_address": "801 FORREST AVE, COCOA, FL, 32922",
+      "census_county": "Brevard County",
+      "name": "In Bloom Academy",
+      "kind": "provider",
+      "location": "Cocoa"
+    },
+    "provider:kingdom-dance-collective": {
+      "name": "Kingdom Dance Collective",
+      "kind": "provider",
+      "location": "Brevard County",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "provider:lil-ninjas-with-coach-reed": {
+      "name": "Lil' Ninjas with Coach Reed",
+      "kind": "provider",
+      "location": "Brevard County",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "provider:martial-methods": {
+      "query": "446 Gus Hipp Blvd., Rockledge, FL",
+      "status": "geocoded",
+      "lat": 28.30417,
+      "lng": -80.71697,
+      "source": "census",
+      "match_quality": "exact",
+      "matched_address": "446 GUS HIPP BLVD, ROCKLEDGE, FL, 32955",
+      "census_county": "Brevard County",
+      "name": "Martial Methods",
+      "kind": "provider",
+      "location": "Rockledge"
+    },
+    "provider:mary-a-myers-music": {
+      "name": "Mary A. Myers Music",
+      "kind": "provider",
+      "location": "Brevard County",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "provider:new-wave-gymnastics": {
+      "query": "4316 Fortune Place, West Melbourne, FL 32904",
+      "status": "geocoded",
+      "lat": 28.09483,
+      "lng": -80.697834,
+      "source": "census",
+      "match_quality": "exact",
+      "matched_address": "4316 FORTUNE PL, WEST MELBOURNE, FL, 32904",
+      "census_county": "Brevard County",
+      "name": "New Wave Gymnastics",
+      "kind": "provider",
+      "location": "West Melbourne"
+    },
+    "provider:pearson-s-active-learning-studio-pals": {
+      "query": "1600 Sarno Road, Melbourne, FL 32935",
+      "status": "geocoded",
+      "lat": 28.121706,
+      "lng": -80.646798,
+      "source": "census",
+      "match_quality": "exact",
+      "matched_address": "1600 SARNO RD, MELBOURNE, FL, 32935",
+      "census_county": "Brevard County",
+      "name": "Pearson's Active Learning Studio (PALS)",
+      "kind": "provider",
+      "location": "Melbourne"
+    },
+    "provider:pinto-martial-arts": {
+      "name": "Pinto Martial Arts",
+      "kind": "provider",
+      "location": "Brevard County",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "provider:space-coast-academics": {
+      "name": "Space Coast Academics",
+      "kind": "provider",
+      "location": "Brevard County",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "provider:space-coast-championship-martial-arts": {
+      "query": "777 East Merritt Island Causeway, Space H-04, Merritt Island, FL 32952",
+      "status": "geocoded",
+      "lat": 28.357045,
+      "lng": -80.68553,
+      "source": "census",
+      "match_quality": "exact",
+      "matched_address": "777 W MERRITT ISLAND CSWY, MERRITT ISLAND, FL, 32952",
+      "census_county": "Brevard County",
+      "name": "Space Coast Championship Martial Arts",
+      "kind": "provider",
+      "location": "Merritt Island"
+    },
+    "provider:the-created-studio": {
+      "name": "The Created Studio",
+      "kind": "provider",
+      "location": "Satellite Beach",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "provider:the-question-center": {
+      "name": "The Question Center",
+      "kind": "provider",
+      "location": "Cocoa",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "coop:our-school-house-osh": {
+      "name": "Our School House (OSH)",
+      "kind": "coop",
+      "location": "Palm Bay (Lockmar Baptist Church, Tuesdays & Thursdays; Peace Lutheran Church, Wednesdays)",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "coop:freedom-academy-co-op": {
+      "name": "Freedom Academy Co-op",
+      "kind": "coop",
+      "location": "Cocoa, FL",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "coop:brevard-homeschool-fellowship": {
+      "name": "Brevard Homeschool Fellowship",
+      "kind": "coop",
+      "location": "Merritt Island (FL 32952)",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    }
+  }
+}

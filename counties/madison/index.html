@@ -65,11 +65,22 @@
    "@type": "ItemList",
    "@id": "https://floridahomeschooldirectory.com/counties/madison/#listings",
    "name": "Madison County homeschool providers, co-ops, and Florida evaluators",
-   "numberOfItems": 10,
+   "numberOfItems": 11,
    "itemListElement": [
     {
      "@type": "ListItem",
      "position": 1,
+     "item": {
+      "@type": "Organization",
+      "name": "Twin Rivers Academy",
+      "url": "https://www.twin-rivers-academy-llc.com/",
+      "areaServed": "Madison County, Florida",
+      "description": "Listed location: Lee"
+     }
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
      "item": {
       "@type": "Organization",
       "name": "Training Arrows",
@@ -80,7 +91,7 @@
     },
     {
      "@type": "ListItem",
-     "position": 2,
+     "position": 3,
      "item": {
       "@type": "Organization",
       "name": "Restoring Education Achieved by Christian Homeschooling (R.E.A.C.H.)",
@@ -91,7 +102,7 @@
     },
     {
      "@type": "ListItem",
-     "position": 3,
+     "position": 4,
      "item": {
       "@type": "Organization",
       "name": "Madison County groups on FPEA",
@@ -102,7 +113,7 @@
     },
     {
      "@type": "ListItem",
-     "position": 4,
+     "position": 5,
      "item": {
       "@type": "Organization",
       "name": "The Homeschool Hive",
@@ -113,7 +124,7 @@
     },
     {
      "@type": "ListItem",
-     "position": 5,
+     "position": 6,
      "item": {
       "@type": "Organization",
       "name": "ClearPath Homeschool Testing",
@@ -124,7 +135,7 @@
     },
     {
      "@type": "ListItem",
-     "position": 6,
+     "position": 7,
      "item": {
       "@type": "Organization",
       "name": "FL Curriculum (Brandon Smith)",
@@ -135,7 +146,7 @@
     },
     {
      "@type": "ListItem",
-     "position": 7,
+     "position": 8,
      "item": {
       "@type": "Organization",
       "name": "Palm Beach Education Solutions, LLC",
@@ -146,7 +157,7 @@
     },
     {
      "@type": "ListItem",
-     "position": 8,
+     "position": 9,
      "item": {
       "@type": "Organization",
       "name": "FL Homeschool Evaluations",
@@ -157,7 +168,7 @@
     },
     {
      "@type": "ListItem",
-     "position": 9,
+     "position": 10,
      "item": {
       "@type": "Organization",
       "name": "The Homeschool Well",
@@ -168,7 +179,7 @@
     },
     {
      "@type": "ListItem",
-     "position": 10,
+     "position": 11,
      "item": {
       "@type": "Organization",
       "name": "Inspire Studios – Homeschool Evaluations",
@@ -218,33 +229,64 @@
       <button type="submit" class="btn btn-primary combo-submit">Search</button>
     </div>
   </form>
-  <div class="chip-row" data-group-chips role="group" aria-label="Filter providers"><button type="button" class="filter-chip is-active" data-group="" aria-pressed="true">All (0)</button></div>
+  <div class="chip-row" data-group-chips role="group" aria-label="Filter providers"><button type="button" class="filter-chip is-active" data-group="" aria-pressed="true">All (1)</button></div>
   <details class="more-filters">
     <summary>More filters</summary>
     <div class="more-filters-body">
       <label for="p-category">Provider category</label>
-      <select id="p-category" class="select" data-provider-category><option value="">All categories</option></select>
+      <select id="p-category" class="select" data-provider-category><option value="">All categories</option><option value="Academic Programs">Academic Programs</option></select>
       <div class="tier-filter" role="group" aria-label="Filter by Step Up payment option" data-filter-tier>
   <span class="tier-label">Step Up payment:</span>
-  <div class="seg"><button type="button" class="seg-btn is-active" data-tier="all" aria-pressed="true">All (0)</button><button type="button" class="seg-btn" data-tier="direct" aria-pressed="false">Step Up Direct Pay / Approved (0)</button></div>
+  <div class="seg"><button type="button" class="seg-btn is-active" data-tier="all" aria-pressed="true">All (1)</button><button type="button" class="seg-btn" data-tier="direct" aria-pressed="false">Step Up Direct Pay / Approved (0)</button></div>
   <p class="tier-help muted small">Reimbursement-ready listings are independent tutors or instructors who say they can provide the credentials and itemized receipts Step Up asks for. <a href="/step-up-guide/#reimbursement-ready">See the receipt &amp; credentials checklist</a>.</p>
 </div>
     </div>
   </details>
   <div class="active-filters" data-active-filters hidden></div>
   <div class="filter-status">
-    <p class="count" data-county-count aria-live="polite">Showing 0 of 0 listings</p>
+    <p class="count" data-county-count aria-live="polite">Showing 1 of 1 listings</p>
     <button type="button" class="clear-filters" data-clear-filters hidden>Clear filters</button>
   </div>
   <noscript><p class="muted small">All listings are shown below. Search and filters need JavaScript.</p></noscript>
-  <nav class="county-tabs" aria-label="Jump to a section of this county page"><a class="county-tab" href="#providers">Providers <span class="tab-count">0</span></a><a class="county-tab" href="#coops">Co-ops &amp; Groups <span class="tab-count">3</span></a><a class="county-tab" href="#evaluators">Evaluators <span class="tab-count">7</span></a><a class="county-tab" href="#office">Home Ed Office</a></nav>
+  <nav class="county-tabs" aria-label="Jump to a section of this county page"><a class="county-tab" href="#providers">Providers <span class="tab-count">1</span></a><a class="county-tab" href="#coops">Co-ops &amp; Groups <span class="tab-count">3</span></a><a class="county-tab" href="#evaluators">Evaluators <span class="tab-count">7</span></a><a class="county-tab" href="#office">Home Ed Office</a></nav>
+</div></section>
+
+<section class="county-map" data-county-map data-asset-base="/" hidden><div class="wrap">
+  <div class="county-map-bar">
+    <h2>Map and distance</h2>
+    <button type="button" class="btn btn-outline" data-map-toggle aria-expanded="false" aria-controls="county-map-panel">Show map</button>
+  </div>
+  <div id="county-map-panel" data-map-panel hidden>
+    <div class="county-map-canvas" data-map-canvas role="region" aria-label="Map of Madison County listings with a public street address"></div>
+    <p class="muted small"><span data-pin-count></span> · Pins show listings with a public street address. Some providers, like in-home tutors, don't have one.</p>
+  </div>
+  <form class="distance-form" data-zip-form>
+    <label for="home-zip">Distance from home</label>
+    <div class="distance-row">
+      <input id="home-zip" data-zip-input inputmode="numeric" autocomplete="postal-code" maxlength="5" pattern="[0-9]{5}" placeholder="ZIP code" aria-describedby="distance-status">
+      <button type="submit" class="btn btn-primary">Show distance</button>
+      <button type="button" class="btn btn-outline" data-use-location>Use my location</button>
+      <button type="button" class="btn btn-outline" data-sort-distance aria-pressed="false" hidden>Sort by distance</button>
+    </div>
+  </form>
+  <p class="muted small" id="distance-status" data-distance-status>Distances are approximate straight-line miles. Your ZIP or location stays in this browser.</p>
 </div></section>
 
 <section class="section section-alt county-sec" id="providers"><div class="wrap" data-listing-scope>
-  <h2>Providers (0)</h2>
+  <h2>Providers (1)</h2>
   <aside class="note note-warn" role="note"><strong>Before you buy:</strong> Scholarship approval can change. Before you buy, confirm the provider&#x27;s current direct-pay status and your eligibility inside your Step Up EMA portal.</aside>
   <div class="grid grid-3 listings" data-provider-list>
-  <p class="muted">No provider listings yet.</p>
+  <article class="card listing listing-compact" id="listing-provider-twin-rivers-academy" data-listing-id="listing-provider-twin-rivers-academy" data-town="Lee" data-lat="30.41581" data-lng="-83.296192" data-search="twin rivers academy lee academic programs homeschool twin rivers academy offers academic programs for homeschool families in lee. lee confirm step up eligibility in ema and with the provider." data-category="Academic Programs" data-groups="" data-stepup="no" data-su-tier="other" data-saveable="listing">
+  <button type="button" class="save-button" data-personal data-save-id="provider:madison:twin-rivers-academy" data-save-name="Twin Rivers Academy" aria-label="Save Twin Rivers Academy" aria-pressed="false" title="Save" hidden><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 20.5 4.6 13.3C1.3 10 2.4 5 6.5 4.2c2.2-.4 4.1.8 5.5 2.5 1.4-1.7 3.3-2.9 5.5-2.5 4.1.8 5.2 5.8 1.9 9.1L12 20.5Z"/></svg></button>
+  <h3>Twin Rivers Academy</h3>
+  <p class="listing-meta">Lee · Academic Programs</p>
+  <p class="listing-distance" data-distance hidden></p>
+  <p class="listing-su">Confirm in EMA / directly</p>
+  <p class="listing-preview">Twin Rivers Academy offers academic programs for homeschool families in Lee.</p>
+  <div class="card-tags"><span class="chip">homeschool</span></div>
+  <details class="listing-more"><summary>More details</summary><p class="su-note">Confirm Step Up eligibility in EMA and with the provider.</p></details>
+  <div class="card-actions"><a class="btn btn-outline" href="https://www.twin-rivers-academy-llc.com/" target="_blank" rel="noopener noreferrer">Visit website <span aria-hidden="true">↗</span></a><span class="source-note">Source: provider's website</span></div>
+</article>
   </div>
   <p class="show-more-wrap"><button type="button" class="btn btn-outline" data-show-more hidden>Show more providers</button></p>
   <p class="empty" data-filter-empty hidden>No listings match. Try a different search.</p>
@@ -253,28 +295,31 @@
 <section class="section county-sec" id="coops"><div class="wrap" data-listing-scope>
   <h2>Co-ops &amp; Groups (3)</h2>
   <div class="grid grid-3 listings">
-  <article class="card listing listing-compact" data-search="training arrows madison county, fl christian homeschool support group christian homeschool group in and around madison county. its fpea listing says its goal is to support one another through unstructured outside time, field trips, book clubs, pe, mom&#x27;s nights out, and bible studies. a may 2021 madison county carrier article described the newly formed group as meeting weekly for playground time and field trips. madison lee" data-category="Christian homeschool support group" data-groups="coop" data-stepup="no" data-su-tier="other" data-saveable="listing">
+  <article class="card listing listing-compact" id="listing-coop-training-arrows" data-listing-id="listing-coop-training-arrows" data-town="Madison County, FL" data-search="training arrows madison county, fl christian homeschool support group christian homeschool group in and around madison county. its fpea listing says its goal is to support one another through unstructured outside time, field trips, book clubs, pe, mom&#x27;s nights out, and bible studies. a may 2021 madison county carrier article described the newly formed group as meeting weekly for playground time and field trips. madison lee" data-category="Christian homeschool support group" data-groups="coop" data-stepup="no" data-su-tier="other" data-saveable="listing">
   <button type="button" class="save-button" data-personal data-save-id="coop:madison:training-arrows" data-save-name="Training Arrows" aria-label="Save Training Arrows" aria-pressed="false" title="Save" hidden><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 20.5 4.6 13.3C1.3 10 2.4 5 6.5 4.2c2.2-.4 4.1.8 5.5 2.5 1.4-1.7 3.3-2.9 5.5-2.5 4.1.8 5.2 5.8 1.9 9.1L12 20.5Z"/></svg></button>
   <h3>Training Arrows</h3>
   <p class="listing-meta">Madison County, FL · Christian homeschool support group</p>
+  <p class="listing-distance" data-distance hidden></p>
   <p class="listing-su">No Step Up statement found on its site</p>
   <p class="listing-preview">Christian homeschool group in and around Madison County. Its FPEA listing says its goal is to support one another through unstructured outside time, field trips, book clubs, PE…</p>
   <details class="listing-more"><summary>More details</summary><p>Christian homeschool group in and around Madison County. Its FPEA listing says its goal is to support one another through unstructured outside time, field trips, book clubs, PE, mom&#x27;s nights out, and Bible studies. A May 2021 Madison County Carrier article described the newly formed group as meeting weekly for playground time and field trips.</p></details>
   <div class="card-actions"><a class="btn btn-outline" href="https://fpea.com/groups/training-arrows" target="_blank" rel="noopener noreferrer">Visit website <span aria-hidden="true">↗</span></a><span class="source-note">Source: provider's website</span></div>
 </article>
-<article class="card listing listing-compact" data-search="restoring education achieved by christian homeschooling (r.e.a.c.h.) pinetta, fl christian homeschool support group homeschool ministry based at bellville church in hamilton county, whose fpea listing says most participating families live in madison county. it offers meetings every 2–4 months, which may include bible class, crafts, and games or an educational field trip, and serves families with children ages 5–14. madison pinetta hamilton" data-category="Christian homeschool support group" data-groups="coop" data-stepup="no" data-su-tier="other" data-saveable="listing">
+<article class="card listing listing-compact" id="listing-coop-restoring-education-achieved-by-christian-homeschooling-r-e-a-c-h" data-listing-id="listing-coop-restoring-education-achieved-by-christian-homeschooling-r-e-a-c-h" data-town="Pinetta, FL" data-search="restoring education achieved by christian homeschooling (r.e.a.c.h.) pinetta, fl christian homeschool support group homeschool ministry based at bellville church in hamilton county, whose fpea listing says most participating families live in madison county. it offers meetings every 2–4 months, which may include bible class, crafts, and games or an educational field trip, and serves families with children ages 5–14. madison pinetta hamilton" data-category="Christian homeschool support group" data-groups="coop" data-stepup="no" data-su-tier="other" data-saveable="listing">
   <button type="button" class="save-button" data-personal data-save-id="coop:madison:restoring-education-achieved-by-christian-homeschooling-r-e-a-c-h" data-save-name="Restoring Education Achieved by Christian Homeschooling (R.E.A.C.H.)" aria-label="Save Restoring Education Achieved by Christian Homeschooling (R.E.A.C.H.)" aria-pressed="false" title="Save" hidden><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 20.5 4.6 13.3C1.3 10 2.4 5 6.5 4.2c2.2-.4 4.1.8 5.5 2.5 1.4-1.7 3.3-2.9 5.5-2.5 4.1.8 5.2 5.8 1.9 9.1L12 20.5Z"/></svg></button>
   <h3>Restoring Education Achieved by Christian Homeschooling (R.E.A.C.H.)</h3>
   <p class="listing-meta">Pinetta, FL · Christian homeschool support group</p>
+  <p class="listing-distance" data-distance hidden></p>
   <p class="listing-su">No Step Up statement found on its site</p>
   <p class="listing-preview">Homeschool ministry based at Bellville Church in Hamilton County, whose FPEA listing says most participating families live in Madison County. It offers meetings every 2–4 months…</p>
   <details class="listing-more"><summary>More details</summary><p>Homeschool ministry based at Bellville Church in Hamilton County, whose FPEA listing says most participating families live in Madison County. It offers meetings every 2–4 months, which may include Bible class, crafts, and games or an educational field trip, and serves families with children ages 5–14.</p></details>
   <div class="card-actions"><a class="btn btn-outline" href="https://fpea.com/groups/restoring-education-achieved-christian-homeschooling-reach" target="_blank" rel="noopener noreferrer">Visit website <span aria-hidden="true">↗</span></a><span class="source-note">Source: provider's website</span></div>
 </article>
-<article class="card listing listing-compact" data-search="madison county groups on fpea madison county, fl fpea county group directory the florida parent-educators association (fpea) county page listing homeschool support groups, co-ops, and umbrella schools associated with madison county, currently listing training arrows, r.e.a.c.h., the jefferson county homeschool association, inc. (jchai), the family tree private school umbrella program, and the statewide citizen&#x27;s high school umbrella program. madison" data-category="FPEA county group directory" data-groups="coop" data-stepup="no" data-su-tier="other" data-saveable="listing">
+<article class="card listing listing-compact" id="listing-coop-madison-county-groups-on-fpea" data-listing-id="listing-coop-madison-county-groups-on-fpea" data-town="Madison County, FL" data-search="madison county groups on fpea madison county, fl fpea county group directory the florida parent-educators association (fpea) county page listing homeschool support groups, co-ops, and umbrella schools associated with madison county, currently listing training arrows, r.e.a.c.h., the jefferson county homeschool association, inc. (jchai), the family tree private school umbrella program, and the statewide citizen&#x27;s high school umbrella program. madison" data-category="FPEA county group directory" data-groups="coop" data-stepup="no" data-su-tier="other" data-saveable="listing">
   <button type="button" class="save-button" data-personal data-save-id="coop:madison:madison-county-groups-on-fpea" data-save-name="Madison County groups on FPEA" aria-label="Save Madison County groups on FPEA" aria-pressed="false" title="Save" hidden><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 20.5 4.6 13.3C1.3 10 2.4 5 6.5 4.2c2.2-.4 4.1.8 5.5 2.5 1.4-1.7 3.3-2.9 5.5-2.5 4.1.8 5.2 5.8 1.9 9.1L12 20.5Z"/></svg></button>
   <h3>Madison County groups on FPEA</h3>
   <p class="listing-meta">Madison County, FL · FPEA county group directory</p>
+  <p class="listing-distance" data-distance hidden></p>
   <p class="listing-su">No Step Up statement found on its site</p>
   <p class="listing-preview">The Florida Parent-Educators Association (FPEA) county page listing homeschool support groups, co-ops, and umbrella schools associated with Madison County, currently listing…</p>
   <details class="listing-more"><summary>More details</summary><p>The Florida Parent-Educators Association (FPEA) county page listing homeschool support groups, co-ops, and umbrella schools associated with Madison County, currently listing Training Arrows, R.E.A.C.H., the Jefferson County Homeschool Association, Inc. (JCHAI), the Family Tree Private School umbrella program, and the statewide Citizen&#x27;s High School umbrella program.</p></details>
@@ -340,6 +385,7 @@
   <p class="meta">📍 Florida, online (no appointment required)</p>
   <p>Online portfolio evaluations. After upload, reviewers check the student&#x27;s work and email feedback plus a signed evaluation letter ready to submit to the school district.</p>
   <p class="fee"><strong>Fees listed on its site:</strong> $50 for 1 student; $80 for 2; $105 for 3; $120 for 4+; optional 30-minute live portfolio evaluation +$25</p>
+  
   <div class="card-actions"><a class="btn btn-outline" href="https://www.thehomeschoolwell.com/florida-portfolio-evaluations" target="_blank" rel="noopener noreferrer">Visit website <span aria-hidden="true">↗</span></a></div>
 </article>
 <article class="card listing" data-search="inspire studios – homeschool evaluations lutz / land o&#x27; lakes (tampa bay) portfolio review and/or oral or written evaluation florida homeschool evaluation options, from a quick portfolio review to an evaluation plus a 20-minute planning consultation with curriculum suggestions." data-category="Portfolio review and/or oral or written evaluation">
@@ -348,6 +394,7 @@
   <p class="meta">📍 Lutz / Land O&#x27; Lakes (Tampa Bay)</p>
   <p>Florida homeschool evaluation options, from a quick portfolio review to an evaluation plus a 20-minute planning consultation with curriculum suggestions.</p>
   <p class="fee"><strong>Fees listed on its site:</strong> Portfolio review $50; oral or written evaluation $50; portfolio + oral or written evaluation $75; evaluation + support (with planning session) $150</p>
+  
   <div class="card-actions"><a class="btn btn-outline" href="https://www.inspirestudiosfl.com/homeschool-evaluations.html" target="_blank" rel="noopener noreferrer">Visit website <span aria-hidden="true">↗</span></a></div>
 </article>
   </div>
@@ -379,6 +426,7 @@
   <p class="muted small home-ed-checked">Last checked Jan 2, 2027 · Source: <a href="https://www.madison.k12.fl.us/" target="_blank" rel="noopener noreferrer">Madison County School District website</a></p>
 </div>
   <p><a href="/counties/">All counties</a> · <a href="mailto:hello@floridahomeschooldirectory.com">Suggest a listing or correction</a></p>
+  
 </div></section>
 
 </main>
@@ -393,5 +441,6 @@
   </div>
 </footer>
 <script src="/assets/app.js" defer></script>
+<script src="/assets/county-map.js" defer></script>
 </body>
 </html>

@@ -1,0 +1,47 @@
+{
+  "county": "putnam",
+  "note": "Build-time geocodes for listings with a public street address. City-only, county-only, and PO box listings are not pinned.",
+  "counts": {
+    "total": 4,
+    "geocoded": 1,
+    "no_street": 3,
+    "dropped": 0,
+    "wrong_county": 0
+  },
+  "listings": {
+    "provider:john-stephens-music-studio": {
+      "name": "John Stephens Music Studio",
+      "kind": "provider",
+      "location": "Putnam County",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "provider:usa-gymnastics-academy": {
+      "query": "3605 Crill Ave., Palatka, FL",
+      "status": "geocoded",
+      "lat": 29.64126,
+      "lng": -81.672625,
+      "source": "census",
+      "match_quality": "exact",
+      "matched_address": "3605 CRILL AVE, PALATKA, FL, 32177",
+      "census_county": "Putnam County",
+      "name": "USA Gymnastics Academy",
+      "kind": "provider",
+      "location": "Palatka"
+    },
+    "coop:heritage-homeschoolers-of-florida": {
+      "name": "Heritage Homeschoolers of Florida",
+      "kind": "coop",
+      "location": "Palatka, FL",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "coop:putnam-county-groups-on-fpea": {
+      "name": "Putnam County groups on FPEA",
+      "kind": "coop",
+      "location": "Putnam County, FL",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    }
+  }
+}

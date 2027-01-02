@@ -18,7 +18,103 @@
       ]
     ]
   },
-  "providers": [],
+  "providers": [
+    {
+      "name": "C.L.A.P. Williston Dance Academy",
+      "url": "https://www.claptutoring.com/",
+      "location": "Williston",
+      "areas": [
+        "Williston"
+      ],
+      "category": "Dance",
+      "tags": [
+        "dance"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "C.L.A.P. Williston Dance Academy offers dance classes in Williston.",
+      "street_address": "46 East Noble Avenue",
+      "address_city": "Williston",
+      "address_zip": "32629",
+      "address_source_url": "https://www.claptutoring.com/"
+    },
+    {
+      "name": "Cedar Key Arts Center",
+      "url": "https://cedarkeyartscenter.org/events/category/children-events/",
+      "location": "Cedar Key",
+      "areas": [
+        "Cedar Key"
+      ],
+      "category": "Art & Enrichment",
+      "tags": [
+        "art"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "Cedar Key Arts Center offers art classes in Cedar Key.",
+      "street_address": "457 2nd Street",
+      "address_city": "Cedar Key",
+      "address_source_url": "https://cedarkeyartscenter.org/events/category/children-events/"
+    },
+    {
+      "name": "Kickin' Dust Performance Horses",
+      "url": "https://www.kdphorses.com/",
+      "location": "Williston",
+      "areas": [
+        "Williston"
+      ],
+      "category": "Sports & PE",
+      "tags": [
+        "horseback riding",
+        "sports"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "Kickin' Dust Performance Horses offers sports and physical education programs in Williston.",
+      "street_address": "1251 Northeast 160th Avenue",
+      "address_city": "Williston",
+      "address_zip": "32696",
+      "address_source_url": "https://www.kdphorses.com/"
+    },
+    {
+      "name": "Tomorrow's Equestrian Center",
+      "url": "https://www.tomorrowsequestriancenter.org/index.html",
+      "location": "Levy County",
+      "areas": [
+        "Levy"
+      ],
+      "category": "Sports & PE",
+      "tags": [
+        "horseback riding"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "Tomorrow's Equestrian Center offers horseback riding lessons in Levy County."
+    },
+    {
+      "name": "Williston School of Dance",
+      "url": "https://willistondance.com/",
+      "location": "Williston",
+      "areas": [
+        "Williston"
+      ],
+      "category": "Dance",
+      "tags": [
+        "dance"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "Williston School of Dance offers dance classes in Williston.",
+      "street_address": "153 NW 6th Street",
+      "address_city": "Williston",
+      "address_source_url": "https://willistondance.com/"
+    }
+  ],
   "coops": [
     {
       "name": "Kirby Family Farm Homeschoolers",

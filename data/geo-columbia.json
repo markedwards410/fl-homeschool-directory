@@ -1,0 +1,46 @@
+{
+  "county": "columbia",
+  "note": "Build-time geocodes for listings with a public street address. City-only, county-only, and PO box listings are not pinned.",
+  "counts": {
+    "total": 3,
+    "geocoded": 2,
+    "no_street": 1,
+    "dropped": 0,
+    "wrong_county": 0
+  },
+  "listings": {
+    "provider:sugar-camp-ranch": {
+      "query": "387 SW Cumorah Hill St, Fort White, FL 32038",
+      "status": "geocoded",
+      "lat": 29.951867,
+      "lng": -82.649028,
+      "source": "census",
+      "match_quality": "exact",
+      "matched_address": "387 SW CUMORAH HILL ST, FORT WHITE, FL, 32038",
+      "census_county": "Columbia County",
+      "name": "Sugar Camp Ranch",
+      "kind": "provider",
+      "location": "Fort White"
+    },
+    "coop:classical-conversations-lake-city": {
+      "query": "1989 US Hwy 441, Lake City, FL 32055",
+      "status": "geocoded",
+      "lat": 30.216597,
+      "lng": -82.63794,
+      "source": "census",
+      "match_quality": "exact",
+      "matched_address": "1989 US HWY 441, LAKE CITY, FL, 32055",
+      "census_county": "Columbia County",
+      "name": "Classical Conversations – Lake City",
+      "kind": "coop",
+      "location": "Lake City (1989 US Hwy 441, Lake City, FL 32055)"
+    },
+    "coop:columbia-county-groups-on-fpea": {
+      "name": "Columbia County groups on FPEA",
+      "kind": "coop",
+      "location": "Columbia County, FL",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    }
+  }
+}

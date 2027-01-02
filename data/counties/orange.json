@@ -162,6 +162,408 @@
       "step_up": "direct-pay",
       "step_up_note": "Site states it is “an approved provider for the Step Up For Students program” and “a FES-UA approved provider,” and says: “You do not need to pay us in advance; we will bill Step Up directly.”",
       "summary": "Tutoring service founded in 2002 that says eligible families can use Step Up funds for tutoring and for help with homeschool programs or online courses. Lists in-person and online tutoring and says it provides tutors to Orange, Osceola, Seminole, Volusia, and Brevard counties."
+    },
+    {
+      "name": "Apogee Central Florida",
+      "url": "https://apogeecentralflorida.com/",
+      "location": "Orlando",
+      "areas": [
+        "Orlando"
+      ],
+      "category": "Academic Programs",
+      "tags": [
+        "homeschool"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "Apogee Central Florida offers academic programs for homeschool families in Orlando."
+    },
+    {
+      "name": "Breakthrough Theatre Company",
+      "url": "https://www.breakthroughtheatre.com/",
+      "location": "Winter Park",
+      "areas": [
+        "Winter Park"
+      ],
+      "category": "Music & Performing Arts",
+      "tags": [
+        "theatre"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "Breakthrough Theatre Company offers acting and theatre classes in Winter Park."
+    },
+    {
+      "name": "Central Florida Performing Arts",
+      "url": "https://www.cfpatheater.com/",
+      "location": "Orlando",
+      "areas": [
+        "Orlando"
+      ],
+      "category": "Music & Performing Arts",
+      "tags": [
+        "music",
+        "art"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "Central Florida Performing Arts offers music and performing arts classes in Orlando."
+    },
+    {
+      "name": "Dramatic Education",
+      "url": "https://dramaticeducation.com/programs/",
+      "location": "Orlando",
+      "areas": [
+        "Orlando"
+      ],
+      "category": "Music & Performing Arts",
+      "tags": [
+        "theatre"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "Dramatic Education offers acting and theatre classes in Orlando.",
+      "street_address": "2471 Aloma Ave.",
+      "address_city": "Orlando",
+      "address_zip": "32792",
+      "address_source_url": "https://dramaticeducation.com/programs/"
+    },
+    {
+      "name": "Elevate Therapy Center",
+      "url": "https://elevatetherapycenter.com/",
+      "location": "Orlando",
+      "areas": [
+        "Orlando"
+      ],
+      "category": "Pediatric Therapy",
+      "tags": [
+        "speech therapy"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "Elevate Therapy Center offers speech therapy in Orlando.",
+      "street_address": "6100 Lake Ellenor Drive, Suite 261",
+      "address_city": "Orlando",
+      "address_zip": "32809",
+      "address_source_url": "https://elevatetherapycenter.com/"
+    },
+    {
+      "name": "Engage the Brain",
+      "url": "https://engagethebrain.org/",
+      "location": "Maitland",
+      "areas": [
+        "Maitland"
+      ],
+      "category": "Academic Programs",
+      "tags": [
+        "tutoring"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "Engage the Brain offers tutoring in Maitland.",
+      "street_address": "620 North Wymore Road Suite 240",
+      "address_city": "Maitland",
+      "address_zip": "32751",
+      "address_source_url": "https://engagethebrain.org/"
+    },
+    {
+      "name": "FLEX Academy",
+      "url": "https://www.flexacademyorlando.com/",
+      "location": "Orlando",
+      "areas": [
+        "Orlando"
+      ],
+      "category": "Academic Programs",
+      "tags": [
+        "homeschool"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "FLEX Academy offers academic programs for homeschool families in Orlando."
+    },
+    {
+      "name": "Full Sail Labs",
+      "url": "https://www.fullsaillabs.com/",
+      "location": "Winter Park",
+      "areas": [
+        "Winter Park"
+      ],
+      "category": "Academic Programs",
+      "tags": [
+        "homeschool"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "Full Sail Labs offers academic programs for homeschool families in Winter Park.",
+      "street_address": "221 S Semoran Blvd.",
+      "address_city": "Winter Park",
+      "address_zip": "32792",
+      "address_source_url": "https://www.fullsaillabs.com/"
+    },
+    {
+      "name": "Gregory Archery",
+      "url": "https://gregoryarchery.com/pages/clubs",
+      "location": "Orange County",
+      "areas": [
+        "Orange"
+      ],
+      "category": "Sports & PE",
+      "tags": [
+        "sports"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "Gregory Archery offers archery programs in Orange County."
+    },
+    {
+      "name": "Keystone Academy",
+      "url": "http://www.keystone-academy.com/",
+      "location": "Orlando",
+      "areas": [
+        "Orlando"
+      ],
+      "category": "Academic Programs",
+      "tags": [
+        "homeschool"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "Keystone Academy offers academic programs for homeschool families in Orlando."
+    },
+    {
+      "name": "Kids Create Art & Wellness",
+      "url": "https://www.kidscreateart.com/",
+      "location": "Windermere",
+      "areas": [
+        "Windermere"
+      ],
+      "category": "Art & Enrichment",
+      "tags": [
+        "art"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "Kids Create Art & Wellness offers art classes in Windermere.",
+      "street_address": "625 Main Street",
+      "address_city": "Windermere",
+      "address_zip": "34786",
+      "address_source_url": "https://www.kidscreateart.com/"
+    },
+    {
+      "name": "Life Skills - The Sensory Integration Specialists",
+      "url": "https://www.lifeskillscenter.com/",
+      "location": "Maitland",
+      "areas": [
+        "Maitland"
+      ],
+      "category": "Pediatric Therapy",
+      "tags": [
+        "occupational therapy"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "Life Skills - The Sensory Integration Specialists offers occupational therapy in Maitland.",
+      "street_address": "100 East Sybelia Avenue",
+      "address_city": "Maitland",
+      "address_zip": "32751",
+      "address_source_url": "https://www.lifeskillscenter.com/"
+    },
+    {
+      "name": "MGA Gymnastics",
+      "url": "https://www.mgagymnastics.com/",
+      "location": "Apopka",
+      "areas": [
+        "Apopka"
+      ],
+      "category": "Sports & PE",
+      "tags": [
+        "gymnastics"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "MGA Gymnastics offers gymnastics classes in Apopka."
+    },
+    {
+      "name": "New World Music School of Orlando",
+      "url": "https://newworldmusicschool.com/",
+      "location": "Orlando",
+      "areas": [
+        "Orlando"
+      ],
+      "category": "Music & Performing Arts",
+      "tags": [
+        "music"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "New World Music School of Orlando offers music lessons in Orlando."
+    },
+    {
+      "name": "Oakland Nature Preserve",
+      "url": "https://oaklandnaturepreserve.wildapricot.org/Homeschool-Series",
+      "location": "Oakland",
+      "areas": [
+        "Oakland"
+      ],
+      "category": "Academic Programs",
+      "tags": [
+        "homeschool"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "Oakland Nature Preserve offers homeschool programs in Oakland.",
+      "street_address": "747 Machete Trail",
+      "address_city": "Oakland",
+      "address_zip": "34760",
+      "address_source_url": "https://oaklandnaturepreserve.wildapricot.org/Homeschool-Series"
+    },
+    {
+      "name": "Shine Bright Performing Arts",
+      "url": "https://www.shinebrightperformingarts.com/",
+      "location": "Winter Garden",
+      "areas": [
+        "Winter Garden"
+      ],
+      "category": "Music & Performing Arts",
+      "tags": [
+        "music",
+        "art"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "Shine Bright Performing Arts offers music and performing arts classes in Winter Garden.",
+      "street_address": "720 Crown Point Cross Road",
+      "address_city": "Winter Garden",
+      "address_zip": "34787",
+      "address_source_url": "https://www.shinebrightperformingarts.com/"
+    },
+    {
+      "name": "Stroke of Art",
+      "url": "https://stroke-of-art.com/",
+      "location": "Orlando",
+      "areas": [
+        "Orlando"
+      ],
+      "category": "Art & Enrichment",
+      "tags": [
+        "art"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "Stroke of Art offers art classes in Orlando.",
+      "street_address": "805 W Central Blvd.",
+      "address_city": "Orlando",
+      "address_zip": "32805",
+      "address_source_url": "https://stroke-of-art.com/"
+    },
+    {
+      "name": "The Kitchen House",
+      "url": "https://www.thekitchenhouse.org/youth",
+      "location": "Orlando",
+      "areas": [
+        "Orlando"
+      ],
+      "category": "Art & Enrichment",
+      "tags": [
+        "art"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "The Kitchen House offers arts and enrichment classes in Orlando.",
+      "street_address": "26 East King Street",
+      "address_city": "Orlando",
+      "address_zip": "32804",
+      "address_source_url": "https://www.thekitchenhouse.org/youth"
+    },
+    {
+      "name": "Therapy West 2",
+      "url": "https://www.therapywest2.com/",
+      "location": "Maitland",
+      "areas": [
+        "Maitland"
+      ],
+      "category": "Pediatric Therapy",
+      "tags": [
+        "occupational therapy"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "Therapy West 2 offers occupational therapy in Maitland."
+    },
+    {
+      "name": "Thrive Music School",
+      "url": "https://www.thrivemusicschool.com/",
+      "location": "Apopka",
+      "areas": [
+        "Apopka"
+      ],
+      "category": "Music & Performing Arts",
+      "tags": [
+        "music"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "Thrive Music School offers music lessons in Apopka.",
+      "street_address": "951 N Park Ave",
+      "address_city": "Apopka",
+      "address_zip": "32712",
+      "address_source_url": "https://www.thrivemusicschool.com/"
+    },
+    {
+      "name": "WildHeart Riding School",
+      "url": "https://ridingschoolacademy.com/",
+      "location": "Apopka",
+      "areas": [
+        "Apopka"
+      ],
+      "category": "Sports & PE",
+      "tags": [
+        "horseback riding"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "WildHeart Riding School offers horseback riding lessons in Apopka.",
+      "street_address": "7700 Stone Rd",
+      "address_city": "Apopka",
+      "address_zip": "32703",
+      "address_source_url": "https://ridingschoolacademy.com/"
+    },
+    {
+      "name": "Young Chefs Academy Maitland",
+      "url": "https://youngchefsacademy.com/locations/maitlandfl/",
+      "location": "Maitland",
+      "areas": [
+        "Maitland"
+      ],
+      "category": "Art & Enrichment",
+      "tags": [
+        "art & enrichment"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "Young Chefs Academy Maitland offers cooking classes in Maitland."
     }
   ],
   "coops": [

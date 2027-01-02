@@ -1,0 +1,79 @@
+{
+  "county": "wakulla",
+  "note": "Build-time geocodes for listings with a public street address. City-only, county-only, and PO box listings are not pinned.",
+  "counts": {
+    "total": 6,
+    "geocoded": 4,
+    "no_street": 2,
+    "dropped": 0,
+    "wrong_county": 0
+  },
+  "listings": {
+    "provider:edge-athletics": {
+      "query": "54 Feli Way, Crawfordville, FL",
+      "status": "geocoded",
+      "lat": 30.178934,
+      "lng": -84.369906,
+      "source": "census",
+      "match_quality": "exact",
+      "matched_address": "54 FELI WAY, CRAWFORDVILLE, FL, 32327",
+      "census_county": "Wakulla County",
+      "name": "Edge Athletics",
+      "kind": "provider",
+      "location": "Crawfordville"
+    },
+    "provider:full-circle-martial-arts": {
+      "query": "117 Shadeville Rd Suite B, Crawfordville, FL 32327",
+      "status": "geocoded",
+      "lat": 30.181118,
+      "lng": -84.368496,
+      "source": "census",
+      "match_quality": "exact",
+      "matched_address": "117 SHADEVILLE RD, CRAWFORDVILLE, FL, 32327",
+      "census_county": "Wakulla County",
+      "name": "Full Circle Martial Arts",
+      "kind": "provider",
+      "location": "Crawfordville"
+    },
+    "provider:studio-88-dance-productions": {
+      "query": "12 Towles Rd, Crawfordville, FL 32327",
+      "status": "geocoded",
+      "lat": 30.177833,
+      "lng": -84.378888,
+      "source": "census",
+      "match_quality": "exact",
+      "matched_address": "12 TOWLES RD, CRAWFORDVILLE, FL, 32327",
+      "census_county": "Wakulla County",
+      "name": "Studio 88 Dance Productions",
+      "kind": "provider",
+      "location": "Crawfordville"
+    },
+    "provider:wakulla-dance-academy": {
+      "query": "2613 Crawfordville Highway, Crawfordville, FL",
+      "status": "geocoded",
+      "lat": 30.194275,
+      "lng": -84.371038,
+      "source": "census",
+      "match_quality": "exact",
+      "matched_address": "2613 CRAWFORDVILLE HWY, CRAWFORDVILLE, FL, 32327",
+      "census_county": "Wakulla County",
+      "name": "Wakulla Dance Academy",
+      "kind": "provider",
+      "location": "Crawfordville"
+    },
+    "coop:forgotten-coast-homeschool-co-op-fchc": {
+      "name": "Forgotten Coast Homeschool Co-op (FCHC)",
+      "kind": "coop",
+      "location": "Wakulla County, FL (teen program in Sopchoppy)",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "coop:wakulla-county-groups-on-fpea": {
+      "name": "Wakulla County groups on FPEA",
+      "kind": "coop",
+      "location": "Wakulla County, FL",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    }
+  }
+}

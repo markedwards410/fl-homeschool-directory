@@ -40,6 +40,329 @@
       "step_up": "approved",
       "step_up_note": "Site states: “Step Up For Students Provider • Accepting PEP and Unique Abilities scholarship funding for eligible educational expenses.”",
       "summary": "Montessori-aligned, parent-present outdoor education for homeschool families with children ages 2–10. Meets Thursdays at 11:00 AM for about two to three hours at rotating outdoor locations from Melbourne to Titusville, with seasonal curriculum, hands-on science, and child-led exploration."
+    },
+    {
+      "name": "321 Ignite Athletics",
+      "url": "https://321igniteathletics.com/",
+      "location": "Cocoa",
+      "areas": [
+        "Cocoa"
+      ],
+      "category": "Sports & PE",
+      "tags": [
+        "sports"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "321 Ignite Athletics offers sports and physical education programs in Cocoa.",
+      "street_address": "500 Friday Road",
+      "address_city": "Cocoa",
+      "address_zip": "32926",
+      "address_source_url": "https://321igniteathletics.com/"
+    },
+    {
+      "name": "All Florida Speech Therapy",
+      "url": "https://allfloridaspeech.com/",
+      "location": "Brevard County",
+      "areas": [
+        "Brevard"
+      ],
+      "category": "Pediatric Therapy",
+      "tags": [
+        "speech therapy"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "All Florida Speech Therapy offers speech therapy in Brevard County."
+    },
+    {
+      "name": "Bailiwicks Enrichment Campus",
+      "url": "http://www.bailiwicks.org/",
+      "location": "Brevard County",
+      "areas": [
+        "Brevard"
+      ],
+      "category": "Academic Programs",
+      "tags": [
+        "homeschool"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "Bailiwicks Enrichment Campus offers academic programs for homeschool families in Brevard County."
+    },
+    {
+      "name": "Brevard Ballet Academy",
+      "url": "https://brevardballet.com/",
+      "location": "Melbourne",
+      "areas": [
+        "Melbourne"
+      ],
+      "category": "Dance",
+      "tags": [
+        "dance"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "Brevard Ballet Academy offers dance classes in Melbourne.",
+      "street_address": "1399 Highland Ave",
+      "address_city": "Melbourne",
+      "address_zip": "32935",
+      "address_source_url": "https://brevardballet.com/"
+    },
+    {
+      "name": "Creative Connections Learning",
+      "url": "https://www.creativeconnectionslearning.com/",
+      "location": "Satellite Beach",
+      "areas": [
+        "Satellite Beach"
+      ],
+      "category": "Academic Programs",
+      "tags": [
+        "homeschool"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "Creative Connections Learning offers homeschool programs in Satellite Beach."
+    },
+    {
+      "name": "Empowered Through Communication",
+      "url": "https://www.etcommunication.com/",
+      "location": "Melbourne",
+      "areas": [
+        "Melbourne"
+      ],
+      "category": "Pediatric Therapy",
+      "tags": [
+        "speech therapy"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "Empowered Through Communication offers speech therapy in Melbourne.",
+      "street_address": "2419 S Babcock Street Unit B",
+      "address_city": "Melbourne",
+      "address_zip": "32901",
+      "address_source_url": "https://www.etcommunication.com/"
+    },
+    {
+      "name": "In Bloom Academy",
+      "url": "https://www.inbloomthinker.com/",
+      "location": "Cocoa",
+      "areas": [
+        "Cocoa"
+      ],
+      "category": "Academic Programs",
+      "tags": [
+        "homeschool"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "In Bloom Academy offers homeschool programs in Cocoa.",
+      "street_address": "801 Forrest Avenue",
+      "address_city": "Cocoa",
+      "address_zip": "32922",
+      "address_source_url": "https://www.inbloomthinker.com/"
+    },
+    {
+      "name": "Kingdom Dance Collective",
+      "url": "https://www.kingdomdancecollective.com/",
+      "location": "Brevard County",
+      "areas": [
+        "Brevard"
+      ],
+      "category": "Dance",
+      "tags": [
+        "dance"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "Kingdom Dance Collective offers dance classes in Brevard County."
+    },
+    {
+      "name": "Lil' Ninjas with Coach Reed",
+      "url": "https://www.lilninjas321.com",
+      "location": "Brevard County",
+      "areas": [
+        "Brevard"
+      ],
+      "category": "Sports & PE",
+      "tags": [
+        "sports"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "Lil' Ninjas with Coach Reed offers sports and physical education programs in Brevard County."
+    },
+    {
+      "name": "Martial Methods",
+      "url": "https://www.martial-methods.com/",
+      "location": "Rockledge",
+      "areas": [
+        "Rockledge"
+      ],
+      "category": "Martial Arts",
+      "tags": [
+        "martial arts",
+        "art"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "Martial Methods offers martial arts classes in Rockledge.",
+      "street_address": "446 Gus Hipp Blvd.",
+      "address_city": "Rockledge",
+      "address_source_url": "https://www.martial-methods.com/"
+    },
+    {
+      "name": "Mary A. Myers Music",
+      "url": "https://maryamyers.com/",
+      "location": "Brevard County",
+      "areas": [
+        "Brevard"
+      ],
+      "category": "Music & Performing Arts",
+      "tags": [
+        "music"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "Mary A. Myers Music offers music classes in Brevard County."
+    },
+    {
+      "name": "New Wave Gymnastics",
+      "url": "https://www.newwavegymnastics.com/",
+      "location": "West Melbourne",
+      "areas": [
+        "West Melbourne"
+      ],
+      "category": "Sports & PE",
+      "tags": [
+        "gymnastics"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "New Wave Gymnastics offers gymnastics classes in West Melbourne.",
+      "street_address": "4316 Fortune Place",
+      "address_city": "West Melbourne",
+      "address_zip": "32904",
+      "address_source_url": "https://www.newwavegymnastics.com/"
+    },
+    {
+      "name": "Pearson's Active Learning Studio (PALS)",
+      "url": "https://mpearsonlearningso.wixsite.com/pals",
+      "location": "Melbourne",
+      "areas": [
+        "Melbourne"
+      ],
+      "category": "Academic Programs",
+      "tags": [
+        "homeschool"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "Pearson's Active Learning Studio (PALS) offers academic programs for homeschool families in Melbourne.",
+      "street_address": "1600 Sarno Road",
+      "address_city": "Melbourne",
+      "address_zip": "32935",
+      "address_source_url": "https://mpearsonlearningso.wixsite.com/pals"
+    },
+    {
+      "name": "Pinto Martial Arts",
+      "url": "https://www.pintomartialarts.com/",
+      "location": "Brevard County",
+      "areas": [
+        "Brevard"
+      ],
+      "category": "Martial Arts",
+      "tags": [
+        "martial arts",
+        "art"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "Pinto Martial Arts offers martial arts classes in Brevard County."
+    },
+    {
+      "name": "Space Coast Academics",
+      "url": "https://www.spacecoastacademics.com/",
+      "location": "Brevard County",
+      "areas": [
+        "Brevard"
+      ],
+      "category": "Academic Programs",
+      "tags": [
+        "homeschool"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "Space Coast Academics offers academic programs for homeschool families in Brevard County."
+    },
+    {
+      "name": "Space Coast Championship Martial Arts",
+      "url": "https://myislandma.com/",
+      "location": "Merritt Island",
+      "areas": [
+        "Merritt Island"
+      ],
+      "category": "Martial Arts",
+      "tags": [
+        "martial arts",
+        "art"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "Space Coast Championship Martial Arts offers martial arts classes in Merritt Island.",
+      "street_address": "777 East Merritt Island Causeway, Space H-04",
+      "address_city": "Merritt Island",
+      "address_zip": "32952",
+      "address_source_url": "https://myislandma.com/"
+    },
+    {
+      "name": "The Created Studio",
+      "url": "https://www.thecreatedstudio.com/",
+      "location": "Satellite Beach",
+      "areas": [
+        "Satellite Beach"
+      ],
+      "category": "Music & Performing Arts",
+      "tags": [
+        "music",
+        "art"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "The Created Studio offers music and performing arts classes in Satellite Beach."
+    },
+    {
+      "name": "The Question Center",
+      "url": "https://www.thequestioncenterschool.com/",
+      "location": "Cocoa",
+      "areas": [
+        "Cocoa"
+      ],
+      "category": "Academic Programs",
+      "tags": [
+        "homeschool"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "The Question Center offers academic programs for homeschool families in Cocoa."
     }
   ],
   "coops": [

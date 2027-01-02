@@ -32,6 +32,178 @@
       "step_up": "approved",
       "step_up_note": "Its homepage lists its Back-to-Homeschool program “For ages walking to 10 years old” with “Step Up Approved.”",
       "summary": "Insured homeschool nature-based enrichment program for children from walking age to 10 years, located in Brooksville, Florida, meeting at a nature classroom on 1.5 acres of wooded property with trails and open play areas. Focuses on nature immersion, the arts, and collaborative, interest-led learning."
+    },
+    {
+      "name": "All-Star Speech",
+      "url": "https://www.all-starspeech.com/",
+      "location": "Spring Hill",
+      "areas": [
+        "Spring Hill"
+      ],
+      "category": "Pediatric Therapy",
+      "tags": [
+        "speech therapy"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "All-Star Speech offers speech therapy in Spring Hill.",
+      "street_address": "12601 Spring Hill Dr.",
+      "address_city": "Spring Hill",
+      "address_zip": "34609",
+      "address_source_url": "https://www.all-starspeech.com/"
+    },
+    {
+      "name": "Erin's Danceworks",
+      "url": "https://www.erinsdanceworks.com/#!/splash",
+      "location": "Spring Hill",
+      "areas": [
+        "Spring Hill"
+      ],
+      "category": "Dance",
+      "tags": [
+        "dance"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "Erin's Danceworks offers dance classes in Spring Hill.",
+      "street_address": "3013 Landover Blvd.",
+      "address_city": "Spring Hill",
+      "address_zip": "34608",
+      "address_source_url": "https://www.erinsdanceworks.com/#!/splash"
+    },
+    {
+      "name": "Infinity ABA",
+      "url": "https://infinityabaservices.com/",
+      "location": "Spring Hill",
+      "areas": [
+        "Spring Hill"
+      ],
+      "category": "Pediatric Therapy",
+      "tags": [
+        "pediatric therapy"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "Infinity ABA offers ABA therapy in Spring Hill.",
+      "street_address": "10483 Heley St",
+      "address_city": "Spring Hill",
+      "address_zip": "34608",
+      "address_source_url": "https://infinityabaservices.com/"
+    },
+    {
+      "name": "Jaynes Dance Academy",
+      "url": "https://www.jaynes-dance-academy.com/our-studio",
+      "location": "Hernando County",
+      "areas": [
+        "Hernando"
+      ],
+      "category": "Dance",
+      "tags": [
+        "dance"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "Jaynes Dance Academy offers dance classes in Hernando County."
+    },
+    {
+      "name": "Live Oak Theatre Company",
+      "url": "https://www.liveoaktheatre.org/",
+      "location": "Hernando County",
+      "areas": [
+        "Hernando"
+      ],
+      "category": "Music & Performing Arts",
+      "tags": [
+        "theatre"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "Live Oak Theatre Company offers acting and theatre classes in Hernando County."
+    },
+    {
+      "name": "Stir Up The Gift Talent Studio",
+      "url": "https://www.stirupthegifttalent.com/",
+      "location": "Brooksville",
+      "areas": [
+        "Brooksville"
+      ],
+      "category": "Music & Performing Arts",
+      "tags": [
+        "music",
+        "art"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "Stir Up The Gift Talent Studio offers music and performing arts classes in Brooksville.",
+      "street_address": "3321 Princeton Road",
+      "address_city": "Brooksville",
+      "address_source_url": "https://www.stirupthegifttalent.com/"
+    },
+    {
+      "name": "The Artist's Realm",
+      "url": "https://the-artists-realm.pembee.app/",
+      "location": "Brooksville",
+      "areas": [
+        "Brooksville"
+      ],
+      "category": "Art & Enrichment",
+      "tags": [
+        "art"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "The Artist's Realm offers art classes in Brooksville.",
+      "street_address": "9 North Georgia Avenue",
+      "address_city": "Brooksville",
+      "address_zip": "34601",
+      "address_source_url": "https://the-artists-realm.pembee.app/"
+    },
+    {
+      "name": "The Dance Collaborative",
+      "url": "https://www.thedancecollabfl.com/",
+      "location": "Spring Hill",
+      "areas": [
+        "Spring Hill"
+      ],
+      "category": "Dance",
+      "tags": [
+        "dance"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "The Dance Collaborative offers dance classes in Spring Hill.",
+      "street_address": "12530 Spring Hill Drive",
+      "address_city": "Spring Hill",
+      "address_zip": "34609",
+      "address_source_url": "https://www.thedancecollabfl.com/"
+    },
+    {
+      "name": "Tina's Dance Academy",
+      "url": "https://www.tinasdanceacademy.com/",
+      "location": "Spring Hill",
+      "areas": [
+        "Spring Hill"
+      ],
+      "category": "Dance",
+      "tags": [
+        "dance"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "Tina's Dance Academy offers dance classes in Spring Hill.",
+      "street_address": "11107 Hearth Road",
+      "address_city": "Spring Hill",
+      "address_zip": "34608",
+      "address_source_url": "https://www.tinasdanceacademy.com/"
     }
   ],
   "coops": [

@@ -1,0 +1,100 @@
+{
+  "county": "bay",
+  "note": "Build-time geocodes for listings with a public street address. City-only, county-only, and PO box listings are not pinned.",
+  "counts": {
+    "total": 9,
+    "geocoded": 4,
+    "no_street": 5,
+    "dropped": 0,
+    "wrong_county": 0
+  },
+  "listings": {
+    "provider:aerial-dance-panama-city": {
+      "query": "653 Jackson Way, Panama City, FL 32405",
+      "status": "geocoded",
+      "lat": 30.207861,
+      "lng": -85.673944,
+      "source": "census",
+      "match_quality": "exact",
+      "matched_address": "653 JACKSON WAY, PANAMA CITY, FL, 32405",
+      "census_county": "Bay County",
+      "name": "Aerial Dance Panama City",
+      "kind": "provider",
+      "location": "Panama City"
+    },
+    "provider:audience-of-one-dance-studio": {
+      "query": "801 Florida Avenue, Lynn Haven, FL 32444",
+      "status": "geocoded",
+      "lat": 30.246524,
+      "lng": -85.649692,
+      "source": "census",
+      "match_quality": "exact",
+      "matched_address": "801 FLORIDA AVE, LYNN HAVEN, FL, 32444",
+      "census_county": "Bay County",
+      "name": "Audience of One Dance Studio",
+      "kind": "provider",
+      "location": "Lynn Haven"
+    },
+    "provider:dailey-therapy": {
+      "name": "Dailey Therapy",
+      "kind": "provider",
+      "location": "Bay County",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "provider:focus-on-behavior": {
+      "query": "2211 St Andrews Blvd, Panama City, FL 32405",
+      "status": "geocoded",
+      "lat": 30.193701,
+      "lng": -85.693729,
+      "source": "census",
+      "match_quality": "exact",
+      "matched_address": "2211 ST ANDREWS BLVD, PANAMA CITY, FL, 32405",
+      "census_county": "Bay County",
+      "name": "Focus On Behavior",
+      "kind": "provider",
+      "location": "Panama City"
+    },
+    "provider:l-c-artistry": {
+      "name": "L&C Artistry",
+      "kind": "provider",
+      "location": "Bay County",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "provider:science-and-discovery-center": {
+      "query": "308 Airport Rd, Panama City, FL 32405",
+      "status": "geocoded",
+      "lat": 30.179382,
+      "lng": -85.664045,
+      "source": "census",
+      "match_quality": "exact",
+      "matched_address": "308 AIRPORT RD, PANAMA CITY, FL, 32405",
+      "census_county": "Bay County",
+      "name": "Science and Discovery Center",
+      "kind": "provider",
+      "location": "Panama City"
+    },
+    "coop:arete-homeschooling-collaborative": {
+      "name": "Arete Homeschooling Collaborative",
+      "kind": "coop",
+      "location": "Panama City, FL",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "coop:barefoot-university": {
+      "name": "Barefoot University",
+      "kind": "coop",
+      "location": "Bay County (Panama City area)",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "coop:fellowship-of-christian-teaching-homes-fcth": {
+      "name": "Fellowship of Christian Teaching Homes (FCTH)",
+      "kind": "coop",
+      "location": "Bay County (Panama City area)",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    }
+  }
+}

@@ -240,16 +240,39 @@
   <nav class="county-tabs" aria-label="Jump to a section of this county page"><a class="county-tab" href="#providers">Providers <span class="tab-count">1</span></a><a class="county-tab" href="#coops">Co-ops &amp; Groups <span class="tab-count">2</span></a><a class="county-tab" href="#evaluators">Evaluators <span class="tab-count">7</span></a><a class="county-tab" href="#office">Home Ed Office</a></nav>
 </div></section>
 
+<section class="county-map" data-county-map data-asset-base="/" hidden><div class="wrap">
+  <div class="county-map-bar">
+    <h2>Map and distance</h2>
+    <button type="button" class="btn btn-outline" data-map-toggle aria-expanded="false" aria-controls="county-map-panel">Show map</button>
+  </div>
+  <div id="county-map-panel" data-map-panel hidden>
+    <div class="county-map-canvas" data-map-canvas role="region" aria-label="Map of Jackson County listings with a public street address"></div>
+    <p class="muted small"><span data-pin-count></span> · Pins show listings with a public street address. Some providers, like in-home tutors, don't have one.</p>
+  </div>
+  <form class="distance-form" data-zip-form>
+    <label for="home-zip">Distance from home</label>
+    <div class="distance-row">
+      <input id="home-zip" data-zip-input inputmode="numeric" autocomplete="postal-code" maxlength="5" pattern="[0-9]{5}" placeholder="ZIP code" aria-describedby="distance-status">
+      <button type="submit" class="btn btn-primary">Show distance</button>
+      <button type="button" class="btn btn-outline" data-use-location>Use my location</button>
+      <button type="button" class="btn btn-outline" data-sort-distance aria-pressed="false" hidden>Sort by distance</button>
+    </div>
+  </form>
+  <p class="muted small" id="distance-status" data-distance-status>Distances are approximate straight-line miles. Your ZIP or location stays in this browser.</p>
+</div></section>
+
 <section class="section section-alt county-sec" id="providers"><div class="wrap" data-listing-scope>
   <h2>Providers (1)</h2>
   <aside class="note note-warn" role="note"><strong>Before you buy:</strong> Scholarship approval can change. Before you buy, confirm the provider&#x27;s current direct-pay status and your eligibility inside your Step Up EMA portal.</aside>
   <div class="grid grid-3 listings" data-provider-list>
-  <article class="card listing listing-compact" data-search="kids by design 4404a lafayette street, marianna, fl 32446 montessori-inspired homeschool and summer enrichment program in marianna offering hands-on academies in cultural exploration, agriculture, trades, and culinary arts for ages 5–14, organized into sprouts (ages 5–7), junior (ages 8–10), and academy (ages 11–14) groups. it also describes itself as a resource hub for tutoring, educational events, and youth classes. contact: 352-222-0375, team@homeschoolmarianna.com. marianna jackson its homepage says: “to use step up direct pay: use discount code ‘step’ to complete your registration and then select our academy from your step up service menu in the scholarshop.” confirm availability in ema before paying." data-category="" data-groups="tutoring" data-stepup="yes" data-su-tier="direct" data-saveable="listing">
+  <article class="card listing listing-compact" id="listing-provider-kids-by-design" data-listing-id="listing-provider-kids-by-design" data-town="4404A Lafayette Street, Marianna, FL 32446" data-lat="30.774116" data-lng="-85.226684" data-search="kids by design 4404a lafayette street, marianna, fl 32446 montessori-inspired homeschool and summer enrichment program in marianna offering hands-on academies in cultural exploration, agriculture, trades, and culinary arts for ages 5–14, organized into sprouts (ages 5–7), junior (ages 8–10), and academy (ages 11–14) groups. it also describes itself as a resource hub for tutoring, educational events, and youth classes. contact: 352-222-0375, team@homeschoolmarianna.com. marianna jackson its homepage says: “to use step up direct pay: use discount code ‘step’ to complete your registration and then select our academy from your step up service menu in the scholarshop.” confirm availability in ema before paying." data-category="" data-groups="tutoring" data-stepup="yes" data-su-tier="direct" data-saveable="listing">
   <button type="button" class="save-button" data-personal data-save-id="provider:jackson:kids-by-design" data-save-name="Kids By Design" aria-label="Save Kids By Design" aria-pressed="false" title="Save" hidden><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 20.5 4.6 13.3C1.3 10 2.4 5 6.5 4.2c2.2-.4 4.1.8 5.5 2.5 1.4-1.7 3.3-2.9 5.5-2.5 4.1.8 5.2 5.8 1.9 9.1L12 20.5Z"/></svg></button>
   <h3>Kids By Design</h3>
   <p class="listing-meta">4404A Lafayette Street, Marianna, FL 32446</p>
+  <p class="listing-distance" data-distance hidden></p>
   <p class="listing-su">Says it is a Step Up direct-pay provider</p>
   <p class="listing-preview">Montessori-inspired homeschool and summer enrichment program in Marianna offering hands-on academies in cultural exploration, agriculture, trades, and culinary arts for ages 5–14…</p>
+  
   <details class="listing-more"><summary>More details</summary><p>Montessori-inspired homeschool and summer enrichment program in Marianna offering hands-on academies in cultural exploration, agriculture, trades, and culinary arts for ages 5–14, organized into Sprouts (ages 5–7), Junior (ages 8–10), and Academy (ages 11–14) groups. It also describes itself as a resource hub for tutoring, educational events, and youth classes. Contact: 352-222-0375, team@homeschoolmarianna.com.</p><p class="su-note">Its homepage says: “To Use Step Up Direct Pay: Use Discount Code ‘STEP’ to complete your registration and then select our academy from your Step Up service menu in the ScholarShop.” Confirm availability in EMA before paying.</p></details>
   <div class="card-actions"><a class="btn btn-outline" href="https://www.homeschoolmarianna.com/" target="_blank" rel="noopener noreferrer">Visit website <span aria-hidden="true">↗</span></a><span class="source-note">Source: provider's website</span></div>
 </article>
@@ -261,19 +284,21 @@
 <section class="section county-sec" id="coops"><div class="wrap" data-listing-scope>
   <h2>Co-ops &amp; Groups (2)</h2>
   <div class="grid grid-3 listings">
-  <article class="card listing listing-compact" data-search="chipola home educators (che) jackson county, fl christian homeschool support group christian homeschool support group located in jackson county, serving families throughout the surrounding area. it offers monthly educational and recreational field trips, playdates, park days, teen events, and monthly enrichment classes such as art, cooking, and science, with flexible participation. its site notes enrollment is currently closed and reopens in august. also listed by fpea as a support group in jackson county. marianna jackson chipola" data-category="Christian homeschool support group" data-groups="coop" data-stepup="no" data-su-tier="other" data-saveable="listing">
+  <article class="card listing listing-compact" id="listing-coop-chipola-home-educators-che" data-listing-id="listing-coop-chipola-home-educators-che" data-town="Jackson County, FL" data-search="chipola home educators (che) jackson county, fl christian homeschool support group christian homeschool support group located in jackson county, serving families throughout the surrounding area. it offers monthly educational and recreational field trips, playdates, park days, teen events, and monthly enrichment classes such as art, cooking, and science, with flexible participation. its site notes enrollment is currently closed and reopens in august. also listed by fpea as a support group in jackson county. marianna jackson chipola" data-category="Christian homeschool support group" data-groups="coop" data-stepup="no" data-su-tier="other" data-saveable="listing">
   <button type="button" class="save-button" data-personal data-save-id="coop:jackson:chipola-home-educators-che" data-save-name="Chipola Home Educators (CHE)" aria-label="Save Chipola Home Educators (CHE)" aria-pressed="false" title="Save" hidden><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 20.5 4.6 13.3C1.3 10 2.4 5 6.5 4.2c2.2-.4 4.1.8 5.5 2.5 1.4-1.7 3.3-2.9 5.5-2.5 4.1.8 5.2 5.8 1.9 9.1L12 20.5Z"/></svg></button>
   <h3>Chipola Home Educators (CHE)</h3>
   <p class="listing-meta">Jackson County, FL · Christian homeschool support group</p>
+  <p class="listing-distance" data-distance hidden></p>
   <p class="listing-su">No Step Up statement found on its site</p>
   <p class="listing-preview">Christian homeschool support group located in Jackson County, serving families throughout the surrounding area. It offers monthly educational and recreational field trips…</p>
   <details class="listing-more"><summary>More details</summary><p>Christian homeschool support group located in Jackson County, serving families throughout the surrounding area. It offers monthly educational and recreational field trips, playdates, park days, teen events, and monthly enrichment classes such as art, cooking, and science, with flexible participation. Its site notes enrollment is currently closed and reopens in August. Also listed by FPEA as a support group in Jackson County.</p></details>
   <div class="card-actions"><a class="btn btn-outline" href="https://www.homeschool-life.com/fl/chipolahomeeducators/" target="_blank" rel="noopener noreferrer">Visit website <span aria-hidden="true">↗</span></a><span class="source-note">Source: provider's website</span></div>
 </article>
-<article class="card listing listing-compact" data-search="jackson county groups on fpea jackson county, fl fpea county group directory the florida parent-educators association (fpea) county page listing homeschool support groups, co-ops, and umbrella schools associated with jackson county, currently listing chipola home educators and the statewide citizen&#x27;s high school umbrella program. jackson" data-category="FPEA county group directory" data-groups="coop" data-stepup="no" data-su-tier="other" data-saveable="listing">
+<article class="card listing listing-compact" id="listing-coop-jackson-county-groups-on-fpea" data-listing-id="listing-coop-jackson-county-groups-on-fpea" data-town="Jackson County, FL" data-search="jackson county groups on fpea jackson county, fl fpea county group directory the florida parent-educators association (fpea) county page listing homeschool support groups, co-ops, and umbrella schools associated with jackson county, currently listing chipola home educators and the statewide citizen&#x27;s high school umbrella program. jackson" data-category="FPEA county group directory" data-groups="coop" data-stepup="no" data-su-tier="other" data-saveable="listing">
   <button type="button" class="save-button" data-personal data-save-id="coop:jackson:jackson-county-groups-on-fpea" data-save-name="Jackson County groups on FPEA" aria-label="Save Jackson County groups on FPEA" aria-pressed="false" title="Save" hidden><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 20.5 4.6 13.3C1.3 10 2.4 5 6.5 4.2c2.2-.4 4.1.8 5.5 2.5 1.4-1.7 3.3-2.9 5.5-2.5 4.1.8 5.2 5.8 1.9 9.1L12 20.5Z"/></svg></button>
   <h3>Jackson County groups on FPEA</h3>
   <p class="listing-meta">Jackson County, FL · FPEA county group directory</p>
+  <p class="listing-distance" data-distance hidden></p>
   <p class="listing-su">No Step Up statement found on its site</p>
   <p class="listing-preview">The Florida Parent-Educators Association (FPEA) county page listing homeschool support groups, co-ops, and umbrella schools associated with Jackson County, currently listing…</p>
   <details class="listing-more"><summary>More details</summary><p>The Florida Parent-Educators Association (FPEA) county page listing homeschool support groups, co-ops, and umbrella schools associated with Jackson County, currently listing Chipola Home Educators and the statewide Citizen&#x27;s High School umbrella program.</p></details>
@@ -339,6 +364,7 @@
   <p class="meta">📍 Florida, online (no appointment required)</p>
   <p>Online portfolio evaluations. After upload, reviewers check the student&#x27;s work and email feedback plus a signed evaluation letter ready to submit to the school district.</p>
   <p class="fee"><strong>Fees listed on its site:</strong> $50 for 1 student; $80 for 2; $105 for 3; $120 for 4+; optional 30-minute live portfolio evaluation +$25</p>
+  
   <div class="card-actions"><a class="btn btn-outline" href="https://www.thehomeschoolwell.com/florida-portfolio-evaluations" target="_blank" rel="noopener noreferrer">Visit website <span aria-hidden="true">↗</span></a></div>
 </article>
 <article class="card listing" data-search="inspire studios – homeschool evaluations lutz / land o&#x27; lakes (tampa bay) portfolio review and/or oral or written evaluation florida homeschool evaluation options, from a quick portfolio review to an evaluation plus a 20-minute planning consultation with curriculum suggestions." data-category="Portfolio review and/or oral or written evaluation">
@@ -347,6 +373,7 @@
   <p class="meta">📍 Lutz / Land O&#x27; Lakes (Tampa Bay)</p>
   <p>Florida homeschool evaluation options, from a quick portfolio review to an evaluation plus a 20-minute planning consultation with curriculum suggestions.</p>
   <p class="fee"><strong>Fees listed on its site:</strong> Portfolio review $50; oral or written evaluation $50; portfolio + oral or written evaluation $75; evaluation + support (with planning session) $150</p>
+  
   <div class="card-actions"><a class="btn btn-outline" href="https://www.inspirestudiosfl.com/homeschool-evaluations.html" target="_blank" rel="noopener noreferrer">Visit website <span aria-hidden="true">↗</span></a></div>
 </article>
   </div>
@@ -378,6 +405,7 @@
   <p class="muted small home-ed-checked">Last checked Jan 2, 2027 · Source: <a href="https://www.jcsb.org/enrollment" target="_blank" rel="noopener noreferrer">Jackson County School District Enrollment page</a></p>
 </div>
   <p><a href="/counties/">All counties</a> · <a href="mailto:hello@floridahomeschooldirectory.com">Suggest a listing or correction</a></p>
+  
 </div></section>
 
 </main>
@@ -392,5 +420,6 @@
   </div>
 </footer>
 <script src="/assets/app.js" defer></script>
+<script src="/assets/county-map.js" defer></script>
 </body>
 </html>

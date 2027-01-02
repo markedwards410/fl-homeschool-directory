@@ -1,0 +1,81 @@
+{
+  "county": "indian-river",
+  "note": "Build-time geocodes for listings with a public street address. City-only, county-only, and PO box listings are not pinned.",
+  "counts": {
+    "total": 8,
+    "geocoded": 2,
+    "no_street": 6,
+    "dropped": 0,
+    "wrong_county": 0
+  },
+  "listings": {
+    "provider:vero-beach-academy-vba": {
+      "query": "1280 27th Avenue, Vero Beach, FL 32960",
+      "status": "geocoded",
+      "lat": 27.625271,
+      "lng": -80.413759,
+      "source": "census",
+      "match_quality": "exact",
+      "matched_address": "1280 27TH AVE, VERO BEACH, FL, 32960",
+      "census_county": "Indian River County",
+      "name": "Vero Beach Academy (VBA)",
+      "kind": "provider",
+      "location": "Vero Beach (1280 27th Avenue, Vero Beach, FL 32960)"
+    },
+    "provider:educational-resource-initiative-eri": {
+      "name": "Educational Resource Initiative (ERI)",
+      "kind": "provider",
+      "location": "Indian River County, FL",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "provider:exceptional-pathway-education": {
+      "name": "Exceptional Pathway Education",
+      "kind": "provider",
+      "location": "Indian River County",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "provider:open-seas-learning-academy": {
+      "name": "Open Seas Learning Academy",
+      "kind": "provider",
+      "location": "Vero Beach",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "provider:sprout-and-sky": {
+      "name": "Sprout and Sky",
+      "kind": "provider",
+      "location": "Vero Beach",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "coop:indian-river-homeschoolers-association-irhsa": {
+      "name": "Indian River Homeschoolers Association (IRHSA)",
+      "kind": "coop",
+      "location": "Vero Beach, FL 32960",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "coop:young-disciples-study-hall": {
+      "query": "611 Schumann Dr, Sebastian, FL 32958",
+      "status": "geocoded",
+      "lat": 27.78771,
+      "lng": -80.455994,
+      "source": "census",
+      "match_quality": "exact",
+      "matched_address": "611 SCHUMANN DR, SEBASTIAN, FL, 32958",
+      "census_county": "Indian River County",
+      "name": "Young Disciples' Study Hall",
+      "kind": "coop",
+      "location": "Sebastian (611 Schumann Dr., Sebastian, FL 32958)"
+    },
+    "coop:parents-educating-on-the-treasure-coast-parents-etc": {
+      "name": "Parents Educating on the Treasure Coast (Parents ETC)",
+      "kind": "coop",
+      "location": "Treasure Coast (Martin, St. Lucie, and Indian River counties)",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    }
+  }
+}

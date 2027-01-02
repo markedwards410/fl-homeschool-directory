@@ -73,6 +73,38 @@
       "step_up": "not-stated",
       "step_up_note": "No Step Up statement found on its FPEA listing.",
       "summary": "Learning center offering a variety of homeschool programs that include tutoring, robotics, camps, and classes. Listed by FPEA as a Hybrid group in Martin County."
+    },
+    {
+      "name": "Brain & Behavior Connections",
+      "url": "https://www.brainandbehaviorconnections.com/",
+      "location": "Stuart",
+      "areas": [
+        "Stuart"
+      ],
+      "category": "Pediatric Therapy",
+      "tags": [
+        "pediatric therapy"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "Brain & Behavior Connections offers ABA therapy in Stuart."
+    },
+    {
+      "name": "Just Dance Inc. (We Rock Jupiter / Tequesta)",
+      "url": "https://www.justdanceinc.biz/locations/jupiter-tequesta/",
+      "location": "Hobe Sound",
+      "areas": [
+        "Hobe Sound"
+      ],
+      "category": "Dance",
+      "tags": [
+        "dance"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "Just Dance Inc. (We Rock Jupiter / Tequesta) offers dance classes in Hobe Sound."
     }
   ],
   "coops": [

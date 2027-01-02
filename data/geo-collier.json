@@ -1,0 +1,214 @@
+{
+  "county": "collier",
+  "note": "Build-time geocodes for listings with a public street address. City-only, county-only, and PO box listings are not pinned.",
+  "counts": {
+    "total": 21,
+    "geocoded": 9,
+    "no_street": 12,
+    "dropped": 0,
+    "wrong_county": 0
+  },
+  "listings": {
+    "provider:full-steam-ahead-naples-homeschool-program": {
+      "query": "2659 Professional Cir Ste 1108, Naples, FL 34119",
+      "status": "geocoded",
+      "lat": 26.276358,
+      "lng": -81.739729,
+      "source": "census",
+      "match_quality": "exact",
+      "matched_address": "2659 PROFESSIONAL CIR, NAPLES, FL, 34119",
+      "census_county": "Collier County",
+      "name": "Full STEAM Ahead – Naples Homeschool Program",
+      "kind": "provider",
+      "location": "Naples (2659 Professional Cir Ste 1108, Naples, FL 34119)"
+    },
+    "provider:naples-microschools": {
+      "name": "Naples MicroSchools",
+      "kind": "provider",
+      "location": "Naples (White Blvd., Naples FL 34117)",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "provider:dance-arts-by-maria": {
+      "name": "Dance Arts by Maria",
+      "kind": "provider",
+      "location": "Naples",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "provider:dance-city-productions": {
+      "query": "2700 Immokalee Rd, Naples, FL 34110",
+      "status": "geocoded",
+      "lat": 26.272482,
+      "lng": -81.767827,
+      "source": "census",
+      "match_quality": "exact",
+      "matched_address": "2700 IMMOKALEE RD, NAPLES, FL, 34110",
+      "census_county": "Collier County",
+      "name": "Dance City Productions",
+      "kind": "provider",
+      "location": "Naples"
+    },
+    "provider:elite-dance-center": {
+      "query": "1786 Trade Center Way, Naples, FL 34109",
+      "status": "geocoded",
+      "lat": 26.225057,
+      "lng": -81.780759,
+      "source": "census",
+      "match_quality": "exact",
+      "matched_address": "1786 TRADE CENTER WAY, NAPLES, FL, 34109",
+      "census_county": "Collier County",
+      "name": "Elite Dance Center",
+      "kind": "provider",
+      "location": "Naples"
+    },
+    "provider:express-languages": {
+      "name": "Express Languages",
+      "kind": "provider",
+      "location": "Naples",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "provider:gulfshore-playhouse": {
+      "name": "Gulfshore Playhouse",
+      "kind": "provider",
+      "location": "Naples",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "provider:impact-naples": {
+      "query": "5926 Premier Way unit 108, Naples, FL 34109",
+      "status": "geocoded",
+      "lat": 26.21374,
+      "lng": -81.790859,
+      "source": "census",
+      "match_quality": "exact",
+      "matched_address": "5926 PREMIER WAY, NAPLES, FL, 34109",
+      "census_county": "Collier County",
+      "name": "Impact Naples",
+      "kind": "provider",
+      "location": "Naples"
+    },
+    "provider:naples-dance-conservatory": {
+      "query": "1100 Commercial Blvd, Suite 111, Naples, FL 34104",
+      "status": "geocoded",
+      "lat": 26.163518,
+      "lng": -81.752832,
+      "source": "census",
+      "match_quality": "exact",
+      "matched_address": "1100 COMMERCIAL BLVD, NAPLES, FL, 34104",
+      "census_county": "Collier County",
+      "name": "Naples Dance Conservatory",
+      "kind": "provider",
+      "location": "Naples"
+    },
+    "provider:naples-family-martial-arts": {
+      "query": "5926 Premier Way Unit #108, Naples, FL 34109",
+      "status": "geocoded",
+      "lat": 26.21374,
+      "lng": -81.790859,
+      "source": "census",
+      "match_quality": "exact",
+      "matched_address": "5926 PREMIER WAY, NAPLES, FL, 34109",
+      "census_county": "Collier County",
+      "name": "Naples Family Martial Arts",
+      "kind": "provider",
+      "location": "Naples"
+    },
+    "provider:naples-performing-arts-center": {
+      "query": "5450 YMCA Rd, Naples, FL 34109",
+      "status": "geocoded",
+      "lat": 26.213031,
+      "lng": -81.76568,
+      "source": "census",
+      "match_quality": "exact",
+      "matched_address": "5450 YMCA RD, NAPLES, FL, 34109",
+      "census_county": "Collier County",
+      "name": "Naples Performing Arts Center",
+      "kind": "provider",
+      "location": "Naples"
+    },
+    "provider:naples-progressive-gymnastics": {
+      "name": "Naples Progressive Gymnastics",
+      "kind": "provider",
+      "location": "Naples",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "provider:naples-swim-school": {
+      "query": "13275 Livingston Rd., Naples, FL 34109",
+      "status": "geocoded",
+      "lat": 26.214822,
+      "lng": -81.751887,
+      "source": "census",
+      "match_quality": "exact",
+      "matched_address": "13275 LIVINGSTON RD, NAPLES, FL, 34109",
+      "census_county": "Collier County",
+      "name": "Naples Swim School",
+      "kind": "provider",
+      "location": "Naples"
+    },
+    "provider:opera-naples": {
+      "name": "Opera Naples",
+      "kind": "provider",
+      "location": "Naples",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "provider:rise-pediatric-therapy": {
+      "name": "RISE Pediatric Therapy",
+      "kind": "provider",
+      "location": "Naples",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "provider:susan-leanues-tutoring": {
+      "name": "Susan Leanues Tutoring",
+      "kind": "provider",
+      "location": "Naples",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "provider:the-sewing-bar": {
+      "query": "1826 Trade Center Way, Ste B, Naples, FL 34109",
+      "status": "geocoded",
+      "lat": 26.225068,
+      "lng": -81.780127,
+      "source": "census",
+      "match_quality": "exact",
+      "matched_address": "1826 TRADE CENTER WAY, NAPLES, FL, 34109",
+      "census_county": "Collier County",
+      "name": "The Sewing Bar",
+      "kind": "provider",
+      "location": "Naples"
+    },
+    "provider:tutoring-with-carissa": {
+      "name": "Tutoring with Carissa",
+      "kind": "provider",
+      "location": "Naples",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "coop:cheacc-inc-christian-home-educators-association-of-collier-county": {
+      "name": "CHEACC Inc. (Christian Home Educators Association of Collier County)",
+      "kind": "coop",
+      "location": "Naples (PO Box 990285, Naples, FL 34116)",
+      "status": "not-geocoded",
+      "reason": "po-box"
+    },
+    "coop:coastal-waldorf-co-op": {
+      "name": "Coastal Waldorf Co-op",
+      "kind": "coop",
+      "location": "Naples (2.5-acre tropical setting)",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "coop:rise-naples": {
+      "name": "RISE Naples",
+      "kind": "coop",
+      "location": "Naples (FL 34105)",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    }
+  }
+}

@@ -101,6 +101,384 @@
       "step_up": "accepted",
       "step_up_note": "Site states for Homeschool Classes: “Scholarships are accepted through https://www.stepupforstudents.org/.”",
       "summary": "Hybrid homeschool and summer programs for K–8 with small, flexible learning environments that include core academic classes and electives in sports, science, art, and music. Homeschool classes are listed at $2,000 quarterly for up to two days a week, Monday–Thursday, 9:00 AM–2:00 PM. Also offers K–6 reading and writing tutoring."
+    },
+    {
+      "name": "Bayside Pediatric Therapy",
+      "url": "https://www.baysidetherapyspecialists.com/",
+      "location": "Pinellas County",
+      "areas": [
+        "Pinellas"
+      ],
+      "category": "Pediatric Therapy",
+      "tags": [
+        "speech therapy",
+        "occupational therapy"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "Bayside Pediatric Therapy offers speech therapy and occupational therapy in Pinellas County."
+    },
+    {
+      "name": "Beach Art Center",
+      "url": "https://www.beachartcenter.org/",
+      "location": "Indian Rocks Beach",
+      "areas": [
+        "Indian Rocks Beach"
+      ],
+      "category": "Art & Enrichment",
+      "tags": [
+        "art"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "Beach Art Center offers art classes in Indian Rocks Beach.",
+      "street_address": "1515 Bay Palm Blvd",
+      "address_city": "Indian Rocks Beach",
+      "address_zip": "33785",
+      "address_source_url": "https://www.beachartcenter.org/"
+    },
+    {
+      "name": "Creative Behavior Solutions",
+      "url": "https://creativebehaviorso.wixsite.com/cbsaba",
+      "location": "Pinellas County",
+      "areas": [
+        "Pinellas"
+      ],
+      "category": "Pediatric Therapy",
+      "tags": [
+        "pediatric therapy"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "Creative Behavior Solutions offers pediatric therapy services in Pinellas County."
+    },
+    {
+      "name": "Dance and Circus Arts of Tampa Bay",
+      "url": "https://www.danceandcircusarts.com/",
+      "location": "Clearwater",
+      "areas": [
+        "Clearwater"
+      ],
+      "category": "Music & Performing Arts",
+      "tags": [
+        "dance",
+        "art"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "Dance and Circus Arts of Tampa Bay offers dance classes in Clearwater.",
+      "street_address": "1490 N Belcher Rd. Suite H",
+      "address_city": "Clearwater",
+      "address_zip": "33765",
+      "address_source_url": "https://www.danceandcircusarts.com/"
+    },
+    {
+      "name": "Dreamer's Dance Company",
+      "url": "https://www.dreamersdanceco.com/",
+      "location": "Dunedin",
+      "areas": [
+        "Dunedin"
+      ],
+      "category": "Dance",
+      "tags": [
+        "dance"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "Dreamer's Dance Company offers dance classes in Dunedin.",
+      "street_address": "1284 County Road 1",
+      "address_city": "Dunedin",
+      "address_zip": "34698",
+      "address_source_url": "https://www.dreamersdanceco.com/"
+    },
+    {
+      "name": "Florida Learning Solutions",
+      "url": "https://www.floridalearningsolutions.com/",
+      "location": "Largo",
+      "areas": [
+        "Largo"
+      ],
+      "category": "Academic Programs",
+      "tags": [
+        "homeschool"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "Florida Learning Solutions offers academic programs for homeschool families in Largo."
+    },
+    {
+      "name": "Fusion Dance Company",
+      "url": "https://www.fusiondancenow.com/",
+      "location": "Palm Harbor",
+      "areas": [
+        "Palm Harbor"
+      ],
+      "category": "Dance",
+      "tags": [
+        "dance"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "Fusion Dance Company offers dance classes in Palm Harbor.",
+      "street_address": "38501 US Highway 19 North",
+      "address_city": "Palm Harbor",
+      "address_zip": "34684",
+      "address_source_url": "https://www.fusiondancenow.com/"
+    },
+    {
+      "name": "GC Classical",
+      "url": "https://www.gcclassical.com/",
+      "location": "Palm Harbor",
+      "areas": [
+        "Palm Harbor"
+      ],
+      "category": "Academic Programs",
+      "tags": [
+        "homeschool"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "GC Classical offers academic programs for homeschool families in Palm Harbor.",
+      "street_address": "2255 Nebraska Ave",
+      "address_city": "Palm Harbor",
+      "address_zip": "34683",
+      "address_source_url": "https://www.gcclassical.com/contact"
+    },
+    {
+      "name": "Gulf Coast Dancenter",
+      "url": "https://gulfcoastdancenter.com/",
+      "location": "Largo",
+      "areas": [
+        "Largo"
+      ],
+      "category": "Dance",
+      "tags": [
+        "dance",
+        "sports"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "Gulf Coast Dancenter offers dance classes in Largo.",
+      "street_address": "2480 E Bay Dr # B8",
+      "address_city": "Largo",
+      "address_zip": "33771",
+      "address_source_url": "https://gulfcoastdancenter.com/contact-us/"
+    },
+    {
+      "name": "Illumina Learning Center",
+      "url": "https://www.illuminalearningcenter.com/",
+      "location": "Tarpon Springs",
+      "areas": [
+        "Tarpon Springs"
+      ],
+      "category": "Academic Programs",
+      "tags": [
+        "tutoring",
+        "homeschool"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "Illumina Learning Center offers tutoring and homeschool programs in Tarpon Springs.",
+      "street_address": "110 Athens Street",
+      "address_city": "Tarpon Springs",
+      "address_zip": "34689",
+      "address_source_url": "https://www.illuminalearningcenter.com/"
+    },
+    {
+      "name": "Legacy Tutoring Center",
+      "url": "https://www.legacytutoringcenter.com/",
+      "location": "Pinellas County",
+      "areas": [
+        "Pinellas"
+      ],
+      "category": "Academic Programs",
+      "tags": [
+        "tutoring"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "Legacy Tutoring Center offers tutoring in Pinellas County."
+    },
+    {
+      "name": "Palm & Thistle Highland Dancers",
+      "url": "https://www.palmandthistle.com/",
+      "location": "Clearwater",
+      "areas": [
+        "Clearwater"
+      ],
+      "category": "Dance",
+      "tags": [
+        "dance"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "Palm & Thistle Highland Dancers offers dance classes in Clearwater.",
+      "street_address": "1490 N. Belcher Rd. Suite H",
+      "address_city": "Clearwater",
+      "address_zip": "33765",
+      "address_source_url": "https://www.palmandthistle.com/"
+    },
+    {
+      "name": "ParaFisio Therapy & Wellness",
+      "url": "https://www.parafisio.com/",
+      "location": "Seminole",
+      "areas": [
+        "Seminole"
+      ],
+      "category": "Pediatric Therapy",
+      "tags": [
+        "pediatric therapy"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "ParaFisio Therapy & Wellness offers physical therapy in Seminole.",
+      "street_address": "10801 Endeavour Way Suite A",
+      "address_city": "Seminole",
+      "address_zip": "33777",
+      "address_source_url": "https://www.parafisio.com/"
+    },
+    {
+      "name": "Patricia Ann Dance Studios",
+      "url": "https://www.patriciaanndance.com/",
+      "location": "Dunedin",
+      "areas": [
+        "Dunedin"
+      ],
+      "category": "Dance",
+      "tags": [
+        "dance"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "Patricia Ann Dance Studios offers dance classes in Dunedin."
+    },
+    {
+      "name": "Practically Pikasso",
+      "url": "https://practicallypikasso.com/",
+      "location": "Pinellas County",
+      "areas": [
+        "Pinellas"
+      ],
+      "category": "Art & Enrichment",
+      "tags": [
+        "art"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "Practically Pikasso offers arts and enrichment classes in Pinellas County.",
+      "street_address": "6850 Central Avenue, Suite A",
+      "address_zip": "33707",
+      "address_source_url": "https://practicallypikasso.com/"
+    },
+    {
+      "name": "Safety Harbor Art and Music Center",
+      "url": "https://www.safetyharborartandmusiccenter.com/",
+      "location": "Safety Harbor",
+      "areas": [
+        "Safety Harbor"
+      ],
+      "category": "Art & Enrichment",
+      "tags": [
+        "music",
+        "art"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "Safety Harbor Art and Music Center offers music classes and art classes in Safety Harbor."
+    },
+    {
+      "name": "Sunshine Scholars Connection",
+      "url": "https://www.sunshinescholarsconnection.com/",
+      "location": "Pinellas County",
+      "areas": [
+        "Pinellas"
+      ],
+      "category": "Academic Programs",
+      "tags": [
+        "homeschool"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "Sunshine Scholars Connection offers academic programs for homeschool families in Pinellas County."
+    },
+    {
+      "name": "Supremacy Brazilian Jiu-Jitsu",
+      "url": "https://supremacybjj.com/",
+      "location": "Largo",
+      "areas": [
+        "Largo"
+      ],
+      "category": "Martial Arts",
+      "tags": [
+        "martial arts",
+        "art",
+        "sports"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "Supremacy Brazilian Jiu-Jitsu offers Brazilian jiu-jitsu classes in Largo.",
+      "street_address": "8888 Ulmerton Rd",
+      "address_city": "Largo",
+      "address_zip": "33771",
+      "address_source_url": "https://supremacybjj.com/"
+    },
+    {
+      "name": "The Little People Place",
+      "url": "https://thelittlepeopleplace.net/",
+      "location": "Saint Petersburg",
+      "areas": [
+        "Saint Petersburg"
+      ],
+      "category": "Academic Programs",
+      "tags": [
+        "homeschool"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "The Little People Place offers academic programs for homeschool families in Saint Petersburg.",
+      "street_address": "4116 34th St S",
+      "address_city": "Saint Petersburg",
+      "address_zip": "33711",
+      "address_source_url": "https://thelittlepeopleplace.net/"
+    },
+    {
+      "name": "Thumbprint Art Cafe",
+      "url": "https://www.thumbprintartcafe.com/",
+      "location": "Tarpon Springs",
+      "areas": [
+        "Tarpon Springs"
+      ],
+      "category": "Art & Enrichment",
+      "tags": [
+        "art"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "Thumbprint Art Cafe offers art classes in Tarpon Springs.",
+      "street_address": "907 East Klosterman Road",
+      "address_city": "Tarpon Springs",
+      "address_zip": "34689",
+      "address_source_url": "https://www.thumbprintartcafe.com/"
     }
   ],
   "coops": [

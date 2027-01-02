@@ -1,0 +1,129 @@
+{
+  "county": "manatee",
+  "note": "Build-time geocodes for listings with a public street address. City-only, county-only, and PO box listings are not pinned.",
+  "counts": {
+    "total": 12,
+    "geocoded": 5,
+    "no_street": 6,
+    "dropped": 1,
+    "wrong_county": 0
+  },
+  "listings": {
+    "provider:thrive-communities-bradenton-campus": {
+      "name": "Thrive Communities – Bradenton Campus",
+      "kind": "provider",
+      "location": "Bradenton (near Manatee Ave W and 9th St W, Bradenton, FL 34205)",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "provider:mindful-leaders-academy": {
+      "query": "14305 Covenant Way, Harvest United Methodist Church, FL",
+      "status": "dropped",
+      "reason": "no-match",
+      "name": "Mindful Leaders Academy",
+      "kind": "provider",
+      "location": "Lakewood Ranch (14305 Covenant Way, Harvest United Methodist Church)"
+    },
+    "provider:homeschool-steam": {
+      "name": "Homeschool STEAM",
+      "kind": "provider",
+      "location": "Sarasota (3757 S Tuttle Ave, Sarasota, FL 34239) and Parrish (Hidden Harbor Park, 1740 Fort Hamer Rd); serves Sarasota & Manatee County",
+      "status": "not-geocoded",
+      "reason": "multiple-locations",
+      "query": "3757 S Tuttle Ave, Sarasota, FL 34239"
+    },
+    "provider:creative-arts-academy": {
+      "query": "6510 3rd Ave W, FL 34209",
+      "status": "geocoded",
+      "lat": 27.497895,
+      "lng": -82.627003,
+      "source": "census",
+      "match_quality": "exact",
+      "matched_address": "6510 3RD AVE W, BRADENTON, FL, 34209",
+      "census_county": "Manatee County",
+      "name": "Creative Arts Academy",
+      "kind": "provider",
+      "location": "Manatee County"
+    },
+    "provider:flip-zone-gymnastics": {
+      "name": "Flip Zone Gymnastics",
+      "kind": "provider",
+      "location": "Bradenton",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "provider:goodlad-therapy-services": {
+      "name": "Goodlad Therapy Services",
+      "kind": "provider",
+      "location": "Bradenton",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "provider:gracie-bradenton": {
+      "name": "Gracie Bradenton",
+      "kind": "provider",
+      "location": "Bradenton",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "provider:kickin-it-karate": {
+      "query": "7323 52nd PL E, Bradenton, FL 34203",
+      "status": "geocoded",
+      "lat": 27.444665,
+      "lng": -82.466488,
+      "source": "census",
+      "match_quality": "exact",
+      "matched_address": "7323 52ND PL E, BRADENTON, FL, 34203",
+      "census_county": "Manatee County",
+      "name": "Kickin It Karate",
+      "kind": "provider",
+      "location": "Bradenton"
+    },
+    "provider:premier-music-academy": {
+      "name": "Premier Music Academy",
+      "kind": "provider",
+      "location": "Bradenton",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "provider:takes2tolingo": {
+      "query": "13712 18th Place East, Bradenton, FL 34212",
+      "status": "geocoded",
+      "lat": 27.483673,
+      "lng": -82.40488,
+      "source": "census",
+      "match_quality": "exact",
+      "matched_address": "13712 18TH PL E, BRADENTON, FL, 34212",
+      "census_county": "Manatee County",
+      "name": "Takes2toLingo",
+      "kind": "provider",
+      "location": "Bradenton"
+    },
+    "coop:learning-and-families-laf": {
+      "query": "1805 30th Ave W, Bradenton, FL 34205",
+      "status": "geocoded",
+      "lat": 27.473387,
+      "lng": -82.576704,
+      "source": "census",
+      "match_quality": "exact",
+      "matched_address": "1805 30TH AVE W, BRADENTON, FL, 34205",
+      "census_county": "Manatee County",
+      "name": "Learning and Families (LAF)",
+      "kind": "coop",
+      "location": "Bradenton (Bethel Church, 1805 30th Ave W, Bradenton, FL 34205)"
+    },
+    "coop:share-homeschool-support-group": {
+      "query": "2616 27th Avenue Drive West, Bradenton, FL 34205",
+      "status": "geocoded",
+      "lat": 27.475906,
+      "lng": -82.587914,
+      "source": "census",
+      "match_quality": "exact",
+      "matched_address": "2616 27TH AVENUE DR W, BRADENTON, FL, 34205",
+      "census_county": "Manatee County",
+      "name": "SHARE Homeschool Support Group",
+      "kind": "coop",
+      "location": "Bradenton (FPEA lists 2616 27th Avenue Drive West, Bradenton, FL 34205)"
+    }
+  }
+}

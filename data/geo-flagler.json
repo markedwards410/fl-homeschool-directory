@@ -1,0 +1,153 @@
+{
+  "county": "flagler",
+  "note": "Build-time geocodes for listings with a public street address. City-only, county-only, and PO box listings are not pinned.",
+  "counts": {
+    "total": 14,
+    "geocoded": 7,
+    "no_street": 7,
+    "dropped": 0,
+    "wrong_county": 0
+  },
+  "listings": {
+    "provider:the-homeschool-haven": {
+      "query": "94 Whiteview Parkway, Palm Coast, FL 32164",
+      "status": "geocoded",
+      "lat": 29.522688,
+      "lng": -81.25323,
+      "source": "census",
+      "match_quality": "exact",
+      "matched_address": "94 WHITE VIEW PKWY, PALM COAST, FL, 32164",
+      "census_county": "Flagler County",
+      "name": "The Homeschool Haven",
+      "kind": "provider",
+      "location": "Palm Coast (94 Whiteview Parkway, Palm Coast, FL 32164)"
+    },
+    "provider:coastal-speech-and-language-centers": {
+      "query": "55 Plaza Drive, Palm Coast, FL 32137",
+      "status": "geocoded",
+      "lat": 29.555376,
+      "lng": -81.225565,
+      "source": "census",
+      "match_quality": "exact",
+      "matched_address": "55 PLAZA DR, PALM COAST, FL, 32137",
+      "census_county": "Flagler County",
+      "name": "Coastal Speech and Language Centers",
+      "kind": "provider",
+      "location": "Palm Coast"
+    },
+    "provider:dance-amadis-studio": {
+      "name": "Dance Amadis Studio",
+      "kind": "provider",
+      "location": "Palm Coast",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "provider:flagler-school-of-dance": {
+      "name": "Flagler School of Dance",
+      "kind": "provider",
+      "location": "Bunnell",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "provider:hit-house-academy": {
+      "name": "Hit House Academy",
+      "kind": "provider",
+      "location": "Bunnell",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "provider:integral-academy": {
+      "name": "Integral Academy",
+      "kind": "provider",
+      "location": "Palm Coast",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "provider:kascel-therapy": {
+      "query": "15 Cypress Branch Way, Suite 207D, Palm Coast, FL 32164",
+      "status": "geocoded",
+      "lat": 29.54982,
+      "lng": -81.234929,
+      "source": "census",
+      "match_quality": "exact",
+      "matched_address": "15 CYPRESS BRANCH WAY, PALM COAST, FL, 32164",
+      "census_county": "Flagler County",
+      "name": "Kascel Therapy",
+      "kind": "provider",
+      "location": "Palm Coast"
+    },
+    "provider:level-up-dance-and-acro": {
+      "query": "500 Ninth Street, Unit 2, Bunnell, FL 32110",
+      "status": "geocoded",
+      "lat": 29.465734,
+      "lng": -81.266465,
+      "source": "census",
+      "match_quality": "exact",
+      "matched_address": "500 NINTH ST, BUNNELL, FL, 32110",
+      "census_county": "Flagler County",
+      "name": "Level Up Dance and Acro",
+      "kind": "provider",
+      "location": "Bunnell"
+    },
+    "provider:mia-bella-academy-of-dance": {
+      "query": "160 Cypress Point Pkwy, Suite D201, Palm Coast, FL 32164",
+      "status": "geocoded",
+      "lat": 29.549311,
+      "lng": -81.22825,
+      "source": "census",
+      "match_quality": "exact",
+      "matched_address": "160 CYPRESS POINT PKWY, PALM COAST, FL, 32164",
+      "census_county": "Flagler County",
+      "name": "Mia Bella Academy of Dance",
+      "kind": "provider",
+      "location": "Palm Coast"
+    },
+    "provider:poppy-s-true-market-community-classroom": {
+      "query": "802 E Moody Blvd, Bunnell, FL 32110",
+      "status": "geocoded",
+      "lat": 29.46969,
+      "lng": -81.254109,
+      "source": "census",
+      "match_quality": "exact",
+      "matched_address": "802 MOODY BLVD, BUNNELL, FL, 32110",
+      "census_county": "Flagler County",
+      "name": "Poppy's True Market Community Classroom",
+      "kind": "provider",
+      "location": "Bunnell"
+    },
+    "provider:the-dance-method": {
+      "name": "The Dance Method",
+      "kind": "provider",
+      "location": "Bunnell",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "coop:salt-light-christian-co-op": {
+      "query": "341 County Road 330 E, Bunnell, FL 32110",
+      "status": "geocoded",
+      "lat": 29.417971,
+      "lng": -81.191985,
+      "source": "census",
+      "match_quality": "exact",
+      "matched_address": "341 CO RD 330 E, BUNNELL, FL, 32110",
+      "census_county": "Flagler County",
+      "name": "Salt & Light Christian Co-op",
+      "kind": "coop",
+      "location": "Bunnell (341 County Road 330 E, Bunnell, FL 32110)"
+    },
+    "coop:first-baptist-of-bunnell-homeschool-ministry-fbbhm": {
+      "name": "First Baptist of Bunnell Homeschool Ministry (FBBHM)",
+      "kind": "coop",
+      "location": "Bunnell, Flagler County",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "coop:flagler-county-homeschoolers": {
+      "name": "Flagler County Homeschoolers",
+      "kind": "coop",
+      "location": "Flagler County (Palm Coast area)",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    }
+  }
+}

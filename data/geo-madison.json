@@ -1,0 +1,47 @@
+{
+  "county": "madison",
+  "note": "Build-time geocodes for listings with a public street address. City-only, county-only, and PO box listings are not pinned.",
+  "counts": {
+    "total": 4,
+    "geocoded": 1,
+    "no_street": 3,
+    "dropped": 0,
+    "wrong_county": 0
+  },
+  "listings": {
+    "provider:twin-rivers-academy": {
+      "query": "226 SE Lee School Avenue, Lee, FL",
+      "status": "geocoded",
+      "lat": 30.41581,
+      "lng": -83.296192,
+      "source": "census",
+      "match_quality": "exact",
+      "matched_address": "226 SE LEE SCHOOL AVE, LEE, FL, 32059",
+      "census_county": "Madison County",
+      "name": "Twin Rivers Academy",
+      "kind": "provider",
+      "location": "Lee"
+    },
+    "coop:training-arrows": {
+      "name": "Training Arrows",
+      "kind": "coop",
+      "location": "Madison County, FL",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "coop:restoring-education-achieved-by-christian-homeschooling-r-e-a-c-h": {
+      "name": "Restoring Education Achieved by Christian Homeschooling (R.E.A.C.H.)",
+      "kind": "coop",
+      "location": "Pinetta, FL",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "coop:madison-county-groups-on-fpea": {
+      "name": "Madison County groups on FPEA",
+      "kind": "coop",
+      "location": "Madison County, FL",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    }
+  }
+}

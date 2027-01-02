@@ -1,0 +1,287 @@
+{
+  "county": "pasco",
+  "note": "Build-time geocodes for listings with a public street address. City-only, county-only, and PO box listings are not pinned.",
+  "counts": {
+    "total": 27,
+    "geocoded": 14,
+    "no_street": 12,
+    "dropped": 1,
+    "wrong_county": 0
+  },
+  "listings": {
+    "provider:fundamental-minds-wesley-chapel": {
+      "name": "FUNdamental Minds – Wesley Chapel",
+      "kind": "provider",
+      "location": "Wesley Chapel",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "provider:lights-out-boxing-fitness-homeschool-classes": {
+      "query": "1704 Bruce B Downs Boulevard, Wesley Chapel, FL 33544",
+      "status": "geocoded",
+      "lat": 28.193222,
+      "lng": -82.353365,
+      "source": "census",
+      "match_quality": "exact",
+      "matched_address": "1704 BRUCE B DOWNS BLVD, WESLEY CHAPEL, FL, 33544",
+      "census_county": "Pasco County",
+      "name": "Lights Out Boxing & Fitness – Homeschool Classes",
+      "kind": "provider",
+      "location": "Wesley Chapel (1704 Bruce B Downs Boulevard, Wesley Chapel, FL 33544)"
+    },
+    "provider:achievement-therapy-services": {
+      "name": "Achievement Therapy Services",
+      "kind": "provider",
+      "location": "Pasco County",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "provider:arts-in-motion": {
+      "name": "Arts in Motion",
+      "kind": "provider",
+      "location": "Dade City",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "provider:blackwood-studios": {
+      "query": "37747 Meridian Ave, Dade City, FL 33525",
+      "status": "geocoded",
+      "lat": 28.364633,
+      "lng": -82.191275,
+      "source": "census",
+      "match_quality": "exact",
+      "matched_address": "37747 MERIDIAN AVE, DADE CITY, FL, 33525",
+      "census_county": "Pasco County",
+      "name": "Blackwood Studios",
+      "kind": "provider",
+      "location": "Dade City"
+    },
+    "provider:center-stage-youth-theatre": {
+      "query": "1726 Davenport Dr, New Port Richey, FL 34655",
+      "status": "geocoded",
+      "lat": 28.183355,
+      "lng": -82.691728,
+      "source": "census",
+      "match_quality": "exact",
+      "matched_address": "1726 DAVENPORT DR, NEW PORT RICHEY, FL, 34655",
+      "census_county": "Pasco County",
+      "name": "Center Stage Youth Theatre",
+      "kind": "provider",
+      "location": "New Port Richey"
+    },
+    "provider:divino-aba-services": {
+      "query": "13911 Lakeshore Boulevard Suite 103, Hudson, FL 34667",
+      "status": "geocoded",
+      "lat": 28.358744,
+      "lng": -82.690994,
+      "source": "census",
+      "match_quality": "exact",
+      "matched_address": "13911 LAKESHORE BLVD, HUDSON, FL, 34667",
+      "census_county": "Pasco County",
+      "name": "Divino ABA Services",
+      "kind": "provider",
+      "location": "Hudson"
+    },
+    "provider:ignite-dance-company": {
+      "name": "Ignite Dance Company",
+      "kind": "provider",
+      "location": "Port Richey",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "provider:joleen-r-fernald-pediatric-therapy-services": {
+      "query": "2144 Duck Slough Blvd, Suite 101, Trinity, FL 34655",
+      "status": "geocoded",
+      "lat": 28.18984,
+      "lng": -82.636987,
+      "source": "census",
+      "match_quality": "exact",
+      "matched_address": "2144 DUCK SLOUGH BLVD, TRINITY, FL, 34655",
+      "census_county": "Pasco County",
+      "name": "Joleen R. Fernald Pediatric Therapy Services",
+      "kind": "provider",
+      "location": "Trinity"
+    },
+    "provider:just-dance-academy": {
+      "name": "Just Dance Academy",
+      "kind": "provider",
+      "location": "Holiday",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "provider:new-port-richey-judo-jujitsu-dojo": {
+      "name": "New Port Richey Judo Jujitsu Dojo",
+      "kind": "provider",
+      "location": "Hudson",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "provider:out-of-our-hands-gallery": {
+      "name": "Out of Our Hands Gallery",
+      "kind": "provider",
+      "location": "Pasco County",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "provider:protential-sports": {
+      "name": "Protential Sports",
+      "kind": "provider",
+      "location": "Wesley Chapel",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "provider:reconnections-dir-center": {
+      "query": "2144 Duck Slough Blvd, Suite 101, Trinity, FL 34655",
+      "status": "geocoded",
+      "lat": 28.18984,
+      "lng": -82.636987,
+      "source": "census",
+      "match_quality": "exact",
+      "matched_address": "2144 DUCK SLOUGH BLVD, TRINITY, FL, 34655",
+      "census_county": "Pasco County",
+      "name": "REConnections DIR Center",
+      "kind": "provider",
+      "location": "Trinity"
+    },
+    "provider:richey-suncoast-theatre": {
+      "query": "6237 Grand Boulevard, New Port Richey, FL 34652",
+      "status": "geocoded",
+      "lat": 28.249337,
+      "lng": -82.719645,
+      "source": "census",
+      "match_quality": "exact",
+      "matched_address": "6237 GRAND BLVD, NEW PORT RICHEY, FL, 34652",
+      "census_county": "Pasco County",
+      "name": "Richey Suncoast Theatre",
+      "kind": "provider",
+      "location": "New Port Richey"
+    },
+    "provider:rl-martial-arts": {
+      "name": "RL Martial Arts",
+      "kind": "provider",
+      "location": "New Port Richey",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "provider:spellers-center-tampa": {
+      "name": "Spellers Center Tampa",
+      "kind": "provider",
+      "location": "Trinity",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "provider:studio-7-dance": {
+      "query": "2325 Seven Springs Blvd, New Port Richey, FL 34655",
+      "status": "geocoded",
+      "lat": 28.193524,
+      "lng": -82.699013,
+      "source": "census",
+      "match_quality": "exact",
+      "matched_address": "2325 SEVEN SPRINGS BLVD, NEW PORT RICHEY, FL, 34655",
+      "census_county": "Pasco County",
+      "name": "Studio 7 Dance",
+      "kind": "provider",
+      "location": "New Port Richey"
+    },
+    "provider:the-dance-company-trinity": {
+      "query": "7813 Mitchell Boulevard, New Port Richey, FL 34655",
+      "status": "geocoded",
+      "lat": 28.186757,
+      "lng": -82.683412,
+      "source": "census",
+      "match_quality": "exact",
+      "matched_address": "7813 MITCHELL BLVD, NEW PORT RICHEY, FL, 34655",
+      "census_county": "Pasco County",
+      "name": "The Dance Company Trinity",
+      "kind": "provider",
+      "location": "New Port Richey"
+    },
+    "provider:the-forte-school-of-fine-arts": {
+      "query": "6825 Trouble Creek Rd, New Port Richey, FL 34653",
+      "status": "geocoded",
+      "lat": 28.224448,
+      "lng": -82.705879,
+      "source": "census",
+      "match_quality": "exact",
+      "matched_address": "6825 TROUBLE CREEK RD, NEW PORT RICHEY, FL, 34653",
+      "census_county": "Pasco County",
+      "name": "The Forte School of Fine Arts",
+      "kind": "provider",
+      "location": "New Port Richey"
+    },
+    "provider:thrive-behavioral-solutions": {
+      "query": "15048 14th Street, Dade City, FL 33523",
+      "status": "geocoded",
+      "lat": 28.376751,
+      "lng": -82.195658,
+      "source": "census",
+      "match_quality": "exact",
+      "matched_address": "15048 14TH ST, DADE CITY, FL, 33523",
+      "census_county": "Pasco County",
+      "name": "Thrive Behavioral Solutions",
+      "kind": "provider",
+      "location": "Dade City"
+    },
+    "provider:yes-you-can-tutoring": {
+      "name": "Yes You Can Tutoring",
+      "kind": "provider",
+      "location": "Dade City",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "coop:kingdom-learning-alliance": {
+      "query": "8337 Land O' Lakes Blvd, FL",
+      "status": "dropped",
+      "reason": "no-match",
+      "name": "Kingdom Learning Alliance",
+      "kind": "coop",
+      "location": "Land O' Lakes (Land O' Lakes Church of God, 8337 Land O' Lakes Blvd.)"
+    },
+    "coop:hearts-of-wesley-chapel": {
+      "query": "5506 Angelonia Terr, Land O' Lakes, FL",
+      "status": "geocoded",
+      "lat": 28.23652,
+      "lng": -82.442138,
+      "source": "census",
+      "match_quality": "exact",
+      "matched_address": "5506 ANGELONIA TER, LAND O LAKES, FL, 34639",
+      "census_county": "Pasco County",
+      "name": "HEARTS of Wesley Chapel",
+      "kind": "coop",
+      "location": "Wesley Chapel / Land O' Lakes area (FPEA lists 5506 Angelonia Terr, Land O' Lakes)"
+    },
+    "coop:growing-great-minds": {
+      "query": "6639 Hammock Rd, Port Richey, FL 34668",
+      "status": "geocoded",
+      "lat": 28.316909,
+      "lng": -82.703889,
+      "source": "census",
+      "match_quality": "exact",
+      "matched_address": "6639 HAMMOCK RD, PORT RICHEY, FL, 34668",
+      "census_county": "Pasco County",
+      "name": "Growing Great Minds",
+      "kind": "coop",
+      "location": "Port Richey (6639 Hammock Rd, Port Richey, FL 34668)"
+    },
+    "coop:lighthouse-christian-homeschool-academy": {
+      "query": "5151 Rowan Road, New Port Richey, FL 34653",
+      "status": "geocoded",
+      "lat": 28.234285,
+      "lng": -82.693773,
+      "source": "census",
+      "match_quality": "exact",
+      "matched_address": "5151 ROWAN RD, NEW PORT RICHEY, FL, 34653",
+      "census_county": "Pasco County",
+      "name": "Lighthouse Christian Homeschool Academy",
+      "kind": "coop",
+      "location": "New Port Richey (Living Word Church, 5151 Rowan Road, New Port Richey, FL 34653)"
+    },
+    "coop:salt-of-trinity": {
+      "name": "SALT of Trinity",
+      "kind": "coop",
+      "location": "Trinity",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    }
+  }
+}

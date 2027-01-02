@@ -1,0 +1,237 @@
+{
+  "county": "alachua",
+  "note": "Build-time geocodes for listings with a public street address. City-only, county-only, and PO box listings are not pinned.",
+  "counts": {
+    "total": 24,
+    "geocoded": 9,
+    "no_street": 13,
+    "dropped": 2,
+    "wrong_county": 0
+  },
+  "listings": {
+    "provider:lyrico-conservatory-homeschool-performing-arts-day": {
+      "query": "3601 SW 2nd Ave, Gainesville, FL",
+      "status": "dropped",
+      "reason": "no-match",
+      "name": "LyriCo Conservatory – Homeschool Performing Arts Day",
+      "kind": "provider",
+      "location": "Gainesville (3601 SW 2nd Ave, Gainesville)"
+    },
+    "provider:1hundred-fitness-homeschool-fitness": {
+      "query": "251 SW 143rd St, Newberry, FL",
+      "status": "geocoded",
+      "lat": 29.652142,
+      "lng": -82.496022,
+      "source": "census",
+      "match_quality": "exact",
+      "matched_address": "251 SW 143RD ST, NEWBERRY, FL, 32669",
+      "census_county": "Alachua County",
+      "name": "1HUNDRED Fitness – Homeschool Fitness",
+      "kind": "provider",
+      "location": "Newberry (251 SW 143rd St, Newberry)"
+    },
+    "provider:happy-haven-homeschoolers": {
+      "query": "19817 W Newberry Rd, Newberry, FL 32669",
+      "status": "dropped",
+      "reason": "no-match",
+      "name": "Happy Haven Homeschoolers",
+      "kind": "provider",
+      "location": "Newberry (19817 W Newberry Rd, Newberry, FL 32669)"
+    },
+    "provider:igb-education": {
+      "name": "IGB Education",
+      "kind": "provider",
+      "location": "Gainesville area, Alachua County",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "provider:a-flourish-homeschool-coaching": {
+      "name": "A Flourish Homeschool Coaching",
+      "kind": "provider",
+      "location": "Alachua County",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "provider:academy-of-music-and-art": {
+      "query": "1128 NW 13th Street, Gainesville, FL",
+      "status": "geocoded",
+      "lat": 29.663164,
+      "lng": -82.339279,
+      "source": "census",
+      "match_quality": "exact",
+      "matched_address": "1128 NW 13TH ST, GAINESVILLE, FL, 32601",
+      "census_county": "Alachua County",
+      "name": "Academy of Music and Art",
+      "kind": "provider",
+      "location": "Gainesville"
+    },
+    "provider:acg-therapy-center": {
+      "name": "ACG Therapy Center",
+      "kind": "provider",
+      "location": "Gainesville",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "provider:alchemy-defense": {
+      "query": "3417 NW 97th Blvd, Gainesville, FL 32606",
+      "status": "geocoded",
+      "lat": 29.685059,
+      "lng": -82.447596,
+      "source": "census",
+      "match_quality": "exact",
+      "matched_address": "3417 NW 97TH CT, GAINESVILLE, FL, 32606",
+      "census_county": "Alachua County",
+      "name": "Alchemy Defense",
+      "kind": "provider",
+      "location": "Gainesville"
+    },
+    "provider:art-alley-studio": {
+      "query": "717 NW 1st Street, Gainesville, FL 32601",
+      "status": "geocoded",
+      "lat": 29.658262,
+      "lng": -82.325783,
+      "source": "census",
+      "match_quality": "exact",
+      "matched_address": "717 NW 1ST ST, GAINESVILLE, FL, 32601",
+      "census_county": "Alachua County",
+      "name": "Art Alley Studio",
+      "kind": "provider",
+      "location": "Gainesville"
+    },
+    "provider:behavioral-learning-systems": {
+      "query": "1408 NW 6th Street, Gainesville, FL 32601",
+      "status": "geocoded",
+      "lat": 29.664942,
+      "lng": -82.330909,
+      "source": "census",
+      "match_quality": "exact",
+      "matched_address": "1408 NW 6TH ST, GAINESVILLE, FL, 32601",
+      "census_county": "Alachua County",
+      "name": "Behavioral Learning Systems",
+      "kind": "provider",
+      "location": "Gainesville"
+    },
+    "provider:foundations-aba": {
+      "query": "4424 NW 13th Street, Suite C9, Gainesville, FL 32609",
+      "status": "geocoded",
+      "lat": 29.694906,
+      "lng": -82.339161,
+      "source": "census",
+      "match_quality": "exact",
+      "matched_address": "4424 NW 13TH ST, GAINESVILLE, FL, 32609",
+      "census_county": "Alachua County",
+      "name": "Foundations ABA",
+      "kind": "provider",
+      "location": "Gainesville"
+    },
+    "provider:fundamental-therapy-solutions": {
+      "query": "250 NW 76th Dr., Gainesville, FL 32607",
+      "status": "geocoded",
+      "lat": 29.655223,
+      "lng": -82.424418,
+      "source": "census",
+      "match_quality": "exact",
+      "matched_address": "250 NW 76 DR, GAINESVILLE, FL, 32607",
+      "census_county": "Alachua County",
+      "name": "Fundamental Therapy Solutions",
+      "kind": "provider",
+      "location": "Gainesville"
+    },
+    "provider:haile-equestrian-center": {
+      "query": "7680 SW 46th Blvd., Gainesville, FL 32608",
+      "status": "geocoded",
+      "lat": 29.612148,
+      "lng": -82.417195,
+      "source": "census",
+      "match_quality": "exact",
+      "matched_address": "7680 SW 46TH AVE, GAINESVILLE, FL, 32608",
+      "census_county": "Alachua County",
+      "name": "Haile Equestrian Center",
+      "kind": "provider",
+      "location": "Gainesville"
+    },
+    "provider:momentum-dance-arts": {
+      "name": "Momentum Dance Arts",
+      "kind": "provider",
+      "location": "Alachua",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "provider:stillwater-fine-arts": {
+      "name": "Stillwater Fine Arts",
+      "kind": "provider",
+      "location": "Alachua County",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "provider:the-community-classroom-microschool": {
+      "name": "The Community Classroom Microschool",
+      "kind": "provider",
+      "location": "Gainesville",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "provider:true-north-learning-collective": {
+      "name": "True North Learning Collective",
+      "kind": "provider",
+      "location": "Alachua County",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "coop:gnv-bridge-phoenix-learning": {
+      "query": "1100 SE 17th Dr, Gainesville, FL 32641",
+      "status": "geocoded",
+      "lat": 29.640755,
+      "lng": -82.301832,
+      "source": "census",
+      "match_quality": "exact",
+      "matched_address": "1100 17TH DR, GAINESVILLE, FL, 32641",
+      "census_county": "Alachua County",
+      "name": "GNV Bridge Phoenix Learning",
+      "kind": "coop",
+      "location": "Gainesville (1100 SE 17th Dr, Gainesville, FL 32641)"
+    },
+    "coop:kingdom-builders-christian-homeschoolers-kbch": {
+      "name": "Kingdom Builders Christian Homeschoolers (KBCH)",
+      "kind": "coop",
+      "location": "Alachua County",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "coop:community-christian-homeschoolers-cch": {
+      "name": "Community Christian Homeschoolers (CCH)",
+      "kind": "coop",
+      "location": "Alachua County",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "coop:explorers-academy": {
+      "name": "Explorers Academy",
+      "kind": "coop",
+      "location": "Alachua, Alachua County",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "coop:b-firm-foundation-llc": {
+      "name": "B Firm Foundation LLC",
+      "kind": "coop",
+      "location": "High Springs, Alachua County",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "coop:classical-conversations-newberry": {
+      "name": "Classical Conversations – Newberry",
+      "kind": "coop",
+      "location": "Newberry, Alachua County",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "coop:classical-conversations-nw-gainesville": {
+      "name": "Classical Conversations – NW Gainesville",
+      "kind": "coop",
+      "location": "NW Gainesville, Alachua County",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    }
+  }
+}

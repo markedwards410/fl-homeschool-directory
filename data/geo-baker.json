@@ -1,0 +1,40 @@
+{
+  "county": "baker",
+  "note": "Build-time geocodes for listings with a public street address. City-only, county-only, and PO box listings are not pinned.",
+  "counts": {
+    "total": 3,
+    "geocoded": 1,
+    "no_street": 2,
+    "dropped": 0,
+    "wrong_county": 0
+  },
+  "listings": {
+    "provider:baker-county-homeschool-education-center-bchec": {
+      "query": "627 South 5th St, Macclenny, FL 32063",
+      "status": "geocoded",
+      "lat": 30.291083,
+      "lng": -82.124085,
+      "source": "census",
+      "match_quality": "exact",
+      "matched_address": "627 5TH ST, MACCLENNY, FL, 32063",
+      "census_county": "Baker County",
+      "name": "Baker County Homeschool Education Center (BCHEC)",
+      "kind": "provider",
+      "location": "627 South 5th St., Macclenny, FL 32063"
+    },
+    "coop:home-education-resources-and-information-heri": {
+      "name": "Home Education Resources and Information (HERI)",
+      "kind": "coop",
+      "location": "Northeast Florida (serves Baker County)",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "coop:baker-county-groups-on-fpea": {
+      "name": "Baker County groups on FPEA",
+      "kind": "coop",
+      "location": "Baker County, FL",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    }
+  }
+}

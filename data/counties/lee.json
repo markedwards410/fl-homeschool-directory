@@ -78,6 +78,467 @@
       "step_up": "accepted",
       "step_up_note": "Site states: “If you will be using Step Up for Students to cover the cost of class, please proceed to the checkout and use code ‘stepup’.”",
       "summary": "Enrichment program for homeschool students where students rotate weekly through hands-on lessons in academics, art, STEAM, and home economics. Offered full-time or part-time (Monday or Wednesday) over an 18-week semester; all supplies are provided. Gulf Coast Scholars also offers personalized tutoring and classes in art, fitness, and STEM."
+    },
+    {
+      "name": "Alliance for the Arts",
+      "url": "https://www.artinlee.org/",
+      "location": "Fort Myers",
+      "areas": [
+        "Fort Myers"
+      ],
+      "category": "Art & Enrichment",
+      "tags": [
+        "art"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "Alliance for the Arts offers arts and enrichment classes in Fort Myers.",
+      "street_address": "10091 McGregor Blvd.",
+      "address_city": "Fort Myers",
+      "address_zip": "33919",
+      "address_source_url": "https://www.artinlee.org/"
+    },
+    {
+      "name": "Angelic Academy of Dance",
+      "url": "https://angelicacademyofdance.com/",
+      "location": "Bonita Springs",
+      "areas": [
+        "Bonita Springs"
+      ],
+      "category": "Dance",
+      "tags": [
+        "dance"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "Angelic Academy of Dance offers dance classes in Bonita Springs."
+    },
+    {
+      "name": "Arise and Shine Christian Academy",
+      "url": "https://ascahomeschool.com/",
+      "location": "Fort Myers",
+      "areas": [
+        "Fort Myers"
+      ],
+      "category": "Academic Programs",
+      "tags": [
+        "homeschool"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "Arise and Shine Christian Academy offers academic programs for homeschool families in Fort Myers.",
+      "street_address": "4461 Buckingham Rd.",
+      "address_city": "Fort Myers",
+      "address_zip": "33905",
+      "address_source_url": "https://ascahomeschool.com/"
+    },
+    {
+      "name": "Art in the Cape",
+      "url": "https://artinthecapegallery.com/",
+      "location": "Cape Coral",
+      "areas": [
+        "Cape Coral"
+      ],
+      "category": "Art & Enrichment",
+      "tags": [
+        "art"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "Art in the Cape offers art classes in Cape Coral.",
+      "street_address": "1625 SE 47th Terrace Unit 2",
+      "address_city": "Cape Coral",
+      "address_zip": "33904",
+      "address_source_url": "https://artinthecapegallery.com/"
+    },
+    {
+      "name": "Cape Coral Art League",
+      "url": "https://www.capecoralartleague.org/",
+      "location": "Cape Coral",
+      "areas": [
+        "Cape Coral"
+      ],
+      "category": "Art & Enrichment",
+      "tags": [
+        "art"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "Cape Coral Art League offers art classes in Cape Coral."
+    },
+    {
+      "name": "Cephas Institute",
+      "url": "https://cephasinstitute.com/",
+      "location": "Fort Myers",
+      "areas": [
+        "Fort Myers"
+      ],
+      "category": "Academic Programs",
+      "tags": [
+        "homeschool"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "Cephas Institute offers academic programs for homeschool families in Fort Myers.",
+      "street_address": "6431 Arc Way",
+      "address_city": "Fort Myers",
+      "address_zip": "33966",
+      "address_source_url": "https://cephasinstitute.com/"
+    },
+    {
+      "name": "Chatterbox Therapy Co",
+      "url": "https://chatterboxtherapyco.com/",
+      "location": "Fort Myers",
+      "areas": [
+        "Fort Myers"
+      ],
+      "category": "Pediatric Therapy",
+      "tags": [
+        "speech therapy"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "Chatterbox Therapy Co offers speech therapy in Fort Myers."
+    },
+    {
+      "name": "Coast Elite Gymnastics",
+      "url": "https://www.coastelite.com/?fbclid=IwY2xjawH8yO1leHRuA2FlbQIxMAABHYZwzmtIqsFc5lMBe0j2_EGs2ctt49tePKkYPJ-WjX7ab8bdLR152Mo9eQ_aem_UVQiAE6VDqze0eBGyDGOmA",
+      "location": "Fort Myers",
+      "areas": [
+        "Fort Myers"
+      ],
+      "category": "Sports & PE",
+      "tags": [
+        "gymnastics"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "Coast Elite Gymnastics offers gymnastics classes in Fort Myers.",
+      "street_address": "6360 Arc Way",
+      "address_city": "Fort Myers",
+      "address_zip": "33966",
+      "address_source_url": "https://www.coastelite.com/?fbclid=IwY2xjawH8yO1leHRuA2FlbQIxMAABHYZwzmtIqsFc5lMBe0j2_EGs2ctt49tePKkYPJ-WjX7ab8bdLR152Mo9eQ_aem_UVQiAE6VDqze0eBGyDGOmA"
+    },
+    {
+      "name": "Creative Arts Dance Center",
+      "url": "https://www.misscc.com/",
+      "location": "Fort Myers",
+      "areas": [
+        "Fort Myers"
+      ],
+      "category": "Dance",
+      "tags": [
+        "dance",
+        "art"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "Creative Arts Dance Center offers dance classes in Fort Myers.",
+      "street_address": "9131 College Pkwy Suite 130",
+      "address_city": "Fort Myers",
+      "address_zip": "33919",
+      "address_source_url": "https://www.misscc.com/join-us"
+    },
+    {
+      "name": "Crescent Kids Therapy",
+      "url": "https://www.crescentkidstherapy.org/",
+      "location": "Fort Myers",
+      "areas": [
+        "Fort Myers"
+      ],
+      "category": "Pediatric Therapy",
+      "tags": [
+        "speech therapy"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "Crescent Kids Therapy offers speech therapy in Fort Myers."
+    },
+    {
+      "name": "Dance Dimensions of SWFL",
+      "url": "https://www.dancedimensionsswfl.com/",
+      "location": "Cape Coral",
+      "areas": [
+        "Cape Coral"
+      ],
+      "category": "Dance",
+      "tags": [
+        "dance"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "Dance Dimensions of SWFL offers dance classes in Cape Coral.",
+      "street_address": "1925 NE 10th Terrace Unit 103",
+      "address_city": "Cape Coral",
+      "address_zip": "33909",
+      "address_source_url": "https://www.dancedimensionsswfl.com/contact.html"
+    },
+    {
+      "name": "FOCUS Therapy",
+      "url": "https://focusflorida.com/",
+      "location": "Fort Myers",
+      "areas": [
+        "Fort Myers"
+      ],
+      "category": "Pediatric Therapy",
+      "tags": [
+        "pediatric therapy"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "FOCUS Therapy offers pediatric therapy services in Fort Myers.",
+      "street_address": "4997 Royal Gulf Cir.",
+      "address_city": "Fort Myers",
+      "address_zip": "33966",
+      "address_source_url": "https://focusflorida.com/"
+    },
+    {
+      "name": "Gregory Ranch Homeschool Classes",
+      "url": "https://gregoryranchnfm.net/#page-1",
+      "location": "Lee County",
+      "areas": [
+        "Lee"
+      ],
+      "category": "Academic Programs",
+      "tags": [
+        "horseback riding",
+        "homeschool"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "Gregory Ranch is a small family-owned ranch in North Fort Myers offering horseback riding lessons, homeschool classes, kids camps, and events."
+    },
+    {
+      "name": "Gulfshore Behavioral Health",
+      "url": "https://gulfshorebh.com/",
+      "location": "Lee County",
+      "areas": [
+        "Lee"
+      ],
+      "category": "Pediatric Therapy",
+      "tags": [
+        "pediatric therapy"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "Gulfshore Behavioral Health offers pediatric therapy services in Lee County.",
+      "street_address": "1555 Matthew Drive",
+      "address_zip": "33907",
+      "address_source_url": "https://gulfshorebh.com/"
+    },
+    {
+      "name": "Homeschool Rocks!",
+      "url": "https://www.homeschoolrocks.com/",
+      "location": "Fort Myers",
+      "areas": [
+        "Fort Myers"
+      ],
+      "category": "Academic Programs",
+      "tags": [
+        "homeschool"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "Homeschool Rocks! offers homeschool programs in Fort Myers.",
+      "street_address": "13411 Shire Ln",
+      "address_city": "Fort Myers",
+      "address_zip": "33912",
+      "address_source_url": "https://www.homeschoolrocks.com/"
+    },
+    {
+      "name": "I.N.C. Investigate, Navigate, Create",
+      "url": "https://www.inceducates.com/",
+      "location": "Fort Myers",
+      "areas": [
+        "Fort Myers"
+      ],
+      "category": "Academic Programs",
+      "tags": [
+        "homeschool"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "I.N.C. Investigate, Navigate, Create offers academic programs for homeschool families in Fort Myers.",
+      "street_address": "5330 Dana Road",
+      "address_city": "Fort Myers",
+      "address_zip": "33905",
+      "address_source_url": "https://www.inceducates.com/"
+    },
+    {
+      "name": "MusiKidz Piano Studio",
+      "url": "https://www.musikidzpianostudio.com/",
+      "location": "Fort Myers",
+      "areas": [
+        "Fort Myers"
+      ],
+      "category": "Music & Performing Arts",
+      "tags": [
+        "music"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "MusiKidz Piano Studio offers music lessons in Fort Myers.",
+      "street_address": "2366 East Mall Drive",
+      "address_city": "Fort Myers",
+      "address_zip": "33901",
+      "address_source_url": "https://www.musikidzpianostudio.com/"
+    },
+    {
+      "name": "Palm Tree Prep Academy (Sullivan Education)",
+      "url": "https://callisullivan-zyjam.wordpress.com/",
+      "location": "Lee County",
+      "areas": [
+        "Lee"
+      ],
+      "category": "Academic Programs",
+      "tags": [
+        "homeschool"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "Palm Tree Prep Academy (Sullivan Education) offers academic programs for homeschool families in Lee County."
+    },
+    {
+      "name": "Shaker's Acres",
+      "url": "https://shakersacres.com/",
+      "location": "Fort Myers",
+      "areas": [
+        "Fort Myers"
+      ],
+      "category": "Art & Enrichment",
+      "tags": [
+        "art"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "Shaker's Acres offers art classes in Fort Myers."
+    },
+    {
+      "name": "Shark Bite Gymnastics",
+      "url": "https://sharkbitegymnastics.com/",
+      "location": "Cape Coral",
+      "areas": [
+        "Cape Coral"
+      ],
+      "category": "Sports & PE",
+      "tags": [
+        "gymnastics"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "Shark Bite Gymnastics offers gymnastics classes in Cape Coral.",
+      "street_address": "307 SW 7th Pl",
+      "address_city": "Cape Coral",
+      "address_zip": "33991",
+      "address_source_url": "https://sharkbitegymnastics.com/"
+    },
+    {
+      "name": "Star Taekwondo and Wellness Center",
+      "url": "https://www.startkdwellness.com/taekwondo-programs",
+      "location": "Lee County",
+      "areas": [
+        "Lee"
+      ],
+      "category": "Martial Arts",
+      "tags": [
+        "martial arts"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "Star Taekwondo and Wellness Center offers taekwondo classes in Lee County."
+    },
+    {
+      "name": "Stepping Stone Kids Therapy",
+      "url": "https://sskidstherapy.com/",
+      "location": "Lee County",
+      "areas": [
+        "Lee"
+      ],
+      "category": "Pediatric Therapy",
+      "tags": [
+        "pediatric therapy"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "Stepping Stone Kids Therapy offers pediatric therapy services in Lee County."
+    },
+    {
+      "name": "SWFL STEM Day School",
+      "url": "https://swflstemhomeschool.org/",
+      "location": "Fort Myers",
+      "areas": [
+        "Fort Myers"
+      ],
+      "category": "Academic Programs",
+      "tags": [
+        "tutoring",
+        "STEM",
+        "homeschool"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "SWFL STEM Day School offers tutoring, homeschool programs, and STEM programs in Fort Myers."
+    },
+    {
+      "name": "The Belle Theatre",
+      "url": "https://thebelletheatre.com/",
+      "location": "Lee County",
+      "areas": [
+        "Lee"
+      ],
+      "category": "Music & Performing Arts",
+      "tags": [
+        "theatre"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "The Belle Theatre offers acting and theatre classes in Lee County.",
+      "street_address": "2708 Santa Barbara Blvd #135",
+      "address_zip": "33914",
+      "address_source_url": "https://thebelletheatre.com/"
+    },
+    {
+      "name": "Whispering Oaks Farm",
+      "url": "https://www.whisperingoaksfarmswfl.com/",
+      "location": "Fort Myers",
+      "areas": [
+        "Fort Myers"
+      ],
+      "category": "Academic Programs",
+      "tags": [
+        "homeschool"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "Whispering Oaks Farm offers academic programs for homeschool families in Fort Myers.",
+      "street_address": "5330 Dana Rd",
+      "address_city": "Fort Myers",
+      "address_source_url": "https://www.whisperingoaksfarmswfl.com/"
     }
   ],
   "coops": [

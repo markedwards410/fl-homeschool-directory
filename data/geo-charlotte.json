@@ -1,0 +1,160 @@
+{
+  "county": "charlotte",
+  "note": "Build-time geocodes for listings with a public street address. City-only, county-only, and PO box listings are not pinned.",
+  "counts": {
+    "total": 15,
+    "geocoded": 7,
+    "no_street": 8,
+    "dropped": 0,
+    "wrong_county": 0
+  },
+  "listings": {
+    "provider:peace-river-homeschoolers": {
+      "name": "Peace River Homeschoolers",
+      "kind": "provider",
+      "location": "Port Charlotte (classes at Love Your SELFie Studio)",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "provider:fc-way-homeschool-academy": {
+      "name": "FC Way Homeschool Academy",
+      "kind": "provider",
+      "location": "Port Charlotte, FL",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "provider:bisque-it-studio": {
+      "query": "1931 Tamiami Trail, Port Charlotte, FL 33948",
+      "status": "geocoded",
+      "lat": 27.00449,
+      "lng": -82.130112,
+      "source": "census",
+      "match_quality": "exact",
+      "matched_address": "1931 TAMIAMI TRL, PORT CHARLOTTE, FL, 33948",
+      "census_county": "Charlotte County",
+      "name": "Bisque It Studio",
+      "kind": "provider",
+      "location": "Port Charlotte"
+    },
+    "provider:charlotte-community-cooperative": {
+      "query": "18305 Wintergarden Avenue, Port Charlotte, FL",
+      "status": "geocoded",
+      "lat": 26.988777,
+      "lng": -82.14633,
+      "source": "census",
+      "match_quality": "exact",
+      "matched_address": "18305 WINTERGARDEN AVE, PORT CHARLOTTE, FL, 33948",
+      "census_county": "Charlotte County",
+      "name": "Charlotte Community Cooperative",
+      "kind": "provider",
+      "location": "Port Charlotte"
+    },
+    "provider:coastal-play-progress": {
+      "query": "2032 El Jobean Rd, Unit 4, Port Charlotte, FL 33949",
+      "status": "geocoded",
+      "lat": 27.00271,
+      "lng": -82.175357,
+      "source": "census",
+      "match_quality": "exact",
+      "matched_address": "2032 EL JOBEAN RD, PORT CHARLOTTE, FL, 33948",
+      "census_county": "Charlotte County",
+      "name": "Coastal Play & Progress",
+      "kind": "provider",
+      "location": "Port Charlotte"
+    },
+    "provider:dance-with-janis": {
+      "query": "563 Tamiami TRL Unit 6, Port Charlotte, FL 33953",
+      "status": "geocoded",
+      "lat": 27.01967,
+      "lng": -82.186515,
+      "source": "census",
+      "match_quality": "exact",
+      "matched_address": "563 TAMIAMI TRL, PORT CHARLOTTE, FL, 33953",
+      "census_county": "Charlotte County",
+      "name": "Dance With Janis",
+      "kind": "provider",
+      "location": "Port Charlotte"
+    },
+    "provider:elite-fine-arts-academy-of-dance": {
+      "query": "17960 Toledo Blade Blvd, Port Charlotte, FL 33948",
+      "status": "geocoded",
+      "lat": 27.003434,
+      "lng": -82.158086,
+      "source": "census",
+      "match_quality": "exact",
+      "matched_address": "17960 TOLEDO BLADE BLVD, PORT CHARLOTTE, FL, 33948",
+      "census_county": "Charlotte County",
+      "name": "Elite Fine Arts Academy of Dance",
+      "kind": "provider",
+      "location": "Port Charlotte"
+    },
+    "provider:higher-ground-performing-arts": {
+      "name": "Higher Ground Performing Arts",
+      "kind": "provider",
+      "location": "Port Charlotte",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "provider:horizon-gymnastics-and-dance-academy": {
+      "query": "285 Adalia Terrace, Port Charlotte, FL",
+      "status": "geocoded",
+      "lat": 27.02501,
+      "lng": -82.195506,
+      "source": "census",
+      "match_quality": "exact",
+      "matched_address": "285 ADALIA TER, PORT CHARLOTTE, FL, 33953",
+      "census_county": "Charlotte County",
+      "name": "Horizon Gymnastics and Dance Academy",
+      "kind": "provider",
+      "location": "Port Charlotte"
+    },
+    "provider:revive-jiu-jitsu-academy": {
+      "query": "24610 Sandhill Blvd. Suite 204, Punta Gorda, FL 34983",
+      "status": "geocoded",
+      "lat": 27.021007,
+      "lng": -82.046119,
+      "source": "census",
+      "match_quality": "exact",
+      "matched_address": "24610 SANDHILL BLVD, PUNTA GORDA, FL, 33983",
+      "census_county": "Charlotte County",
+      "name": "Revive Jiu-Jitsu Academy",
+      "kind": "provider",
+      "location": "Punta Gorda"
+    },
+    "provider:sunshine-and-structured-literacy-for-all": {
+      "name": "Sunshine and Structured Literacy for All",
+      "kind": "provider",
+      "location": "Charlotte County",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "coop:englewood-area-christian-co-op-teach": {
+      "name": "Englewood Area Christian Co-op (TEACH)",
+      "kind": "coop",
+      "location": "Rotonda West / Englewood area",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "coop:crew-christian-ready-equipped-and-willing": {
+      "name": "CREW – Christian, Ready, Equipped, and Willing",
+      "kind": "coop",
+      "location": "Port Charlotte, FL 33954",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "coop:classical-conversations-central-sw-fl": {
+      "name": "Classical Conversations – Central SW FL",
+      "kind": "coop",
+      "location": "Central Southwest Florida (includes Port Charlotte)",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "coop:lemon-bay-homeschool-explorers": {
+      "name": "Lemon Bay Homeschool Explorers",
+      "kind": "coop",
+      "location": "Venice / South Sarasota County (Lemon Bay area)",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    }
+  }
+}

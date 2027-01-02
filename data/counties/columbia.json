@@ -18,7 +18,28 @@
       ]
     ]
   },
-  "providers": [],
+  "providers": [
+    {
+      "name": "Sugar Camp Ranch",
+      "url": "https://www.sugarcampranch.com/western-horsemanship-lessons.html",
+      "location": "Fort White",
+      "areas": [
+        "Fort White"
+      ],
+      "category": "Sports & PE",
+      "tags": [
+        "horseback riding"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "Sugar Camp Ranch offers horseback riding lessons in Fort White.",
+      "street_address": "387 SW Cumorah Hill St",
+      "address_city": "Fort White",
+      "address_zip": "32038",
+      "address_source_url": "https://www.sugarcampranch.com/contact.html"
+    }
+  ],
   "coops": [
     {
       "name": "Classical Conversations – Lake City",

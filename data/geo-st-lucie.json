@@ -1,0 +1,198 @@
+{
+  "county": "st-lucie",
+  "note": "Build-time geocodes for listings with a public street address. City-only, county-only, and PO box listings are not pinned.",
+  "counts": {
+    "total": 17,
+    "geocoded": 11,
+    "no_street": 6,
+    "dropped": 0,
+    "wrong_county": 0
+  },
+  "listings": {
+    "provider:acton-academy-port-st-lucie": {
+      "query": "1151 SW Del Rio Blvd, Port St. Lucie, FL 34953",
+      "status": "geocoded",
+      "lat": 27.287748,
+      "lng": -80.377856,
+      "source": "census",
+      "match_quality": "exact",
+      "matched_address": "1151 SW DEL RIO BLVD, PORT ST LUCIE, FL, 34953",
+      "census_county": "St. Lucie County",
+      "name": "Acton Academy Port St. Lucie",
+      "kind": "provider",
+      "location": "Port St. Lucie (1151 SW Del Rio Blvd, Port St. Lucie, FL 34953)"
+    },
+    "provider:code-n-create": {
+      "name": "Code N' Create",
+      "kind": "provider",
+      "location": "Port St. Lucie, St. Lucie County",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "provider:key-to-music-step-up-program": {
+      "name": "Key To Music – Step Up Program",
+      "kind": "provider",
+      "location": "Port St. Lucie, St. Lucie County",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "provider:behavior-basics": {
+      "query": "1801 SE Hillmoor Dr Suites B101-103, FL 34952",
+      "status": "geocoded",
+      "lat": 27.284566,
+      "lng": -80.292664,
+      "source": "census",
+      "match_quality": "exact",
+      "matched_address": "1801 SE HILLMOOR DR, PORT SAINT LUCIE, FL, 34952",
+      "census_county": "St. Lucie County",
+      "name": "Behavior Basics",
+      "kind": "provider",
+      "location": "St. Lucie County"
+    },
+    "provider:bilingual-key-therapy": {
+      "query": "1631 St Lucie W Blvd, Suite 208, FL 34986",
+      "status": "geocoded",
+      "lat": 27.312955,
+      "lng": -80.398332,
+      "source": "census",
+      "match_quality": "exact",
+      "matched_address": "1631 SW SAINT LUCIE WEST BLVD, PORT SAINT LUCIE, FL, 34986",
+      "census_county": "St. Lucie County",
+      "name": "Bilingual Key Therapy",
+      "kind": "provider",
+      "location": "St. Lucie County"
+    },
+    "provider:dr-walker-s-learning-academy": {
+      "name": "Dr. Walker's Learning Academy",
+      "kind": "provider",
+      "location": "St. Lucie County",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "provider:elvis-music-shop": {
+      "query": "4007 SW Port St Lucie Blvd Unit 5, Port St. Lucie, FL 34953",
+      "status": "geocoded",
+      "lat": 27.226521,
+      "lng": -80.372543,
+      "source": "census",
+      "match_quality": "exact",
+      "matched_address": "4007 SW PORT ST LUCIE BLVD, PORT ST LUCIE, FL, 34953",
+      "census_county": "St. Lucie County",
+      "name": "Elvis Music Shop",
+      "kind": "provider",
+      "location": "Port St. Lucie"
+    },
+    "provider:enlightening-pathways-academy-epa-microschool": {
+      "query": "2969 West Midway Road, Fort Pierce, FL",
+      "status": "geocoded",
+      "lat": 27.374189,
+      "lng": -80.359782,
+      "source": "census",
+      "match_quality": "exact",
+      "matched_address": "2969 W MIDWAY RD, FORT PIERCE, FL, 34981",
+      "census_county": "St. Lucie County",
+      "name": "Enlightening Pathways Academy (EPA Microschool)",
+      "kind": "provider",
+      "location": "Fort Pierce"
+    },
+    "provider:extreme-dance-company": {
+      "query": "660 Northwest Enterprise Drive, FL 34986",
+      "status": "geocoded",
+      "lat": 27.330368,
+      "lng": -80.408525,
+      "source": "census",
+      "match_quality": "exact",
+      "matched_address": "660 NW ENTERPRISE DR, PORT SAINT LUCIE, FL, 34986",
+      "census_county": "St. Lucie County",
+      "name": "Extreme Dance Company",
+      "kind": "provider",
+      "location": "St. Lucie County"
+    },
+    "provider:floating-otters-swim-school": {
+      "query": "1117 SW Irving St, Port Saint Lucie, FL 34983",
+      "status": "geocoded",
+      "lat": 27.306443,
+      "lng": -80.353402,
+      "source": "census",
+      "match_quality": "exact",
+      "matched_address": "1117 SW IRVING ST, PORT SAINT LUCIE, FL, 34983",
+      "census_county": "St. Lucie County",
+      "name": "Floating Otters Swim School",
+      "kind": "provider",
+      "location": "Port Saint Lucie"
+    },
+    "provider:foundations-psl": {
+      "query": "2250 SE Walton Rd., Port Saint Lucie, FL 34952",
+      "status": "geocoded",
+      "lat": 27.298805,
+      "lng": -80.281103,
+      "source": "census",
+      "match_quality": "exact",
+      "matched_address": "2250 SE WALTON RD, PORT SAINT LUCIE, FL, 34952",
+      "census_county": "St. Lucie County",
+      "name": "Foundations PSL",
+      "kind": "provider",
+      "location": "Port Saint Lucie"
+    },
+    "provider:petrova-jones-music": {
+      "query": "201 SW Gettysburg Drive, Port Saint Lucie, FL 34953",
+      "status": "geocoded",
+      "lat": 27.225739,
+      "lng": -80.354377,
+      "source": "census",
+      "match_quality": "exact",
+      "matched_address": "201 SW GETTYSBURG DR, PORT SAINT LUCIE, FL, 34953",
+      "census_county": "St. Lucie County",
+      "name": "Petrova Jones Music",
+      "kind": "provider",
+      "location": "Port Saint Lucie"
+    },
+    "provider:v3-mma-gym-fitness": {
+      "query": "476 NW Peacock Blvd #108, Port St. Lucie, FL 34986",
+      "status": "geocoded",
+      "lat": 27.324219,
+      "lng": -80.40792,
+      "source": "census",
+      "match_quality": "exact",
+      "matched_address": "476 NW PEACOCK BLVD, PORT ST LUCIE, FL, 34986",
+      "census_county": "St. Lucie County",
+      "name": "V3 MMA Gym & Fitness",
+      "kind": "provider",
+      "location": "Port St. Lucie"
+    },
+    "coop:parents-educating-on-the-treasure-coast-parents-etc": {
+      "name": "Parents Educating on the Treasure Coast (Parents ETC)",
+      "kind": "coop",
+      "location": "Treasure Coast (Port St. Lucie, Fort Pierce, Stuart)",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "coop:st-lucie-martin-teen-homeschoolers": {
+      "name": "St. Lucie & Martin Teen Homeschoolers",
+      "kind": "coop",
+      "location": "Treasure Coast, St. Lucie County",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "coop:discovery-junction-homeschool-co-op": {
+      "query": "1270 Southwest Medina Avenue, Port Saint Lucie, FL 34953",
+      "status": "geocoded",
+      "lat": 27.240253,
+      "lng": -80.387686,
+      "source": "census",
+      "match_quality": "exact",
+      "matched_address": "1270 SW MEDINA AVE, PORT SAINT LUCIE, FL, 34953",
+      "census_county": "St. Lucie County",
+      "name": "Discovery Junction Homeschool Co-op",
+      "kind": "coop",
+      "location": "Port St. Lucie (1270 Southwest Medina Avenue, Port Saint Lucie, FL 34953)"
+    },
+    "coop:homeschool-family-connections-treasure-coast": {
+      "name": "Homeschool Family Connections – Treasure Coast",
+      "kind": "coop",
+      "location": "Treasure Coast (Martin & St. Lucie Counties)",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    }
+  }
+}

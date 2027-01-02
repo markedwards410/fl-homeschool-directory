@@ -1,0 +1,173 @@
+{
+  "county": "okaloosa",
+  "note": "Build-time geocodes for listings with a public street address. City-only, county-only, and PO box listings are not pinned.",
+  "counts": {
+    "total": 16,
+    "geocoded": 8,
+    "no_street": 8,
+    "dropped": 0,
+    "wrong_county": 0
+  },
+  "listings": {
+    "provider:niceville-tutoring": {
+      "query": "118 Partin Dr N, Niceville, FL",
+      "status": "geocoded",
+      "lat": 30.520527,
+      "lng": -86.479525,
+      "source": "census",
+      "match_quality": "exact",
+      "matched_address": "118 N PARTIN DR, NICEVILLE, FL, 32578",
+      "census_county": "Okaloosa County",
+      "name": "Niceville Tutoring",
+      "kind": "provider",
+      "location": "Niceville (118 Partin Dr N, Niceville, FL)"
+    },
+    "provider:rocky-bayou-christian-school-homeschool-programs": {
+      "query": "2101 N Partin Dr, Niceville, FL 32578",
+      "status": "geocoded",
+      "lat": 30.528977,
+      "lng": -86.462185,
+      "source": "census",
+      "match_quality": "exact",
+      "matched_address": "2101 N PARTIN DR, NICEVILLE, FL, 32578",
+      "census_county": "Okaloosa County",
+      "name": "Rocky Bayou Christian School Homeschool Programs",
+      "kind": "provider",
+      "location": "Niceville (2101 N Partin Dr, Niceville, FL 32578)"
+    },
+    "provider:epic-prep-academy": {
+      "name": "EPIC Prep Academy",
+      "kind": "provider",
+      "location": "Crestview (Crestview Main Street & Crestview North campuses); also Navarre and Pace",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "provider:amplified-studio-850": {
+      "name": "Amplified Studio 850",
+      "kind": "provider",
+      "location": "Niceville",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "provider:atlas-martial-arts": {
+      "query": "4385 S Ferdon Blvd, Crestview, FL 32536",
+      "status": "geocoded",
+      "lat": 30.715918,
+      "lng": -86.569584,
+      "source": "census",
+      "match_quality": "exact",
+      "matched_address": "4385 S FERDON BLVD, CRESTVIEW, FL, 32536",
+      "census_county": "Okaloosa County",
+      "name": "Atlas Martial Arts",
+      "kind": "provider",
+      "location": "Crestview"
+    },
+    "provider:beyond-expectations": {
+      "name": "Beyond Expectations",
+      "kind": "provider",
+      "location": "Okaloosa County",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "provider:emerald-coast-martial-arts": {
+      "query": "726 N Beal Pkwy, Fort Walton Beach, FL 32547",
+      "status": "geocoded",
+      "lat": 30.438568,
+      "lng": -86.638788,
+      "source": "census",
+      "match_quality": "exact",
+      "matched_address": "726 BEAL PKWY NW, FORT WALTON BEACH, FL, 32547",
+      "census_county": "Okaloosa County",
+      "name": "Emerald Coast Martial Arts",
+      "kind": "provider",
+      "location": "Fort Walton Beach"
+    },
+    "provider:emerald-coast-science-center": {
+      "query": "31 SW Memorial Parkway, Fort Walton Beach, FL 32548",
+      "status": "geocoded",
+      "lat": 30.409745,
+      "lng": -86.630833,
+      "source": "census",
+      "match_quality": "exact",
+      "matched_address": "31 MEMORIAL PKWY SW, FORT WALTON BEACH, FL, 32548",
+      "census_county": "Okaloosa County",
+      "name": "Emerald Coast Science Center",
+      "kind": "provider",
+      "location": "Fort Walton Beach"
+    },
+    "provider:emerald-coast-scuba-sciencesea": {
+      "name": "Emerald Coast Scuba - ScienceSEA",
+      "kind": "provider",
+      "location": "Destin",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "provider:glass-deer": {
+      "name": "Glass Deer",
+      "kind": "provider",
+      "location": "Destin",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "provider:kidz-corner": {
+      "name": "Kidz Corner",
+      "kind": "provider",
+      "location": "Okaloosa County",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "provider:spires-gallery-artful-things": {
+      "query": "1087 John Sims Parkway East, Niceville, FL 32578",
+      "status": "geocoded",
+      "lat": 30.515917,
+      "lng": -86.466294,
+      "source": "census",
+      "match_quality": "exact",
+      "matched_address": "1087 JOHN SIMS PKWY, NICEVILLE, FL, 32578",
+      "census_county": "Okaloosa County",
+      "name": "Spires Gallery (Artful Things)",
+      "kind": "provider",
+      "location": "Niceville"
+    },
+    "provider:verve-dance-company": {
+      "query": "906 Skipper Avenue, Fort Walton Beach, FL 32547",
+      "status": "geocoded",
+      "lat": 30.445539,
+      "lng": -86.60484,
+      "source": "census",
+      "match_quality": "exact",
+      "matched_address": "906 SKIPPER AVE, FORT WALTON BEACH, FL, 32547",
+      "census_county": "Okaloosa County",
+      "name": "Verve Dance Company",
+      "kind": "provider",
+      "location": "Fort Walton Beach"
+    },
+    "coop:emerald-coast-co-op": {
+      "name": "Emerald Coast Co-op",
+      "kind": "coop",
+      "location": "Emerald Coast (Destin, Fort Walton Beach, Niceville, Crestview)",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "coop:one-family-homeschool-co-op": {
+      "query": "108 Hwy 85 N, Niceville, FL 32578",
+      "status": "geocoded",
+      "lat": 30.523941,
+      "lng": -86.493654,
+      "source": "census",
+      "match_quality": "exact",
+      "matched_address": "108 STATE HWY 85, NICEVILLE, FL, 32578",
+      "census_county": "Okaloosa County",
+      "name": "One Family Homeschool Co-op",
+      "kind": "coop",
+      "location": "Niceville (ONE Church, 108 Hwy 85 N, Niceville, FL 32578)"
+    },
+    "coop:panhandle-christian-home-educators": {
+      "name": "Panhandle Christian Home Educators",
+      "kind": "coop",
+      "location": "Destin, FL 32541",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    }
+  }
+}

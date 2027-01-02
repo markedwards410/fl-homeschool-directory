@@ -1,0 +1,41 @@
+{
+  "county": "gulf",
+  "note": "Build-time geocodes for listings with a public street address. City-only, county-only, and PO box listings are not pinned.",
+  "counts": {
+    "total": 3,
+    "geocoded": 1,
+    "no_street": 1,
+    "dropped": 1,
+    "wrong_county": 0
+  },
+  "listings": {
+    "provider:glory-shine-learning-academy": {
+      "query": "420 Buddy Floore Rd, Gulf County, FL",
+      "status": "dropped",
+      "reason": "no-match",
+      "name": "Glory Shine Learning Academy",
+      "kind": "provider",
+      "location": "420 Buddy Floore Rd, Gulf County, FL"
+    },
+    "coop:gulf-county-4-h-homeschool-club": {
+      "query": "502 E. 4th Street, Port St. Joe, FL",
+      "status": "geocoded",
+      "lat": 29.813538,
+      "lng": -85.301206,
+      "source": "census",
+      "match_quality": "exact",
+      "matched_address": "502 E 4TH ST, PORT ST JOE, FL, 32456",
+      "census_county": "Gulf County",
+      "name": "Gulf County 4-H Homeschool Club",
+      "kind": "coop",
+      "location": "Port St. Joe Extension Office, 502 E. 4th Street, Port St. Joe, FL"
+    },
+    "coop:gulf-county-groups-on-fpea": {
+      "name": "Gulf County groups on FPEA",
+      "kind": "coop",
+      "location": "Gulf County, FL",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    }
+  }
+}

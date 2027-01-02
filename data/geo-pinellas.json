@@ -1,0 +1,318 @@
+{
+  "county": "pinellas",
+  "note": "Build-time geocodes for listings with a public street address. City-only, county-only, and PO box listings are not pinned.",
+  "counts": {
+    "total": 29,
+    "geocoded": 17,
+    "no_street": 12,
+    "dropped": 0,
+    "wrong_county": 0
+  },
+  "listings": {
+    "provider:love-learning-explorers": {
+      "query": "13555 Automobile Blvd, Clearwater, FL",
+      "status": "geocoded",
+      "lat": 27.895266,
+      "lng": -82.696286,
+      "source": "census",
+      "match_quality": "exact",
+      "matched_address": "13555 AUTOMOBILE BLVD, CLEARWATER, FL, 33762",
+      "census_county": "Pinellas County",
+      "name": "Love Learning Explorers",
+      "kind": "provider",
+      "location": "Clearwater (13555 Automobile Blvd., Suite 500)"
+    },
+    "provider:learn-and-play-tampa-bay-nature-school": {
+      "name": "Learn and Play Tampa Bay (Nature School)",
+      "kind": "provider",
+      "location": "Pinellas County: Tuesdays in South County (St. Pete, Seminole, Largo); Fridays in North County (Clearwater, Dunedin, Safety Harbor, Palm Harbor)",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "provider:d1-training-clearwater-homeschool-fitness-program": {
+      "query": "2265 Gulf to Bay Blvd, Clearwater, FL",
+      "status": "geocoded",
+      "lat": 27.960468,
+      "lng": -82.743394,
+      "source": "census",
+      "match_quality": "exact",
+      "matched_address": "2265 GULF TO BAY BLVD, CLEARWATER, FL, 33765",
+      "census_county": "Pinellas County",
+      "name": "D1 Training Clearwater – Homeschool Fitness Program",
+      "kind": "provider",
+      "location": "Clearwater (2265 Gulf to Bay Blvd)"
+    },
+    "provider:bli-learning-hybrid-homeschool-program": {
+      "name": "BLI Learning – Hybrid Homeschool Program",
+      "kind": "provider",
+      "location": "St. Petersburg (hybrid homeschool); tutoring in Tarpon Springs & Clearwater",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "provider:bayside-pediatric-therapy": {
+      "name": "Bayside Pediatric Therapy",
+      "kind": "provider",
+      "location": "Pinellas County",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "provider:beach-art-center": {
+      "query": "1515 Bay Palm Blvd, Indian Rocks Beach, FL 33785",
+      "status": "geocoded",
+      "lat": 27.897604,
+      "lng": -82.846114,
+      "source": "census",
+      "match_quality": "exact",
+      "matched_address": "1515 BAY PALM BLVD, INDIAN ROCKS BEACH, FL, 33785",
+      "census_county": "Pinellas County",
+      "name": "Beach Art Center",
+      "kind": "provider",
+      "location": "Indian Rocks Beach"
+    },
+    "provider:creative-behavior-solutions": {
+      "name": "Creative Behavior Solutions",
+      "kind": "provider",
+      "location": "Pinellas County",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "provider:dance-and-circus-arts-of-tampa-bay": {
+      "query": "1490 N Belcher Rd. Suite H, Clearwater, FL 33765",
+      "status": "geocoded",
+      "lat": 27.9795,
+      "lng": -82.746353,
+      "source": "census",
+      "match_quality": "exact",
+      "matched_address": "1490 BELCHER RD, CLEARWATER, FL, 33765",
+      "census_county": "Pinellas County",
+      "name": "Dance and Circus Arts of Tampa Bay",
+      "kind": "provider",
+      "location": "Clearwater"
+    },
+    "provider:dreamer-s-dance-company": {
+      "query": "1284 County Road 1, Dunedin, FL 34698",
+      "status": "geocoded",
+      "lat": 28.022839,
+      "lng": -82.763533,
+      "source": "census",
+      "match_quality": "exact",
+      "matched_address": "1284 CO RD 1, DUNEDIN, FL, 34698",
+      "census_county": "Pinellas County",
+      "name": "Dreamer's Dance Company",
+      "kind": "provider",
+      "location": "Dunedin"
+    },
+    "provider:florida-learning-solutions": {
+      "name": "Florida Learning Solutions",
+      "kind": "provider",
+      "location": "Largo",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "provider:fusion-dance-company": {
+      "query": "38501 US Highway 19 North, Palm Harbor, FL 34684",
+      "status": "geocoded",
+      "lat": 28.121531,
+      "lng": -82.739832,
+      "source": "census",
+      "match_quality": "exact",
+      "matched_address": "38501 US HWY 19 N, PALM HARBOR, FL, 34684",
+      "census_county": "Pinellas County",
+      "name": "Fusion Dance Company",
+      "kind": "provider",
+      "location": "Palm Harbor"
+    },
+    "provider:gc-classical": {
+      "query": "2255 Nebraska Ave, Palm Harbor, FL 34683",
+      "status": "geocoded",
+      "lat": 28.079012,
+      "lng": -82.744738,
+      "source": "census",
+      "match_quality": "exact",
+      "matched_address": "2255 NEBRASKA AVE, PALM HARBOR, FL, 34683",
+      "census_county": "Pinellas County",
+      "name": "GC Classical",
+      "kind": "provider",
+      "location": "Palm Harbor"
+    },
+    "provider:gulf-coast-dancenter": {
+      "query": "2480 E Bay Dr # B8, Largo, FL 33771",
+      "status": "geocoded",
+      "lat": 27.916629,
+      "lng": -82.761152,
+      "source": "census",
+      "match_quality": "exact",
+      "matched_address": "2480 E BAY DR, LARGO, FL, 33771",
+      "census_county": "Pinellas County",
+      "name": "Gulf Coast Dancenter",
+      "kind": "provider",
+      "location": "Largo"
+    },
+    "provider:illumina-learning-center": {
+      "query": "110 Athens Street, Tarpon Springs, FL 34689",
+      "status": "geocoded",
+      "lat": 28.151958,
+      "lng": -82.757481,
+      "source": "census",
+      "match_quality": "exact",
+      "matched_address": "110 ATHENS ST, TARPON SPRINGS, FL, 34689",
+      "census_county": "Pinellas County",
+      "name": "Illumina Learning Center",
+      "kind": "provider",
+      "location": "Tarpon Springs"
+    },
+    "provider:legacy-tutoring-center": {
+      "name": "Legacy Tutoring Center",
+      "kind": "provider",
+      "location": "Pinellas County",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "provider:palm-thistle-highland-dancers": {
+      "query": "1490 N. Belcher Rd. Suite H, Clearwater, FL 33765",
+      "status": "geocoded",
+      "lat": 27.9795,
+      "lng": -82.746353,
+      "source": "census",
+      "match_quality": "exact",
+      "matched_address": "1490 BELCHER RD, CLEARWATER, FL, 33765",
+      "census_county": "Pinellas County",
+      "name": "Palm & Thistle Highland Dancers",
+      "kind": "provider",
+      "location": "Clearwater"
+    },
+    "provider:parafisio-therapy-wellness": {
+      "query": "10801 Endeavour Way Suite A, Seminole, FL 33777",
+      "status": "geocoded",
+      "lat": 27.869234,
+      "lng": -82.735022,
+      "source": "census",
+      "match_quality": "exact",
+      "matched_address": "10801 ENDEAVOUR WAY, SEMINOLE, FL, 33777",
+      "census_county": "Pinellas County",
+      "name": "ParaFisio Therapy & Wellness",
+      "kind": "provider",
+      "location": "Seminole"
+    },
+    "provider:patricia-ann-dance-studios": {
+      "name": "Patricia Ann Dance Studios",
+      "kind": "provider",
+      "location": "Dunedin",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "provider:practically-pikasso": {
+      "query": "6850 Central Avenue, Suite A, FL 33707",
+      "status": "geocoded",
+      "lat": 27.770774,
+      "lng": -82.733152,
+      "source": "census",
+      "match_quality": "exact",
+      "matched_address": "6850 CENTRAL AVE, SAINT PETERSBURG, FL, 33707",
+      "census_county": "Pinellas County",
+      "name": "Practically Pikasso",
+      "kind": "provider",
+      "location": "Pinellas County"
+    },
+    "provider:safety-harbor-art-and-music-center": {
+      "name": "Safety Harbor Art and Music Center",
+      "kind": "provider",
+      "location": "Safety Harbor",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "provider:sunshine-scholars-connection": {
+      "name": "Sunshine Scholars Connection",
+      "kind": "provider",
+      "location": "Pinellas County",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "provider:supremacy-brazilian-jiu-jitsu": {
+      "query": "8888 Ulmerton Rd, Largo, FL 33771",
+      "status": "geocoded",
+      "lat": 27.894424,
+      "lng": -82.762158,
+      "source": "census",
+      "match_quality": "exact",
+      "matched_address": "8888 ULMERTON RD, LARGO, FL, 33771",
+      "census_county": "Pinellas County",
+      "name": "Supremacy Brazilian Jiu-Jitsu",
+      "kind": "provider",
+      "location": "Largo"
+    },
+    "provider:the-little-people-place": {
+      "query": "4116 34th St S, Saint Petersburg, FL 33711",
+      "status": "geocoded",
+      "lat": 27.730539,
+      "lng": -82.679231,
+      "source": "census",
+      "match_quality": "exact",
+      "matched_address": "4116 34TH ST S, SAINT PETERSBURG, FL, 33711",
+      "census_county": "Pinellas County",
+      "name": "The Little People Place",
+      "kind": "provider",
+      "location": "Saint Petersburg"
+    },
+    "provider:thumbprint-art-cafe": {
+      "query": "907 East Klosterman Road, Tarpon Springs, FL 34689",
+      "status": "geocoded",
+      "lat": 28.123041,
+      "lng": -82.739091,
+      "source": "census",
+      "match_quality": "exact",
+      "matched_address": "907 E KLOSTERMAN RD, TARPON SPRINGS, FL, 34689",
+      "census_county": "Pinellas County",
+      "name": "Thumbprint Art Cafe",
+      "kind": "provider",
+      "location": "Tarpon Springs"
+    },
+    "coop:pinellas-parent-educators-association-ppea": {
+      "name": "Pinellas Parent Educators Association (PPEA)",
+      "kind": "coop",
+      "location": "Pinellas County",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "coop:homeschoolers-of-pinellas-hop": {
+      "name": "Homeschoolers of Pinellas (HOP)",
+      "kind": "coop",
+      "location": "Safety Harbor (Florida Sheriff's Youth Ranch)",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "coop:libertas-homeschool-collective": {
+      "query": "2897 Belcher Rd, Dunedin, FL",
+      "status": "geocoded",
+      "lat": 28.026697,
+      "lng": -82.746851,
+      "source": "census",
+      "match_quality": "exact",
+      "matched_address": "2897 BELCHER RD, DUNEDIN, FL, 34698",
+      "census_county": "Pinellas County",
+      "name": "Libertas Homeschool Collective",
+      "kind": "coop",
+      "location": "Dunedin (2897 Belcher Rd)"
+    },
+    "coop:chosen-homeschool-co-op": {
+      "query": "8900 US Hwy 19 N, FL",
+      "status": "geocoded",
+      "lat": 27.850231,
+      "lng": -82.691753,
+      "source": "census",
+      "match_quality": "exact",
+      "matched_address": "8900 US HWY 19 N, PINELLAS PARK, FL, 33782",
+      "census_county": "Pinellas County",
+      "name": "Chosen Homeschool Co-op",
+      "kind": "coop",
+      "location": "Pinellas Park (Calvary Chapel St. Petersburg, 8900 US Hwy 19 N)"
+    },
+    "coop:grace-life-homeschool-community": {
+      "name": "Grace Life Homeschool Community",
+      "kind": "coop",
+      "location": "Largo/Seminole area (33777)",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    }
+  }
+}

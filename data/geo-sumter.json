@@ -1,0 +1,47 @@
+{
+  "county": "sumter",
+  "note": "Build-time geocodes for listings with a public street address. City-only, county-only, and PO box listings are not pinned.",
+  "counts": {
+    "total": 4,
+    "geocoded": 1,
+    "no_street": 3,
+    "dropped": 0,
+    "wrong_county": 0
+  },
+  "listings": {
+    "provider:just-horse-n-around-riding-lessons": {
+      "name": "Just Horse'n Around Riding Lessons",
+      "kind": "provider",
+      "location": "Lake Panasoffkee",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "provider:kaleidoscope-learning-center-therapy-solutions": {
+      "query": "910 North Main St, Bushnell, FL 33513",
+      "status": "geocoded",
+      "lat": 28.675967,
+      "lng": -82.111604,
+      "source": "census",
+      "match_quality": "exact",
+      "matched_address": "910 N MAIN ST, BUSHNELL, FL, 33513",
+      "census_county": "Sumter County",
+      "name": "Kaleidoscope Learning Center & Therapy Solutions",
+      "kind": "provider",
+      "location": "Bushnell"
+    },
+    "provider:young-performing-artists": {
+      "name": "Young Performing Artists",
+      "kind": "provider",
+      "location": "Sumter County",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "coop:sumter-county-groups-on-fpea": {
+      "name": "Sumter County groups on FPEA",
+      "kind": "coop",
+      "location": "Sumter County, FL",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    }
+  }
+}

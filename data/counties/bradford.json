@@ -18,7 +18,24 @@
       ]
     ]
   },
-  "providers": [],
+  "providers": [
+    {
+      "name": "Brighter Pastures",
+      "url": "https://www.brighter-pastures.com/",
+      "location": "Brooker",
+      "areas": [
+        "Brooker"
+      ],
+      "category": "Sports & PE",
+      "tags": [
+        "horseback riding"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "Brighter Pastures offers horseback riding lessons in Brooker."
+    }
+  ],
   "coops": [
     {
       "name": "Homeschooling by Faith",

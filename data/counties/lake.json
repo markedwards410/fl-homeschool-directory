@@ -52,6 +52,219 @@
       "step_up": "confirm",
       "step_up_note": "The Fun 4 Lake Kids directory listing for its Home School Physical Education class says “We are a direct provider for the Step Up Scholarship,” but its own website did not state this. Confirm in EMA / directly.",
       "summary": "Martial arts gym in Leesburg offering Brazilian Jiu-Jitsu, Muay Thai kickboxing, and MMA, and registering kids for a Home School PE class."
+    },
+    {
+      "name": "Ability Rehabilitation",
+      "url": "https://abilityrehabilitation.com/",
+      "location": "Clermont",
+      "areas": [
+        "Clermont"
+      ],
+      "category": "Pediatric Therapy",
+      "tags": [
+        "pediatric therapy"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "Ability Rehabilitation offers physical therapy in Clermont."
+    },
+    {
+      "name": "Ace Dance Project",
+      "url": "https://www.acedanceproject.com/",
+      "location": "Clermont",
+      "areas": [
+        "Clermont"
+      ],
+      "category": "Dance",
+      "tags": [
+        "dance"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "Ace Dance Project offers dance classes in Clermont.",
+      "street_address": "427 Citrus Tower Boulevard",
+      "address_city": "Clermont",
+      "address_zip": "34711",
+      "address_source_url": "https://www.acedanceproject.com/"
+    },
+    {
+      "name": "artNEST Clermont",
+      "url": "https://clermont.artneststudios.com/",
+      "location": "Clermont",
+      "areas": [
+        "Clermont"
+      ],
+      "category": "Art & Enrichment",
+      "tags": [
+        "art"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "artNEST Clermont offers art classes in Clermont.",
+      "street_address": "1012 East Ave",
+      "address_city": "Clermont",
+      "address_zip": "34711",
+      "address_source_url": "https://clermont.artneststudios.com/"
+    },
+    {
+      "name": "Assured Aquatics",
+      "url": "https://www.assuredaquatics.com/",
+      "location": "Clermont",
+      "areas": [
+        "Clermont"
+      ],
+      "category": "Sports & PE",
+      "tags": [
+        "sports"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "Assured Aquatics offers sports and physical education programs in Clermont.",
+      "street_address": "182 W. Magnolia Street",
+      "address_city": "Clermont",
+      "address_zip": "34711",
+      "address_source_url": "https://www.assuredaquatics.com/"
+    },
+    {
+      "name": "DreamCatcher Horse Ranch",
+      "url": "https://www.dchrescue.com/",
+      "location": "Clermont",
+      "areas": [
+        "Clermont"
+      ],
+      "category": "Sports & PE",
+      "tags": [
+        "horseback riding",
+        "sports"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "DreamCatcher Horse Ranch offers sports and physical education programs in Clermont.",
+      "street_address": "10639 Toad Rd",
+      "address_city": "Clermont",
+      "address_zip": "34715",
+      "address_source_url": "https://www.dchrescue.com/"
+    },
+    {
+      "name": "Ms. Crusen's Kids (Becky Crusen Services)",
+      "url": "https://www.crusenskids.com/",
+      "location": "Tavares",
+      "areas": [
+        "Tavares"
+      ],
+      "category": "Academic Programs",
+      "tags": [
+        "tutoring"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "Ms. Crusen's Kids (Becky Crusen Services) offers tutoring in Tavares."
+    },
+    {
+      "name": "MyTEK Lab",
+      "url": "https://www.myteklab.com/",
+      "location": "Lake County",
+      "areas": [
+        "Lake"
+      ],
+      "category": "Academic Programs",
+      "tags": [
+        "homeschool"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "MyTEK Lab offers academic programs for homeschool families in Lake County."
+    },
+    {
+      "name": "NeuroPlay Studio",
+      "url": "https://neuroplaystudio.com/",
+      "location": "Mount Dora",
+      "areas": [
+        "Mount Dora"
+      ],
+      "category": "Pediatric Therapy",
+      "tags": [
+        "occupational therapy"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "NeuroPlay Studio offers occupational therapy in Mount Dora."
+    },
+    {
+      "name": "Oxford Farm School",
+      "url": "https://oxfordfamilyfarms.com/",
+      "location": "Lake County",
+      "areas": [
+        "Lake"
+      ],
+      "category": "Academic Programs",
+      "tags": [
+        "homeschool"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "Oxford Farm School offers academic programs for homeschool families in Lake County."
+    },
+    {
+      "name": "Piano Lessons by Logan",
+      "url": "https://loganmarrie17.wixsite.com/pianolessonsbylogan",
+      "location": "Lake County",
+      "areas": [
+        "Lake"
+      ],
+      "category": "Music & Performing Arts",
+      "tags": [
+        "music"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "Piano Lessons by Logan offers music lessons in Lake County."
+    },
+    {
+      "name": "Sewing Studio",
+      "url": "https://sewing.net/collections/classes",
+      "location": "Lady Lake",
+      "areas": [
+        "Lady Lake"
+      ],
+      "category": "Art & Enrichment",
+      "tags": [
+        "art & enrichment"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "Sewing Studio offers sewing classes in Lady Lake.",
+      "street_address": "918 Bichara Blvd.",
+      "address_city": "Lady Lake",
+      "address_zip": "32159",
+      "address_source_url": "https://sewing.net/pages/contact-us"
+    },
+    {
+      "name": "Tangerine Schoolhouse",
+      "url": "https://www.tangerineschoolhouse.com/locations/tangerine-schoolhouse",
+      "location": "Eustis",
+      "areas": [
+        "Eustis"
+      ],
+      "category": "Academic Programs",
+      "tags": [
+        "homeschool"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "Tangerine Schoolhouse offers academic programs for homeschool families in Eustis."
     }
   ],
   "coops": [

@@ -53,6 +53,224 @@
       "step_up": "not-stated",
       "step_up_note": "No Step Up statement was found on its site. Confirm in EMA / directly.",
       "summary": "Accredited grade 6–12 hybrid microschool for athletes and student leaders on the First Coast, with certified teachers and small learning teams of 4–6 students. Phone: 904-452-4480."
+    },
+    {
+      "name": "Atlantic Coast Dance Studio",
+      "url": "https://www.atlanticcoastdancestudio.com/",
+      "location": "Ponte Vedra Beach",
+      "areas": [
+        "Ponte Vedra Beach"
+      ],
+      "category": "Dance",
+      "tags": [
+        "dance"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "Atlantic Coast Dance Studio offers dance classes in Ponte Vedra Beach.",
+      "street_address": "248 Solana Road",
+      "address_city": "Ponte Vedra Beach",
+      "address_zip": "32082",
+      "address_source_url": "https://www.atlanticcoastdancestudio.com/"
+    },
+    {
+      "name": "Grace Conservatory of Dance",
+      "url": "https://www.graceconservatory.com/",
+      "location": "Ponte Vedra",
+      "areas": [
+        "Ponte Vedra"
+      ],
+      "category": "Dance",
+      "tags": [
+        "dance"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "Grace Conservatory of Dance offers dance classes in Ponte Vedra.",
+      "street_address": "445 Town Plaza Avenue",
+      "address_city": "Ponte Vedra",
+      "address_zip": "32081",
+      "address_source_url": "https://www.graceconservatory.com/"
+    },
+    {
+      "name": "Look Whoo's Talking",
+      "url": "https://lookwhoostalking.org/",
+      "location": "Fruit Cove",
+      "areas": [
+        "Fruit Cove"
+      ],
+      "category": "Pediatric Therapy",
+      "tags": [
+        "speech therapy"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "Look Whoo's Talking offers speech therapy in Fruit Cove.",
+      "street_address": "1637 Racetrack Road, Suite 222A",
+      "address_city": "Fruit Cove",
+      "address_zip": "32259",
+      "address_source_url": "https://lookwhoostalking.org/"
+    },
+    {
+      "name": "My School of Athens",
+      "url": "https://www.myschoolofathens.com/",
+      "location": "St. Johns County",
+      "areas": [
+        "St. Johns"
+      ],
+      "category": "Academic Programs",
+      "tags": [
+        "homeschool"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "My School of Athens offers homeschool programs in St. Johns County."
+    },
+    {
+      "name": "Orange Branch Therapy",
+      "url": "https://orangebranchtherapy.com/",
+      "location": "St. Johns",
+      "areas": [
+        "St. Johns"
+      ],
+      "category": "Pediatric Therapy",
+      "tags": [
+        "pediatric therapy"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "Orange Branch Therapy offers pediatric therapy services in St. Johns."
+    },
+    {
+      "name": "Ponte Vedra Ballet and Dance Company",
+      "url": "https://www.pvballet.com/",
+      "location": "Ponte Vedra Beach",
+      "areas": [
+        "Ponte Vedra Beach"
+      ],
+      "category": "Dance",
+      "tags": [
+        "dance"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "Ponte Vedra Ballet and Dance Company offers dance classes in Ponte Vedra Beach.",
+      "street_address": "886 A1A N #5",
+      "address_city": "Ponte Vedra Beach",
+      "address_zip": "32082",
+      "address_source_url": "https://www.pvballet.com/"
+    },
+    {
+      "name": "Ponte Vedra Christian Co-Op",
+      "url": "https://pvchristiancoop.com/",
+      "location": "Ponte Vedra Beach",
+      "areas": [
+        "Ponte Vedra Beach"
+      ],
+      "category": "Academic Programs",
+      "tags": [
+        "homeschool"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "Ponte Vedra Christian Co-Op offers a homeschool co-op in Ponte Vedra Beach.",
+      "street_address": "4510 Palm Valley Rd",
+      "address_city": "Ponte Vedra Beach",
+      "address_zip": "32082",
+      "address_source_url": "https://pvchristiancoop.com/"
+    },
+    {
+      "name": "Tenacity Sports Performance",
+      "url": "https://www.tenacitysp.com/",
+      "location": "Ponte Vedra",
+      "areas": [
+        "Ponte Vedra"
+      ],
+      "category": "Sports & PE",
+      "tags": [
+        "sports"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "Tenacity Sports Performance offers sports and physical education programs in Ponte Vedra."
+    },
+    {
+      "name": "The Art House",
+      "url": "https://www.904arthouse.com/potterypainting",
+      "location": "St. Johns County",
+      "areas": [
+        "St. Johns"
+      ],
+      "category": "Art & Enrichment",
+      "tags": [
+        "art"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "The Art House offers art classes in St. Johns County.",
+      "street_address": "3920 A1A South Unit 8",
+      "address_zip": "32080",
+      "address_source_url": "https://www.904arthouse.com/potterypainting"
+    },
+    {
+      "name": "The Little Social",
+      "url": "https://www.thelittlesocial.com/classes-2",
+      "location": "Ponte Vedra",
+      "areas": [
+        "Ponte Vedra"
+      ],
+      "category": "Academic Programs",
+      "tags": [
+        "homeschool"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "The Little Social offers homeschool programs and a homeschool co-op in Ponte Vedra.",
+      "street_address": "145 Hilden Rd., #122",
+      "address_city": "Ponte Vedra",
+      "address_source_url": "https://www.thelittlesocial.com/classes-2"
+    },
+    {
+      "name": "The Reading Doctor",
+      "url": "https://www.readingdoctorllc.com/",
+      "location": "St. Johns County",
+      "areas": [
+        "St. Johns"
+      ],
+      "category": "Academic Programs",
+      "tags": [
+        "academic programs"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "The Reading Doctor offers reading support in St. Johns County."
+    },
+    {
+      "name": "Unlockt",
+      "url": "https://www.unlockt.life/",
+      "location": "St. Johns County",
+      "areas": [
+        "St. Johns"
+      ],
+      "category": "Pediatric Therapy",
+      "tags": [
+        "pediatric therapy"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "Unlockt offers pediatric therapy services in St. Johns County."
     }
   ],
   "coops": [

@@ -1,0 +1,168 @@
+{
+  "county": "escambia",
+  "note": "Build-time geocodes for listings with a public street address. City-only, county-only, and PO box listings are not pinned.",
+  "counts": {
+    "total": 17,
+    "geocoded": 6,
+    "no_street": 11,
+    "dropped": 0,
+    "wrong_county": 0
+  },
+  "listings": {
+    "provider:anchored-academy": {
+      "name": "Anchored Academy",
+      "kind": "provider",
+      "location": "Pensacola area, Escambia County",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "provider:hive-and-honey-learning-co": {
+      "query": "25 E. Nine Mile Rd, Pensacola, FL 32534",
+      "status": "geocoded",
+      "lat": 30.533039,
+      "lng": -87.271509,
+      "source": "census",
+      "match_quality": "exact",
+      "matched_address": "25 E NINE MILE RD, PENSACOLA, FL, 32534",
+      "census_county": "Escambia County",
+      "name": "Hive and Honey Learning Co.",
+      "kind": "provider",
+      "location": "Pensacola (25 E. Nine Mile Rd, Pensacola, FL 32534)"
+    },
+    "provider:pro-rege-classical-academy": {
+      "name": "Pro Rege Classical Academy",
+      "kind": "provider",
+      "location": "Pensacola, Escambia County",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "provider:center-for-pediatric-rehabilitation-therapy-solutions-for-kids": {
+      "name": "Center for Pediatric Rehabilitation (Therapy Solutions for Kids)",
+      "kind": "provider",
+      "location": "Pensacola",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "provider:children-s-art-classes-pensacola": {
+      "name": "Children's Art Classes - Pensacola",
+      "kind": "provider",
+      "location": "Pensacola",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "provider:first-city-art-center-art-lab": {
+      "query": "1060 N. Guillemard St., Pensacola, FL 32501",
+      "status": "geocoded",
+      "lat": 30.424046,
+      "lng": -87.216412,
+      "source": "census",
+      "match_quality": "exact",
+      "matched_address": "1060 N GUILLEMARD ST, PENSACOLA, FL, 32501",
+      "census_county": "Escambia County",
+      "name": "First City Art Center - ART LAB",
+      "kind": "provider",
+      "location": "Pensacola"
+    },
+    "provider:gulf-coast-speech-language": {
+      "query": "5972 DAHOON DR, Pensacola, FL 32526",
+      "status": "geocoded",
+      "lat": 30.528253,
+      "lng": -87.363097,
+      "source": "census",
+      "match_quality": "exact",
+      "matched_address": "5972 DAHOON DR, PENSACOLA, FL, 32526",
+      "census_county": "Escambia County",
+      "name": "Gulf Coast Speech Language",
+      "kind": "provider",
+      "location": "Pensacola"
+    },
+    "provider:lindsey-torgersen-speech-therapy": {
+      "name": "Lindsey Torgersen Speech Therapy",
+      "kind": "provider",
+      "location": "Pensacola",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "provider:pensacola-children-s-chorus-pcc-studio": {
+      "query": "46 East Chase Street, Pensacola, FL 32502",
+      "status": "geocoded",
+      "lat": 30.414555,
+      "lng": -87.214237,
+      "source": "census",
+      "match_quality": "exact",
+      "matched_address": "46 E CHASE ST, PENSACOLA, FL, 32502",
+      "census_county": "Escambia County",
+      "name": "Pensacola Children's Chorus (PCC Studio)",
+      "kind": "provider",
+      "location": "Pensacola"
+    },
+    "provider:rising-minds-learning": {
+      "query": "29 E Wright Street, Pensacola, FL",
+      "status": "geocoded",
+      "lat": 30.41665,
+      "lng": -87.215814,
+      "source": "census",
+      "match_quality": "exact",
+      "matched_address": "29 E WRIGHT ST, PENSACOLA, FL, 32501",
+      "census_county": "Escambia County",
+      "name": "Rising Minds Learning",
+      "kind": "provider",
+      "location": "Pensacola"
+    },
+    "provider:turning-tides-speech-therapy": {
+      "name": "Turning Tides Speech Therapy",
+      "kind": "provider",
+      "location": "Escambia County",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "provider:west-end-martial-arts": {
+      "query": "3890 Durango rd., Pensacola, FL 32504",
+      "status": "geocoded",
+      "lat": 30.482524,
+      "lng": -87.178296,
+      "source": "census",
+      "match_quality": "exact",
+      "matched_address": "3890 DURANGO DR, PENSACOLA, FL, 32504",
+      "census_county": "Escambia County",
+      "name": "West End Martial Arts",
+      "kind": "provider",
+      "location": "Pensacola"
+    },
+    "coop:carpe-schole": {
+      "name": "Carpe Schole",
+      "kind": "coop",
+      "location": "Pensacola area, Escambia County",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "coop:fairfield-homeschool-co-op": {
+      "name": "Fairfield Homeschool Co-op",
+      "kind": "coop",
+      "location": "Pensacola, Escambia County",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "coop:faith-friends-homeschool-group": {
+      "name": "Faith Friends Homeschool Group",
+      "kind": "coop",
+      "location": "Pensacola area, Escambia County",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "coop:west-florida-home-education-support-league-wfhesl": {
+      "name": "West Florida Home Education Support League (WFHESL)",
+      "kind": "coop",
+      "location": "Escambia & Santa Rosa Counties",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "coop:umbrella-learning-academy-homeschool-cooperative": {
+      "name": "Umbrella Learning Academy – Homeschool Cooperative",
+      "kind": "coop",
+      "location": "Pensacola area, Escambia County",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    }
+  }
+}

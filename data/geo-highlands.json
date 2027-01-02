@@ -1,0 +1,40 @@
+{
+  "county": "highlands",
+  "note": "Build-time geocodes for listings with a public street address. City-only, county-only, and PO box listings are not pinned.",
+  "counts": {
+    "total": 3,
+    "geocoded": 1,
+    "no_street": 2,
+    "dropped": 0,
+    "wrong_county": 0
+  },
+  "listings": {
+    "provider:legibee-learning-academy": {
+      "query": "939 State Road 17 N, Sebring, FL 33870",
+      "status": "geocoded",
+      "lat": 27.504605,
+      "lng": -81.439152,
+      "source": "census",
+      "match_quality": "exact",
+      "matched_address": "939 STATE HWY 17, SEBRING, FL, 33870",
+      "census_county": "Highlands County",
+      "name": "Legibee Learning Academy",
+      "kind": "provider",
+      "location": "Sebring (939 State Road 17 N, Sebring, FL 33870)"
+    },
+    "coop:classical-conversations-central-sw-fl": {
+      "name": "Classical Conversations – Central SW FL",
+      "kind": "coop",
+      "location": "Central & Southwest Florida (includes a Sebring location)",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "coop:highlands-county-groups-on-fpea": {
+      "name": "Highlands County groups on FPEA",
+      "kind": "coop",
+      "location": "Highlands County, FL",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    }
+  }
+}

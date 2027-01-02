@@ -1,0 +1,89 @@
+{
+  "county": "martin",
+  "note": "Build-time geocodes for listings with a public street address. City-only, county-only, and PO box listings are not pinned.",
+  "counts": {
+    "total": 9,
+    "geocoded": 2,
+    "no_street": 6,
+    "dropped": 1,
+    "wrong_county": 0
+  },
+  "listings": {
+    "provider:harmony-hybrid-education": {
+      "query": "2149 SE Ocean Blvd, ; Riverfront Location, FL",
+      "status": "dropped",
+      "reason": "no-match",
+      "name": "Harmony Hybrid Education",
+      "kind": "provider",
+      "location": "Stuart (Ocean Location, 2149 SE Ocean Blvd; Riverfront Location, 321 SE Osceola Street, Stuart, FL)"
+    },
+    "provider:salt-hybrid-academy-palm-city": {
+      "query": "1633 SW 34th Street, Palm City, FL 34990",
+      "status": "geocoded",
+      "lat": 27.164177,
+      "lng": -80.275003,
+      "source": "census",
+      "match_quality": "exact",
+      "matched_address": "1633 SW 34TH ST, PALM CITY, FL, 34990",
+      "census_county": "Martin County",
+      "name": "SALT Hybrid Academy, Palm City",
+      "kind": "provider",
+      "location": "Palm City (1633 SW 34th Street, Palm City, FL 34990)"
+    },
+    "provider:all-about-achieving-learning-centers": {
+      "query": "43 SW Monterey Road, Stuart, FL 34994",
+      "status": "geocoded",
+      "lat": 27.17575,
+      "lng": -80.254335,
+      "source": "census",
+      "match_quality": "exact",
+      "matched_address": "43 SW MONTEREY RD, STUART, FL, 34994",
+      "census_county": "Martin County",
+      "name": "All About Achieving Learning Centers",
+      "kind": "provider",
+      "location": "Stuart (43 SW Monterey Road, Stuart, FL 34994)"
+    },
+    "provider:brain-behavior-connections": {
+      "name": "Brain & Behavior Connections",
+      "kind": "provider",
+      "location": "Stuart",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "provider:just-dance-inc-we-rock-jupiter-tequesta": {
+      "name": "Just Dance Inc. (We Rock Jupiter / Tequesta)",
+      "kind": "provider",
+      "location": "Hobe Sound",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "coop:homeschool-family-connections-treasure-coast": {
+      "name": "Homeschool Family Connections – Treasure Coast",
+      "kind": "coop",
+      "location": "Treasure Coast (primarily Martin & St. Lucie Counties)",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "coop:parents-educating-on-the-treasure-coast-parents-etc": {
+      "name": "Parents Educating on the Treasure Coast (Parents ETC)",
+      "kind": "coop",
+      "location": "Treasure Coast (Martin, St. Lucie, and Indian River counties)",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "coop:sonshine-christian-academy": {
+      "name": "Sonshine Christian Academy",
+      "kind": "coop",
+      "location": "Stuart, FL 34997",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "coop:st-lucie-martin-teen-homeschoolers": {
+      "name": "St. Lucie & Martin Teen Homeschoolers",
+      "kind": "coop",
+      "location": "Treasure Coast (St. Lucie & Martin Counties)",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    }
+  }
+}

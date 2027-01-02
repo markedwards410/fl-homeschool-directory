@@ -1,0 +1,40 @@
+{
+  "county": "jefferson",
+  "note": "Build-time geocodes for listings with a public street address. City-only, county-only, and PO box listings are not pinned.",
+  "counts": {
+    "total": 3,
+    "geocoded": 1,
+    "no_street": 2,
+    "dropped": 0,
+    "wrong_county": 0
+  },
+  "listings": {
+    "provider:cavallo-farms": {
+      "name": "Cavallo Farms",
+      "kind": "provider",
+      "location": "Monticello",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "coop:jefferson-county-homeschool-association-inc-jchai": {
+      "query": "380 W Dogwood St, Monticello, FL 32344",
+      "status": "geocoded",
+      "lat": 30.545937,
+      "lng": -83.87253,
+      "source": "census",
+      "match_quality": "exact",
+      "matched_address": "380 W DOGWOOD ST, MONTICELLO, FL, 32344",
+      "census_county": "Jefferson County",
+      "name": "Jefferson County Homeschool Association, Inc. (JCHAI)",
+      "kind": "coop",
+      "location": "Monticello, FL (FPEA lists 380 W Dogwood St, Monticello, FL 32344)"
+    },
+    "coop:jefferson-county-groups-on-fpea": {
+      "name": "Jefferson County groups on FPEA",
+      "kind": "coop",
+      "location": "Jefferson County, FL",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    }
+  }
+}

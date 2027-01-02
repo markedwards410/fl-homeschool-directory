@@ -91,6 +91,245 @@
       "step_up": "not-stated",
       "step_up_note": "No Step Up statement was found on its FPEA listing. Confirm in EMA / directly.",
       "summary": "K–12 home education program offering flexible, structured learning. Students attend weekly full-day or half-day classes in small-group and individualized settings, with core courses including English language arts, math, science, and social studies."
+    },
+    {
+      "name": "A Flourish Homeschool Coaching",
+      "url": "https://flourishhomeschoolcoaching.com/",
+      "location": "Alachua County",
+      "areas": [
+        "Alachua"
+      ],
+      "category": "Academic Programs",
+      "tags": [
+        "homeschool"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "A Flourish Homeschool Coaching offers homeschool programs in Alachua County."
+    },
+    {
+      "name": "Academy of Music and Art",
+      "url": "https://academyofmusicandartgainesville.com/",
+      "location": "Gainesville",
+      "areas": [
+        "Gainesville"
+      ],
+      "category": "Art & Enrichment",
+      "tags": [
+        "music",
+        "art"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "Academy of Music and Art offers music lessons and art classes in Gainesville.",
+      "street_address": "1128 NW 13th Street",
+      "address_city": "Gainesville",
+      "address_source_url": "https://academyofmusicandartgainesville.com/"
+    },
+    {
+      "name": "ACG Therapy Center",
+      "url": "https://acgtherapycenter.com/",
+      "location": "Gainesville",
+      "areas": [
+        "Gainesville"
+      ],
+      "category": "Pediatric Therapy",
+      "tags": [
+        "pediatric therapy"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "ACG Therapy Center offers ABA therapy in Gainesville."
+    },
+    {
+      "name": "Alchemy Defense",
+      "url": "https://alchemydefensellc.com/",
+      "location": "Gainesville",
+      "areas": [
+        "Gainesville"
+      ],
+      "category": "Martial Arts",
+      "tags": [
+        "martial arts",
+        "art"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "Alchemy Defense offers martial arts classes in Gainesville.",
+      "street_address": "3417 NW 97th Blvd",
+      "address_city": "Gainesville",
+      "address_zip": "32606",
+      "address_source_url": "https://alchemydefensellc.com/"
+    },
+    {
+      "name": "Art Alley Studio",
+      "url": "http://artalleystudio.com/",
+      "location": "Gainesville",
+      "areas": [
+        "Gainesville"
+      ],
+      "category": "Art & Enrichment",
+      "tags": [
+        "art"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "Art Alley Studio offers art classes in Gainesville.",
+      "street_address": "717 NW 1st Street",
+      "address_city": "Gainesville",
+      "address_zip": "32601",
+      "address_source_url": "http://artalleystudio.com/"
+    },
+    {
+      "name": "Behavioral Learning Systems",
+      "url": "https://www.behaviorlearn.com/",
+      "location": "Gainesville",
+      "areas": [
+        "Gainesville"
+      ],
+      "category": "Pediatric Therapy",
+      "tags": [
+        "STEM"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "Behavioral Learning Systems offers pediatric therapy services in Gainesville.",
+      "street_address": "1408 NW 6th Street",
+      "address_city": "Gainesville",
+      "address_zip": "32601",
+      "address_source_url": "https://www.behaviorlearn.com/"
+    },
+    {
+      "name": "Foundations ABA",
+      "url": "https://growwithfoundations.com/",
+      "location": "Gainesville",
+      "areas": [
+        "Gainesville"
+      ],
+      "category": "Pediatric Therapy",
+      "tags": [
+        "pediatric therapy"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "Foundations ABA offers ABA therapy in Gainesville.",
+      "street_address": "4424 NW 13th Street, Suite C9",
+      "address_city": "Gainesville",
+      "address_zip": "32609",
+      "address_source_url": "https://growwithfoundations.com/"
+    },
+    {
+      "name": "Fundamental Therapy Solutions",
+      "url": "https://funtherapysolutions.com/",
+      "location": "Gainesville",
+      "areas": [
+        "Gainesville"
+      ],
+      "category": "Pediatric Therapy",
+      "tags": [
+        "pediatric therapy"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "Fundamental Therapy Solutions offers pediatric therapy services in Gainesville.",
+      "street_address": "250 NW 76th Dr.",
+      "address_city": "Gainesville",
+      "address_zip": "32607",
+      "address_source_url": "https://funtherapysolutions.com/now-hiring#now-hiring"
+    },
+    {
+      "name": "Haile Equestrian Center",
+      "url": "https://www.haileequestrian.com/homeschool",
+      "location": "Gainesville",
+      "areas": [
+        "Gainesville"
+      ],
+      "category": "Sports & PE",
+      "tags": [
+        "horseback riding",
+        "homeschool"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "Haile Equestrian Center offers horseback riding lessons and homeschool programs in Gainesville.",
+      "street_address": "7680 SW 46th Blvd.",
+      "address_city": "Gainesville",
+      "address_zip": "32608",
+      "address_source_url": "https://www.haileequestrian.com/homeschool"
+    },
+    {
+      "name": "Momentum Dance Arts",
+      "url": "https://www.momentumdancearts.com/",
+      "location": "Alachua",
+      "areas": [
+        "Alachua"
+      ],
+      "category": "Dance",
+      "tags": [
+        "dance",
+        "art"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "Momentum Dance Arts offers dance classes in Alachua."
+    },
+    {
+      "name": "Stillwater Fine Arts",
+      "url": "https://www.stillwaterfinearts.com/",
+      "location": "Alachua County",
+      "areas": [
+        "Alachua"
+      ],
+      "category": "Art & Enrichment",
+      "tags": [
+        "art"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "Stillwater Fine Arts offers arts and enrichment classes in Alachua County."
+    },
+    {
+      "name": "The Community Classroom Microschool",
+      "url": "https://www.tccms.org/",
+      "location": "Gainesville",
+      "areas": [
+        "Gainesville"
+      ],
+      "category": "Academic Programs",
+      "tags": [
+        "homeschool"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "The Community Classroom Microschool offers a microschool program in Gainesville."
+    },
+    {
+      "name": "True North Learning Collective",
+      "url": "https://truenorthlearningcollective.com/",
+      "location": "Alachua County",
+      "areas": [
+        "Alachua"
+      ],
+      "category": "Academic Programs",
+      "tags": [
+        "homeschool"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "True North Learning Collective is a nature-based micro-school and co-op hybrid in Alachua for homeschooled boys age 11 and up."
     }
   ],
   "coops": [

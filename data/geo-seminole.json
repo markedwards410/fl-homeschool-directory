@@ -1,0 +1,253 @@
+{
+  "county": "seminole",
+  "note": "Build-time geocodes for listings with a public street address. City-only, county-only, and PO box listings are not pinned.",
+  "counts": {
+    "total": 24,
+    "geocoded": 12,
+    "no_street": 12,
+    "dropped": 0,
+    "wrong_county": 0
+  },
+  "listings": {
+    "provider:astrolabe-institute": {
+      "query": "44 Lawton Avenue, Oviedo, FL 32765",
+      "status": "geocoded",
+      "lat": 28.669746,
+      "lng": -81.210412,
+      "source": "census",
+      "match_quality": "exact",
+      "matched_address": "44 LAWTON AVE, OVIEDO, FL, 32765",
+      "census_county": "Seminole County",
+      "name": "Astrolabe Institute",
+      "kind": "provider",
+      "location": "Oviedo (44 Lawton Avenue, Oviedo, FL 32765)"
+    },
+    "provider:idea-bar-homeschool-program": {
+      "query": "155 Ronnie Dr, Altamonte Springs, FL 32714",
+      "status": "geocoded",
+      "lat": 28.664964,
+      "lng": -81.395256,
+      "source": "census",
+      "match_quality": "exact",
+      "matched_address": "155 RONNIE DR, ALTAMONTE SPRINGS, FL, 32714",
+      "census_county": "Seminole County",
+      "name": "Idea Bar – Homeschool Program",
+      "kind": "provider",
+      "location": "Altamonte Springs (155 Ronnie Dr, Altamonte Springs, FL 32714)"
+    },
+    "provider:freedom-thinkers-microschool": {
+      "name": "Freedom Thinkers Microschool",
+      "kind": "provider",
+      "location": "Oviedo / East Orlando",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "provider:all-about-behavior": {
+      "name": "All About Behavior",
+      "kind": "provider",
+      "location": "Seminole County",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "provider:bear-therapy-services": {
+      "name": "BEAR Therapy Services",
+      "kind": "provider",
+      "location": "Seminole County",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "provider:beats-and-tunes-school-of-music": {
+      "query": "2401 West State Rd 434 #157, Longwood, FL 32779",
+      "status": "geocoded",
+      "lat": 28.687429,
+      "lng": -81.404624,
+      "source": "census",
+      "match_quality": "exact",
+      "matched_address": "2401 STATE HWY 434, LONGWOOD, FL, 32779",
+      "census_county": "Seminole County",
+      "name": "Beats and Tunes School of Music",
+      "kind": "provider",
+      "location": "Longwood"
+    },
+    "provider:blue-path-aba": {
+      "name": "Blue Path ABA",
+      "kind": "provider",
+      "location": "Longwood",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "provider:budding-minds-tutoring-wildflower-learning": {
+      "name": "Budding Minds Tutoring (Wildflower Learning)",
+      "kind": "provider",
+      "location": "Seminole County",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "provider:collaborative-solutions": {
+      "name": "Collaborative Solutions",
+      "kind": "provider",
+      "location": "Seminole County",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "provider:creating-balance": {
+      "name": "Creating Balance",
+      "kind": "provider",
+      "location": "Seminole County",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "provider:detroit-fight-company": {
+      "query": "1425 Tuskawilla Rd #209, Winter Springs, FL 32708",
+      "status": "geocoded",
+      "lat": 28.646632,
+      "lng": -81.267207,
+      "source": "census",
+      "match_quality": "exact",
+      "matched_address": "1425 TUSKAWILLA RD, WINTER SPRINGS, FL, 32708",
+      "census_county": "Seminole County",
+      "name": "Detroit Fight Company",
+      "kind": "provider",
+      "location": "Winter Springs"
+    },
+    "provider:innovus-innovation-microschool": {
+      "query": "1201 W. SR 436, Altamonte Springs, FL 32714",
+      "status": "geocoded",
+      "lat": 28.667041,
+      "lng": -81.431379,
+      "source": "census",
+      "match_quality": "exact",
+      "matched_address": "1201 STATE HWY 436, ALTAMONTE SPRINGS, FL, 32714",
+      "census_county": "Seminole County",
+      "name": "Innovus Innovation Microschool",
+      "kind": "provider",
+      "location": "Altamonte Springs"
+    },
+    "provider:lochwood-academy": {
+      "query": "109 W Commercial St, Sanford, FL 32771",
+      "status": "geocoded",
+      "lat": 28.812482,
+      "lng": -81.268148,
+      "source": "census",
+      "match_quality": "exact",
+      "matched_address": "109 W COMMERCIAL ST, SANFORD, FL, 32771",
+      "census_county": "Seminole County",
+      "name": "Lochwood Academy",
+      "kind": "provider",
+      "location": "Sanford"
+    },
+    "provider:meta-humans": {
+      "name": "Meta Humans",
+      "kind": "provider",
+      "location": "Altamonte Springs",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "provider:mindful-music-center": {
+      "query": "524 W Lake Mary Blvd., Sanford, FL 32773",
+      "status": "geocoded",
+      "lat": 28.757136,
+      "lng": -81.294832,
+      "source": "census",
+      "match_quality": "exact",
+      "matched_address": "524 W LAKE MARY BLVD, SANFORD, FL, 32773",
+      "census_county": "Seminole County",
+      "name": "Mindful Music Center",
+      "kind": "provider",
+      "location": "Sanford"
+    },
+    "provider:musicalizo": {
+      "name": "Musicalizo",
+      "kind": "provider",
+      "location": "Winter Springs",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "provider:north-wind-martial-arts-academy": {
+      "query": "1753 W. Broadway St., Oviedo, FL",
+      "status": "geocoded",
+      "lat": 28.662143,
+      "lng": -81.224466,
+      "source": "census",
+      "match_quality": "exact",
+      "matched_address": "1753 W BROADWAY ST, OVIEDO, FL, 32765",
+      "census_county": "Seminole County",
+      "name": "North Wind Martial Arts Academy",
+      "kind": "provider",
+      "location": "Oviedo"
+    },
+    "provider:rolles-gracie-academy-lake-mary": {
+      "query": "370 Waymont CT., Lake Mary, FL 32746",
+      "status": "geocoded",
+      "lat": 28.753609,
+      "lng": -81.339915,
+      "source": "census",
+      "match_quality": "exact",
+      "matched_address": "370 WAYMONT CT, LAKE MARY, FL, 32746",
+      "census_county": "Seminole County",
+      "name": "Rolles Gracie Academy Lake Mary",
+      "kind": "provider",
+      "location": "Lake Mary"
+    },
+    "provider:speed-academy-athletics": {
+      "query": "2499 Old Lake Mary Road, Suite 124, Sanford, FL 32771",
+      "status": "geocoded",
+      "lat": 28.787336,
+      "lng": -81.293404,
+      "source": "census",
+      "match_quality": "exact",
+      "matched_address": "2499 OLD LAKE MARY RD, SANFORD, FL, 32771",
+      "census_county": "Seminole County",
+      "name": "Speed Academy Athletics",
+      "kind": "provider",
+      "location": "Sanford"
+    },
+    "provider:the-regent-academy": {
+      "name": "The Regent Academy",
+      "kind": "provider",
+      "location": "Seminole County",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "provider:think-cherry-tree": {
+      "name": "Think Cherry Tree",
+      "kind": "provider",
+      "location": "Seminole County",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "provider:tutoring-by-teacher-damian": {
+      "name": "Tutoring by Teacher Damian",
+      "kind": "provider",
+      "location": "Seminole County",
+      "status": "not-geocoded",
+      "reason": "no-street-address"
+    },
+    "provider:wonderhere-sanford": {
+      "query": "2455 Ark Academy Ct, Sanford, FL 32773",
+      "status": "geocoded",
+      "lat": 28.74031,
+      "lng": -81.293921,
+      "source": "census",
+      "match_quality": "exact",
+      "matched_address": "2455 ARK ACADEMY CT, SANFORD, FL, 32773",
+      "census_county": "Seminole County",
+      "name": "WonderHere Sanford",
+      "kind": "provider",
+      "location": "Sanford"
+    },
+    "coop:willow-creek-home-educators-wche": {
+      "query": "4725 East Lake Drive, Winter Springs, FL",
+      "status": "geocoded",
+      "lat": 28.66246,
+      "lng": -81.282588,
+      "source": "census",
+      "match_quality": "exact",
+      "matched_address": "4725 E LAKE DR, WINTER SPRINGS, FL, 32708",
+      "census_county": "Seminole County",
+      "name": "Willow Creek Home Educators (WCHE)",
+      "kind": "coop",
+      "location": "Winter Springs (4725 East Lake Drive, Winter Springs, FL)"
+    }
+  }
+}

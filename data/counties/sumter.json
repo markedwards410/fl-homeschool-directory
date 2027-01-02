@@ -13,7 +13,61 @@
     "notes": "Official Home Education office for families registering as home education students in Sumter County. The district's Home Education page posts the Letter of Intent, annual evaluation form, and athletics policy, lists this phone extension, and gives office hours Monday–Friday, 8:00 AM–4:00 PM. The email is the Home Education contact email listed by the Florida Department of Education.",
     "links": []
   },
-  "providers": [],
+  "providers": [
+    {
+      "name": "Just Horse'n Around Riding Lessons",
+      "url": "https://www.horsebackrental.com/tours/riding-lesson/",
+      "location": "Lake Panasoffkee",
+      "areas": [
+        "Lake Panasoffkee"
+      ],
+      "category": "Sports & PE",
+      "tags": [
+        "horseback riding"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "Just Horse'n Around Riding Lessons offers horseback riding lessons in Lake Panasoffkee."
+    },
+    {
+      "name": "Kaleidoscope Learning Center & Therapy Solutions",
+      "url": "https://www.kaleidoscopefl.com/",
+      "location": "Bushnell",
+      "areas": [
+        "Bushnell"
+      ],
+      "category": "Pediatric Therapy",
+      "tags": [
+        "pediatric therapy"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "Kaleidoscope Learning Center & Therapy Solutions offers pediatric therapy services in Bushnell.",
+      "street_address": "910 North Main St",
+      "address_city": "Bushnell",
+      "address_zip": "33513",
+      "address_source_url": "https://www.kaleidoscopefl.com/"
+    },
+    {
+      "name": "Young Performing Artists",
+      "url": "https://youngperformingartists.org/",
+      "location": "Sumter County",
+      "areas": [
+        "Sumter"
+      ],
+      "category": "Music & Performing Arts",
+      "tags": [
+        "music",
+        "art"
+      ],
+      "step_up": "not-stated",
+      "step_up_label": "Confirm in EMA / directly",
+      "step_up_note": "Confirm Step Up eligibility in EMA and with the provider.",
+      "summary": "Young Performing Artists offers music and performing arts classes in Sumter County."
+    }
+  ],
   "coops": [
     {
       "name": "Sumter County groups on FPEA",
