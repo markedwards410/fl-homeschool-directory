@@ -3338,7 +3338,7 @@ AI_PROMPTS = [
     ("Lesson planning", "Turn this list of topics into a printable weekly checklist for [number] kids: [paste topics]. Spread them across Monday to Friday, keep each day to about [hours] hours, add a checkbox for each item, and leave a blank notes line for each day. Format it as a table."),
     ("Reading together", "We're reading [book title] aloud with kids ages [ages] and just finished [chapter]. Give me five discussion questions that go from simple recall to why the characters made their choices. Don't include spoilers past [chapter]."),
     ("Study help", "I'm in [grade] grade. Quiz me on [topic] with 10 questions, one at a time. Wait for my answer before the next question. After each answer, tell me if I'm right and explain the idea in one or two sentences. At the end, tell me my score and which idea to practice more."),
-    ("Story time", "Write a funny read-aloud adventure for kids ages [ages] starring [favorite characters], with a theme of being kind and thankful. Keep it about 10 minutes long when read aloud and completely age-appropriate. Stop at three exciting moments and ask the listeners what should happen next. Wait for their choice, then continue the story using it."),
+    ("Story time", "Write a funny read-aloud adventure for kids ages [ages] starring [favorite characters], with a theme of being kind and thankful. Keep it about 10 minutes long when read aloud and age-appropriate for kids ages [ages]. Stop at three exciting moments and ask the listeners what should happen next. Wait for their choice, then continue the story using it."),
 ]
 
 
@@ -3442,7 +3442,7 @@ def build_ai_page():
 <h2>How we use AI assistants</h2>
 <ul>
 <li><strong>A story-time storyteller.</strong> A parent asks an AI assistant for a story, often built around characters the kids already love or a theme like kindness. The parent reads it aloud, and the kids help decide what happens next.</li>
-<li><strong>A tutor for each child.</strong> We use AI as a patient tutor that explains an idea in a different way, asks practice questions one at a time, and gives hints when a child is stuck, while a parent stays nearby.</li>
+<li><strong>A tutor for each child.</strong> We use AI as a patient tutor that explains an idea in a different way, asks practice questions one at a time, and gives a hint when a child asks for one, while a parent stays nearby.</li>
 <li><strong>Lesson planning.</strong> AI helps us sketch weekly plans, suggest hands-on activities, and turn a list of topics into a checklist. We review and change every plan before we use it.</li>
 </ul>
 
@@ -3450,11 +3450,12 @@ def build_ai_page():
 <ul class="checklist">
 <li><strong>A parent stays in the loop.</strong> Kids use AI with a parent present or reviewing what was asked and answered.</li>
 <li><strong>Keep it age-appropriate.</strong> We tell the assistant the content should be age-appropriate, and we stop or redirect anything that isn&rsquo;t.</li>
-<li><strong>Use AI to learn, not to do the homework.</strong> AI can explain, quiz, and give hints. The child still does the thinking and the work.</li>
+<li><strong>Use AI to learn, not to do the homework.</strong> AI can explain, quiz, and give a hint when asked. The child still does the thinking and the work.</li>
 <li><strong>Protect privacy.</strong> Don&rsquo;t share names, addresses, school names, photos, passwords, or other personal information with an AI assistant.</li>
 <li><strong>Check the answers.</strong> AI can be wrong. We check facts against a book or another reliable source.</li>
 <li><strong>Follow each tool&rsquo;s age rules.</strong> Check the minimum age and parental settings for any AI tool before a child uses it.</li>
 </ul>
+<p>These rules and prompts are ideas that help us, not a guarantee that any AI tool is accurate, safe, or appropriate. AI can still make mistakes or show unsuitable content, so a parent&rsquo;s supervision matters most.</p>
 
 <h2 id="daily-ai-routine">Our daily AI routine</h2>
 <p>Each morning starts with a short check-in between each child and their tutor agent. It&rsquo;s a gentle way to warm up, and it mixes a few familiar activities with room for whatever the child is curious about:</p>
@@ -3464,7 +3465,7 @@ def build_ai_page():
 <li><strong>Logic and pattern puzzles</strong> that invite the child to explain how they got their answer.</li>
 <li><strong>A conversation about their interests.</strong> The tutor builds on what each child enjoys, and together we explore careers where those interests could be useful.</li>
 </ul>
-<p>Our older kids also use their tutor agents for Python coding lessons. A parent sets the guardrails for each tutor and reviews the sessions, and the tutor guides each child with hints instead of doing the work for them. The examples below show how these sessions play out.</p>
+<p>Our older kids also use their tutor agents for Python coding lessons. A parent sets the guardrails for each tutor and reviews the sessions. The child tries each problem first. When they want help, they ask for a hint, and the tutor gives one small hint at a time. The examples below show how these sessions play out.</p>
 <div class="prompt-card">
 <p class="small muted"><strong>Sample daily check-in prompt</strong></p>
 <p>Adapt the details in brackets for your child and your family&rsquo;s rules.</p>
@@ -3481,6 +3482,7 @@ def build_ai_page():
 <blockquote class="progress-note"><p><strong>Follow-up:</strong> On the next fraction problem, 2/5 of 35, gave the correct answer, 14, on the first try without a hint. A good sign after struggling with the same kind of problem earlier in the morning.</p></blockquote>
 <p>These notes are a helpful record for us, not a formal assessment. We stay in charge of what our kids learn and decide how to use what the tutor notes.</p>
 
+<p>These examples show one family&rsquo;s experience. They aren&rsquo;t typical results or a promise of how any child will do.</p>
 <h2 id="real-morning">A morning with our younger learner&rsquo;s tutor</h2>
 <p class="example-note">Lightly edited from one morning, January 1, 2027. Names have been removed: our daughter is called &ldquo;our daughter,&rdquo; the tutor is &ldquo;our tutor agent,&rdquo; and the characters she invented are described instead of named.</p>
 <div class="morning-summary">
@@ -3641,7 +3643,7 @@ print(f"It's {{overheating}} the motor is too warm")</code></pre>
 <p class="prompt-instructions">Replace anything in [brackets] before you paste. Don't include your child's name.</p>
 {''.join(prompts)}
 
-<h2>Tools we use</h2>
+<h2>AI tools to know about</h2>
 <div class="grid grid-3 cards-plain">
 <div class="card"><h3><a href="https://grok.com" target="_blank" rel="noopener noreferrer">Grok Bot</a></h3><p>The AI assistant our family uses for story time, tutoring, and lesson planning.</p></div>
 <div class="card"><h3><a href="https://www.khanmigo.ai/" target="_blank" rel="noopener noreferrer">Khanmigo</a></h3><p>Khan Academy&rsquo;s AI-powered tutor and teaching assistant.</p></div>
