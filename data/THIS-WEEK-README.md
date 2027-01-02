@@ -35,3 +35,4 @@ Rebuilding with `python3 generate.py` also updates the homepage teaser and gener
 
 The newsletter signup currently opens the visitor's email app. Its HTML retains `BREVO_FORM_EMBED_PLACEHOLDER` in `generate.py` for a future Brevo form.
 
+The build also generates downloadable calendar files in `assets/calendar/` for dated events on `/this-week/` and upcoming entries on `/step-up-dates/`. Weekly events with a single time range become timed calendar events; events with multiple sessions become all-day reminders that retain the full schedule in their description. With the older weekly format, a date beginning with a full written date such as "Friday, January 1, 2027" also gets a calendar file. Each rebuild removes outdated generated calendar files. Commit new and deleted calendar files when swapping in a new week.

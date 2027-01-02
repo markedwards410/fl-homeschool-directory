@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Florida Homeschool Directory//Calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:step-up-final-deadline-to-submit-2026-27-reimbursement-requests-32e8930
+ c-0@floridahomeschooldirectory.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270731
+DTEND;VALUE=DATE:20270801
+SUMMARY:Step Up: Final Deadline to Submit 2026–27 Reimbursement Requests
+DESCRIPTION:July 31\, 2027\nPrograms: PEP & ESA scholarships\nOfficial sour
+ ce: https://www.stepupforstudents.org/faq/faqs-for-2026-27-scholarship-dea
+ dlines-and-payment-schedules/\nOfficial source: https://www.stepupforstude
+ nts.org/faq/faqs-for-2026-27-scholarship-deadlines-and-payment-schedules/
+URL:https://www.stepupforstudents.org/faq/faqs-for-2026-27-scholarship-dead
+ lines-and-payment-schedules/
+END:VEVENT
+END:VCALENDAR

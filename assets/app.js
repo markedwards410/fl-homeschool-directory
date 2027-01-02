@@ -484,3 +484,315 @@
     });
   });
 })();
+
+// Batch 5: optional preferences and favorites stored only in this browser.
+(function(){
+  var SAVED_KEY='fhd-saved-v1';
+  var COUNTY_KEY='fhd-county-v1';
+  var storage;
+  var available=false;
+  var catalogPromise=null;
+
+  function controls(){return document.querySelectorAll('[data-personal]');}
+  function setAvailable(on){
+    available=on;
+    controls().forEach(function(el){
+      if(el.id==='home-county-memory'||el.id==='fieldtrip-memory'){
+        if(!on)el.hidden=true;
+      }else el.hidden=!on;
+    });
+    document.documentElement.classList.toggle('personal-storage',on);
+    var unavailable=document.getElementById('saved-unavailable');
+    if(unavailable)unavailable.hidden=on;
+  }
+  try{
+    storage=window.localStorage;
+    var probe='fhd-storage-test';
+    storage.setItem(probe,'1');
+    storage.removeItem(probe);
+    available=true;
+  }catch(err){available=false;}
+
+  function readSaved(){
+    var raw=storage.getItem(SAVED_KEY);
+    if(!raw)return [];
+    try{
+      var value=JSON.parse(raw);
+      return Array.isArray(value)?value.filter(function(x,i,a){return typeof x==='string'&&a.indexOf(x)===i;}):[];
+    }catch(err){return [];}
+  }
+  function writeSaved(ids){
+    if(ids.length)storage.setItem(SAVED_KEY,JSON.stringify(ids));
+    else storage.removeItem(SAVED_KEY);
+  }
+  function readCounty(){return storage.getItem(COUNTY_KEY)||'';}
+  function writeCounty(slug){
+    if(slug)storage.setItem(COUNTY_KEY,slug);
+    else storage.removeItem(COUNTY_KEY);
+  }
+
+  var live=document.createElement('div');
+  live.className='sr-only';
+  live.setAttribute('role','status');
+  live.setAttribute('aria-live','polite');
+  document.body.appendChild(live);
+
+  function fail(){
+    setAvailable(false);
+    live.textContent='Browser storage is unavailable. This change could not be saved.';
+  }
+  function run(fn){
+    try{fn();}catch(err){fail();}
+  }
+
+  if(!available){setAvailable(false);return;}
+  setAvailable(true);
+
+  function el(tag,cls,text){
+    var node=document.createElement(tag);
+    if(cls)node.className=cls;
+    if(text)node.textContent=text;
+    return node;
+  }
+  function safeHref(href){
+    if(typeof href!=='string')return '/';
+    if(href.charAt(0)==='/'&&href.charAt(1)!=='/')return href;
+    try{
+      var u=new URL(href,window.location.href);
+      if(u.protocol==='https:'||u.protocol==='http:')return u.href;
+    }catch(err){}
+    return '/';
+  }
+
+  var field=document.getElementById('fieldtrip-memory');
+  var ftSelect=document.getElementById('ft-county');
+  var dismissed=false;
+
+  function hasOption(select,value){
+    return !!select&&Array.prototype.some.call(select.options,function(o){return o.value===value;});
+  }
+  function changeFieldCounty(value){
+    ftSelect.value=value;
+    ftSelect.dispatchEvent(new Event('change',{bubbles:true}));
+  }
+
+  function renderCounty(){
+    var slug=readCounty();
+    document.querySelectorAll('[data-remember-county]').forEach(function(btn){
+      var on=slug===btn.getAttribute('data-remember-county');
+      var name=btn.getAttribute('data-county-name');
+      btn.setAttribute('aria-pressed',on?'true':'false');
+      btn.textContent=on?'✓ '+name+' County remembered · Forget':'Remember '+name+' County';
+    });
+
+    var home=document.getElementById('home-county-memory');
+    if(home){
+      var select=document.getElementById('home-change-select');
+      var option=Array.prototype.find.call(select.options,function(o){return o.value===slug;});
+      home.hidden=!slug||!option;
+      if(slug&&option){
+        var base=home.getAttribute('data-base')||'/';
+        document.getElementById('home-memory-name').textContent=option.getAttribute('data-name');
+        document.getElementById('home-memory-providers').href=base+'counties/'+encodeURIComponent(slug)+'/#providers';
+        document.getElementById('home-memory-trips').href=base+'field-trips/'+(option.getAttribute('data-trips')==='1'?'?county='+encodeURIComponent(slug):'');
+        select.value=slug;
+      }
+    }
+
+    if(field&&ftSelect){
+      var names=JSON.parse(field.getAttribute('data-counties')||'{}');
+      var name=Object.prototype.hasOwnProperty.call(names,slug)?names[slug]:'';
+      field.hidden=!slug||!name;
+      if(!field.hidden){
+        var text=document.getElementById('fieldtrip-memory-text');
+        var use=document.getElementById('fieldtrip-memory-use');
+        var all=document.getElementById('fieldtrip-memory-all');
+        var exists=hasOption(ftSelect,slug);
+        if(ftSelect.value===slug){
+          text.textContent='Your county: '+name+'. Showing field trips for this county.';
+          use.hidden=true;
+        }else if(exists){
+          text.textContent='Your county: '+name+'. Would you like to show field trips for this county?';
+          use.textContent='Show '+name+' County';
+          use.hidden=false;
+        }else{
+          text.textContent='Your county: '+name+'. No field trips are listed specifically for this county yet.';
+          use.hidden=true;
+        }
+        all.textContent='See all counties';
+        all.hidden=!ftSelect.value;
+        if(dismissed&&!ftSelect.value)field.hidden=true;
+      }
+    }
+  }
+
+  document.querySelectorAll('[data-remember-county]').forEach(function(btn){
+    btn.addEventListener('click',function(){run(function(){
+      var slug=btn.getAttribute('data-remember-county');
+      var forget=readCounty()===slug;
+      writeCounty(forget?'':slug);
+      live.textContent=forget?'County removed from this browser.':btn.getAttribute('data-county-name')+' County saved in this browser.';
+      renderCounty();
+    });});
+  });
+
+  var change=document.getElementById('home-change-save');
+  if(change){
+    change.addEventListener('click',function(){run(function(){
+      writeCounty(document.getElementById('home-change-select').value);
+      document.getElementById('home-change-county').open=false;
+      renderCounty();
+      live.textContent='Remembered county updated.';
+    });});
+    document.getElementById('home-forget').addEventListener('click',function(){run(function(){
+      writeCounty('');
+      document.getElementById('home-change-county').open=false;
+      renderCounty();
+      live.textContent='County removed from this browser.';
+    });});
+  }
+
+  if(field&&ftSelect){
+    document.getElementById('fieldtrip-memory-use').addEventListener('click',function(){run(function(){
+      var slug=readCounty();
+      if(hasOption(ftSelect,slug)){
+        // Clear region so the remembered county's trips are not unintentionally excluded.
+        var region=document.getElementById('ft-region');
+        ftSelect.value=slug;
+        if(region&&region.value){region.value='';region.dispatchEvent(new Event('change',{bubbles:true}));}
+        else changeFieldCounty(slug);
+      }
+      renderCounty();
+    });});
+    document.getElementById('fieldtrip-memory-all').addEventListener('click',function(){run(function(){
+      var clear=document.getElementById('ft-clear');
+      if(clear)clear.click();
+      else changeFieldCounty('');
+      dismissed=true;
+      renderCounty();
+    });});
+    ['change','click','input'].forEach(function(type){
+      document.querySelector('main').addEventListener(type,function(ev){
+        if(field.contains(ev.target))return;
+        setTimeout(function(){run(renderCounty);},0);
+      });
+    });
+    window.addEventListener('popstate',function(){run(renderCounty);});
+  }
+
+  var view=document.getElementById('saved-view');
+  function renderSaved(){
+    if(!view)return;
+    var ids=readSaved();
+    var list=document.getElementById('saved-list');
+    var status=document.getElementById('saved-status');
+    var empty=document.getElementById('saved-empty');
+    document.getElementById('saved-print').hidden=!ids.length;
+    document.getElementById('saved-clear').hidden=!ids.length;
+    if(!ids.length){
+      list.replaceChildren();
+      status.textContent='0 saved items';
+      empty.hidden=false;
+      document.getElementById('saved-affiliate').hidden=true;
+      return;
+    }
+    empty.hidden=true;
+    if(!catalogPromise){
+      catalogPromise=fetch(view.getAttribute('data-catalog'),{credentials:'omit',referrerPolicy:'no-referrer',cache:'no-cache'})
+        .then(function(r){if(!r.ok)throw new Error('Catalog unavailable');return r.json();});
+    }
+    catalogPromise.then(function(catalog){run(function(){
+      var current=readSaved();
+      list.replaceChildren();
+      var affiliate=false;
+      current.forEach(function(id){
+        var item=Object.prototype.hasOwnProperty.call(catalog,id)?catalog[id]:null;
+        var card=el('article','card saved-item');
+        card.setAttribute('data-saved-item',id);
+        if(item){
+          card.appendChild(el('p','kicker',item.kind));
+          var h=el('h2','saved-title');
+          var a=el('a','',item.name);
+          a.href=safeHref(item.page);
+          h.appendChild(a);
+          card.appendChild(h);
+          if(item.detail)card.appendChild(el('p','meta',item.detail));
+          var links=el('p','saved-item-link');
+          var out=el('a','',item.affiliate?'View on Amazon':(item.kind==='Field trip'?'Official program page':'Visit website'));
+          out.href=safeHref(item.link);
+          out.target='_blank';
+          out.rel=item.affiliate?'sponsored noopener':'noopener noreferrer';
+          links.appendChild(out);
+          if(item.affiliate){
+            affiliate=true;
+            links.appendChild(document.createTextNode(' '));
+            links.appendChild(el('span','affiliate-label','(affiliate link)'));
+          }
+          card.appendChild(links);
+        }else{
+          card.appendChild(el('h2','saved-title','This item is no longer listed'));
+        }
+        var remove=el('button','remember-button saved-remove','Remove');
+        remove.type='button';
+        remove.setAttribute('aria-label','Remove '+(item?item.name:'unavailable item')+' from saved items');
+        remove.addEventListener('click',function(){run(function(){
+          writeSaved(readSaved().filter(function(x){return x!==id;}));
+          live.textContent='Removed '+(item?item.name:'item')+'.';
+          sync();
+          status.setAttribute('tabindex','-1');
+          status.focus({preventScroll:true});
+        });});
+        card.appendChild(remove);
+        list.appendChild(card);
+      });
+      status.textContent=current.length+(current.length===1?' saved item':' saved items');
+      empty.hidden=!!current.length;
+      document.getElementById('saved-affiliate').hidden=!affiliate;
+    });}).catch(function(){
+      catalogPromise=null;
+      status.textContent='Saved item details could not be loaded. Please try again later.';
+    });
+  }
+
+  function sync(){
+    var ids=readSaved();
+    document.querySelectorAll('[data-save-id]').forEach(function(btn){
+      var on=ids.indexOf(btn.getAttribute('data-save-id'))!==-1;
+      btn.setAttribute('aria-pressed',on?'true':'false');
+      btn.setAttribute('aria-label',(on?'Remove saved item: ':'Save ')+btn.getAttribute('data-save-name'));
+      btn.title=on?'Saved — click to remove':'Save';
+    });
+    document.querySelectorAll('[data-saved-count]').forEach(function(n){
+      n.textContent=ids.length?' ('+ids.length+')':'';
+    });
+    renderCounty();
+    renderSaved();
+  }
+
+  document.querySelectorAll('[data-save-id]').forEach(function(btn){
+    btn.addEventListener('click',function(){run(function(){
+      var id=btn.getAttribute('data-save-id');
+      var ids=readSaved();
+      var index=ids.indexOf(id);
+      if(index===-1)ids.push(id);else ids.splice(index,1);
+      writeSaved(ids);
+      live.textContent=(index===-1?'Saved ':'Removed ')+btn.getAttribute('data-save-name')+'.';
+      sync();
+    });});
+  });
+
+  if(view){
+    document.getElementById('saved-clear').addEventListener('click',function(){run(function(){
+      writeSaved([]);
+      sync();
+      live.textContent='All saved items removed.';
+    });});
+    document.getElementById('saved-print').addEventListener('click',function(){window.print();});
+  }
+
+  window.addEventListener('storage',function(ev){
+    if(!ev.key||ev.key===SAVED_KEY||ev.key===COUNTY_KEY)run(sync);
+  });
+  window.addEventListener('pageshow',function(){run(sync);});
+  run(sync);
+})();

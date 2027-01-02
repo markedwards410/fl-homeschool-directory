@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Florida Homeschool Directory//Calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:step-up-private-school-ema-enrollment-deadline-for-students-not-yet-enr
+ olled-after-quarter-3-to-be-a35dd54f-0@floridahomeschooldirectory.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Step Up: Private School EMA Enrollment Deadline (for students not y
+ et enrolled after Quarter 3 to be considered for any 2026–27 funding)
+DESCRIPTION:January 15\, 2027\nPrograms: Private School Scholarship\nOffici
+ al source: https://www.stepupforstudents.org/faq/faqs-for-2026-27-scholars
+ hip-deadlines-and-payment-schedules/\nOfficial source: https://www.stepupf
+ orstudents.org/faq/faqs-for-2026-27-scholarship-deadlines-and-payment-sche
+ dules/
+URL:https://www.stepupforstudents.org/faq/faqs-for-2026-27-scholarship-dead
+ lines-and-payment-schedules/
+END:VEVENT
+END:VCALENDAR

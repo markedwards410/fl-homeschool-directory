@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Florida Homeschool Directory//Calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:weekly-2027-01-01-grayton-beach-first-day-hike-2027-bba571f6-0@floridah
+ omeschooldirectory.com
+DTSTAMP:20270101T000000Z
+DTSTART:20270101T150000Z
+DTEND:20270101T170000Z
+SUMMARY:Grayton Beach First Day Hike 2027
+DESCRIPTION:Guided hike along the Dune Lake Trail exploring one of Florida'
+ s rare coastal dune lake ecosystems and local flora and fauna. Park entry 
+ fees apply.\nWhen: Friday\, January 1\, 2027 · 9:00–11:00 AM CST\nConfi
+ rm details with the host before attending.\nOfficial source: https://www.f
+ loridastateparks.org/events/grayton-beach-first-day-hike-2027
+URL:https://www.floridastateparks.org/events/grayton-beach-first-day-hike-2
+ 027
+LOCATION:Grayton Beach State Park\, 357 Main Park Rd\, Santa Rosa Beach\, W
+ alton County
+END:VEVENT
+END:VCALENDAR

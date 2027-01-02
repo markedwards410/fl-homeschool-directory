@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Florida Homeschool Directory//Calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:weekly-2027-01-01-first-day-hike-at-bahia-honda-state-park-869cf21e-0@f
+ loridahomeschooldirectory.com
+DTSTAMP:20270101T000000Z
+DTSTART:20270101T190000Z
+DTEND:20270101T200000Z
+SUMMARY:First Day Hike at Bahia Honda State Park
+DESCRIPTION:Join a park ranger at the Visitor Center for a guided New Year'
+ s Day walk through the park. Regular park entry fees apply.\nWhen: Friday\
+ , January 1\, 2027 · 2:00–3:00 PM EST\nConfirm details with the host be
+ fore attending.\nOfficial source: https://www.floridastateparks.org/events
+ /first-day-hike-129
+URL:https://www.floridastateparks.org/events/first-day-hike-129
+LOCATION:Bahia Honda State Park\, 36850 Overseas Hwy\, Big Pine Key\, Monro
+ e County
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Florida Homeschool Directory//Calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:weekly-2027-01-11-elementary-homeschool-program-weapons-of-the-wild-8c1
+ 25cc2-0@floridahomeschooldirectory.com
+DTSTAMP:20270111T000000Z
+DTSTART;VALUE=DATE:20270111
+DTEND;VALUE=DATE:20270112
+SUMMARY:Elementary Homeschool Program: Weapons of the Wild
+DESCRIPTION:Hands-on zoology class investigating animal defense adaptations
+ —antlers\, horns\, fangs\, claws\, and stingers—with live animal encou
+ nters. Advance registration required.\nWhen: Monday\, January 11\, 2027 ·
+  Ages 9–12: 10:00 AM–12:00 PM\; Ages 5–8: 2:00–4:00 PM EST\nConfir
+ m details with the host before attending.\nOfficial source: https://brevar
+ dzoo.org/education/hs-elementary/
+URL:https://brevardzoo.org/education/hs-elementary/
+LOCATION:Brevard Zoo\, Melbourne\, Brevard County
+END:VEVENT
+END:VCALENDAR

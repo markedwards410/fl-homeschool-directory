@@ -443,11 +443,13 @@ def layout(path, title, description, body):
     )
     newsletter_target = "#weekly-signup" if path == "this-week/" else url("this-week/") + "#weekly-signup"
     nav += '\n' + f'<a class="nav-newsletter" href="{newsletter_target}">Newsletter</a>'
+    saved_current = ' aria-current="page"' if path == "saved/" else ""
+    nav += '\n' + f'<a class="nav-saved" href="{url("saved/")}" data-personal hidden{saved_current}>Saved<span data-saved-count></span></a>'
     nav_links = {}
-    for nav_path, link in zip([item[0] for item in NAV] + ["newsletter"], nav.split("\n")):
+    for nav_path, link in zip([item[0] for item in NAV] + ["newsletter", "saved/"], nav.split("\n")):
         nav_links[nav_path] = link
     groups = [
-        ("Directory", ["", "counties/"]),
+        ("Directory", ["", "counties/", "saved/"]),
         ("Plan the week", ["this-week/", "field-trips/", "newsletter"]),
         ("Parent help", ["step-up-dates/", "printables/", "resources/", "ai/"]),
     ]
@@ -590,6 +592,36 @@ def listing_more(summary, location, short_loc, note, tags):
     return '<details class="listing-more"><summary>More details</summary>' + "".join(bits) + "</details>"
 
 
+# Batch 5: browser-only saved items and remembered county
+SAVED_CATALOG = {}
+SAVE_COUNTY = ("hillsborough", "Hillsborough")
+
+def save_button(item_id, name, kind, detail, page, link="", affiliate=False):
+    if item_id not in SAVED_CATALOG:
+        item = {"name": name, "kind": kind, "detail": detail, "page": url(page), "link": link or url(page)}
+        if affiliate:
+            item["affiliate"] = True
+        SAVED_CATALOG[item_id] = item
+    return (f'<button type="button" class="save-button" data-personal data-save-id="{e(item_id)}" data-save-name="{e(name)}" '
+            f'aria-label="Save {e(name)}" aria-pressed="false" title="Save" hidden>'
+            '<svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 20.5 4.6 13.3C1.3 10 2.4 5 6.5 4.2c2.2-.4 4.1.8 5.5 2.5 1.4-1.7 3.3-2.9 5.5-2.5 4.1.8 5.2 5.8 1.9 9.1L12 20.5Z"/></svg>'
+            '</button>')
+
+def listing_save(p, kind):
+    slug, county = SAVE_COUNTY
+    item_id = f'{kind}:{slug}:{slugify(p["name"])}'
+    location = short_location(p.get("location") or "")
+    detail = " · ".join(x for x in [f"{county} County" if f"{county} County".lower() not in location.lower() else "", location, p.get("category") or p.get("type") or ""] if x)
+    page = f"counties/{slug}/#" + ("providers" if kind == "provider" else "coops")
+    return save_button(item_id, p["name"], "Provider" if kind == "provider" else "Co-op / Group", detail, page, p.get("url", ""))
+
+def resource_save(it, book=False):
+    name = it["title"] if book else it["name"]
+    detail = it.get("author", "") if book else it.get("by", "")
+    page = "resources/books/#" if book else "resources/"
+    return save_button("resource:" + it["asin"].lower(), name, "Book" if book or _is_resource_book(it) else "Resource",
+                       detail or "", "resources/books/" if book else "resources/", amazon_url(it["asin"]), True)
+
 def provider_card(p):
     su = p.get("step_up", "not-stated")
     label = p.get("step_up_label") or STEP_UP_LABELS.get(su, "Confirm in EMA / directly")
@@ -609,7 +641,8 @@ def provider_card(p):
     meta_bits = [b for b in (short, cat) if b]
     groups = " ".join(listing_groups(p, "provider"))
     tag_html = f'<div class="card-tags">{chips(shown_tags)}</div>' if shown_tags else ""
-    return f"""<article class="card listing listing-compact" data-search="{search_text(p['name'], p['location'], p.get('category'), p.get('tags'), p['summary'], p.get('areas'), p.get('step_up_note'))}" data-category="{e(cat)}" data-groups="{e(groups)}" data-stepup="{'yes' if mentions else 'no'}" data-su-tier="{su_tier(su)}">
+    return f"""<article class="card listing listing-compact" data-search="{search_text(p['name'], p['location'], p.get('category'), p.get('tags'), p['summary'], p.get('areas'), p.get('step_up_note'))}" data-category="{e(cat)}" data-groups="{e(groups)}" data-stepup="{'yes' if mentions else 'no'}" data-su-tier="{su_tier(su)}" data-saveable="listing">
+  {listing_save(p, "provider")}
   <h3>{e(p['name'])}</h3>
   <p class="listing-meta">{e(" · ".join(meta_bits))}</p>
   <p class="listing-su">{e(label)}</p>
@@ -652,7 +685,8 @@ def coop_card(c, show_step_up=False):
     meta_bits = [b for b in (short, kind) if b]
     groups = " ".join(listing_groups(c, "coop"))
     su_html = f'<p class="listing-su">{e(label)}</p>' if label else ""
-    return f"""<article class="card listing listing-compact" data-search="{search_text(c['name'], c['location'], c['type'], c['summary'], c.get('areas'), c.get('step_up_note'))}" data-category="{e(kind)}" data-groups="{e(groups)}"{su_attr}>
+    return f"""<article class="card listing listing-compact" data-search="{search_text(c['name'], c['location'], c['type'], c['summary'], c.get('areas'), c.get('step_up_note'))}" data-category="{e(kind)}" data-groups="{e(groups)}"{su_attr} data-saveable="listing">
+  {listing_save(c, "coop")}
   <h3>{e(c['name'])}</h3>
   <p class="listing-meta">{e(" · ".join(meta_bits))}</p>
   {su_html}
@@ -853,7 +887,24 @@ def build_index(providers, evaluators, coops, curricula, counties=None, advanced
     provider_total = len(providers["listings"]) + sum(len(c.get("providers", [])) for c in counties)
     coop_total = len(coops["listings"]) + sum(len(c.get("coops", [])) for c in counties)
     listing_total = provider_total + coop_total
-    body = f"""
+    trip_counties = {it["county_slug"] for it in load("field-trips.json")["entries"]}
+    all_counties = sorted([("hillsborough", "Hillsborough")] + [(c["slug"], c["name"]) for c in counties], key=lambda c: c[1])
+    memory_options = "".join(
+        f'<option value="{e(slug)}" data-name="{e(cname)}" data-trips="{"1" if slug in trip_counties else "0"}">{e(cname)} County</option>'
+        for slug, cname in all_counties
+    )
+    home_memory = f"""<section class="county-memory-strip" id="home-county-memory" data-personal data-base="{e(url())}" hidden aria-label="Your remembered county"><div class="wrap">
+<div class="county-memory-row"><strong>Your county: <span id="home-memory-name"></span></strong>
+<a id="home-memory-providers" href="{url('counties/')}">Providers &amp; co-ops</a>
+<a id="home-memory-trips" href="{url('field-trips/')}">Field trips</a>
+<details id="home-change-county"><summary>Change county</summary>
+<div class="county-change"><label class="sr-only" for="home-change-select">Choose your county</label>
+<select id="home-change-select">{memory_options}</select>
+<button type="button" class="remember-button" id="home-change-save">Use this county</button>
+<button type="button" class="remember-button" id="home-forget">Forget county</button>
+<a href="{url('counties/')}">Browse all counties</a></div></details>
+</div></div></section>"""
+    body = home_memory + f"""
 <section class="hero home-hero"><div class="wrap home-hero-layout">
   <div class="home-heading">
     <p class="kicker">Florida homeschool families · Step Up PEP &amp; FES-UA</p>
@@ -982,6 +1033,8 @@ def build_index(providers, evaluators, coops, curricula, counties=None, advanced
 
 
 def build_providers(providers):
+    global SAVE_COUNTY
+    SAVE_COUNTY = ("hillsborough", "Hillsborough")
     cats = sorted({p["category"] for p in providers["listings"]})
     cards = "\n".join(provider_card(p) for p in providers["listings"])
     su_count = sum(1 for p in providers["listings"] if p.get("step_up") not in ("not-stated", "confirm", "mentions"))
@@ -1046,6 +1099,8 @@ def build_evaluators(evaluators):
 
 
 def build_coops(coops):
+    global SAVE_COUNTY
+    SAVE_COUNTY = ("hillsborough", "Hillsborough")
     cards = "\n".join(coop_card(c) for c in coops["listings"])
     types = sorted({c["type"] for c in coops["listings"]})
     body = page_hero("Hillsborough County · Tampa Bay", "Hillsborough & Tampa Bay Homeschool Co-ops & Groups",
@@ -1281,6 +1336,10 @@ def build_privacy_page():
 <h2>Children&rsquo;s privacy</h2>
 <p>This site is intended <strong>solely for parents, guardians, and adult educators (18 and older)</strong>. We do not knowingly collect personal information from children under 13. If you believe a child under 13 has sent us personal information, please email {CONTACT_LINK} and we will delete it immediately.</p>
 
+<h2 id="browser-storage">Saved county and favorites in your browser</h2>
+<p>If you choose to remember a county or save a listing, field trip, book, or resource, this website stores only the county's short identifier and the saved items' identifiers in your browser's local storage. These choices stay in this browser; this feature does not send them to us or to anyone else, and it does not use cookies or analytics. Saved items are not synchronized to other browsers or devices.</p>
+<p>You can remove a saved item on the <a href="{url('saved/')}">Saved page</a>, use &ldquo;Clear all&rdquo; there, or remove your remembered county from that county's page or the homepage. Clearing this website's browsing data in your browser settings also removes these choices. If JavaScript or local storage is unavailable, you can still browse the directory.</p>
+
 <h2>Corrections and deletion</h2>
 <p>You can ask us to correct or delete any information you have sent us, or to correct or remove a listing, at any time by emailing {CONTACT_LINK}. We will respond promptly.</p>
 
@@ -1290,7 +1349,8 @@ def build_privacy_page():
 <h2>Contact</h2>
 <p>Questions about privacy can be sent to {CONTACT_LINK}. See also our <a href="{url('terms/')}">Terms of Use &amp; Disclaimer</a> and <a href="{url('disclosure/')}">Affiliate &amp; Sponsorship Disclosure</a>.</p>
 </div></section>"""
-    return layout("privacy/", "Privacy Policy", "Privacy Policy for Florida Homeschool Directory: a static informational site with no accounts, logins, or payments, and how to request corrections or deletion.", body)
+    privacy_page = layout("privacy/", "Privacy Policy", "Privacy Policy for Florida Homeschool Directory: a static informational site with no accounts, logins, or payments, and how to request corrections or deletion.", body)
+    return privacy_page.replace("Effective / Last updated: " + LEGAL_UPDATED, "Effective / Last updated: January 1, 2027", 1)
 
 
 def build_terms_page():
@@ -1877,6 +1937,66 @@ table.qf-compare thead a{color:#ffd97a}
  .nav{gap:2px 8px;flex-wrap:wrap}
  .nav a{font-size:.8rem}
 }
+
+/* Batch 5: browser-only county and favorites */
+[data-saveable]{position:relative}
+.save-button{position:absolute;top:9px;right:9px;z-index:1;display:inline-flex;align-items:center;justify-content:center;width:38px;height:38px;padding:0;border:1px solid transparent;border-radius:50%;background:transparent;color:var(--teal-d);cursor:pointer}
+.save-button svg{width:21px;height:21px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linejoin:round}
+.save-button:hover{background:#fff;border-color:var(--line)}
+.save-button[aria-pressed="true"]{color:#a33346}
+.save-button[aria-pressed="true"] svg{fill:currentColor}
+.save-button:focus-visible,.remember-button:focus-visible{outline:3px solid var(--teal);outline-offset:2px}
+.personal-storage [data-saveable="listing"]>h3,.personal-storage [data-saveable="book"] .visual-card-title h3{padding-right:30px}
+[data-saveable="band"]>.save-button{top:0;right:5px;width:36px;height:34px}
+.personal-storage [data-saveable="band"]>.product-band,.personal-storage [data-saveable="band"]>.ft-band{padding-right:46px;min-height:34px}
+.remember-county{display:flex;align-items:center;flex-wrap:wrap;gap:6px 10px;margin-top:12px}
+.remember-county>span{font-size:.8rem;color:var(--muted)}
+.remember-button{display:inline-flex;align-items:center;justify-content:center;min-height:38px;padding:5px 11px;border:1px solid var(--teal);border-radius:9px;background:#fff;color:var(--teal-d);font:inherit;font-size:.85rem;font-weight:700;line-height:1.3;cursor:pointer;text-align:left}
+.remember-button:hover{background:#e6f4f2}
+.remember-button[aria-pressed="true"]{background:#e6f4f2}
+.county-memory-strip{background:#e6f4f2;border-bottom:1px solid #c8e3df;padding:8px 0}
+.county-memory-row{display:flex;align-items:center;flex-wrap:wrap;gap:6px 16px;font-size:.92rem}
+.county-memory-row a{font-weight:700}
+#home-change-county summary{cursor:pointer;color:var(--teal-d);font-weight:700;padding:4px 0}
+#home-change-county[open]{flex-basis:100%}
+.county-change{display:flex;flex-wrap:wrap;align-items:center;gap:8px;padding:6px 0}
+.county-change select{max-width:100%;min-height:40px;padding:5px 8px;border:1px solid #c9d2d8;border-radius:8px;background:#fff;color:var(--ink);font:inherit}
+.fieldtrip-memory{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:14px 0 0;padding:10px 12px;background:#e6f4f2;border:1px solid #c8e3df;border-radius:10px}
+.fieldtrip-memory p{flex:1 1 240px;margin:0;font-weight:600;color:var(--navy);font-size:.92rem}
+.nav a.nav-saved{font-size:.84rem;align-self:center}
+@media(min-width:961px) and (max-width:1200px){
+ .header-inner{gap:10px;flex-wrap:nowrap}
+ .header-inner .brand{font-size:.88rem;white-space:nowrap}
+ .nav{gap:2px 7px}
+ .nav a,.nav a.nav-newsletter,.nav a.nav-saved{font-size:.77rem}
+}
+.saved-toolbar{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;margin:0 0 18px}
+.saved-toolbar>p{margin:0;font-weight:700}
+.saved-actions{display:flex;gap:8px;flex-wrap:wrap}
+.saved-item{min-width:0;overflow-wrap:break-word}
+.saved-title{font-size:1.2rem;margin:0 0 8px}
+.saved-title a{color:var(--navy)}
+.saved-remove{align-self:flex-start;margin-top:auto}
+.saved-browse{margin-top:24px}
+.calendar-link{display:inline-flex;align-items:center;min-height:36px;margin:6px 8px 0 0;font-size:.86rem;font-weight:700}
+.agenda-body>.calendar-link{margin-top:10px}
+@media print{
+ body:has(#saved-view) .site-header,body:has(#saved-view) .site-footer,#saved-view .saved-actions,#saved-view .saved-remove,#saved-view .saved-browse{display:none!important}
+ .save-button,.remember-county{display:none!important}
+ #saved-list{display:block}
+ .saved-item{break-inside:avoid;margin-bottom:12px;box-shadow:none}
+}
+@media(min-width:1201px){
+ .header-inner{max-width:1320px;flex-wrap:nowrap;gap:16px}
+ .header-inner .brand{white-space:nowrap}
+ .nav{gap:2px 11px;margin-left:auto;white-space:nowrap}
+ .nav a{font-size:.86rem}
+ .nav a.nav-newsletter,.nav a.nav-saved{font-size:.8rem}
+}
+@media(max-width:600px){
+ .county-memory-row{gap:3px 10px;font-size:.84rem}
+ #home-change-county summary{padding:2px 0}
+}
 """
 
 JS = r"""(function(){
@@ -2365,6 +2485,318 @@ JS = r"""(function(){
     });
   });
 })();
+
+// Batch 5: optional preferences and favorites stored only in this browser.
+(function(){
+  var SAVED_KEY='fhd-saved-v1';
+  var COUNTY_KEY='fhd-county-v1';
+  var storage;
+  var available=false;
+  var catalogPromise=null;
+
+  function controls(){return document.querySelectorAll('[data-personal]');}
+  function setAvailable(on){
+    available=on;
+    controls().forEach(function(el){
+      if(el.id==='home-county-memory'||el.id==='fieldtrip-memory'){
+        if(!on)el.hidden=true;
+      }else el.hidden=!on;
+    });
+    document.documentElement.classList.toggle('personal-storage',on);
+    var unavailable=document.getElementById('saved-unavailable');
+    if(unavailable)unavailable.hidden=on;
+  }
+  try{
+    storage=window.localStorage;
+    var probe='fhd-storage-test';
+    storage.setItem(probe,'1');
+    storage.removeItem(probe);
+    available=true;
+  }catch(err){available=false;}
+
+  function readSaved(){
+    var raw=storage.getItem(SAVED_KEY);
+    if(!raw)return [];
+    try{
+      var value=JSON.parse(raw);
+      return Array.isArray(value)?value.filter(function(x,i,a){return typeof x==='string'&&a.indexOf(x)===i;}):[];
+    }catch(err){return [];}
+  }
+  function writeSaved(ids){
+    if(ids.length)storage.setItem(SAVED_KEY,JSON.stringify(ids));
+    else storage.removeItem(SAVED_KEY);
+  }
+  function readCounty(){return storage.getItem(COUNTY_KEY)||'';}
+  function writeCounty(slug){
+    if(slug)storage.setItem(COUNTY_KEY,slug);
+    else storage.removeItem(COUNTY_KEY);
+  }
+
+  var live=document.createElement('div');
+  live.className='sr-only';
+  live.setAttribute('role','status');
+  live.setAttribute('aria-live','polite');
+  document.body.appendChild(live);
+
+  function fail(){
+    setAvailable(false);
+    live.textContent='Browser storage is unavailable. This change could not be saved.';
+  }
+  function run(fn){
+    try{fn();}catch(err){fail();}
+  }
+
+  if(!available){setAvailable(false);return;}
+  setAvailable(true);
+
+  function el(tag,cls,text){
+    var node=document.createElement(tag);
+    if(cls)node.className=cls;
+    if(text)node.textContent=text;
+    return node;
+  }
+  function safeHref(href){
+    if(typeof href!=='string')return '/';
+    if(href.charAt(0)==='/'&&href.charAt(1)!=='/')return href;
+    try{
+      var u=new URL(href,window.location.href);
+      if(u.protocol==='https:'||u.protocol==='http:')return u.href;
+    }catch(err){}
+    return '/';
+  }
+
+  var field=document.getElementById('fieldtrip-memory');
+  var ftSelect=document.getElementById('ft-county');
+  var dismissed=false;
+
+  function hasOption(select,value){
+    return !!select&&Array.prototype.some.call(select.options,function(o){return o.value===value;});
+  }
+  function changeFieldCounty(value){
+    ftSelect.value=value;
+    ftSelect.dispatchEvent(new Event('change',{bubbles:true}));
+  }
+
+  function renderCounty(){
+    var slug=readCounty();
+    document.querySelectorAll('[data-remember-county]').forEach(function(btn){
+      var on=slug===btn.getAttribute('data-remember-county');
+      var name=btn.getAttribute('data-county-name');
+      btn.setAttribute('aria-pressed',on?'true':'false');
+      btn.textContent=on?'✓ '+name+' County remembered · Forget':'Remember '+name+' County';
+    });
+
+    var home=document.getElementById('home-county-memory');
+    if(home){
+      var select=document.getElementById('home-change-select');
+      var option=Array.prototype.find.call(select.options,function(o){return o.value===slug;});
+      home.hidden=!slug||!option;
+      if(slug&&option){
+        var base=home.getAttribute('data-base')||'/';
+        document.getElementById('home-memory-name').textContent=option.getAttribute('data-name');
+        document.getElementById('home-memory-providers').href=base+'counties/'+encodeURIComponent(slug)+'/#providers';
+        document.getElementById('home-memory-trips').href=base+'field-trips/'+(option.getAttribute('data-trips')==='1'?'?county='+encodeURIComponent(slug):'');
+        select.value=slug;
+      }
+    }
+
+    if(field&&ftSelect){
+      var names=JSON.parse(field.getAttribute('data-counties')||'{}');
+      var name=Object.prototype.hasOwnProperty.call(names,slug)?names[slug]:'';
+      field.hidden=!slug||!name;
+      if(!field.hidden){
+        var text=document.getElementById('fieldtrip-memory-text');
+        var use=document.getElementById('fieldtrip-memory-use');
+        var all=document.getElementById('fieldtrip-memory-all');
+        var exists=hasOption(ftSelect,slug);
+        if(ftSelect.value===slug){
+          text.textContent='Your county: '+name+'. Showing field trips for this county.';
+          use.hidden=true;
+        }else if(exists){
+          text.textContent='Your county: '+name+'. Would you like to show field trips for this county?';
+          use.textContent='Show '+name+' County';
+          use.hidden=false;
+        }else{
+          text.textContent='Your county: '+name+'. No field trips are listed specifically for this county yet.';
+          use.hidden=true;
+        }
+        all.textContent='See all counties';
+        all.hidden=!ftSelect.value;
+        if(dismissed&&!ftSelect.value)field.hidden=true;
+      }
+    }
+  }
+
+  document.querySelectorAll('[data-remember-county]').forEach(function(btn){
+    btn.addEventListener('click',function(){run(function(){
+      var slug=btn.getAttribute('data-remember-county');
+      var forget=readCounty()===slug;
+      writeCounty(forget?'':slug);
+      live.textContent=forget?'County removed from this browser.':btn.getAttribute('data-county-name')+' County saved in this browser.';
+      renderCounty();
+    });});
+  });
+
+  var change=document.getElementById('home-change-save');
+  if(change){
+    change.addEventListener('click',function(){run(function(){
+      writeCounty(document.getElementById('home-change-select').value);
+      document.getElementById('home-change-county').open=false;
+      renderCounty();
+      live.textContent='Remembered county updated.';
+    });});
+    document.getElementById('home-forget').addEventListener('click',function(){run(function(){
+      writeCounty('');
+      document.getElementById('home-change-county').open=false;
+      renderCounty();
+      live.textContent='County removed from this browser.';
+    });});
+  }
+
+  if(field&&ftSelect){
+    document.getElementById('fieldtrip-memory-use').addEventListener('click',function(){run(function(){
+      var slug=readCounty();
+      if(hasOption(ftSelect,slug)){
+        // Clear region so the remembered county's trips are not unintentionally excluded.
+        var region=document.getElementById('ft-region');
+        ftSelect.value=slug;
+        if(region&&region.value){region.value='';region.dispatchEvent(new Event('change',{bubbles:true}));}
+        else changeFieldCounty(slug);
+      }
+      renderCounty();
+    });});
+    document.getElementById('fieldtrip-memory-all').addEventListener('click',function(){run(function(){
+      var clear=document.getElementById('ft-clear');
+      if(clear)clear.click();
+      else changeFieldCounty('');
+      dismissed=true;
+      renderCounty();
+    });});
+    ['change','click','input'].forEach(function(type){
+      document.querySelector('main').addEventListener(type,function(ev){
+        if(field.contains(ev.target))return;
+        setTimeout(function(){run(renderCounty);},0);
+      });
+    });
+    window.addEventListener('popstate',function(){run(renderCounty);});
+  }
+
+  var view=document.getElementById('saved-view');
+  function renderSaved(){
+    if(!view)return;
+    var ids=readSaved();
+    var list=document.getElementById('saved-list');
+    var status=document.getElementById('saved-status');
+    var empty=document.getElementById('saved-empty');
+    document.getElementById('saved-print').hidden=!ids.length;
+    document.getElementById('saved-clear').hidden=!ids.length;
+    if(!ids.length){
+      list.replaceChildren();
+      status.textContent='0 saved items';
+      empty.hidden=false;
+      document.getElementById('saved-affiliate').hidden=true;
+      return;
+    }
+    empty.hidden=true;
+    if(!catalogPromise){
+      catalogPromise=fetch(view.getAttribute('data-catalog'),{credentials:'omit',referrerPolicy:'no-referrer',cache:'no-cache'})
+        .then(function(r){if(!r.ok)throw new Error('Catalog unavailable');return r.json();});
+    }
+    catalogPromise.then(function(catalog){run(function(){
+      var current=readSaved();
+      list.replaceChildren();
+      var affiliate=false;
+      current.forEach(function(id){
+        var item=Object.prototype.hasOwnProperty.call(catalog,id)?catalog[id]:null;
+        var card=el('article','card saved-item');
+        card.setAttribute('data-saved-item',id);
+        if(item){
+          card.appendChild(el('p','kicker',item.kind));
+          var h=el('h2','saved-title');
+          var a=el('a','',item.name);
+          a.href=safeHref(item.page);
+          h.appendChild(a);
+          card.appendChild(h);
+          if(item.detail)card.appendChild(el('p','meta',item.detail));
+          var links=el('p','saved-item-link');
+          var out=el('a','',item.affiliate?'View on Amazon':(item.kind==='Field trip'?'Official program page':'Visit website'));
+          out.href=safeHref(item.link);
+          out.target='_blank';
+          out.rel=item.affiliate?'sponsored noopener':'noopener noreferrer';
+          links.appendChild(out);
+          if(item.affiliate){
+            affiliate=true;
+            links.appendChild(document.createTextNode(' '));
+            links.appendChild(el('span','affiliate-label','(affiliate link)'));
+          }
+          card.appendChild(links);
+        }else{
+          card.appendChild(el('h2','saved-title','This item is no longer listed'));
+        }
+        var remove=el('button','remember-button saved-remove','Remove');
+        remove.type='button';
+        remove.setAttribute('aria-label','Remove '+(item?item.name:'unavailable item')+' from saved items');
+        remove.addEventListener('click',function(){run(function(){
+          writeSaved(readSaved().filter(function(x){return x!==id;}));
+          live.textContent='Removed '+(item?item.name:'item')+'.';
+          sync();
+          status.setAttribute('tabindex','-1');
+          status.focus({preventScroll:true});
+        });});
+        card.appendChild(remove);
+        list.appendChild(card);
+      });
+      status.textContent=current.length+(current.length===1?' saved item':' saved items');
+      empty.hidden=!!current.length;
+      document.getElementById('saved-affiliate').hidden=!affiliate;
+    });}).catch(function(){
+      catalogPromise=null;
+      status.textContent='Saved item details could not be loaded. Please try again later.';
+    });
+  }
+
+  function sync(){
+    var ids=readSaved();
+    document.querySelectorAll('[data-save-id]').forEach(function(btn){
+      var on=ids.indexOf(btn.getAttribute('data-save-id'))!==-1;
+      btn.setAttribute('aria-pressed',on?'true':'false');
+      btn.setAttribute('aria-label',(on?'Remove saved item: ':'Save ')+btn.getAttribute('data-save-name'));
+      btn.title=on?'Saved — click to remove':'Save';
+    });
+    document.querySelectorAll('[data-saved-count]').forEach(function(n){
+      n.textContent=ids.length?' ('+ids.length+')':'';
+    });
+    renderCounty();
+    renderSaved();
+  }
+
+  document.querySelectorAll('[data-save-id]').forEach(function(btn){
+    btn.addEventListener('click',function(){run(function(){
+      var id=btn.getAttribute('data-save-id');
+      var ids=readSaved();
+      var index=ids.indexOf(id);
+      if(index===-1)ids.push(id);else ids.splice(index,1);
+      writeSaved(ids);
+      live.textContent=(index===-1?'Saved ':'Removed ')+btn.getAttribute('data-save-name')+'.';
+      sync();
+    });});
+  });
+
+  if(view){
+    document.getElementById('saved-clear').addEventListener('click',function(){run(function(){
+      writeSaved([]);
+      sync();
+      live.textContent='All saved items removed.';
+    });});
+    document.getElementById('saved-print').addEventListener('click',function(){window.print();});
+  }
+
+  window.addEventListener('storage',function(ev){
+    if(!ev.key||ev.key===SAVED_KEY||ev.key===COUNTY_KEY)run(sync);
+  });
+  window.addEventListener('pageshow',function(){run(sync);});
+  run(sync);
+})();
 """
 
 FAVICON = '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 40"><rect width="40" height="40" rx="9" fill="#12324a"/><circle cx="20" cy="20" r="8" fill="#f6b93b"/>' + "".join(
@@ -2530,6 +2962,8 @@ def provider_group_chips(providers):
 
 
 def build_county_page(county, evaluators=None):
+    global SAVE_COUNTY
+    SAVE_COUNTY = (county["slug"], county["name"])
     evaluators = evaluators or {"listings": []}
     evals = evaluators["listings"]
     slug = county["slug"]
@@ -2539,6 +2973,10 @@ def build_county_page(county, evaluators=None):
     path = f"counties/{slug}/"
     intro = county.get("intro") or f"Homeschool providers and co-ops in {name} County."
     body = page_hero(f"{name} County · {county.get('region', 'Florida')}", f"{name} County Homeschool Directory", e(intro))
+    remember = (f'<div class="remember-county" data-personal hidden>'
+                f'<button type="button" class="remember-button" data-remember-county="{e(slug)}" data-county-name="{e(name)}" aria-pressed="false">Remember {e(name)} County</button>'
+                f'<span>Saved only in this browser. No account needed.</span></div>')
+    body = body.replace("</div></section>", remember + "</div></section>", 1)
     prov_cats = sorted({p.get("category", "") for p in providers if p.get("category")})
     coop_types = sorted({c.get("type", "") for c in coops if c.get("type")})
     prov_cards = "\n".join(provider_card(p) for p in providers) or '<p class="muted">No provider listings yet.</p>'
@@ -2619,7 +3057,11 @@ def write(path, content):
     p.parent.mkdir(parents=True, exist_ok=True)
     if path.endswith(".html"):
         content = add_jsonld(path, content)
-    p.write_text(content, encoding="utf-8")
+    if path.endswith(".ics"):
+        with p.open("w", encoding="utf-8", newline="") as f:
+            f.write(content)
+    else:
+        p.write_text(content, encoding="utf-8")
     print("wrote", path)
 
 
@@ -2713,7 +3155,8 @@ def _product_card(it, group=None):
         icon, tone = RESOURCE_STYLES.get(gid, ("star", "teal"))
         top = (f'<div class="product-band tone-{tone}"><span class="band-icon">{visual_icon(icon)}</span>'
                f'<span>{e(group.get("title", "Resource"))}</span></div>{heading}')
-    return f"""<article class="card product-card visual-card">
+    return f"""<article class="card product-card visual-card" data-saveable="{ 'book' if _is_resource_book(it) else 'band' }">
+{resource_save(it)}
 {top}
 <p><strong>Why we like it:</strong> {e(it["why"])}</p>
 {_age_details(it.get("age", ""))}
@@ -2772,7 +3215,8 @@ def build_resources_page(data):
 
 
 def _book_card(b):
-    return f"""<article class="card book-card visual-card">
+    return f"""<article class="card book-card visual-card" data-saveable="book">
+{resource_save(b, True)}
 <div class="visual-book-head">{book_cover(b["title"], b["author"])}<div class="visual-card-title">
 <h3>{e(b["title"])}</h3>
 {_age_chip(b.get("age", ""))}
@@ -2975,6 +3419,129 @@ def _weekly_events(events):
         return (day, 0 if clock else 1, clock.timestamp() if clock else 0, index)
     return [ev for _, ev in sorted(enumerate(events), key=key)]
 
+CALENDAR_FILES = {}
+CAL_MONTHS = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"]
+CAL_DATE = r"(January|February|March|April|May|June|July|August|September|October|November|December)\s+(\d{1,2}),\s+(\d{4})"
+
+def _ics_escape(value):
+    return (str(value).replace("\\", "\\\\").replace("\r\n", "\n").replace("\r", "\n")
+            .replace("\n", "\\n").replace(";", "\\;").replace(",", "\\,"))
+
+def _ics_fold(line):
+    out = []
+    current = ""
+    size = 0
+    for ch in line:
+        n = len(ch.encode("utf-8"))
+        if size + n > 75:
+            out.append(current)
+            current = " "
+            size = 1
+        current += ch
+        size += n
+    out.append(current)
+    return "\r\n".join(out)
+
+def _calendar_link(kind, key, events, stamp):
+    import hashlib
+    from datetime import timedelta
+    ident = slugify(key)[:90] + "-" + hashlib.sha1(key.encode("utf-8")).hexdigest()[:8]
+    path = f"assets/calendar/{kind}-{ident}.ics"
+    lines = ["BEGIN:VCALENDAR", "VERSION:2.0", "PRODID:-//Florida Homeschool Directory//Calendar//EN", "CALSCALE:GREGORIAN", "METHOD:PUBLISH"]
+    for i, ev in enumerate(events):
+        lines += ["BEGIN:VEVENT", f"UID:{kind}-{ident}-{i}@floridahomeschooldirectory.com", f"DTSTAMP:{stamp}"]
+        start, end = ev["start"], ev["end"]
+        if isinstance(start, _DateTime):
+            fmt = "%Y%m%dT%H%M%SZ"
+            lines += ["DTSTART:" + start.astimezone(_Timezone.utc).strftime(fmt),
+                      "DTEND:" + end.astimezone(_Timezone.utc).strftime(fmt)]
+        else:
+            lines += ["DTSTART;VALUE=DATE:" + start.strftime("%Y%m%d"),
+                      "DTEND;VALUE=DATE:" + (end + timedelta(days=1)).strftime("%Y%m%d")]
+        lines += ["SUMMARY:" + _ics_escape(ev["title"]),
+                  "DESCRIPTION:" + _ics_escape(ev["description"] + "\nOfficial source: " + ev["source"]),
+                  "URL:" + ev["source"].replace("\r", "").replace("\n", "")]
+        if ev.get("location"):
+            lines.append("LOCATION:" + _ics_escape(ev["location"]))
+        lines.append("END:VEVENT")
+    lines.append("END:VCALENDAR")
+    CALENDAR_FILES[path] = "".join(_ics_fold(line) + "\r\n" for line in lines)
+    return f'<a class="calendar-link" href="{e(url(path))}" download type="text/calendar">Add to my calendar</a>'
+
+def _parse_calendar_match(m):
+    try:
+        return _Date(int(m.group(3)), CAL_MONTHS.index(m.group(1)) + 1, int(m.group(2)))
+    except ValueError:
+        return None
+
+def weekly_calendar(ev):
+    from datetime import time, timedelta, timezone
+    day = _event_start(ev)
+    if not day:
+        # The older weekly format begins each date with the full written date.
+        m = re.match(r"(?:(?:Monday|Tuesday|Wednesday|Thursday|Friday|Saturday|Sunday),\s*)?" + CAL_DATE, ev.get("date", ""))
+        if m:
+            day = _parse_calendar_match(m)
+    if not day:
+        return ""
+
+    start = end = day
+    text = ev.get("time") if isinstance(ev.get("time"), str) and ev.get("time") else ev.get("date", "").split(" · ", 1)[-1]
+    pattern = r"(\d{1,2})(?::(\d{2}))?\s*(AM|PM)?\s*[–—-]\s*(\d{1,2})(?::(\d{2}))?\s*(AM|PM)\s*(EST|EDT|CST|CDT)"
+    m = re.fullmatch(pattern, text.strip(), re.I)
+    if m:
+        try:
+            def hour(h, meridiem):
+                h = int(h)
+                if not 1 <= h <= 12:
+                    raise ValueError("Invalid hour")
+                return h % 12 + (12 if meridiem.upper() == "PM" else 0)
+            offsets = {"EST": -5, "EDT": -4, "CST": -6, "CDT": -5}
+            tz = timezone(timedelta(hours=offsets[m.group(7).upper()]))
+            finish = _DateTime.combine(day, time(hour(m.group(4), m.group(6)), int(m.group(5) or 0)), tzinfo=tz)
+            begin = _DateTime.combine(day, time(hour(m.group(1), m.group(3) or m.group(6)), int(m.group(2) or 0)), tzinfo=tz)
+            structured = _event_sort_clock(ev, day)
+            if structured:
+                begin = structured
+            elif not m.group(3) and begin > finish:
+                begin -= timedelta(hours=12)
+            if finish > begin:
+                start, end = begin, finish
+        except ValueError:
+            start = end = day
+    source = ev["source_url"]
+    description = f'{ev.get("summary", "")}\nWhen: {ev["date"]}\nConfirm details with the host before attending.'
+    return _calendar_link("weekly", f'{day.isoformat()} {ev["title"]}', [{
+        "start": start, "end": end, "title": ev["title"], "description": description,
+        "location": f'{ev["place"]}, {ev["county"]} County', "source": source
+    }], day.strftime("%Y%m%dT000000Z"))
+
+def stepup_calendar(row, last_checked):
+    if row.get("status") != "upcoming":
+        return ""
+    events = []
+    matches = list(re.finditer(CAL_DATE, row.get("date", "")))
+    for i, m in enumerate(matches):
+        day = _parse_calendar_match(m)
+        if not day:
+            continue
+        title = row["event"]
+        before = row["date"][:m.start()].lower()
+        if i and "follow-up" in before:
+            title += " — follow-up due"
+        events.append({
+            "start": day, "end": day, "title": "Step Up: " + title,
+            "description": f'{row["date"]}\nPrograms: {row["programs"]}\nOfficial source: {row["source_url"]}',
+            "source": row["source_url"]
+        })
+    if not events:
+        return ""
+    stamp_match = re.search(CAL_DATE, last_checked or "")
+    stamp_day = _parse_calendar_match(stamp_match) if stamp_match else None
+    stamp_day = stamp_day or events[0]["start"]
+    return _calendar_link("step-up", row["event"], events, stamp_day.strftime("%Y%m%dT000000Z"))
+
+
 def _weekly_event(ev):
     county_link = f'<a href="{url("counties/" + ev["county_slug"] + "/")}">{e(ev["county"])} County</a>' if ev.get("county_slug") else e(ev["county"])
     day = _event_start(ev)
@@ -3005,6 +3572,7 @@ def _weekly_event(ev):
   <p class="meta"><strong>Where:</strong> {e(ev["place"])} ({county_link})</p>
   <p>{e(ev["summary"])}</p>
   <p class="card-actions"><a class="btn btn-outline btn-sm" href="{e(ev["source_url"])}" target="_blank" rel="noopener noreferrer">Official event page ({e(ev["source_name"])})</a></p>
+  {weekly_calendar(ev)}
   </div>
 </article>"""
 
@@ -3180,7 +3748,7 @@ def build_step_up_dates_page(data):
   <td>{e(r["event"])}</td>
   <td>{e(r["programs"])}</td>
   <td><span class="status-pill {cls}">{e(lbl)}</span></td>
-  <td><a href="{e(r["source_url"])}" target="_blank" rel="noopener noreferrer">{e(r["source_label"])}</a></td>
+  <td><a href="{e(r["source_url"])}" target="_blank" rel="noopener noreferrer">{e(r["source_label"])}</a>{("<br>" + stepup_calendar(r, data.get("last_checked", ""))) if r.get("status") == "upcoming" and re.search(CAL_DATE, r.get("date", "")) else ""}</td>
 </tr>""")
         sections_html.append(f"""<section class="county-sec" id="{e(sec["id"])}" style="margin-top:28px">
   <h2>{e(sec["title"])}</h2>
@@ -3283,7 +3851,8 @@ def build_field_trips_page(data):
         )
         stext = search_text(it["name"], it["city"], it["county"], it["region"], it["category"], it["schedule"], it["notes"])
         ft_icon, ft_tone = FT_STYLES.get(it["category"], ("star", "teal"))
-        cards.append(f"""<article class="card ft-card ft-visual tone-{ft_tone}" data-county="{e(it["county_slug"])}" data-region="{e(it["region"])}" data-category="{e(it["category"])}" data-search="{stext}">
+        cards.append(f"""<article class="card ft-card ft-visual tone-{ft_tone}" data-county="{e(it["county_slug"])}" data-region="{e(it["region"])}" data-category="{e(it["category"])}" data-search="{stext}" data-saveable="band">
+  {save_button("trip:" + slugify(it["name"]), it["name"], "Field trip", it["city"] + " · " + county_badge + " · " + it["category"], "field-trips/", it["source_url"])}
   <div class="ft-band">
     <span class="ft-category">{visual_icon(ft_icon)}<span>{e(it["category"])}</span></span>
     <span class="ft-region">{e(it["region"])}</span>
@@ -3298,6 +3867,11 @@ def build_field_trips_page(data):
     body = f"""{page_hero("Statewide Field Trips & Homeschool Days", "Florida Homeschool Field Trips & Events", f"{len(entries)} recurring museum homeschool days, zoos, aquariums, national monuments, and Florida State Parks programs across Florida. Filter by county, region, or keyword.")}
 <section class="section"><div class="wrap">
   <p class="verified">Last checked: {e(data["last_checked"])}. Schedules and registration requirements can change—confirm current dates and rates on each venue&rsquo;s official page before visiting.</p>
+  <div class="fieldtrip-memory" id="fieldtrip-memory" data-personal hidden data-counties="{e(json.dumps(dict([("hillsborough", "Hillsborough")] + [(c["slug"], c["name"]) for c in load_counties()]), ensure_ascii=False))}">
+    <p id="fieldtrip-memory-text" aria-live="polite"></p>
+    <button type="button" class="remember-button" id="fieldtrip-memory-use" hidden>Show my county</button>
+    <button type="button" class="remember-button" id="fieldtrip-memory-all">See all counties</button>
+  </div>
   <div class="ft-controls" role="region" aria-label="Filter field trips">
     <div class="ft-field">
       <label for="ft-county">Filter by County</label>
@@ -3329,6 +3903,29 @@ def build_field_trips_page(data):
 </div></section>"""
     return layout("field-trips/", "Florida Homeschool Field Trips & Events Calendar",
                   f"Statewide directory of {len(entries)} recurring Florida museum homeschool days, zoos, aquariums, and state park programs, filterable by county and region.", body)
+
+
+def build_saved_page():
+    body = f"""{page_hero("Your favorites", "Saved on this device", "Saved only in this browser. No account needed.")}
+<section class="section"><div class="wrap">
+  <noscript><p class="note">Turn on JavaScript to view items saved in this browser. You can still browse the <a href="{url('counties/')}">county directory</a>.</p></noscript>
+  <div id="saved-unavailable" class="note" hidden>Browser storage is unavailable, so saved items cannot be shown. You can still browse the <a href="{url('counties/')}">county directory</a>.</div>
+  <div id="saved-view" data-personal data-catalog="{e(url('assets/saved-items.json'))}" hidden>
+    <div id="saved-affiliate" hidden>{amazon_note()}</div>
+    <div class="saved-toolbar">
+      <p id="saved-status" role="status" aria-live="polite"></p>
+      <div class="saved-actions">
+        <button type="button" class="btn btn-outline btn-sm" id="saved-print" hidden>Print saved list</button>
+        <button type="button" class="btn btn-outline btn-sm" id="saved-clear" hidden>Clear all</button>
+      </div>
+    </div>
+    <div id="saved-list" class="grid grid-3"></div>
+    <p id="saved-empty" hidden>No saved items yet. Use the heart on a provider, field trip, book, or resource to save it here.</p>
+    <p class="saved-browse"><a href="{url('counties/')}">Browse counties</a> · <a href="{url('field-trips/')}">Field trips</a> · <a href="{url('resources/')}">Parent resources</a></p>
+  </div>
+</div></section>"""
+    page = layout("saved/", "Saved on this device", "Favorites saved only in this browser on Florida Homeschool Directory.", body)
+    return page.replace("<head>", '<head>\n<meta name="robots" content="noindex, follow">', 1)
 
 
 def main():
@@ -3368,6 +3965,15 @@ def main():
     write("terms/index.html", build_terms_page())
     write("disclosure/index.html", build_disclosure_page())
     write("404.html", build_404())
+    write("saved/index.html", build_saved_page())
+    write("assets/saved-items.json", json.dumps(SAVED_CATALOG, ensure_ascii=False, sort_keys=True, separators=(",", ":")) + "\n")
+    calendar_dir = ROOT / "assets" / "calendar"
+    if calendar_dir.exists():
+        for old in calendar_dir.glob("*.ics"):
+            if (old.name.startswith("weekly-") or old.name.startswith("step-up-")) and str(old.relative_to(ROOT)) not in CALENDAR_FILES:
+                old.unlink()
+    for calendar_path, calendar_content in sorted(CALENDAR_FILES.items()):
+        write(calendar_path, calendar_content)
     write("assets/style.css", CSS)
     write("assets/app.js", JS)
     write("assets/favicon.svg", FAVICON)

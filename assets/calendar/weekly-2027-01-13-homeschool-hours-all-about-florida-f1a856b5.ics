@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Florida Homeschool Directory//Calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:weekly-2027-01-13-homeschool-hours-all-about-florida-f1a856b5-0@florida
+ homeschooldirectory.com
+DTSTAMP:20270113T000000Z
+DTSTART:20270113T150000Z
+DTEND:20270113T170000Z
+SUMMARY:Homeschool Hours: All About Florida
+DESCRIPTION:Monthly homeschool gathering celebrating the Sunshine State thr
+ ough art exploration and family activities alongside Tampa Bay homeschoole
+ rs.\nWhen: Wednesday\, January 13\, 2027 · 10:00 AM–12:00 PM EST\nConfi
+ rm details with the host before attending.\nOfficial source: https://mfast
+ pete.org/events-calendar/category/homeschool-hours/
+URL:https://mfastpete.org/events-calendar/category/homeschool-hours/
+LOCATION:Museum of Fine Arts\, 255 Beach Dr NE\, St. Petersburg\, Pinellas 
+ County
+END:VEVENT
+END:VCALENDAR

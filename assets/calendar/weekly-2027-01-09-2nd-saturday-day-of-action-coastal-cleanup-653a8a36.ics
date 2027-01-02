@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Florida Homeschool Directory//Calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:weekly-2027-01-09-2nd-saturday-day-of-action-coastal-cleanup-653a8a36-0
+ @floridahomeschooldirectory.com
+DTSTAMP:20270109T000000Z
+DTSTART:20270109T140000Z
+DTEND:20270109T160000Z
+SUMMARY:2nd Saturday Day of Action: Coastal Cleanup
+DESCRIPTION:Monthly coastal stewardship cleanup at Shelter B10. Registered 
+ volunteers receive free park entry\; non-registered visitors pay standard 
+ park entry fees.\nWhen: Saturday\, January 9\, 2027 · 9:00–11:00 AM EST
+ \nConfirm details with the host before attending.\nOfficial source: https:
+ //www.floridastateparks.org/events/2nd-saturday-day-action-january-clean
+URL:https://www.floridastateparks.org/events/2nd-saturday-day-action-januar
+ y-clean
+LOCATION:Bill Baggs Cape Florida State Park\, 1200 Crandon Blvd\, Key Bisca
+ yne\, Miami-Dade County
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Florida Homeschool Directory//Calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:step-up-quarter-4-private-school-transfer-ema-enrollment-deadline-44b5d
+ 5fb-0@floridahomeschooldirectory.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270215
+DTEND;VALUE=DATE:20270216
+SUMMARY:Step Up: Quarter 4 Private School Transfer EMA Enrollment Deadline
+DESCRIPTION:February 15\, 2027\nPrograms: Private School Scholarship (trans
+ fers)\nOfficial source: https://www.stepupforstudents.org/faq/faqs-for-202
+ 6-27-scholarship-deadlines-and-payment-schedules/\nOfficial source: https:
+ //www.stepupforstudents.org/faq/faqs-for-2026-27-scholarship-deadlines-and
+ -payment-schedules/
+URL:https://www.stepupforstudents.org/faq/faqs-for-2026-27-scholarship-dead
+ lines-and-payment-schedules/
+END:VEVENT
+END:VCALENDAR

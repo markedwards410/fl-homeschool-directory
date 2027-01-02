@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Florida Homeschool Directory//Calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:step-up-2027-28-personalized-education-program-pep-applications-open-48
+ 071d50-0@floridahomeschooldirectory.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:Step Up: 2027–28 Personalized Education Program (PEP) Application
+ s Open
+DESCRIPTION:February 1\, 2027\nPrograms: PEP Scholarship\nOfficial source: 
+ https://www.stepupforstudents.org/scholarships/personalized-education-prog
+ ram/\nOfficial source: https://www.stepupforstudents.org/scholarships/pers
+ onalized-education-program/
+URL:https://www.stepupforstudents.org/scholarships/personalized-education-p
+ rogram/
+END:VEVENT
+END:VCALENDAR

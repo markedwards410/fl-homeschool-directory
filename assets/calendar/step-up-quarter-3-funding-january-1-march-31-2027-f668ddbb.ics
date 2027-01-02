@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Florida Homeschool Directory//Calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:step-up-quarter-3-funding-january-1-march-31-2027-f668ddbb-0@floridahom
+ eschooldirectory.com
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:Step Up: Quarter 3 Funding (January 1 – March 31\, 2027)
+DESCRIPTION:February 1\, 2027\nPrograms: All funded students (PEP\, FES-UA\
+ , Private School)\nOfficial source: https://www.stepupforstudents.org/faq/
+ faqs-for-2026-27-scholarship-deadlines-and-payment-schedules/\nOfficial so
+ urce: https://www.stepupforstudents.org/faq/faqs-for-2026-27-scholarship-d
+ eadlines-and-payment-schedules/
+URL:https://www.stepupforstudents.org/faq/faqs-for-2026-27-scholarship-dead
+ lines-and-payment-schedules/
+END:VEVENT
+END:VCALENDAR
